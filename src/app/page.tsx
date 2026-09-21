@@ -1,25 +1,43 @@
-export default function HomePage() {
-  return (
-    <div style={{ backgroundColor: '#0a0a0c', color: '#fff', minHeight: '100vh', padding: '24px', fontFamily: 'sans-serif' }}>
-      <header style={{ borderBottom: '1px solid #27272a', paddingBottom: '16px', display: 'flex', justifyContent: 'space-between', alignItems: 'center' }}>
-        <div>
-          <h1 style={{ fontSize: '24px', fontWeight: 'bold', margin: 0 }}>FuelRadar</h1>
-          <p style={{ fontSize: '13px', color: '#a1a1aa', margin: '4px 0 0 0' }}>
-            Мониторинг фактического наличия бензина и ограничений на АЗС
-          </p>
-        </div>
-        <div style={{ background: '#27272a', padding: '6px 12px', borderRadius: '8px', fontSize: '12px' }}>
-          Макро-индексы: 21.09.2026
-        </div>
-      </header>
+// src/app/page.tsx
+'use client';
 
-      <main style={{ marginTop: '32px', textAlign: 'center' }}>
-        <div style={{ background: '#18181b', border: '1px solid #27272a', borderRadius: '12px', padding: '48px 24px', maxWidth: '600px', margin: '0 auto' }}>
-          <h2 style={{ fontSize: '18px', marginBottom: '8px' }}>Карта подготавливается к запуску</h2>
-          <p style={{ fontSize: '14px', color: '#a1a1aa', lineHeight: '1.5' }}>
-            Каркас приложения успешно развернут. Следующим шагом подключим слой Яндекс Карт и моковые данные станций.
-          </p>
-        </div>
+import React from 'react';
+import { CrisisHeader } from '../components/analytics/Header';
+import { RegionSelector } from '../components/analytics/RegionSelector';
+import { MacroRegionCard } from '../components/analytics/MacroRegionCard';
+import { useFuelStore } from '../store/useFuelStore';
+
+export default function HomePage() {
+  const { selectedCity, getFilteredStations } = useFuelStore();
+  const filteredStations = getFilteredStations();
+
+  return (
+    <div className="min-h-screen bg-[#0a0a0c] text-white flex flex-col font-sans">
+      {/* 1. Шапка мониторинга кризиса */}
+      <CrisisHeader />
+
+      {/* 2. Полоса выбора региона и города */}
+      <RegionSelector />
+
+      {/* 3. Основная рабочая область */}
+      <main className="flex-1 max-w-7xl w-full mx-auto p-4 md:p-8">
+        {/* Карточка цен и ограничений выбранного региона */}
+        <MacroRegionCard />
+
+        {/* Блок под карту АЗС (следующий этап - ветка 03) */}
+        <section className="bg-[#121316] border border-[#27272a] rounded-xl p-6 text-center">
+          <div className="max-w-md mx-auto">
+            <h3 className="text-base md:text-lg font-bold text-white mb-2">
+              АЗС города {selectedCity} со 100% подтверждением бензина
+            </h3>
+            <p className="text-xs md:text-sm text-zinc-400 mb-4">
+              В базе активно: {filteredStations.length} проверенных станций. В следующей ветке сюда подключится минималистичная карта Яндекс v3.
+            </p>
+            <div className="inline-block bg-[#18181b] border border-zinc-800 rounded-lg px-4 py-2 text-xs text-zinc-300 font-mono">
+              Статус модуля: Готов к интеграции карты (ветка 03)
+            </div>
+          </div>
+        </section>
       </main>
     </div>
   );

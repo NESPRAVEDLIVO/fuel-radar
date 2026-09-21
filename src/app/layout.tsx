@@ -1,3 +1,6 @@
+import './globals.css';
+import React from 'react';
+
 export const metadata = {
   title: 'FuelRadar — Мониторинг наличия топлива',
   description: 'Фактическое наличие бензина и региональные ограничения',
@@ -10,7 +13,7 @@ export default function RootLayout({
 }) {
   return (
     <html lang="ru">
-      <body style={{ margin: 0, padding: 0, backgroundColor: '#0a0a0c' }}>
+      <body className="bg-[#0a0a0c] text-white antialiased">
         {children}
       </body>
     </html>
