@@ -11,6 +11,8 @@ export const RegionSelector: React.FC = () => {
   // Привязка доступных городов к регионам
   const getCitiesForRegion = (regionId: string): string[] => {
     switch (regionId) {
+      case 'khmao-yugra':
+        return ['Сургут', 'Нижневартовск'];
       case 'tyumen-obl':
         return ['Тюмень'];
       case 'sverdlovsk-obl':

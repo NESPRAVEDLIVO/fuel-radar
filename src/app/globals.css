@@ -8,4 +8,39 @@ body {
   margin: 0;
   padding: 0;
   font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+  overflow-x: hidden;
+}
+
+/* Стили карты субъектов РФ на основе Atuin */
+.rf-map,
+.rf-map * {
+  box-sizing: border-box;
+}
+
+.rf-map {
+  position: relative;
+  width: 100%;
+  margin: auto;
+}
+
+.rf-map svg {
+  width: 100%;
+  height: 100%;
+  /* Фирменная тень объема из Atuin */
+  filter: drop-shadow(0 8px 16px rgba(0, 0, 0, 0.65));
+}
+
+.rf-map path {
+  stroke: #18181b;
+  stroke-width: 0.8;
+  stroke-linejoin: round;
+  transition: fill 0.2s ease, stroke 0.2s ease, filter 0.2s ease;
+}
+
+/* Эффект подсветки региона при наведении из Atuin */
+.rf-map path:hover {
+  stroke: #ffffff !important;
+  stroke-width: 1.8 !important;
+  filter: brightness(1.3) !important;
+  cursor: pointer;
 }
