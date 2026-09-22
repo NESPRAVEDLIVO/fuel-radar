@@ -15,6 +15,11 @@ interface FuelStore {
   selectedRegionId: string;
   selectedCity: string;
   viewMode: 'macro' | 'micro';
+  
+  // Режим отображения городских заправок: список или интерактивная карта
+  stationsViewMode: 'list' | 'map';
+  setStationsViewMode: (mode: 'list' | 'map') => void;
+
   stations: GasStation[];
   selectedStationId: string | null;
   selectedFuel: FuelType | 'all';
@@ -37,19 +42,19 @@ export const useFuelStore = create<FuelStore>((set, get) => ({
     set((state) => ({ theme: state.theme === 'dark' ? 'light' : 'dark' })),
 
   regions: mockRegions,
-  
-  // Изначально ничего не выбрано
   selectedRegionId: '',
   selectedCity: '',
   stations: [],
 
   viewMode: 'macro',
+  stationsViewMode: 'list',
+  setStationsViewMode: (mode) => set({ stationsViewMode: mode }),
+
   selectedStationId: null,
   selectedFuel: 'all',
   onlyAvailable: false,
   amenitiesFilter: {},
 
-  // При выборе региона устанавливаем его столицу и генерируем станции
   setSelectedRegion: (regionId) => {
     if (!regionId) {
       set({ selectedRegionId: '', selectedCity: '', stations: [] });
@@ -73,7 +78,6 @@ export const useFuelStore = create<FuelStore>((set, get) => ({
     }));
   },
 
-  // При выборе города находим его регион или генерируем станции
   setSelectedCity: (city) => {
     if (!city) {
       set({ selectedCity: '' });
@@ -82,7 +86,6 @@ export const useFuelStore = create<FuelStore>((set, get) => ({
 
     const { stations, selectedRegionId } = get();
 
-    // Если регион еще не выбран, пытаемся найти какому региону принадлежит этот город
     let targetRegionId = selectedRegionId;
     if (!targetRegionId) {
       for (const [regId, cityList] of Object.entries(REGION_CITIES_MAP)) {
@@ -139,7 +142,6 @@ export const useFuelStore = create<FuelStore>((set, get) => ({
       amenitiesFilter = {},
     } = get();
 
-    // Если город не выбран — список пуст
     if (!selectedCity) return [];
     if (!stations || !Array.isArray(stations)) return [];
 
