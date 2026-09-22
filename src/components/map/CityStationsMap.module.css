@@ -40,11 +40,12 @@
 /* Кнопки зума в правом верхнем углу */
 .mapContainer :global(.leaflet-control-zoom) {
   border: 1px solid rgba(255, 255, 255, 0.12) !important;
-  border-radius: 1rem !important;
+  border-radius: 0.875rem !important;
   overflow: hidden;
   box-shadow: 0 10px 30px rgba(0, 0, 0, 0.5) !important;
   margin-right: 1.25rem !important;
   margin-top: 1.25rem !important;
+  margin-bottom: 0.5rem !important;
 }
 
 .mapContainer :global(.leaflet-control-zoom a) {
@@ -59,6 +60,34 @@
 }
 
 .mapContainer :global(.leaflet-control-zoom a:hover) {
+  background-color: #263345 !important;
+  color: #38bdf8 !important;
+}
+
+/* Кнопка центрирования на город (под зумом) */
+.recenterBar {
+  border: 1px solid rgba(255, 255, 255, 0.12) !important;
+  border-radius: 0.875rem !important;
+  overflow: hidden;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.5) !important;
+  margin-right: 1.25rem !important;
+  margin-top: 0 !important;
+}
+
+.recenterLink {
+  display: flex !important;
+  align-items: center !important;
+  justify-content: center !important;
+  background-color: #1a222d !important;
+  color: #ffffff !important;
+  width: 2.5rem !important;
+  height: 2.5rem !important;
+  transition: all 0.15s ease !important;
+  text-decoration: none !important;
+  cursor: pointer !important;
+}
+
+.recenterLink:hover {
   background-color: #263345 !important;
   color: #38bdf8 !important;
 }

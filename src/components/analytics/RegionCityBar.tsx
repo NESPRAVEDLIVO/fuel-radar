@@ -31,6 +31,7 @@ export const RegionCityBar: React.FC = () => {
   const currentRegion = selectedRegionId ? ALL_RUSSIA_REGIONS[selectedRegionId] : null;
   const [activeChips, setActiveChips] = useState<CityInfo[]>([]);
 
+  // При смене региона загружаем базовый ТОП-10 городов
   useEffect(() => {
     if (!selectedRegionId || !currentRegion) {
       setActiveChips([]);
@@ -97,25 +98,29 @@ export const RegionCityBar: React.FC = () => {
     return () => document.removeEventListener('mousedown', handleClickOutside);
   }, []);
 
+  // Выбор города из поиска
   const handleSelectCity = (item: SearchItem) => {
     if (item.regionId !== selectedRegionId) {
       setSelectedRegion(item.regionId);
     }
     setSelectedCity(item.cityName);
 
-    setActiveChips((prev) => {
-      const filtered = prev.filter(
-        (c) => c.name.toLowerCase() !== item.cityName.toLowerCase()
-      );
+    // Проверяем, есть ли уже этот город в текущем списке ТОП-10
+    const alreadyExists = activeChips.some(
+      (c) => c.name.toLowerCase() === item.cityName.toLowerCase()
+    );
 
+    // Если город УЖЕ в списке — оставляем порядок без изменений!
+    // Если города НЕТ в списке — ставим его на 1-е место, сдвигая остальные вправо
+    if (!alreadyExists) {
       const newCityObj: CityInfo = {
         name: item.cityName,
         lat: item.lat || 56.0,
         lon: item.lon || 60.0,
       };
 
-      return [newCityObj, ...filtered].slice(0, 10);
-    });
+      setActiveChips((prev) => [newCityObj, ...prev].slice(0, 10));
+    }
 
     setSearchQuery('');
     setIsOpen(false);
@@ -181,7 +186,6 @@ export const RegionCityBar: React.FC = () => {
                       }`}
                       onClick={() => handleSelectCity(item)}
                     >
-                      {/* Без иконки здания */}
                       <div className={styles.itemCityInfo}>
                         <span>{item.cityName}</span>
                         <span className={styles.itemRegionTag}>
@@ -210,6 +214,7 @@ export const RegionCityBar: React.FC = () => {
                 <button
                   key={city.name}
                   type="button"
+                  /* Клик по чипу НЕ меняет порядок в списке, а только выбирает город */
                   onClick={() => setSelectedCity(city.name)}
                   className={`${styles.cityChip} ${isActive ? styles.cityChipActive : ''}`}
                 >

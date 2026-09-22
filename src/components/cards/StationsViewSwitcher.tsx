@@ -2,7 +2,6 @@
 'use client';
 
 import React from 'react';
-import { motion } from 'framer-motion';
 import { useFuelStore } from '@/store/useFuelStore';
 import styles from './StationsViewSwitcher.module.css';
 
@@ -11,6 +10,13 @@ export const StationsViewSwitcher: React.FC = () => {
 
   return (
     <div className={styles.container}>
+      {/* Скользящий индикатор на CSS transform */}
+      <div
+        className={`${styles.sliderPill} ${
+          stationsViewMode === 'map' ? styles.sliderPillMap : styles.sliderPillList
+        }`}
+      />
+
       <button
         type="button"
         onClick={() => setStationsViewMode('list')}
@@ -18,14 +24,7 @@ export const StationsViewSwitcher: React.FC = () => {
           stationsViewMode === 'list' ? styles.switchButtonActive : ''
         }`}
       >
-        {stationsViewMode === 'list' && (
-          <motion.div
-            layoutId="stationsViewIndicator"
-            className={styles.activeIndicator}
-            transition={{ type: 'spring', stiffness: 450, damping: 32 }}
-          />
-        )}
-        <span>Списком</span>
+        Списком
       </button>
 
       <button
@@ -35,14 +34,7 @@ export const StationsViewSwitcher: React.FC = () => {
           stationsViewMode === 'map' ? styles.switchButtonActive : ''
         }`}
       >
-        {stationsViewMode === 'map' && (
-          <motion.div
-            layoutId="stationsViewIndicator"
-            className={styles.activeIndicator}
-            transition={{ type: 'spring', stiffness: 450, damping: 32 }}
-          />
-        )}
-        <span>На карте</span>
+        На карте
       </button>
     </div>
   );

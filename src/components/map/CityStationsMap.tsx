@@ -106,15 +106,45 @@ export const CityStationsMap: React.FC = () => {
 
       const center = getCityCoordinates();
 
-      // Отключаем дефолтный zoom слева, чтобы переместить его в правый верхний угол
       const map = L.map(mapContainerRef.current, {
         center,
         zoom: 12,
         zoomControl: false,
       });
 
-      // Зум в правом верхнем углу
+      // 1. Кнопки зума в правом верхнем углу
       L.control.zoom({ position: 'topright' }).addTo(map);
+
+      // 2. Кнопка возврата к центру города прямо под зумом
+      const RecenterControl = L.Control.extend({
+        options: { position: 'topright' },
+        onAdd: function () {
+          const container = L.DomUtil.create(
+            'div',
+            `leaflet-bar ${styles.recenterBar}`
+          );
+          const link = L.DomUtil.create('a', styles.recenterLink, container);
+          link.href = '#';
+          link.title = 'Вернуться к центру города';
+          // Векторная иконка навигации/прицела
+          link.innerHTML = `
+            <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+              <polygon points="3 11 22 2 13 21 11 13 3 11" />
+            </svg>
+          `;
+
+          L.DomEvent.disableClickPropagation(container);
+          L.DomEvent.on(link, 'click', (e) => {
+            L.DomEvent.preventDefault(e);
+            const currentCenter = getCityCoordinates();
+            map.flyTo(currentCenter, 12, { duration: 0.8 });
+          });
+
+          return container;
+        },
+      });
+
+      new RecenterControl().addTo(map);
 
       L.tileLayer('https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png', {
         attribution: '&copy; OpenStreetMap',
@@ -164,7 +194,6 @@ export const CityStationsMap: React.FC = () => {
 
   return (
     <div className={styles.mapWrapper}>
-      {/* Левая верхняя плашка удалена */}
       <div ref={mapContainerRef} className={styles.mapContainer} />
     </div>
   );
