@@ -11,9 +11,8 @@ import { FuelFilterBar } from '@/components/filters/FuelFilterBar';
 import { BrandFilterBar } from '@/components/filters/BrandFilterBar';
 import { StationCard } from '@/components/cards/StationCard';
 import { StationDetails } from '@/components/cards/StationDetails';
-import { StationsViewSwitcher } from '@/components/cards/StationsViewSwitcher';
 import { useFuelStore } from '@/store/useFuelStore';
-import { MapPin, Navigation, Fuel } from 'lucide-react';
+import { Navigation, Fuel } from 'lucide-react';
 import styles from './page.module.css';
 
 const CityStationsMap = dynamic(
@@ -34,7 +33,6 @@ export default function HomePage() {
     selectedCity,
     selectedFuel,
     selectedBrand,
-    onlyAvailable,
     getFilteredStations,
     setSelectedStation,
     stationsViewMode,
@@ -48,8 +46,9 @@ export default function HomePage() {
     document.documentElement.setAttribute('data-theme', theme);
   }, [theme]);
 
+  // Сброс переключает на АИ-92
   const handleResetFilters = () => {
-    setSelectedFuel('ai95');
+    setSelectedFuel('ai92');
     setSelectedBrand('all');
   };
 
@@ -64,32 +63,31 @@ export default function HomePage() {
         <section className={styles.filtersSection}>
           <div className={styles.sectionHeader}>
             <div className="flex flex-col gap-1">
+              {/* Без иконки перед заголовком */}
               <h3 className={styles.sectionTitle}>
-                <MapPin className="w-4 h-4 text-emerald-500" />
                 <span>
                   {selectedCity
                     ? `Проверенные АЗС города ${selectedCity}`
                     : 'Проверенные АЗС (город не выбран)'}
                 </span>
               </h3>
+              {/* "Найдено АЗС:" */}
               <span className={styles.stationsCount}>
-                Найдено станций: <strong>{filteredStations.length}</strong>
+                Найдено АЗС: <strong>{filteredStations.length}</strong>
               </span>
             </div>
-
-            {selectedCity && <StationsViewSwitcher />}
           </div>
 
           <FuelFilterBar />
+          {/* Внутри BrandFilterBar теперь находится и переключатель Списком / На карте */}
           <BrandFilterBar />
         </section>
 
         {selectedCity ? (
           stationsViewMode === 'list' ? (
             filteredStations.length > 0 ? (
-              /* Плавный фейд всего списка при смене фильтров без скачков */
               <motion.section
-                key={`${selectedCity}-${selectedFuel}-${selectedBrand}-${onlyAvailable}`}
+                key={`${selectedCity}-${selectedFuel}-${selectedBrand}`}
                 initial={{ opacity: 0 }}
                 animate={{ opacity: 1 }}
                 transition={{ duration: 0.18, ease: 'easeOut' }}
@@ -104,7 +102,6 @@ export default function HomePage() {
                 ))}
               </motion.section>
             ) : (
-              /* Заглушка появляется сразу на месте сетки без ожидания ухода старых карточек */
               <motion.div
                 initial={{ opacity: 0 }}
                 animate={{ opacity: 1 }}
@@ -120,12 +117,13 @@ export default function HomePage() {
                 <p className={styles.emptyDesc}>
                   Попробуйте выбрать другую марку топлива или сбросить фильтрацию по сети АЗС
                 </p>
+                {/* Кнопка сброса на АИ-92 */}
                 <button
                   type="button"
                   onClick={handleResetFilters}
                   className={styles.resetBtn}
                 >
-                  Сбросить фильтры (выбрать АИ-95)
+                  Сбросить фильтры (выбрать АИ-92)
                 </button>
               </motion.div>
             )

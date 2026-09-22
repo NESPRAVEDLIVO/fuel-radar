@@ -6,7 +6,6 @@ import { useFuelStore } from '@/store/useFuelStore';
 import { getCitiesForRegion } from '@/data/citiesData';
 import { GasStation, FuelType } from '@/types/fuel';
 import { getBrandIconSvg } from './stationIcons';
-import { MapPin } from 'lucide-react';
 import 'leaflet/dist/leaflet.css';
 import styles from './CityStationsMap.module.css';
 
@@ -46,7 +45,6 @@ export const CityStationsMap: React.FC = () => {
     return target ? [target.lat, target.lon] : [56.0153, 92.8932];
   }, [stations, selectedRegionId, selectedCity]);
 
-  // Функция отрисовки меток АЗС
   const drawMarkers = useCallback(
     (L: any, markersLayer: any, stationList: GasStation[]) => {
       if (!markersLayer) return;
@@ -97,7 +95,6 @@ export const CityStationsMap: React.FC = () => {
     [selectedFuel, selectedStationId, setSelectedStation]
   );
 
-  // 1. Инициализация карты и мгновенная расстановка пинов
   useEffect(() => {
     let isMounted = true;
 
@@ -109,11 +106,15 @@ export const CityStationsMap: React.FC = () => {
 
       const center = getCityCoordinates();
 
+      // Отключаем дефолтный zoom слева, чтобы переместить его в правый верхний угол
       const map = L.map(mapContainerRef.current, {
         center,
         zoom: 12,
-        zoomControl: true,
+        zoomControl: false,
       });
+
+      // Зум в правом верхнем углу
+      L.control.zoom({ position: 'topright' }).addTo(map);
 
       L.tileLayer('https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png', {
         attribution: '&copy; OpenStreetMap',
@@ -125,7 +126,6 @@ export const CityStationsMap: React.FC = () => {
       markersLayerRef.current = markersGroup;
       mapInstanceRef.current = map;
 
-      // Отрисовываем маркеры сразу в момент готовности карты
       drawMarkers(L, markersGroup, stations);
       setMapReady(true);
 
@@ -147,14 +147,12 @@ export const CityStationsMap: React.FC = () => {
     };
   }, []);
 
-  // 2. Плавный перелет к новому городу
   useEffect(() => {
     if (!mapInstanceRef.current) return;
     const center = getCityCoordinates();
     mapInstanceRef.current.flyTo(center, 12, { duration: 0.9 });
   }, [selectedCity, selectedRegionId, getCityCoordinates]);
 
-  // 3. Реактивное обновление меток при смене фильтра топлива или бренда
   useEffect(() => {
     if (!mapReady || !mapInstanceRef.current || !markersLayerRef.current) return;
 
@@ -166,12 +164,7 @@ export const CityStationsMap: React.FC = () => {
 
   return (
     <div className={styles.mapWrapper}>
-      <div className={styles.cityHeaderBadge}>
-        <MapPin className="w-4 h-4 text-emerald-400" />
-        <span>
-          {selectedCity}: {stations.length} проверенных АЗС
-        </span>
-      </div>
+      {/* Левая верхняя плашка удалена */}
       <div ref={mapContainerRef} className={styles.mapContainer} />
     </div>
   );

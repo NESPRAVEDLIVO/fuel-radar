@@ -5,7 +5,7 @@ import React, { useState, useRef, useEffect, useMemo } from 'react';
 import { useFuelStore } from '@/store/useFuelStore';
 import { ALL_RUSSIA_REGIONS } from '@/data/allRegionsData';
 import { getCitiesForRegion, REGION_CITIES_MAP, CityInfo } from '@/data/citiesData';
-import { MapPin, Search, X, Check, Building2, HelpCircle } from 'lucide-react';
+import { MapPin, Search, X, Check, HelpCircle } from 'lucide-react';
 import styles from './RegionCityBar.module.css';
 
 interface SearchItem {
@@ -57,7 +57,6 @@ export const RegionCityBar: React.FC = () => {
     return list;
   }, []);
 
-  // Умный поиск: точные совпадения с начала слова идут первыми
   const searchResults = useMemo(() => {
     const q = searchQuery.trim().toLowerCase();
     if (!q) {
@@ -77,7 +76,6 @@ export const RegionCityBar: React.FC = () => {
       item.cityName.toLowerCase().includes(q)
     );
 
-    // Сортировка: startsWith выше, чем includes в середине слова
     return matches
       .sort((a, b) => {
         const aStarts = a.cityName.toLowerCase().startsWith(q);
@@ -183,8 +181,8 @@ export const RegionCityBar: React.FC = () => {
                       }`}
                       onClick={() => handleSelectCity(item)}
                     >
+                      {/* Без иконки здания */}
                       <div className={styles.itemCityInfo}>
-                        <Building2 className="w-3.5 h-3.5 text-zinc-400" />
                         <span>{item.cityName}</span>
                         <span className={styles.itemRegionTag}>
                           ({item.regionName})

@@ -24,7 +24,6 @@
   background-color: #17212f;
 }
 
-/* Сапфирово-синий оттенок Т-Банка без цветных артефактов */
 :global([data-theme='dark']) .mapContainer :global(.leaflet-tile-pane) {
   filter: grayscale(100%) invert(94%) sepia(35%) hue-rotate(185deg) saturate(260%) brightness(78%) contrast(125%);
 }
@@ -33,13 +32,12 @@
   filter: contrast(102%) brightness(98%);
 }
 
-/* Фикс растягивания тайлов в Tailwind */
 .mapContainer :global(.leaflet-pane img) {
   max-width: none !important;
   max-height: none !important;
 }
 
-/* Кнопки зума (+/-) */
+/* Кнопки зума в правом верхнем углу */
 .mapContainer :global(.leaflet-control-zoom) {
   border: 1px solid rgba(255, 255, 255, 0.12) !important;
   border-radius: 1rem !important;
@@ -73,7 +71,6 @@
   padding: 0.125rem 0.5rem !important;
 }
 
-/* Капсула АЗС Т-Банка */
 .tbankPin {
   display: inline-flex;
   align-items: center;
@@ -147,24 +144,4 @@
   font-size: 0.625rem;
   color: #f43f5e;
   font-weight: 600;
-}
-
-.cityHeaderBadge {
-  position: absolute;
-  top: 1.25rem;
-  left: 1.25rem;
-  z-index: 20;
-  display: flex;
-  align-items: center;
-  gap: 0.5rem;
-  background-color: rgba(20, 26, 36, 0.92);
-  border: 1px solid rgba(255, 255, 255, 0.1);
-  backdrop-filter: blur(12px);
-  padding: 0.5rem 0.875rem;
-  border-radius: 0.875rem;
-  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.4);
-  font-size: 0.75rem;
-  font-weight: 700;
-  color: #ffffff;
-  pointer-events: none;
 }

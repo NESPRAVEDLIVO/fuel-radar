@@ -4,7 +4,6 @@
 import React from 'react';
 import { motion } from 'framer-motion';
 import { useFuelStore } from '@/store/useFuelStore';
-import { LayoutGrid, Map } from 'lucide-react';
 import styles from './StationsViewSwitcher.module.css';
 
 export const StationsViewSwitcher: React.FC = () => {
@@ -26,8 +25,7 @@ export const StationsViewSwitcher: React.FC = () => {
             transition={{ type: 'spring', stiffness: 450, damping: 32 }}
           />
         )}
-        <LayoutGrid className="w-3.5 h-3.5" />
-        <span>Список</span>
+        <span>Списком</span>
       </button>
 
       <button
@@ -44,8 +42,7 @@ export const StationsViewSwitcher: React.FC = () => {
             transition={{ type: 'spring', stiffness: 450, damping: 32 }}
           />
         )}
-        <Map className="w-3.5 h-3.5" />
-        <span>Карта</span>
+        <span>На карте</span>
       </button>
     </div>
   );

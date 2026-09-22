@@ -2,11 +2,27 @@
 
 .container {
   display: flex;
-  align-items: center;
-  gap: 0.625rem;
+  flex-direction: column;
+  gap: 0.75rem;
   width: 100%;
   border-top: 1px solid var(--border-color, #27272a);
   padding-top: 0.75rem;
+}
+
+@media (min-width: 768px) {
+  .container {
+    flex-direction: row;
+    align-items: center;
+    justify-content: space-between;
+  }
+}
+
+.leftGroup {
+  display: flex;
+  align-items: center;
+  gap: 0.625rem;
+  flex: 1;
+  min-width: 0;
 }
 
 .label {
@@ -65,5 +81,11 @@
   width: 0.5rem;
   height: 0.5rem;
   border-radius: 9999px;
+  flex-shrink: 0;
+}
+
+.switcherWrap {
+  display: flex;
+  align-items: center;
   flex-shrink: 0;
 }

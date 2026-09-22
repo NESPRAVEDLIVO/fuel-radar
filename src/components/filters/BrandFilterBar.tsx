@@ -3,6 +3,7 @@
 
 import React from 'react';
 import { useFuelStore } from '@/store/useFuelStore';
+import { StationsViewSwitcher } from '@/components/cards/StationsViewSwitcher';
 import styles from './BrandFilterBar.module.css';
 
 interface BrandOption {
@@ -26,29 +27,36 @@ export const BrandFilterBar: React.FC = () => {
 
   return (
     <div className={styles.container}>
-      <span className={styles.label}>Сеть АЗС:</span>
-      <div className={styles.chipsScroll}>
-        {BRAND_OPTIONS.map((item) => {
-          const isActive = selectedBrand === item.id;
-          return (
-            <button
-              key={item.id}
-              type="button"
-              onClick={() => setSelectedBrand(item.id)}
-              className={`${styles.brandChip} ${
-                isActive ? styles.brandChipActive : ''
-              }`}
-            >
-              {item.color && (
-                <span
-                  className={styles.brandDot}
-                  style={{ backgroundColor: item.color }}
-                />
-              )}
-              <span>{item.name}</span>
-            </button>
-          );
-        })}
+      <div className={styles.leftGroup}>
+        <span className={styles.label}>Сеть АЗС:</span>
+        <div className={styles.chipsScroll}>
+          {BRAND_OPTIONS.map((item) => {
+            const isActive = selectedBrand === item.id;
+            return (
+              <button
+                key={item.id}
+                type="button"
+                onClick={() => setSelectedBrand(item.id)}
+                className={`${styles.brandChip} ${
+                  isActive ? styles.brandChipActive : ''
+                }`}
+              >
+                {item.color && (
+                  <span
+                    className={styles.brandDot}
+                    style={{ backgroundColor: item.color }}
+                  />
+                )}
+                <span>{item.name}</span>
+              </button>
+            );
+          })}
+        </div>
+      </div>
+
+      {/* Тумблер Списком / На карте справа в одной линии */}
+      <div className={styles.switcherWrap}>
+        <StationsViewSwitcher />
       </div>
     </div>
   );
