@@ -7,6 +7,7 @@ import { getCitiesForRegion } from '@/data/citiesData';
 import { GasStation, FuelType } from '@/types/fuel';
 import { getBrandIconSvg } from './stationIcons';
 import 'leaflet/dist/leaflet.css';
+import 'leaflet.markercluster/dist/MarkerCluster.css';
 import styles from './CityStationsMap.module.css';
 
 const FUEL_LABELS: Record<FuelType, string> = {
@@ -45,14 +46,18 @@ export const CityStationsMap: React.FC = () => {
     return target ? [target.lat, target.lon] : [56.0153, 92.8932];
   }, [stations, selectedRegionId, selectedCity]);
 
+  // Отрисовка маркеров и их сборка в кластеры
   const drawMarkers = useCallback(
     (L: any, markersLayer: any, stationList: GasStation[]) => {
       if (!markersLayer) return;
       markersLayer.clearLayers();
 
       const fuelName = FUEL_LABELS[selectedFuel] || selectedFuel.toUpperCase();
+      const markersToCluster: any[] = [];
 
       stationList.forEach((station) => {
+        if (!station.coordinates || station.coordinates.length < 2) return;
+
         const fuelItem = station.fuels.find((f) => f.type === selectedFuel);
         const isAvailable = Boolean(fuelItem?.isAvailable);
         const priceStr = fuelItem?.isAvailable
@@ -76,7 +81,6 @@ export const CityStationsMap: React.FC = () => {
           </div>
         `;
 
-        // Размер увеличен в 1.3 раза: [180, 48]
         const icon = L.divIcon({
           className: 'tbank-pin-wrapper',
           html,
@@ -90,8 +94,15 @@ export const CityStationsMap: React.FC = () => {
           setSelectedStation(station.id);
         });
 
-        markersLayer.addLayer(marker);
+        markersToCluster.push(marker);
       });
+
+      // Добавление пачки меток в кластерный слой
+      if (typeof markersLayer.addLayers === 'function') {
+        markersLayer.addLayers(markersToCluster);
+      } else {
+        markersToCluster.forEach((m) => markersLayer.addLayer(m));
+      }
     },
     [selectedFuel, selectedStationId, setSelectedStation]
   );
@@ -102,8 +113,16 @@ export const CityStationsMap: React.FC = () => {
     async function initMap() {
       if (!mapContainerRef.current || mapInstanceRef.current) return;
 
-      const L = (await import('leaflet')).default;
+      const leafletModule = await import('leaflet');
+      const L = leafletModule.default;
+
       if (!isMounted || !mapContainerRef.current) return;
+
+      // Привязка глобального L в браузере для работы плагина кластеризации
+      if (typeof window !== 'undefined') {
+        (window as any).L = L;
+        await import('leaflet.markercluster');
+      }
 
       const center = getCityCoordinates();
 
@@ -115,6 +134,7 @@ export const CityStationsMap: React.FC = () => {
 
       L.control.zoom({ position: 'topright' }).addTo(map);
 
+      // Кнопка возврата к центру города
       const RecenterControl = L.Control.extend({
         options: { position: 'topright' },
         onAdd: function () {
@@ -150,11 +170,44 @@ export const CityStationsMap: React.FC = () => {
         maxZoom: 19,
       }).addTo(map);
 
-      const markersGroup = L.layerGroup().addTo(map);
-      markersLayerRef.current = markersGroup;
+      // Инициализация группы кластеров
+      let clusterGroup: any;
+      if (typeof (L as any).markerClusterGroup === 'function') {
+        clusterGroup = (L as any).markerClusterGroup({
+          showCoverageOnHover: false,
+          zoomToBoundsOnClick: true,
+          spiderfyOnMaxZoom: true,
+          maxClusterRadius: 65,
+          disableClusteringAtZoom: 15, // На детальном зуме (15+) кластеры распадаются на карточки
+          spiderLegPolylineOptions: {
+            weight: 1.5,
+            color: '#f43f5e',
+            opacity: 0.6,
+          },
+          iconCreateFunction: (cluster: any) => {
+            const count = cluster.getChildCount();
+            return L.divIcon({
+              html: `
+                <div class="${styles.clusterBadge}">
+                  <span class="${styles.clusterCount}">${count}</span>
+                  <span class="${styles.clusterSub}">АЗС</span>
+                </div>
+              `,
+              className: styles.clusterWrapper,
+              iconSize: [48, 48],
+              iconAnchor: [24, 24],
+            });
+          },
+        });
+      } else {
+        clusterGroup = L.layerGroup();
+      }
+
+      clusterGroup.addTo(map);
+      markersLayerRef.current = clusterGroup;
       mapInstanceRef.current = map;
 
-      drawMarkers(L, markersGroup, stations);
+      drawMarkers(L, clusterGroup, stations);
       setMapReady(true);
 
       setTimeout(() => {

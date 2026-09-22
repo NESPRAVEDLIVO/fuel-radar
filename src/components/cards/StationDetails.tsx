@@ -1,8 +1,8 @@
 // src/components/cards/StationDetails.tsx
 'use client';
 
-import React, { useEffect } from 'react';
-import { motion, AnimatePresence } from 'framer-motion';
+import React, { useEffect, useState } from 'react';
+import { motion, AnimatePresence, PanInfo } from 'framer-motion';
 import { useFuelStore } from '@/store/useFuelStore';
 import { ALL_RUSSIA_REGIONS } from '@/data/allRegionsData';
 import { X } from 'lucide-react';
@@ -18,6 +18,19 @@ export const StationDetails: React.FC = () => {
   } = useFuelStore();
 
   const station = stations.find((s) => s.id === selectedStationId);
+
+  // Определение мобильного экрана (< 768px)
+  const [isMobile, setIsMobile] = useState<boolean>(false);
+
+  useEffect(() => {
+    const handleResize = () => {
+      setIsMobile(window.innerWidth < 768);
+    };
+
+    handleResize();
+    window.addEventListener('resize', handleResize);
+    return () => window.removeEventListener('resize', handleResize);
+  }, []);
 
   // Закрытие шторки по клавише Escape
   useEffect(() => {
@@ -54,8 +67,7 @@ export const StationDetails: React.FC = () => {
     return `${brand} АЗС ${clean}`.trim();
   };
 
-  // 1. ЖЕЛЕЗОБЕТОННОЕ ПОЛУЧЕНИЕ ГОРОДА ИЗ ВСЕХ СЛОЕВ МОКОВ:
-  // станция -> текущий фильтр -> субъект станции -> текущий субъект карты
+  // Получение города и адреса
   const stationRegionId = station?.regionId || selectedRegionId;
   const regionData = stationRegionId ? ALL_RUSSIA_REGIONS[stationRegionId] : null;
 
@@ -68,7 +80,6 @@ export const StationDetails: React.FC = () => {
   const cleanCity = rawCity.replace(/^г\.\s*/i, '').trim();
   const regionName = regionData?.name || '';
 
-  // Очищаем улицу от возможных случайных повторов города в строке
   let cleanStreet = (station?.address || '').trim();
   if (cleanCity) {
     cleanStreet = cleanStreet
@@ -77,17 +88,14 @@ export const StationDetails: React.FC = () => {
       .trim();
   }
 
-  // Адрес для верхушки карточки (например: "г. Красноярск, Северное шоссе, 5Гс23")
   const displayAddress = cleanCity
     ? `г. ${cleanCity}, ${cleanStreet}`
     : cleanStreet;
 
-  // 2. ПОСТРОЕНИЕ МАРШРУТА В ЯНДЕКС КАРТЫ
+  // Построение маршрута в Яндекс Карты
   const handleNavigate = () => {
     if (!station) return;
 
-    // В точку Б отдаем полную геолокацию с субъектом и городом:
-    // "Красноярский край, г. Красноярск, Северное шоссе 5Гс23"
     const destinationParts = [
       regionName,
       cleanCity ? `г. ${cleanCity}` : '',
@@ -95,24 +103,53 @@ export const StationDetails: React.FC = () => {
     ].filter(Boolean);
 
     const fullDestinationQuery = destinationParts.join(' ').replace(/\s+/g, ' ').trim();
-
-    // rtext=~{destination}: точка А берется из GPS устройства, точка Б фиксируется жестко
     const yandexMapsUrl = `https://yandex.ru/maps/?rtext=~${encodeURIComponent(fullDestinationQuery)}&rtt=auto`;
     window.open(yandexMapsUrl, '_blank', 'noopener,noreferrer');
   };
+
+  // Обработка свайпа вниз на смартфонах
+  const handleDragEnd = (_e: MouseEvent | TouchEvent | PointerEvent, info: PanInfo) => {
+    // Если потянули вниз больше чем на 100px или смахнули с высокой скоростью
+    if (info.offset.y > 100 || info.velocity.y > 450) {
+      setSelectedStation(null);
+    }
+  };
+
+  // Анимационные варианты для десктопа (справа) и мобилок (снизу)
+  const motionVariants = isMobile
+    ? {
+        initial: { y: '100%', opacity: 0 },
+        animate: { y: 0, opacity: 1 },
+        exit: { y: '100%', opacity: 0 },
+      }
+    : {
+        initial: { x: '100%', opacity: 0 },
+        animate: { x: 0, opacity: 1 },
+        exit: { x: '100%', opacity: 0 },
+      };
 
   return (
     <AnimatePresence>
       {station && (
         <div className={styles.overlay} onClick={() => setSelectedStation(null)}>
           <motion.div
-            initial={{ opacity: 0, x: '100%' }}
-            animate={{ opacity: 1, x: 0 }}
-            exit={{ opacity: 0, x: '100%' }}
-            transition={{ type: 'spring', damping: 26, stiffness: 220 }}
+            variants={motionVariants}
+            initial="initial"
+            animate="animate"
+            exit="exit"
+            transition={{ type: 'spring', damping: 28, stiffness: 280 }}
+            drag={isMobile ? 'y' : false}
+            dragConstraints={{ top: 0 }}
+            dragElastic={{ top: 0, bottom: 0.6 }}
+            onDragEnd={handleDragEnd}
             className={styles.drawer}
             onClick={(e) => e.stopPropagation()}
           >
+            {/* Полоса драг-хэндла (видна только на мобильных экранах) */}
+            <div className={styles.dragHandleBar}>
+              <div className={styles.dragHandle} />
+            </div>
+
             <div className={styles.header}>
               <div>
                 <h3 className={styles.title}>
@@ -166,14 +203,16 @@ export const StationDetails: React.FC = () => {
               </div>
             </div>
 
-            <button
-              type="button"
-              className={styles.tbankCtaBtn}
-              onClick={handleNavigate}
-            >
-              <span>Построить маршрут</span>
-              <span className={styles.tbankCtaSub}>Открыть в навигаторе</span>
-            </button>
+            <div className={styles.footer}>
+              <button
+                type="button"
+                className={styles.tbankCtaBtn}
+                onClick={handleNavigate}
+              >
+                <span>Построить маршрут</span>
+                <span className={styles.tbankCtaSub}>Открыть в навигаторе</span>
+              </button>
+            </div>
           </motion.div>
         </div>
       )}

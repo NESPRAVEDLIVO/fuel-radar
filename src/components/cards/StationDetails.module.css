@@ -3,24 +3,79 @@
 .overlay {
   position: fixed;
   inset: 0;
-  background-color: rgba(0, 0, 0, 0.65);
-  backdrop-filter: blur(4px);
+  background-color: rgba(0, 0, 0, 0.7);
+  backdrop-filter: blur(6px);
   z-index: 100;
   display: flex;
-  justify-content: flex-end;
+  align-items: flex-end;
+  justify-content: center;
 }
 
+@media (min-width: 768px) {
+  .overlay {
+    align-items: stretch;
+    justify-content: flex-end;
+  }
+}
+
+/* Общий контейнер шторки */
 .drawer {
   width: 100%;
-  max-width: 440px;
-  height: 100%;
+  max-height: 88vh;
   background-color: #121820;
-  border-left: 1px solid rgba(255, 255, 255, 0.08);
+  border-top: 1px solid rgba(255, 255, 255, 0.1);
+  border-top-left-radius: 1.5rem;
+  border-top-right-radius: 1.5rem;
   display: flex;
   flex-direction: column;
-  padding: 1.5rem;
-  box-shadow: -10px 0 30px rgba(0, 0, 0, 0.7);
-  overflow-y: auto;
+  box-shadow: 0 -10px 40px rgba(0, 0, 0, 0.8);
+  overflow: hidden;
+  touch-action: pan-y;
+}
+
+@media (min-width: 768px) {
+  .drawer {
+    max-width: 440px;
+    max-height: 100vh;
+    height: 100%;
+    border-radius: 0;
+    border-top: none;
+    border-left: 1px solid rgba(255, 255, 255, 0.08);
+    box-shadow: -10px 0 35px rgba(0, 0, 0, 0.75);
+    touch-action: auto;
+  }
+}
+
+/* Драг-хэндл полоса (только мобилки) */
+.dragHandleBar {
+  width: 100%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 0.75rem 0 0.25rem 0;
+  cursor: grab;
+}
+
+.dragHandleBar:active {
+  cursor: grabbing;
+}
+
+.dragHandle {
+  width: 42px;
+  height: 4px;
+  border-radius: 9999px;
+  background-color: rgba(255, 255, 255, 0.25);
+  transition: background-color 0.2s ease;
+}
+
+.dragHandleBar:hover .dragHandle {
+  background-color: rgba(255, 255, 255, 0.4);
+}
+
+@media (min-width: 768px) {
+  .dragHandleBar {
+    display: none;
+  }
 }
 
 .header {
@@ -28,29 +83,47 @@
   align-items: flex-start;
   justify-content: space-between;
   gap: 1rem;
-  padding-bottom: 1.25rem;
+  padding: 0.875rem 1.25rem 1rem 1.25rem;
   border-bottom: 1px solid rgba(255, 255, 255, 0.08);
 }
 
+@media (min-width: 768px) {
+  .header {
+    padding: 1.5rem 1.5rem 1.25rem 1.5rem;
+  }
+}
+
 .title {
-  font-size: 1.25rem;
+  font-size: 1.15rem;
   font-weight: 800;
   color: #ffffff;
   line-height: 1.25;
-  margin: 0 0 0.5rem 0;
+  margin: 0 0 0.35rem 0;
 }
 
-/* Увеличенный размер текста адреса без иконки */
+@media (min-width: 768px) {
+  .title {
+    font-size: 1.25rem;
+    margin: 0 0 0.5rem 0;
+  }
+}
+
 .addressRow {
   display: flex;
   align-items: center;
 }
 
 .addressRow span {
-  font-size: 0.9375rem;
+  font-size: 0.875rem;
   font-weight: 500;
   color: #94a3b8;
   line-height: 1.4;
+}
+
+@media (min-width: 768px) {
+  .addressRow span {
+    font-size: 0.9375rem;
+  }
 }
 
 .closeBtn {
@@ -74,8 +147,16 @@
 }
 
 .section {
-  padding: 1.5rem 0;
+  padding: 1rem 1.25rem;
   flex: 1;
+  overflow-y: auto;
+  -webkit-overflow-scrolling: touch;
+}
+
+@media (min-width: 768px) {
+  .section {
+    padding: 1.5rem;
+  }
 }
 
 .sectionTitle {
@@ -84,20 +165,20 @@
   text-transform: uppercase;
   letter-spacing: 0.05em;
   color: #94a3b8;
-  margin: 0 0 1rem 0;
+  margin: 0 0 0.75rem 0;
 }
 
 .fuelsList {
   display: flex;
   flex-direction: column;
-  gap: 0.625rem;
+  gap: 0.5rem;
 }
 
 .fuelItem {
   display: flex;
   align-items: center;
   justify-content: space-between;
-  padding: 0.875rem 1rem;
+  padding: 0.75rem 1rem;
   background-color: #182230;
   border: 1px solid rgba(255, 255, 255, 0.06);
   border-radius: 0.875rem;
@@ -105,23 +186,22 @@
 }
 
 .fuelItemDisabled {
-  opacity: 0.55;
+  opacity: 0.5;
   background-color: #141b24;
 }
 
 .fuelInfo {
   display: flex;
   flex-direction: column;
-  gap: 0.25rem;
+  gap: 0.2rem;
 }
 
 .fuelName {
-  font-size: 0.9375rem;
+  font-size: 0.9rem;
   font-weight: 700;
   color: #ffffff;
 }
 
-/* Статус наличия: чистый текст без смайликов/иконок */
 .fuelAvailableTag {
   font-size: 0.75rem;
   font-weight: 600;
@@ -136,14 +216,26 @@
 
 .fuelPrice {
   font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
-  font-size: 1.125rem;
+  font-size: 1.05rem;
   font-weight: 800;
   color: #ffffff;
 }
 
+/* Нижняя панель с кнопкой навигатора */
+.footer {
+  padding: 0.875rem 1.25rem calc(0.875rem + env(safe-area-inset-bottom, 0px)) 1.25rem;
+  background-color: #121820;
+  border-top: 1px solid rgba(255, 255, 255, 0.08);
+}
+
+@media (min-width: 768px) {
+  .footer {
+    padding: 1.25rem 1.5rem 1.5rem 1.5rem;
+  }
+}
+
 .tbankCtaBtn {
   width: 100%;
-  margin-top: 1rem;
   background: #ffdd2d;
   color: #0f172a;
   border: none;
@@ -164,6 +256,10 @@
 .tbankCtaBtn:hover {
   background: #fcc520;
   transform: translateY(-1px);
+}
+
+.tbankCtaBtn:active {
+  transform: scale(0.99);
 }
 
 .tbankCtaSub {
