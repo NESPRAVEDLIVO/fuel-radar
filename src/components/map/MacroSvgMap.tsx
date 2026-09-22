@@ -1,10 +1,13 @@
+// src/components/map/MacroSvgMap.tsx
 'use client';
 
-import React, { useEffect, useRef, useState } from 'react';
+import React, { useEffect, useRef, useState, useMemo } from 'react';
 import { useFuelStore } from '@/store/useFuelStore';
 import { ALL_RUSSIA_REGIONS, RegionPriceInfo } from '@/data/allRegionsData';
 import { TrendingUp, ZoomIn } from 'lucide-react';
 import styles from './MacroSvgMap.module.css';
+
+type MapFuelMode = 'avg' | 'ai92' | 'ai95' | 'ai100' | 'dt';
 
 interface TooltipState {
   region: RegionPriceInfo;
@@ -12,13 +15,76 @@ interface TooltipState {
   y: number;
 }
 
+function interpolateColor(color1: number[], color2: number[], factor: number): string {
+  const r = Math.round(color1[0] + factor * (color2[0] - color1[0]));
+  const g = Math.round(color1[1] + factor * (color2[1] - color1[1]));
+  const b = Math.round(color1[2] + factor * (color2[2] - color1[2]));
+  return `rgb(${r}, ${g}, ${b})`;
+}
+
+// Расчет цвета: низкая цена -> светлый коралл/персик, дорогая -> глубокий бордовый
+function getRegionColor(val: number, min: number, max: number, isLight: boolean): string {
+  if (min === max || isNaN(val)) {
+    return isLight ? '#f97316' : '#be123c';
+  }
+
+  const t = Math.max(0, Math.min(1, (val - min) / (max - min)));
+
+  if (isLight) {
+    // Светлая тема: дешево (#fed7aa песочный) -> средне (#ea580c коралл) -> дорого (#701a75 бордовый)
+    const cLow = [254, 215, 170];
+    const cMid = [234, 88, 12];
+    const cHigh = [112, 26, 117];
+
+    if (t < 0.5) {
+      return interpolateColor(cLow, cMid, t * 2);
+    } else {
+      return interpolateColor(cMid, cHigh, (t - 0.5) * 2);
+    }
+  } else {
+    // Темная тема: дешево (#fb923c теплый коралл) -> средне (#be123c рубин) -> дорого (#4c0519 глубокий бордовый)
+    const cLow = [251, 146, 60];
+    const cMid = [190, 18, 60];
+    const cHigh = [76, 5, 25];
+
+    if (t < 0.5) {
+      return interpolateColor(cLow, cMid, t * 2);
+    } else {
+      return interpolateColor(cMid, cHigh, (t - 0.5) * 2);
+    }
+  }
+}
+
 export const MacroSvgMap: React.FC = () => {
   const containerRef = useRef<HTMLDivElement>(null);
+  const [mapFuel, setMapFuel] = useState<MapFuelMode>('ai95');
   const [tooltip, setTooltip] = useState<TooltipState | null>(null);
   const [isLoading, setIsLoading] = useState<boolean>(true);
   const [loadError, setLoadError] = useState<string | null>(null);
 
   const { theme, setSelectedRegion, setSelectedCity, setViewMode } = useFuelStore();
+
+  const getPriceForRegion = (info: RegionPriceInfo, mode: MapFuelMode): number => {
+    if (mode === 'ai92') return info.prices.ai92;
+    if (mode === 'ai95') return info.prices.ai95;
+    if (mode === 'ai100') return info.prices.ai100 || Number((info.prices.ai95 * 1.18).toFixed(2));
+    if (mode === 'dt') return info.prices.dt;
+    return (info.prices.ai92 + info.prices.ai95 + (info.prices.ai100 || info.prices.ai95 * 1.18) + info.prices.dt) / 4;
+  };
+
+  const { minPrice, maxPrice } = useMemo(() => {
+    const values: number[] = [];
+    Object.values(ALL_RUSSIA_REGIONS).forEach((item) => {
+      const p = getPriceForRegion(item, mapFuel);
+      if (p > 0) values.push(p);
+    });
+
+    if (values.length === 0) return { minPrice: 52, maxPrice: 85 };
+    return {
+      minPrice: Math.min(...values),
+      maxPrice: Math.max(...values),
+    };
+  }, [mapFuel]);
 
   useEffect(() => {
     const container = containerRef.current;
@@ -49,6 +115,14 @@ export const MacroSvgMap: React.FC = () => {
         const defaultStroke = isLight ? '#ffffff' : '#0a0a0c';
         const hoverStroke = isLight ? '#0f172a' : '#ffffff';
 
+        let currentActivePath: SVGPathElement | null = null;
+
+        const resetPath = (p: SVGPathElement) => {
+          p.setAttribute('stroke', defaultStroke);
+          p.setAttribute('stroke-width', '0.7');
+          p.style.filter = 'none';
+        };
+
         const paths = svg.querySelectorAll<SVGPathElement>('path');
         paths.forEach((path) => {
           const code = (
@@ -60,30 +134,33 @@ export const MacroSvgMap: React.FC = () => {
           const info = ALL_RUSSIA_REGIONS[code];
 
           if (info) {
-            const price = info.prices.ai95;
-            // Цветовая шкала цен на бензин (АИ-95)
-            if (isLight) {
-              // Палитра светлой темы (стиль nofuel.cc)
-              if (price > 75) path.setAttribute('fill', '#e11d48'); // высокая цена (красный)
-              else if (price > 69) path.setAttribute('fill', '#f97316'); // средняя (оранжевый)
-              else path.setAttribute('fill', '#10b981'); // нормальная (зеленый)
-            } else {
-              // Палитра темной темы
-              if (price > 75) path.setAttribute('fill', '#dc2626');
-              else if (price > 69) path.setAttribute('fill', '#ea580c');
-              else path.setAttribute('fill', '#059669');
-            }
+            const price = getPriceForRegion(info, mapFuel);
+            const fillColor = getRegionColor(price, minPrice, maxPrice, isLight);
+            path.setAttribute('fill', fillColor);
           } else {
-            path.setAttribute('fill', isLight ? '#e2e8f0' : '#27272a');
+            path.setAttribute('fill', isLight ? '#fde68a' : '#3f3f46');
           }
 
-          path.setAttribute('stroke', defaultStroke);
-          path.setAttribute('stroke-width', '0.7');
+          resetPath(path);
 
-          path.addEventListener('mouseenter', () => {
+          path.addEventListener('mouseenter', (e: MouseEvent) => {
+            if (currentActivePath && currentActivePath !== path) {
+              resetPath(currentActivePath);
+            }
+            currentActivePath = path;
+
             path.setAttribute('stroke', hoverStroke);
-            path.setAttribute('stroke-width', '2');
-            path.style.filter = 'brightness(1.15)';
+            path.setAttribute('stroke-width', '1.6');
+            path.style.filter = 'brightness(1.18)';
+
+            if (info) {
+              const bounds = container.getBoundingClientRect();
+              setTooltip({
+                region: info,
+                x: e.clientX - bounds.left,
+                y: e.clientY - bounds.top,
+              });
+            }
           });
 
           path.addEventListener('mousemove', (e: MouseEvent) => {
@@ -97,9 +174,10 @@ export const MacroSvgMap: React.FC = () => {
           });
 
           path.addEventListener('mouseleave', () => {
-            path.setAttribute('stroke', defaultStroke);
-            path.setAttribute('stroke-width', '0.7');
-            path.style.filter = 'none';
+            resetPath(path);
+            if (currentActivePath === path) {
+              currentActivePath = null;
+            }
             setTooltip(null);
           });
 
@@ -112,6 +190,15 @@ export const MacroSvgMap: React.FC = () => {
           });
         });
 
+        // Защитный сброс при уходе курсора за пределы SVG
+        svg.addEventListener('mouseleave', () => {
+          if (currentActivePath) {
+            resetPath(currentActivePath);
+            currentActivePath = null;
+          }
+          setTooltip(null);
+        });
+
         setIsLoading(false);
       })
       .catch((err: Error) => {
@@ -119,16 +206,14 @@ export const MacroSvgMap: React.FC = () => {
         setLoadError(err.message);
         setIsLoading(false);
       });
-  }, [theme, setSelectedRegion, setSelectedCity, setViewMode]);
+  }, [theme, mapFuel, minPrice, maxPrice, setSelectedRegion, setSelectedCity, setViewMode]);
 
-  // Расчет плавающей позиции тултипа возле курсора мыши
   const getTooltipStyle = () => {
     if (!tooltip || !containerRef.current) return {};
     const containerWidth = containerRef.current.clientWidth;
 
-    // Если курсор ближе к правому краю, разворачиваем окно влево от мыши
-    const isRightEdge = tooltip.x > containerWidth - 270;
-    const posX = isRightEdge ? tooltip.x - 265 : tooltip.x + 18;
+    const isRightEdge = tooltip.x > containerWidth - 290;
+    const posX = isRightEdge ? tooltip.x - 285 : tooltip.x + 16;
     const posY = tooltip.y + 12;
 
     return {
@@ -137,32 +222,43 @@ export const MacroSvgMap: React.FC = () => {
     };
   };
 
+  const fuelLabels: Record<MapFuelMode, string> = {
+    avg: 'Средняя цена',
+    ai92: 'АИ-92',
+    ai95: 'АИ-95',
+    ai100: 'АИ-100',
+    dt: 'Дизель (ДТ)',
+  };
+
+  const isLight = theme === 'light';
+  const legendGradient = isLight
+    ? 'linear-gradient(to right, #fed7aa, #ea580c, #701a75)'
+    : 'linear-gradient(to right, #fb923c, #be123c, #4c0519)';
+
   return (
     <section className={styles.section}>
       <div className={styles.controlsBar}>
         <div>
           <h2 className={styles.title}>
-            Розничные цены на бензин (АИ-95) по регионам РФ
+            Цены на топливо по субъектам РФ ({fuelLabels[mapFuel]})
           </h2>
           <p className={styles.subtitle}>
-            Интерактивная карта 89 субъектов. Наведите курсор на регион для просмотра цен
+            Интерактивная карта 89 регионов. Нажмите на субъект для перехода к проверенным АЗС
           </p>
         </div>
 
-        {/* Шкала градации стоимости */}
-        <div className={styles.priceLegend}>
-          <span className={styles.legendItem}>
-            <span className={styles.dotRed} />
-            Выше 75 ₽
-          </span>
-          <span className={styles.legendItem}>
-            <span className={styles.dotOrange} />
-            69 – 75 ₽
-          </span>
-          <span className={styles.legendItem}>
-            <span className={styles.dotGreen} />
-            До 69 ₽
-          </span>
+        {/* Панель выбора марки топлива */}
+        <div className={styles.fuelChipsGroup}>
+          {(['avg', 'ai92', 'ai95', 'ai100', 'dt'] as MapFuelMode[]).map((mode) => (
+            <button
+              key={mode}
+              type="button"
+              onClick={() => setMapFuel(mode)}
+              className={`${styles.fuelChip} ${mapFuel === mode ? styles.fuelChipActive : ''}`}
+            >
+              {fuelLabels[mode]}
+            </button>
+          ))}
         </div>
       </div>
 
@@ -182,30 +278,45 @@ export const MacroSvgMap: React.FC = () => {
 
         <div ref={containerRef} className="w-full h-full flex items-center justify-center" />
 
-        {/* Всплывающее окно строго рядом с курсором */}
+        {/* Градиентная шкала: Дешево -> Дорого */}
+        <div className={styles.gradientLegend}>
+          <span className={styles.legendFuelLabel}>{fuelLabels[mapFuel]}:</span>
+          <div className={styles.legendBarWrapper}>
+            <span className={styles.legendPriceVal}>{minPrice.toFixed(2)} ₽</span>
+            <div className={styles.legendBar} style={{ background: legendGradient }} />
+            <span className={styles.legendPriceVal}>{maxPrice.toFixed(2)} ₽</span>
+          </div>
+        </div>
+
+        {/* Плавающий тултип */}
         {tooltip && (
           <div className={styles.tooltip} style={getTooltipStyle()}>
             <div className={styles.tooltipHeader}>
-              <span className={styles.regionTitle}>{tooltip.region.name}</span>
-              <span className={styles.badgePrice}>АИ-95: {tooltip.region.prices.ai95.toFixed(2)} ₽</span>
+              <h4 className={styles.regionTitle}>{tooltip.region.name}</h4>
             </div>
 
             <div className={styles.priceList}>
-              <div className={styles.priceRow}>
-                <span className={styles.priceLabel}>АИ-95</span>
-                <span className={styles.priceVal}>{tooltip.region.prices.ai95.toFixed(2)} ₽</span>
-              </div>
-              <div className={styles.priceRow}>
+              <div className={`${styles.priceRow} ${mapFuel === 'ai92' ? styles.priceRowActive : ''}`}>
                 <span className={styles.priceLabel}>АИ-92</span>
                 <span className={styles.priceVal}>{tooltip.region.prices.ai92.toFixed(2)} ₽</span>
               </div>
-              <div className={styles.priceRow}>
+              <div className={`${styles.priceRow} ${mapFuel === 'ai95' ? styles.priceRowActive : ''}`}>
+                <span className={styles.priceLabel}>АИ-95</span>
+                <span className={styles.priceVal}>{tooltip.region.prices.ai95.toFixed(2)} ₽</span>
+              </div>
+              <div className={`${styles.priceRow} ${mapFuel === 'ai100' ? styles.priceRowActive : ''}`}>
+                <span className={styles.priceLabel}>АИ-100</span>
+                <span className={styles.priceVal}>
+                  {(tooltip.region.prices.ai100 || tooltip.region.prices.ai95 * 1.18).toFixed(2)} ₽
+                </span>
+              </div>
+              <div className={`${styles.priceRow} ${mapFuel === 'dt' ? styles.priceRowActive : ''}`}>
                 <span className={styles.priceLabel}>Дизель</span>
                 <span className={styles.priceVal}>{tooltip.region.prices.dt.toFixed(2)} ₽</span>
               </div>
 
               <div className={styles.trendMeta}>
-                <TrendingUp className="w-3.5 h-3.5 text-emerald-500" />
+                <TrendingUp className="w-3.5 h-3.5 text-rose-500" />
                 <span>Индексы ОМТ benzup.ru · 21.09.2026</span>
               </div>
             </div>
