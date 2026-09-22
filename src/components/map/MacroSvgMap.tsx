@@ -31,7 +31,6 @@ function getRegionColor(val: number, min: number, max: number, isLight: boolean)
   const t = Math.max(0, Math.min(1, (val - min) / (max - min)));
 
   if (isLight) {
-    // Светлая тема: дешево (#fed7aa песочный) -> средне (#ea580c коралл) -> дорого (#701a75 бордовый)
     const cLow = [254, 215, 170];
     const cMid = [234, 88, 12];
     const cHigh = [112, 26, 117];
@@ -42,7 +41,6 @@ function getRegionColor(val: number, min: number, max: number, isLight: boolean)
       return interpolateColor(cMid, cHigh, (t - 0.5) * 2);
     }
   } else {
-    // Темная тема: дешево (#fb923c теплый коралл) -> средне (#be123c рубин) -> дорого (#4c0519 глубокий бордовый)
     const cLow = [251, 146, 60];
     const cMid = [190, 18, 60];
     const cHigh = [76, 5, 25];
@@ -115,16 +113,25 @@ export const MacroSvgMap: React.FC = () => {
         const defaultStroke = isLight ? '#ffffff' : '#0a0a0c';
         const hoverStroke = isLight ? '#0f172a' : '#ffffff';
 
-        let currentActivePath: SVGPathElement | null = null;
+        // Создаем независимый оверлей на самом верхнем слое SVG для идеально ровной обводки
+        let hoverOverlay = svg.querySelector<SVGPathElement>('#map-hover-overlay');
+        if (!hoverOverlay) {
+          hoverOverlay = document.createElementNS('http://www.w3.org/2000/svg', 'path');
+          hoverOverlay.setAttribute('id', 'map-hover-overlay');
+          hoverOverlay.setAttribute('fill', 'none');
+          hoverOverlay.setAttribute('pointer-events', 'none');
+          hoverOverlay.setAttribute('stroke-linejoin', 'round');
+          hoverOverlay.setAttribute('stroke-linecap', 'round');
+          hoverOverlay.style.display = 'none';
+          svg.appendChild(hoverOverlay);
+        }
 
-        const resetPath = (p: SVGPathElement) => {
-          p.setAttribute('stroke', defaultStroke);
-          p.setAttribute('stroke-width', '0.7');
-          p.style.filter = 'none';
-        };
+        let currentActivePath: SVGPathElement | null = null;
 
         const paths = svg.querySelectorAll<SVGPathElement>('path');
         paths.forEach((path) => {
+          if (path.id === 'map-hover-overlay') return;
+
           const code = (
             path.getAttribute('data-code') ||
             path.getAttribute('id') ||
@@ -141,24 +148,33 @@ export const MacroSvgMap: React.FC = () => {
             path.setAttribute('fill', isLight ? '#fde68a' : '#3f3f46');
           }
 
-          resetPath(path);
+          path.setAttribute('stroke', defaultStroke);
+          path.setAttribute('stroke-width', '0.75');
+          path.style.filter = 'none';
 
-          path.addEventListener('mouseenter', (e: MouseEvent) => {
+          path.addEventListener('mouseenter', () => {
             if (currentActivePath && currentActivePath !== path) {
-              resetPath(currentActivePath);
+              currentActivePath.style.filter = 'none';
             }
             currentActivePath = path;
 
-            path.setAttribute('stroke', hoverStroke);
-            path.setAttribute('stroke-width', '1.6');
             path.style.filter = 'brightness(1.18)';
+
+            // Отрисовываем поверх всех полигонов единый четкий контур равной толщины
+            const d = path.getAttribute('d');
+            if (d && hoverOverlay) {
+              hoverOverlay.setAttribute('d', d);
+              hoverOverlay.setAttribute('stroke', hoverStroke);
+              hoverOverlay.setAttribute('stroke-width', '1.8');
+              hoverOverlay.style.display = 'block';
+            }
 
             if (info) {
               const bounds = container.getBoundingClientRect();
               setTooltip({
                 region: info,
-                x: e.clientX - bounds.left,
-                y: e.clientY - bounds.top,
+                x: bounds.left + 50,
+                y: bounds.top + 50,
               });
             }
           });
@@ -174,11 +190,14 @@ export const MacroSvgMap: React.FC = () => {
           });
 
           path.addEventListener('mouseleave', () => {
-            resetPath(path);
+            path.style.filter = 'none';
             if (currentActivePath === path) {
               currentActivePath = null;
+              if (hoverOverlay) {
+                hoverOverlay.style.display = 'none';
+              }
+              setTooltip(null);
             }
-            setTooltip(null);
           });
 
           path.addEventListener('click', () => {
@@ -190,11 +209,14 @@ export const MacroSvgMap: React.FC = () => {
           });
         });
 
-        // Защитный сброс при уходе курсора за пределы SVG
+        // Защитный сброс при уходе курсора с карты
         svg.addEventListener('mouseleave', () => {
           if (currentActivePath) {
-            resetPath(currentActivePath);
+            currentActivePath.style.filter = 'none';
             currentActivePath = null;
+          }
+          if (hoverOverlay) {
+            hoverOverlay.style.display = 'none';
           }
           setTooltip(null);
         });
