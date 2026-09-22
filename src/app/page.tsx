@@ -13,10 +13,9 @@ import { StationCard } from '@/components/cards/StationCard';
 import { StationDetails } from '@/components/cards/StationDetails';
 import { StationsViewSwitcher } from '@/components/cards/StationsViewSwitcher';
 import { useFuelStore } from '@/store/useFuelStore';
-import { MapPin, Navigation } from 'lucide-react';
+import { MapPin, Navigation, Fuel } from 'lucide-react';
 import styles from './page.module.css';
 
-// Динамический импорт Leaflet-карты без SSR
 const CityStationsMap = dynamic(
   () => import('@/components/map/CityStationsMap').then((mod) => mod.CityStationsMap),
   {
@@ -36,6 +35,8 @@ export default function HomePage() {
     getFilteredStations,
     setSelectedStation,
     stationsViewMode,
+    setSelectedFuel,
+    setSelectedBrand,
   } = useFuelStore();
 
   const filteredStations = getFilteredStations();
@@ -43,6 +44,11 @@ export default function HomePage() {
   useEffect(() => {
     document.documentElement.setAttribute('data-theme', theme);
   }, [theme]);
+
+  const handleResetFilters = () => {
+    setSelectedFuel('ai95');
+    setSelectedBrand('all');
+  };
 
   return (
     <div className={styles.page} data-theme={theme}>
@@ -71,10 +77,7 @@ export default function HomePage() {
             {selectedCity && <StationsViewSwitcher />}
           </div>
 
-          {/* Фильтр топлива (без лишнего «Все виды») */}
           <FuelFilterBar />
-
-          {/* Фильтр по конкретным сетям АЗС */}
           <BrandFilterBar />
         </section>
 
@@ -82,13 +85,37 @@ export default function HomePage() {
           stationsViewMode === 'list' ? (
             <motion.section layout className={styles.cardsGrid}>
               <AnimatePresence mode="popLayout">
-                {filteredStations.map((station) => (
-                  <StationCard
-                    key={station.id}
-                    station={station}
-                    onClick={() => setSelectedStation(station.id)}
-                  />
-                ))}
+                {filteredStations.length > 0 ? (
+                  filteredStations.map((station) => (
+                    <StationCard
+                      key={station.id}
+                      station={station}
+                      onClick={() => setSelectedStation(station.id)}
+                    />
+                  ))
+                ) : (
+                  <motion.div
+                    initial={{ opacity: 0, y: 10 }}
+                    animate={{ opacity: 1, y: 0 }}
+                    exit={{ opacity: 0 }}
+                    className={styles.emptyState}
+                  >
+                    <div className={styles.emptyIconWrap}>
+                      <Fuel className="w-5 h-5" />
+                    </div>
+                    <h4 className={styles.emptyTitle}>Нет заправок с выбранными параметрами</h4>
+                    <p className={styles.emptyDesc}>
+                      Попробуйте выбрать другую марку топлива или сбросить фильтрацию по сети АЗС
+                    </p>
+                    <button
+                      type="button"
+                      onClick={handleResetFilters}
+                      className={styles.resetBtn}
+                    >
+                      Сбросить фильтры (выбрать АИ-95)
+                    </button>
+                  </motion.div>
+                )}
               </AnimatePresence>
             </motion.section>
           ) : (
