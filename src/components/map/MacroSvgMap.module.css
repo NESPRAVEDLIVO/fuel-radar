@@ -1,3 +1,5 @@
+/* src/components/map/MacroSvgMap.module.css */
+
 .section {
   position: relative;
   width: 100%;
@@ -44,7 +46,7 @@
   margin-top: 0.125rem;
 }
 
-/* Плашка фильтра топлива: аккуратно облегает кнопки без лишнего пустого блока справа */
+/* Плашка выбора топлива над картой */
 .fuelChipsGroup {
   display: inline-flex;
   align-self: flex-start;
@@ -95,7 +97,7 @@
   position: relative;
   width: 100%;
   height: 70vh;
-  min-height: 520px;
+  min-height: 540px;
   display: flex;
   align-items: center;
   justify-content: center;
@@ -192,7 +194,7 @@
 /* Всплывающий тултип за курсором */
 .tooltip {
   position: absolute;
-  z-index: 50;
+  z-index: 30;
   pointer-events: none;
   background-color: var(--tooltip-bg, rgba(24, 24, 27, 0.96));
   border: 1px solid var(--tooltip-border, #3f3f46);
@@ -271,4 +273,165 @@
   align-items: center;
   justify-content: center;
   gap: 0.25rem;
+}
+
+/* ======================================================== */
+/* ПЛАВАЮЩЕЕ ПЕРЕТАСКИВАЕМОЕ ОКНО РЕГИОНА (DRAGGABLE CARD) */
+/* ======================================================== */
+
+.floatingCard {
+  position: absolute;
+  top: 10%;
+  right: 1.5rem;
+  z-index: 40;
+  width: 22.5rem;
+  max-width: calc(100vw - 2rem);
+  background-color: var(--tooltip-bg, rgba(24, 24, 27, 0.97));
+  border: 1px solid var(--border-color, #3f3f46);
+  border-radius: 1.25rem;
+  padding: 1.25rem;
+  box-shadow: 0 25px 50px -12px rgba(0, 0, 0, 0.6);
+  backdrop-filter: blur(16px);
+  user-select: none;
+}
+
+@media (max-width: 640px) {
+  .floatingCard {
+    top: 5%;
+    right: 1rem;
+    left: 1rem;
+    width: auto;
+  }
+}
+
+.cardDragHeader {
+  cursor: grab;
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 0.5rem;
+  border-bottom: 1px solid var(--border-color, #27272a);
+  padding-bottom: 0.75rem;
+  margin-bottom: 0.875rem;
+}
+
+.cardDragHeader:active {
+  cursor: grabbing;
+}
+
+.cardTitleBlock {
+  flex: 1;
+}
+
+.cardTitle {
+  font-size: 1rem;
+  font-weight: 800;
+  color: var(--text-primary, #ffffff);
+  line-height: 1.3;
+  margin: 0;
+}
+
+.cardDate {
+  font-size: 0.6875rem;
+  color: var(--text-secondary, #a1a1aa);
+  margin-top: 0.25rem;
+}
+
+.cardCloseBtn {
+  border: none;
+  background: transparent;
+  color: var(--text-secondary, #a1a1aa);
+  padding: 0.25rem;
+  border-radius: 0.375rem;
+  cursor: pointer;
+  transition: all 0.15s ease;
+  flex-shrink: 0;
+}
+
+.cardCloseBtn:hover {
+  color: var(--text-primary, #ffffff);
+  background-color: var(--bg-hover, #27272a);
+}
+
+.sectionHeading {
+  font-size: 0.6875rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  color: var(--text-secondary, #a1a1aa);
+  margin-bottom: 0.5rem;
+}
+
+/* Сетка из 4 колонок (92, 95, 100, ДТ) */
+.cardPricesGrid {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 0.375rem;
+  margin-bottom: 1.125rem;
+}
+
+.cardPriceTile {
+  background-color: var(--bg-card, #121316);
+  border: 1px solid var(--border-color, #27272a);
+  border-radius: 0.625rem;
+  padding: 0.5rem 0.25rem;
+  text-align: center;
+  transition: all 0.2s ease;
+}
+
+/* Активная подсветка плитки при совпадении с выбранным топливом */
+.cardPriceTileActive {
+  background-color: rgba(225, 29, 72, 0.2);
+  border-color: #f43f5e;
+  box-shadow: 0 0 12px rgba(225, 29, 72, 0.3);
+}
+
+.tileLabel {
+  font-size: 0.6875rem;
+  color: var(--text-secondary, #a1a1aa);
+  font-weight: 600;
+}
+
+.cardPriceTileActive .tileLabel {
+  color: #fb7185;
+}
+
+.tilePrice {
+  font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+  font-size: 0.8125rem;
+  font-weight: 700;
+  color: var(--text-primary, #ffffff);
+  margin-top: 0.25rem;
+}
+
+.cardPriceTileActive .tilePrice {
+  color: #ffffff;
+  font-weight: 800;
+}
+
+/* Кнопка перехода к АЗС */
+.goToStationsBtn {
+  width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.5rem;
+  font-size: 0.8125rem;
+  font-weight: 600;
+  padding: 0.6875rem 1rem;
+  border-radius: 0.625rem;
+  background-color: #e11d48;
+  color: #ffffff;
+  border: none;
+  cursor: pointer;
+  transition: all 0.15s ease;
+  box-shadow: 0 4px 14px rgba(225, 29, 72, 0.35);
+}
+
+.goToStationsBtn:hover {
+  background-color: #f43f5e;
+}
+
+.goToStationsBtn:active {
+  transform: scale(0.99);
 }

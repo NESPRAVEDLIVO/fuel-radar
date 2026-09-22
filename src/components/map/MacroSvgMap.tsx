@@ -1,10 +1,11 @@
 // src/components/map/MacroSvgMap.tsx
 'use client';
 
-import React, { useEffect, useRef, useState, useMemo } from 'react';
+import React, { useEffect, useRef, useState, useMemo, useCallback } from 'react';
+import { motion, AnimatePresence } from 'framer-motion';
 import { useFuelStore } from '@/store/useFuelStore';
 import { ALL_RUSSIA_REGIONS, RegionPriceInfo } from '@/data/allRegionsData';
-import { TrendingUp, ZoomIn } from 'lucide-react';
+import { TrendingUp, ZoomIn, X, Navigation } from 'lucide-react';
 import styles from './MacroSvgMap.module.css';
 
 type MapFuelMode = 'avg' | 'ai92' | 'ai95' | 'ai100' | 'dt';
@@ -22,7 +23,6 @@ function interpolateColor(color1: number[], color2: number[], factor: number): s
   return `rgb(${r}, ${g}, ${b})`;
 }
 
-// Расчет цвета: низкая цена -> светлый коралл/персик, дорогая -> глубокий бордовый
 function getRegionColor(val: number, min: number, max: number, isLight: boolean): string {
   if (min === max || isNaN(val)) {
     return isLight ? '#f97316' : '#be123c';
@@ -54,21 +54,35 @@ function getRegionColor(val: number, min: number, max: number, isLight: boolean)
 }
 
 export const MacroSvgMap: React.FC = () => {
-  const containerRef = useRef<HTMLDivElement>(null);
+  const canvasRef = useRef<HTMLDivElement>(null);
+  const mapContainerRef = useRef<HTMLDivElement>(null);
+  const svgLoadedRef = useRef<boolean>(false);
+
   const [mapFuel, setMapFuel] = useState<MapFuelMode>('ai95');
   const [tooltip, setTooltip] = useState<TooltipState | null>(null);
+  const [selectedCardRegion, setSelectedCardRegion] = useState<RegionPriceInfo | null>(null);
+
+  const selectedCardRegionRef = useRef<RegionPriceInfo | null>(null);
+  selectedCardRegionRef.current = selectedCardRegion;
+
   const [isLoading, setIsLoading] = useState<boolean>(true);
   const [loadError, setLoadError] = useState<string | null>(null);
 
-  const { theme, setSelectedRegion, setSelectedCity, setViewMode } = useFuelStore();
+  const { theme, setSelectedRegion, setSelectedCity } = useFuelStore();
 
-  const getPriceForRegion = (info: RegionPriceInfo, mode: MapFuelMode): number => {
+  const getPriceForRegion = useCallback((info: RegionPriceInfo, mode: MapFuelMode): number => {
     if (mode === 'ai92') return info.prices.ai92;
     if (mode === 'ai95') return info.prices.ai95;
     if (mode === 'ai100') return info.prices.ai100 || Number((info.prices.ai95 * 1.18).toFixed(2));
     if (mode === 'dt') return info.prices.dt;
-    return (info.prices.ai92 + info.prices.ai95 + (info.prices.ai100 || info.prices.ai95 * 1.18) + info.prices.dt) / 4;
-  };
+    return (
+      (info.prices.ai92 +
+        info.prices.ai95 +
+        (info.prices.ai100 || info.prices.ai95 * 1.18) +
+        info.prices.dt) /
+      4
+    );
+  }, []);
 
   const { minPrice, maxPrice } = useMemo(() => {
     const values: number[] = [];
@@ -82,55 +96,114 @@ export const MacroSvgMap: React.FC = () => {
       minPrice: Math.min(...values),
       maxPrice: Math.max(...values),
     };
-  }, [mapFuel]);
+  }, [mapFuel, getPriceForRegion]);
 
+  // Функция применения цветовой раскраски ко всем регионам
+  const applyMapColors = useCallback(
+    (rootNode: Element | null, fuelMode: MapFuelMode, min: number, max: number, isLight: boolean) => {
+      if (!rootNode) return;
+      const defaultStroke = isLight ? '#ffffff' : '#0a0a0c';
+      const paths = rootNode.querySelectorAll<SVGPathElement>('path');
+
+      paths.forEach((path) => {
+        if (path.id === 'map-hover-overlay' || path.id === 'map-selected-overlay') return;
+
+        const code = (
+          path.getAttribute('data-code') ||
+          path.getAttribute('id') ||
+          ''
+        ).toUpperCase().trim();
+
+        const info = ALL_RUSSIA_REGIONS[code];
+        if (info) {
+          const price = getPriceForRegion(info, fuelMode);
+          path.setAttribute('fill', getRegionColor(price, min, max, isLight));
+        } else {
+          path.setAttribute('fill', isLight ? '#fde68a' : '#3f3f46');
+        }
+
+        path.setAttribute('stroke', defaultStroke);
+        path.setAttribute('stroke-width', '0.75');
+      });
+    },
+    [getPriceForRegion]
+  );
+
+  const updateSelectedOverlay = useCallback((regionId: string | null) => {
+    const mapNode = mapContainerRef.current;
+    if (!mapNode) return;
+    const selectedOverlay = mapNode.querySelector<SVGPathElement>('#map-selected-overlay');
+    if (!selectedOverlay) return;
+
+    if (!regionId) {
+      selectedOverlay.style.display = 'none';
+      return;
+    }
+
+    const targetPath = mapNode.querySelector<SVGPathElement>(
+      `path[data-code="${regionId}"], path[id="${regionId}"]`
+    );
+    if (targetPath) {
+      const d = targetPath.getAttribute('d');
+      if (d) {
+        selectedOverlay.setAttribute('d', d);
+        selectedOverlay.setAttribute('stroke', theme === 'light' ? '#0f172a' : '#ffffff');
+        selectedOverlay.setAttribute('stroke-width', '2');
+        selectedOverlay.style.display = 'block';
+      }
+    }
+  }, [theme]);
+
+  // Загрузка SVG с немедленным окрашиванием на первом кадре (предотвращает черную карту)
   useEffect(() => {
-    const container = containerRef.current;
-    if (!container) return;
+    const mapNode = mapContainerRef.current;
+    const canvasNode = canvasRef.current;
+    if (!mapNode || !canvasNode || svgLoadedRef.current) return;
 
     setIsLoading(true);
     setLoadError(null);
 
     fetch('/maps/russia.svg')
       .then((res) => {
-        if (!res.ok) {
-          throw new Error(`Файл russia.svg не найден в /public/maps/ (HTTP ${res.status})`);
-        }
+        if (!res.ok) throw new Error(`Файл russia.svg не найден (HTTP ${res.status})`);
         return res.text();
       })
       .then((svgText) => {
-        container.innerHTML = svgText;
-        const svg = container.querySelector('svg');
-        if (!svg) {
-          throw new Error('Файл не содержит валидного тега <svg>');
-        }
+        mapNode.innerHTML = svgText;
+        const svg = mapNode.querySelector('svg');
+        if (!svg) throw new Error('Файл не содержит валидного тега <svg>');
 
         svg.setAttribute('class', 'w-full h-full object-contain cursor-pointer select-none');
         svg.setAttribute('viewBox', '0 0 1000 600');
         svg.setAttribute('preserveAspectRatio', 'xMidYMid meet');
 
-        const isLight = theme === 'light';
-        const defaultStroke = isLight ? '#ffffff' : '#0a0a0c';
-        const hoverStroke = isLight ? '#0f172a' : '#ffffff';
+        // Создаем оверлеи
+        const selectedOverlay = document.createElementNS('http://www.w3.org/2000/svg', 'path');
+        selectedOverlay.setAttribute('id', 'map-selected-overlay');
+        selectedOverlay.setAttribute('fill', 'none');
+        selectedOverlay.setAttribute('pointer-events', 'none');
+        selectedOverlay.setAttribute('stroke-linejoin', 'round');
+        selectedOverlay.setAttribute('stroke-linecap', 'round');
+        selectedOverlay.style.display = 'none';
+        svg.appendChild(selectedOverlay);
 
-        // Создаем независимый оверлей на самом верхнем слое SVG для идеально ровной обводки
-        let hoverOverlay = svg.querySelector<SVGPathElement>('#map-hover-overlay');
-        if (!hoverOverlay) {
-          hoverOverlay = document.createElementNS('http://www.w3.org/2000/svg', 'path');
-          hoverOverlay.setAttribute('id', 'map-hover-overlay');
-          hoverOverlay.setAttribute('fill', 'none');
-          hoverOverlay.setAttribute('pointer-events', 'none');
-          hoverOverlay.setAttribute('stroke-linejoin', 'round');
-          hoverOverlay.setAttribute('stroke-linecap', 'round');
-          hoverOverlay.style.display = 'none';
-          svg.appendChild(hoverOverlay);
-        }
+        const hoverOverlay = document.createElementNS('http://www.w3.org/2000/svg', 'path');
+        hoverOverlay.setAttribute('id', 'map-hover-overlay');
+        hoverOverlay.setAttribute('fill', 'none');
+        hoverOverlay.setAttribute('pointer-events', 'none');
+        hoverOverlay.setAttribute('stroke-linejoin', 'round');
+        hoverOverlay.setAttribute('stroke-linecap', 'round');
+        hoverOverlay.style.display = 'none';
+        svg.appendChild(hoverOverlay);
 
-        let currentActivePath: SVGPathElement | null = null;
+        // Применяем цвета СРАЗУ же при инъекции в DOM
+        applyMapColors(svg, mapFuel, minPrice, maxPrice, theme === 'light');
 
+        let currentHoverPath: SVGPathElement | null = null;
         const paths = svg.querySelectorAll<SVGPathElement>('path');
+
         paths.forEach((path) => {
-          if (path.id === 'map-hover-overlay') return;
+          if (path.id === 'map-hover-overlay' || path.id === 'map-selected-overlay') return;
 
           const code = (
             path.getAttribute('data-code') ||
@@ -140,48 +213,44 @@ export const MacroSvgMap: React.FC = () => {
 
           const info = ALL_RUSSIA_REGIONS[code];
 
-          if (info) {
-            const price = getPriceForRegion(info, mapFuel);
-            const fillColor = getRegionColor(price, minPrice, maxPrice, isLight);
-            path.setAttribute('fill', fillColor);
-          } else {
-            path.setAttribute('fill', isLight ? '#fde68a' : '#3f3f46');
-          }
-
-          path.setAttribute('stroke', defaultStroke);
-          path.setAttribute('stroke-width', '0.75');
-          path.style.filter = 'none';
-
-          path.addEventListener('mouseenter', () => {
-            if (currentActivePath && currentActivePath !== path) {
-              currentActivePath.style.filter = 'none';
+          path.addEventListener('mouseenter', (e: MouseEvent) => {
+            if (selectedCardRegionRef.current && selectedCardRegionRef.current.id === code) {
+              setTooltip(null);
+              return;
             }
-            currentActivePath = path;
 
+            if (currentHoverPath && currentHoverPath !== path) {
+              currentHoverPath.style.filter = 'none';
+            }
+            currentHoverPath = path;
             path.style.filter = 'brightness(1.18)';
 
-            // Отрисовываем поверх всех полигонов единый четкий контур равной толщины
             const d = path.getAttribute('d');
-            if (d && hoverOverlay) {
+            if (d) {
               hoverOverlay.setAttribute('d', d);
-              hoverOverlay.setAttribute('stroke', hoverStroke);
+              hoverOverlay.setAttribute('stroke', theme === 'light' ? '#0f172a' : '#ffffff');
               hoverOverlay.setAttribute('stroke-width', '1.8');
               hoverOverlay.style.display = 'block';
             }
 
             if (info) {
-              const bounds = container.getBoundingClientRect();
+              const bounds = canvasNode.getBoundingClientRect();
               setTooltip({
                 region: info,
-                x: bounds.left + 50,
-                y: bounds.top + 50,
+                x: e.clientX - bounds.left,
+                y: e.clientY - bounds.top,
               });
             }
           });
 
           path.addEventListener('mousemove', (e: MouseEvent) => {
+            if (selectedCardRegionRef.current && selectedCardRegionRef.current.id === code) {
+              setTooltip(null);
+              return;
+            }
             if (!info) return;
-            const bounds = container.getBoundingClientRect();
+
+            const bounds = canvasNode.getBoundingClientRect();
             setTooltip({
               region: info,
               x: e.clientX - bounds.left,
@@ -191,48 +260,67 @@ export const MacroSvgMap: React.FC = () => {
 
           path.addEventListener('mouseleave', () => {
             path.style.filter = 'none';
-            if (currentActivePath === path) {
-              currentActivePath = null;
-              if (hoverOverlay) {
-                hoverOverlay.style.display = 'none';
-              }
+            if (currentHoverPath === path) {
+              currentHoverPath = null;
+              hoverOverlay.style.display = 'none';
               setTooltip(null);
             }
           });
 
           path.addEventListener('click', () => {
             if (info) {
+              setSelectedCardRegion(info);
               setSelectedRegion(info.id);
               setSelectedCity(info.city);
-              setViewMode('micro');
+
+              setTooltip(null);
+              hoverOverlay.style.display = 'none';
+
+              const d = path.getAttribute('d');
+              if (d) {
+                selectedOverlay.setAttribute('d', d);
+                selectedOverlay.setAttribute('stroke', theme === 'light' ? '#0f172a' : '#ffffff');
+                selectedOverlay.setAttribute('stroke-width', '2');
+                selectedOverlay.style.display = 'block';
+              }
             }
           });
         });
 
-        // Защитный сброс при уходе курсора с карты
         svg.addEventListener('mouseleave', () => {
-          if (currentActivePath) {
-            currentActivePath.style.filter = 'none';
-            currentActivePath = null;
+          if (currentHoverPath) {
+            currentHoverPath.style.filter = 'none';
+            currentHoverPath = null;
           }
-          if (hoverOverlay) {
-            hoverOverlay.style.display = 'none';
-          }
+          hoverOverlay.style.display = 'none';
           setTooltip(null);
         });
 
+        svgLoadedRef.current = true;
         setIsLoading(false);
       })
       .catch((err: Error) => {
-        console.error('Ошибка рендеринга карты РФ:', err);
+        console.error('Ошибка загрузки карты РФ:', err);
         setLoadError(err.message);
         setIsLoading(false);
       });
-  }, [theme, mapFuel, minPrice, maxPrice, setSelectedRegion, setSelectedCity, setViewMode]);
+  }, [theme, mapFuel, minPrice, maxPrice, applyMapColors, setSelectedRegion, setSelectedCity]);
+
+  // Реактивное обновление цветов при смене марки топлива или темы
+  useEffect(() => {
+    const mapNode = mapContainerRef.current;
+    if (!mapNode || !svgLoadedRef.current) return;
+
+    applyMapColors(mapNode, mapFuel, minPrice, maxPrice, theme === 'light');
+
+    if (selectedCardRegion) {
+      updateSelectedOverlay(selectedCardRegion.id);
+    }
+  }, [theme, mapFuel, minPrice, maxPrice, selectedCardRegion, applyMapColors, updateSelectedOverlay]);
 
   const getTooltipStyle = () => {
-    if (!tooltip || !containerRef.current) return {};
-    const containerWidth = containerRef.current.clientWidth;
+    if (!tooltip || !canvasRef.current) return {};
+    const containerWidth = canvasRef.current.clientWidth;
 
     const isRightEdge = tooltip.x > containerWidth - 290;
     const posX = isRightEdge ? tooltip.x - 285 : tooltip.x + 16;
@@ -257,6 +345,18 @@ export const MacroSvgMap: React.FC = () => {
     ? 'linear-gradient(to right, #fed7aa, #ea580c, #701a75)'
     : 'linear-gradient(to right, #fb923c, #be123c, #4c0519)';
 
+  const handleCloseCard = () => {
+    setSelectedCardRegion(null);
+    updateSelectedOverlay(null);
+  };
+
+  const handleScrollToStations = () => {
+    window.scrollTo({
+      top: window.innerHeight * 0.75,
+      behavior: 'smooth',
+    });
+  };
+
   return (
     <section className={styles.section}>
       <div className={styles.controlsBar}>
@@ -265,11 +365,10 @@ export const MacroSvgMap: React.FC = () => {
             Цены на топливо по субъектам РФ ({fuelLabels[mapFuel]})
           </h2>
           <p className={styles.subtitle}>
-            Интерактивная карта 89 регионов. Нажмите на субъект для перехода к проверенным АЗС
+            Интерактивная карта 89 регионов. Нажмите на субъект для открытия карточки с ценами
           </p>
         </div>
 
-        {/* Панель выбора марки топлива */}
         <div className={styles.fuelChipsGroup}>
           {(['avg', 'ai92', 'ai95', 'ai100', 'dt'] as MapFuelMode[]).map((mode) => (
             <button
@@ -284,7 +383,7 @@ export const MacroSvgMap: React.FC = () => {
         </div>
       </div>
 
-      <div className={`rf-map ${styles.canvas}`}>
+      <div ref={canvasRef} className={`rf-map ${styles.canvas}`}>
         {isLoading && (
           <div className={styles.loader}>
             <span className={styles.spinner} />
@@ -293,14 +392,14 @@ export const MacroSvgMap: React.FC = () => {
         )}
 
         {loadError && (
-          <div className={styles.error}>
-            Ошибка загрузки: {loadError}
-          </div>
+          <div className={styles.error}>Ошибка загрузки: {loadError}</div>
         )}
 
-        <div ref={containerRef} className="w-full h-full flex items-center justify-center" />
+        <div
+          ref={mapContainerRef}
+          className="w-full h-full flex items-center justify-center pointer-events-auto"
+        />
 
-        {/* Градиентная шкала: Дешево -> Дорого */}
         <div className={styles.gradientLegend}>
           <span className={styles.legendFuelLabel}>{fuelLabels[mapFuel]}:</span>
           <div className={styles.legendBarWrapper}>
@@ -310,8 +409,8 @@ export const MacroSvgMap: React.FC = () => {
           </div>
         </div>
 
-        {/* Плавающий тултип */}
-        {tooltip && (
+        {/* Тултип за курсором */}
+        {tooltip && (!selectedCardRegion || selectedCardRegion.id !== tooltip.region.id) && (
           <div className={styles.tooltip} style={getTooltipStyle()}>
             <div className={styles.tooltipHeader}>
               <h4 className={styles.regionTitle}>{tooltip.region.name}</h4>
@@ -345,10 +444,104 @@ export const MacroSvgMap: React.FC = () => {
 
             <div className={styles.clickHint}>
               <ZoomIn className="w-3.5 h-3.5" />
-              <span>Нажмите, чтобы открыть АЗС</span>
+              <span>Нажмите, чтобы закрепить окно</span>
             </div>
           </div>
         )}
+
+        {/* Плавающее окно с 4 плитками без диаграммы */}
+        <AnimatePresence>
+          {selectedCardRegion && (
+            <motion.div
+              drag
+              dragMomentum={false}
+              dragElastic={0}
+              dragConstraints={canvasRef}
+              initial={{ opacity: 0, scale: 0.95, y: -10 }}
+              animate={{ opacity: 1, scale: 1, y: 0 }}
+              exit={{ opacity: 0, scale: 0.95, y: 10 }}
+              transition={{ duration: 0.15 }}
+              className={styles.floatingCard}
+            >
+              <div className={styles.cardDragHeader}>
+                <div className={styles.cardTitleBlock}>
+                  <h3 className={styles.cardTitle}>{selectedCardRegion.name}</h3>
+                  <div className={styles.cardDate}>Данные на 21.09.2026 · Индексы ОМТ</div>
+                </div>
+                <button
+                  type="button"
+                  onClick={handleCloseCard}
+                  className={styles.cardCloseBtn}
+                  title="Закрыть"
+                >
+                  <X className="w-4 h-4" />
+                </button>
+              </div>
+
+              <div className={styles.sectionHeading}>Текущие цены:</div>
+
+              {/* Сетка из 4 плиток: 92, 95, 100, ДТ с подсветкой активного топлива */}
+              <div className={styles.cardPricesGrid}>
+                <div
+                  className={`${styles.cardPriceTile} ${
+                    mapFuel === 'ai92' ? styles.cardPriceTileActive : ''
+                  }`}
+                >
+                  <div className={styles.tileLabel}>АИ-92</div>
+                  <div className={styles.tilePrice}>
+                    {selectedCardRegion.prices.ai92.toFixed(2)} ₽
+                  </div>
+                </div>
+
+                <div
+                  className={`${styles.cardPriceTile} ${
+                    mapFuel === 'ai95' ? styles.cardPriceTileActive : ''
+                  }`}
+                >
+                  <div className={styles.tileLabel}>АИ-95</div>
+                  <div className={styles.tilePrice}>
+                    {selectedCardRegion.prices.ai95.toFixed(2)} ₽
+                  </div>
+                </div>
+
+                <div
+                  className={`${styles.cardPriceTile} ${
+                    mapFuel === 'ai100' ? styles.cardPriceTileActive : ''
+                  }`}
+                >
+                  <div className={styles.tileLabel}>АИ-100</div>
+                  <div className={styles.tilePrice}>
+                    {(
+                      selectedCardRegion.prices.ai100 ||
+                      selectedCardRegion.prices.ai95 * 1.18
+                    ).toFixed(2)}{' '}
+                    ₽
+                  </div>
+                </div>
+
+                <div
+                  className={`${styles.cardPriceTile} ${
+                    mapFuel === 'dt' ? styles.cardPriceTileActive : ''
+                  }`}
+                >
+                  <div className={styles.tileLabel}>Дизель</div>
+                  <div className={styles.tilePrice}>
+                    {selectedCardRegion.prices.dt.toFixed(2)} ₽
+                  </div>
+                </div>
+              </div>
+
+              <button
+                type="button"
+                onClick={handleScrollToStations}
+                className={styles.goToStationsBtn}
+              >
+                <Navigation className="w-4 h-4" />
+                <span>Проверенные АЗС в г. {selectedCardRegion.city}</span>
+              </button>
+            </motion.div>
+          )}
+        </AnimatePresence>
       </div>
     </section>
   );

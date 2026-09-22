@@ -1,10 +1,10 @@
+// src/app/page.tsx
 'use client';
 
 import React, { useEffect } from 'react';
 import { motion, AnimatePresence } from 'framer-motion';
 import { CrisisHeader } from '@/components/analytics/Header';
 import { RegionSelector } from '@/components/analytics/RegionSelector';
-import { MacroRegionCard } from '@/components/analytics/MacroRegionCard';
 import { MacroSvgMap } from '@/components/map/MacroSvgMap';
 import { FuelFilterBar } from '@/components/filters/FuelFilterBar';
 import { AmenitiesFilter } from '@/components/filters/AmenitiesFilter';
@@ -28,9 +28,10 @@ export default function HomePage() {
       <MacroSvgMap />
 
       <main className={styles.mainContent}>
+        {/* Селектор региона и города */}
         <RegionSelector />
-        <MacroRegionCard />
 
+        {/* Фильтры и заправки выбранного города */}
         <section className={styles.filtersSection}>
           <div className={styles.sectionHeader}>
             <h3 className={styles.sectionTitle}>
