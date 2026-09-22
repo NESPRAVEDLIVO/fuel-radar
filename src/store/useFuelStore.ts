@@ -1,89 +1,83 @@
 // src/store/useFuelStore.ts
 import { create } from 'zustand';
-import { FuelType, GasStation, RegionData, StationAmenities } from '../types/fuel';
-import { mockRegions } from '../data/mockRegions';
-import { mockStations } from '../data/mockStations';
+import { FuelType, GasStation, StationAmenities } from '@/types/fuel';
+import { mockRegions } from '@/data/mockRegions';
+import { mockStations } from '@/data/mockStations';
 
-export type MapViewMode = 'macro' | 'micro';
+export type RegionItem = typeof mockRegions[0];
 
-interface FuelStoreState {
-  regions: RegionData[];
-  stations: GasStation[];
+interface FuelStore {
+  // Тема сайта
+  theme: 'dark' | 'light';
+  toggleTheme: () => void;
 
-  // Режим отображения карты
-  viewMode: MapViewMode;
+  // Данные и фильтры
+  regions: typeof mockRegions;
   selectedRegionId: string;
   selectedCity: string;
+  viewMode: 'macro' | 'micro';
+  stations: GasStation[];
   selectedStationId: string | null;
-
-  // Фильтры колонок
   selectedFuel: FuelType | 'all';
   onlyAvailable: boolean;
-  amenitiesFilter: Partial<Record<keyof StationAmenities, boolean>>;
+  amenitiesFilter: Partial<StationAmenities>;
 
-  // Действия
-  setViewMode: (mode: MapViewMode) => void;
+  // Экшены
   setSelectedRegion: (regionId: string) => void;
   setSelectedCity: (city: string) => void;
+  setViewMode: (mode: 'macro' | 'micro') => void;
   setSelectedStation: (stationId: string | null) => void;
   setSelectedFuel: (fuel: FuelType | 'all') => void;
   toggleOnlyAvailable: () => void;
-  toggleAmenityFilter: (key: keyof StationAmenities) => void;
-  resetFilters: () => void;
-
+  toggleAmenityFilter: (amenity: keyof StationAmenities) => void;
   getFilteredStations: () => GasStation[];
 }
 
-export const useFuelStore = create<FuelStoreState>((set, get) => ({
-  regions: mockRegions,
-  stations: mockStations,
+export const useFuelStore = create<FuelStore>((set, get) => ({
+  theme: 'dark',
+  toggleTheme: () =>
+    set((state) => ({ theme: state.theme === 'dark' ? 'light' : 'dark' })),
 
-  viewMode: 'macro', // Старт с интерактивной карты РФ (стиль NoFuel)
+  regions: mockRegions,
   selectedRegionId: 'tyumen-obl',
   selectedCity: 'Тюмень',
+  viewMode: 'macro',
+  stations: mockStations,
   selectedStationId: null,
-
   selectedFuel: 'all',
-  onlyAvailable: true,
+  onlyAvailable: false,
   amenitiesFilter: {},
 
-  setViewMode: (mode) => set({ viewMode: mode }),
-
   setSelectedRegion: (regionId) => {
-    set({
-      selectedRegionId: regionId,
-      selectedStationId: null,
-    });
+    set({ selectedRegionId: regionId });
   },
 
-  setSelectedCity: (city) => set({ selectedCity: city, selectedStationId: null }),
-
+  setSelectedCity: (city) => set({ selectedCity: city }),
+  setViewMode: (mode) => set({ viewMode: mode }),
   setSelectedStation: (stationId) => set({ selectedStationId: stationId }),
-
   setSelectedFuel: (fuel) => set({ selectedFuel: fuel }),
-
-  toggleOnlyAvailable: () => set((state) => ({ onlyAvailable: !state.onlyAvailable })),
-
-  toggleAmenityFilter: (key) =>
+  toggleOnlyAvailable: () =>
+    set((state) => ({ onlyAvailable: !state.onlyAvailable })),
+  toggleAmenityFilter: (amenity) =>
     set((state) => ({
       amenitiesFilter: {
         ...state.amenitiesFilter,
-        [key]: !state.amenitiesFilter[key],
+        [amenity]: !state.amenitiesFilter[amenity],
       },
     })),
 
-  resetFilters: () =>
-    set({
-      selectedFuel: 'all',
-      onlyAvailable: true,
-      amenitiesFilter: {},
-    }),
-
   getFilteredStations: () => {
-    const { stations, selectedRegionId, selectedCity, selectedFuel, onlyAvailable, amenitiesFilter } = get();
+    const {
+      stations = [],
+      selectedCity,
+      selectedFuel,
+      onlyAvailable,
+      amenitiesFilter = {},
+    } = get();
+
+    if (!stations || !Array.isArray(stations)) return [];
 
     return stations.filter((station) => {
-      if (station.regionId !== selectedRegionId) return false;
       if (selectedCity && station.city !== selectedCity) return false;
 
       if (selectedFuel !== 'all') {
@@ -95,10 +89,9 @@ export const useFuelStore = create<FuelStoreState>((set, get) => ({
         if (!hasAnyFuel) return false;
       }
 
-      for (const [key, isRequired] of Object.entries(amenitiesFilter)) {
-        if (isRequired) {
-          const amenityKey = key as keyof StationAmenities;
-          if (!station.amenities[amenityKey]) return false;
+      for (const [key, value] of Object.entries(amenitiesFilter)) {
+        if (value && !station.amenities[key as keyof StationAmenities]) {
+          return false;
         }
       }
 

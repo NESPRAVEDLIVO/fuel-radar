@@ -1,6 +1,6 @@
 'use client';
 
-import React from 'react';
+import React, { useEffect } from 'react';
 import { motion, AnimatePresence } from 'framer-motion';
 import { CrisisHeader } from '@/components/analytics/Header';
 import { RegionSelector } from '@/components/analytics/RegionSelector';
@@ -15,11 +15,15 @@ import { MapPin } from 'lucide-react';
 import styles from './page.module.css';
 
 export default function HomePage() {
-  const { selectedCity, getFilteredStations, setSelectedStation } = useFuelStore();
+  const { theme, selectedCity, getFilteredStations, setSelectedStation } = useFuelStore();
   const filteredStations = getFilteredStations();
 
+  useEffect(() => {
+    document.documentElement.setAttribute('data-theme', theme);
+  }, [theme]);
+
   return (
-    <div className={styles.page}>
+    <div className={styles.page} data-theme={theme}>
       <CrisisHeader />
       <MacroSvgMap />
 
@@ -30,7 +34,7 @@ export default function HomePage() {
         <section className={styles.filtersSection}>
           <div className={styles.sectionHeader}>
             <h3 className={styles.sectionTitle}>
-              <MapPin className="w-4 h-4 text-emerald-400" />
+              <MapPin className="w-4 h-4 text-emerald-500" />
               <span>Проверенные АЗС города {selectedCity}</span>
             </h3>
             <span className={styles.stationsCount}>

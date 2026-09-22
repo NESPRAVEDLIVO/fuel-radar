@@ -1,24 +1,18 @@
 .header {
   width: 100%;
-  background-color: #121316;
-  border-bottom: 1px solid #27272a;
-  padding: 1rem 1.5rem;
+  padding: 0.875rem 1.5rem;
+  border-bottom: 1px solid var(--border-color, #27272a);
+  background-color: var(--bg-card, #121316);
+  transition: background-color 0.2s ease, border-color 0.2s ease;
 }
 
 .container {
-  max-width: 80rem;
+  max-width: 84rem;
   margin: 0 auto;
   display: flex;
-  flex-direction: column;
-  gap: 0.75rem;
-}
-
-@media (min-width: 640px) {
-  .container {
-    flex-direction: row;
-    align-items: center;
-    justify-content: space-between;
-  }
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
 }
 
 .brandGroup {
@@ -32,35 +26,35 @@
   height: 0.625rem;
   border-radius: 9999px;
   background-color: #10b981;
-  box-shadow: 0 0 10px rgba(16, 185, 129, 0.5);
+  box-shadow: 0 0 10px rgba(16, 185, 129, 0.6);
 }
 
 .title {
   font-size: 1.25rem;
   font-weight: 800;
   letter-spacing: -0.025em;
-  color: #ffffff;
+  color: var(--text-primary, #ffffff);
   margin: 0;
 }
 
 .subtitle {
   font-size: 0.75rem;
-  color: #a1a1aa;
-  margin: 0.25rem 0 0 0;
+  color: var(--text-secondary, #a1a1aa);
+  margin: 0.125rem 0 0 0;
+}
+
+.rightControls {
+  display: flex;
+  align-items: center;
+  gap: 1.25rem;
 }
 
 .metaGroup {
   display: flex;
   flex-direction: column;
   font-size: 0.75rem;
-  color: #a1a1aa;
-}
-
-@media (min-width: 640px) {
-  .metaGroup {
-    align-items: flex-end;
-    text-align: right;
-  }
+  color: var(--text-secondary, #a1a1aa);
+  text-align: right;
 }
 
 .sourceLink {
@@ -68,9 +62,27 @@
   text-decoration: none;
   font-weight: 500;
   transition: color 0.15s ease;
-  margin-top: 0.125rem;
 }
 
 .sourceLink:hover {
   color: #34d399;
+}
+
+.themeToggleBtn {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 2.25rem;
+  height: 2.25rem;
+  border-radius: 0.625rem;
+  border: 1px solid var(--border-color, #27272a);
+  background-color: var(--bg-hover, #18181b);
+  color: var(--text-primary, #ffffff);
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+.themeToggleBtn:hover {
+  border-color: #10b981;
+  transform: scale(1.05);
 }

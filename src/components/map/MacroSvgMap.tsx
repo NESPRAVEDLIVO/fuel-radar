@@ -3,7 +3,7 @@
 import React, { useEffect, useRef, useState } from 'react';
 import { useFuelStore } from '@/store/useFuelStore';
 import { ALL_RUSSIA_REGIONS, RegionPriceInfo } from '@/data/allRegionsData';
-import { AlertCircle, Info, CheckCircle, TrendingUp, ZoomIn } from 'lucide-react';
+import { TrendingUp, ZoomIn } from 'lucide-react';
 import styles from './MacroSvgMap.module.css';
 
 interface TooltipState {
@@ -14,12 +14,11 @@ interface TooltipState {
 
 export const MacroSvgMap: React.FC = () => {
   const containerRef = useRef<HTMLDivElement>(null);
-  const [activeTab, setActiveTab] = useState<'restrictions' | 'prices'>('restrictions');
   const [tooltip, setTooltip] = useState<TooltipState | null>(null);
   const [isLoading, setIsLoading] = useState<boolean>(true);
   const [loadError, setLoadError] = useState<string | null>(null);
 
-  const { setSelectedRegion, setSelectedCity, setViewMode } = useFuelStore();
+  const { theme, setSelectedRegion, setSelectedCity, setViewMode } = useFuelStore();
 
   useEffect(() => {
     const container = containerRef.current;
@@ -46,6 +45,10 @@ export const MacroSvgMap: React.FC = () => {
         svg.setAttribute('viewBox', '0 0 1000 600');
         svg.setAttribute('preserveAspectRatio', 'xMidYMid meet');
 
+        const isLight = theme === 'light';
+        const defaultStroke = isLight ? '#ffffff' : '#0a0a0c';
+        const hoverStroke = isLight ? '#0f172a' : '#ffffff';
+
         const paths = svg.querySelectorAll<SVGPathElement>('path');
         paths.forEach((path) => {
           const code = (
@@ -57,31 +60,30 @@ export const MacroSvgMap: React.FC = () => {
           const info = ALL_RUSSIA_REGIONS[code];
 
           if (info) {
-            if (activeTab === 'restrictions') {
-              if (info.restriction === 'full') {
-                path.setAttribute('fill', '#b91c1c');
-              } else if (info.restriction === 'partial') {
-                path.setAttribute('fill', '#f87171');
-              } else {
-                path.setAttribute('fill', '#475569');
-              }
+            const price = info.prices.ai95;
+            // Цветовая шкала цен на бензин (АИ-95)
+            if (isLight) {
+              // Палитра светлой темы (стиль nofuel.cc)
+              if (price > 75) path.setAttribute('fill', '#e11d48'); // высокая цена (красный)
+              else if (price > 69) path.setAttribute('fill', '#f97316'); // средняя (оранжевый)
+              else path.setAttribute('fill', '#10b981'); // нормальная (зеленый)
             } else {
-              const price = info.prices.ai95;
-              if (price > 75) path.setAttribute('fill', '#b91c1c');
+              // Палитра темной темы
+              if (price > 75) path.setAttribute('fill', '#dc2626');
               else if (price > 69) path.setAttribute('fill', '#ea580c');
-              else path.setAttribute('fill', '#10b981');
+              else path.setAttribute('fill', '#059669');
             }
           } else {
-            path.setAttribute('fill', '#27272a');
+            path.setAttribute('fill', isLight ? '#e2e8f0' : '#27272a');
           }
 
-          path.setAttribute('stroke', '#0a0a0c');
+          path.setAttribute('stroke', defaultStroke);
           path.setAttribute('stroke-width', '0.7');
 
           path.addEventListener('mouseenter', () => {
-            path.setAttribute('stroke', '#ffffff');
-            path.setAttribute('stroke-width', '1.8');
-            path.style.filter = 'brightness(1.25)';
+            path.setAttribute('stroke', hoverStroke);
+            path.setAttribute('stroke-width', '2');
+            path.style.filter = 'brightness(1.15)';
           });
 
           path.addEventListener('mousemove', (e: MouseEvent) => {
@@ -95,7 +97,7 @@ export const MacroSvgMap: React.FC = () => {
           });
 
           path.addEventListener('mouseleave', () => {
-            path.setAttribute('stroke', '#0a0a0c');
+            path.setAttribute('stroke', defaultStroke);
             path.setAttribute('stroke-width', '0.7');
             path.style.filter = 'none';
             setTooltip(null);
@@ -117,55 +119,51 @@ export const MacroSvgMap: React.FC = () => {
         setLoadError(err.message);
         setIsLoading(false);
       });
-  }, [activeTab, setSelectedRegion, setSelectedCity, setViewMode]);
+  }, [theme, setSelectedRegion, setSelectedCity, setViewMode]);
+
+  // Расчет плавающей позиции тултипа возле курсора мыши
+  const getTooltipStyle = () => {
+    if (!tooltip || !containerRef.current) return {};
+    const containerWidth = containerRef.current.clientWidth;
+
+    // Если курсор ближе к правому краю, разворачиваем окно влево от мыши
+    const isRightEdge = tooltip.x > containerWidth - 270;
+    const posX = isRightEdge ? tooltip.x - 265 : tooltip.x + 18;
+    const posY = tooltip.y + 12;
+
+    return {
+      left: `${posX}px`,
+      top: `${posY}px`,
+    };
+  };
 
   return (
     <section className={styles.section}>
       <div className={styles.controlsBar}>
         <div>
           <h2 className={styles.title}>
-            Топливный кризис? Цены на бензин и ограничения по регионам РФ
+            Розничные цены на бензин (АИ-95) по регионам РФ
           </h2>
           <p className={styles.subtitle}>
-            Интерактивная карта 89 субъектов. Наведите курсор для просмотра цен или нажмите для перехода к АЗС
+            Интерактивная карта 89 субъектов. Наведите курсор на регион для просмотра цен
           </p>
         </div>
 
-        <div className={styles.switchGroup}>
-          <button
-            type="button"
-            onClick={() => setActiveTab('restrictions')}
-            className={`${styles.switchBtn} ${
-              activeTab === 'restrictions' ? styles.switchBtnActiveRestrictions : ''
-            }`}
-          >
-            Ограничения
-          </button>
-          <button
-            type="button"
-            onClick={() => setActiveTab('prices')}
-            className={`${styles.switchBtn} ${
-              activeTab === 'prices' ? styles.switchBtnActivePrices : ''
-            }`}
-          >
-            Цены
-          </button>
+        {/* Шкала градации стоимости */}
+        <div className={styles.priceLegend}>
+          <span className={styles.legendItem}>
+            <span className={styles.dotRed} />
+            Выше 75 ₽
+          </span>
+          <span className={styles.legendItem}>
+            <span className={styles.dotOrange} />
+            69 – 75 ₽
+          </span>
+          <span className={styles.legendItem}>
+            <span className={styles.dotGreen} />
+            До 69 ₽
+          </span>
         </div>
-      </div>
-
-      <div className={styles.legend}>
-        <span className={styles.legendItem}>
-          <span className={styles.dotRed} />
-          36 полные
-        </span>
-        <span className={styles.legendItem}>
-          <span className={styles.dotPeach} />
-          40 частичные
-        </span>
-        <span className={styles.legendItem}>
-          <span className={styles.dotGray} />
-          без ограничений
-        </span>
       </div>
 
       <div className={`rf-map ${styles.canvas}`}>
@@ -184,63 +182,36 @@ export const MacroSvgMap: React.FC = () => {
 
         <div ref={containerRef} className="w-full h-full flex items-center justify-center" />
 
+        {/* Всплывающее окно строго рядом с курсором */}
         {tooltip && (
-          <div
-            className={styles.tooltip}
-            style={{
-              left: `${Math.min(tooltip.x + 20, 290)}px`,
-              top: `${Math.min(tooltip.y + 20, 280)}px`,
-            }}
-          >
+          <div className={styles.tooltip} style={getTooltipStyle()}>
             <div className={styles.tooltipHeader}>
-              <span className={styles.regionTitle}>
-                {tooltip.region.name}
-              </span>
-              {tooltip.region.restriction === 'full' && (
-                <span className={styles.badgeFull}>
-                  <AlertCircle className="w-3 h-3 shrink-0" /> полное
-                </span>
-              )}
-              {tooltip.region.restriction === 'partial' && (
-                <span className={styles.badgePartial}>
-                  <Info className="w-3 h-3 shrink-0" /> частичное
-                </span>
-              )}
-              {tooltip.region.restriction === 'none' && (
-                <span className={styles.badgeNone}>
-                  <CheckCircle className="w-3 h-3 shrink-0" /> свободно
-                </span>
-              )}
+              <span className={styles.regionTitle}>{tooltip.region.name}</span>
+              <span className={styles.badgePrice}>АИ-95: {tooltip.region.prices.ai95.toFixed(2)} ₽</span>
             </div>
 
             <div className={styles.priceList}>
               <div className={styles.priceRow}>
                 <span className={styles.priceLabel}>АИ-95</span>
-                <span className={styles.priceVal}>
-                  {tooltip.region.prices.ai95.toFixed(2)} ₽
-                </span>
+                <span className={styles.priceVal}>{tooltip.region.prices.ai95.toFixed(2)} ₽</span>
               </div>
               <div className={styles.priceRow}>
                 <span className={styles.priceLabel}>АИ-92</span>
-                <span className={styles.priceVal}>
-                  {tooltip.region.prices.ai92.toFixed(2)} ₽
-                </span>
+                <span className={styles.priceVal}>{tooltip.region.prices.ai92.toFixed(2)} ₽</span>
               </div>
               <div className={styles.priceRow}>
-                <span className={styles.priceLabel}>дизель</span>
-                <span className={styles.priceVal}>
-                  {tooltip.region.prices.dt.toFixed(2)} ₽
-                </span>
+                <span className={styles.priceLabel}>Дизель</span>
+                <span className={styles.priceVal}>{tooltip.region.prices.dt.toFixed(2)} ₽</span>
               </div>
 
               <div className={styles.trendMeta}>
-                <TrendingUp className="w-3.5 h-3.5 text-emerald-400" />
+                <TrendingUp className="w-3.5 h-3.5 text-emerald-500" />
                 <span>Индексы ОМТ benzup.ru · 21.09.2026</span>
               </div>
             </div>
 
             <div className={styles.clickHint}>
-              <ZoomIn className="w-3 h-3" />
+              <ZoomIn className="w-3.5 h-3.5" />
               <span>Нажмите, чтобы открыть АЗС</span>
             </div>
           </div>

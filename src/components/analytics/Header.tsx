@@ -1,35 +1,47 @@
-// src/components/analytics/Header.tsx
 'use client';
 
 import React from 'react';
+import { useFuelStore } from '@/store/useFuelStore';
+import { Sun, Moon } from 'lucide-react';
 import styles from './Header.module.css';
 
 export const CrisisHeader: React.FC = () => {
+  const { theme, toggleTheme } = useFuelStore();
+
   return (
     <header className={styles.header}>
       <div className={styles.container}>
-        {/* Брендинг и статус */}
         <div>
           <div className={styles.brandGroup}>
             <span className={styles.statusDot} />
             <h1 className={styles.title}>FuelRadar</h1>
           </div>
           <p className={styles.subtitle}>
-            Топливный статус регионов РФ и подтвержденное наличие бензина на АЗС
+            Мониторинг цен на бензин по регионам РФ и наличие на АЗС
           </p>
         </div>
 
-        {/* Дата и источник данных */}
-        <div className={styles.metaGroup}>
-          <span>Цены — индексы ОМТ · 21.09.2026</span>
-          <a
-            href="https://benzup.ru/index-region"
-            target="_blank"
-            rel="noopener noreferrer"
-            className={styles.sourceLink}
+        <div className={styles.rightControls}>
+          <div className={styles.metaGroup}>
+            <span>Цены ОМТ · 21.09.2026</span>
+            <a
+              href="https://benzup.ru/index-region"
+              target="_blank"
+              rel="noopener noreferrer"
+              className={styles.sourceLink}
+            >
+              benzup.ru ↗
+            </a>
+          </div>
+
+          <button
+            type="button"
+            onClick={toggleTheme}
+            className={styles.themeToggleBtn}
+            title={theme === 'dark' ? 'Включить светлую тему' : 'Включить темную тему'}
           >
-            Источник данных: benzup.ru ↗
-          </a>
+            {theme === 'dark' ? <Sun className="w-4 h-4 text-amber-400" /> : <Moon className="w-4 h-4 text-sky-600" />}
+          </button>
         </div>
       </div>
     </header>
