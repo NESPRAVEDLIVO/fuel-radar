@@ -5,54 +5,15 @@ import { ALL_RUSSIA_REGIONS } from './allRegionsData';
 interface BrandTemplate {
   brand: string;
   namePrefix: string;
-  hasAi100: boolean;
-  hasGas: boolean;
-  paymentInCar: boolean;
 }
 
 const BRAND_TEMPLATES: BrandTemplate[] = [
-  {
-    brand: 'Газпромнефть',
-    namePrefix: 'АЗС «Газпромнефть»',
-    hasAi100: true,
-    hasGas: true,
-    paymentInCar: true,
-  },
-  {
-    brand: 'Лукойл',
-    namePrefix: 'АЗС «Лукойл»',
-    hasAi100: true,
-    hasGas: false,
-    paymentInCar: true,
-  },
-  {
-    brand: 'Роснефть',
-    namePrefix: 'АЗС «Роснефть»',
-    hasAi100: true,
-    hasGas: true,
-    paymentInCar: false,
-  },
-  {
-    brand: 'Татнефть',
-    namePrefix: 'АЗС «Татнефть»',
-    hasAi100: false,
-    hasGas: true,
-    paymentInCar: true,
-  },
-  {
-    brand: 'Teboil',
-    namePrefix: 'АЗС «Teboil»',
-    hasAi100: true,
-    hasGas: false,
-    paymentInCar: true,
-  },
-  {
-    brand: 'Башнефть',
-    namePrefix: 'АЗС «Башнефть»',
-    hasAi100: false,
-    hasGas: true,
-    paymentInCar: false,
-  },
+  { brand: 'Газпромнефть', namePrefix: 'АЗС «Газпромнефть»' },
+  { brand: 'Лукойл', namePrefix: 'АЗС «Лукойл»' },
+  { brand: 'Роснефть', namePrefix: 'АЗС «Роснефть»' },
+  { brand: 'Татнефть', namePrefix: 'АЗС «Татнефть»' },
+  { brand: 'Башнефть', namePrefix: 'АЗС «Башнефть»' },
+  { brand: 'Teboil', namePrefix: 'АЗС «Teboil»' },
 ];
 
 const STREET_NAMES = [
@@ -66,7 +27,6 @@ const STREET_NAMES = [
   'ул. Промышленная',
 ];
 
-// Генератор станций: только цены, наличие бензина и оплата топлива
 export function generateStationsForCity(
   regionId: string,
   cityName: string,
@@ -81,45 +41,49 @@ export function generateStationsForCity(
     const lonOffset = Math.cos(idx * 2.3) * 0.055;
     const priceDelta = Number(((idx % 3 === 0 ? 0.35 : -0.25) + idx * 0.05).toFixed(2));
 
-    // Проверяем наличие топлива: на некоторых колонках топлива временно нет
+    const p98 = Number((basePrices.ai95 * 1.12 + priceDelta).toFixed(2));
+    const p100 = Number(((basePrices.ai100 || basePrices.ai95 * 1.18) + priceDelta).toFixed(2));
+    const pGas = Number(((basePrices.gas || 34.5) + priceDelta * 0.4).toFixed(2));
+
     const fuels: GasStation['fuels'] = [
       {
         type: 'ai92',
         price: Number((basePrices.ai92 + priceDelta).toFixed(2)),
-        isAvailable: idx !== 4, // на 4-й заправке 92-й закончился
+        isAvailable: idx !== 4,
       },
       {
         type: 'ai95',
         price: Number((basePrices.ai95 + priceDelta).toFixed(2)),
-        isAvailable: idx !== 1, // на 1-й заправке 95-й закончился
+        isAvailable: idx !== 1,
+      },
+      {
+        type: 'ai98',
+        price: p98,
+        isAvailable: idx % 2 === 0,
+      },
+      {
+        type: 'ai100',
+        price: p100,
+        isAvailable: idx % 3 !== 0,
       },
       {
         type: 'dt',
         price: Number((basePrices.dt + priceDelta).toFixed(2)),
-        isAvailable: idx !== 2, // на 2-й заправке ДТ нет
+        isAvailable: idx !== 2,
+      },
+      {
+        type: 'gas',
+        price: pGas,
+        isAvailable: true,
       },
     ];
-
-    if (tmpl.hasAi100) {
-      const p100 = basePrices.ai100 || basePrices.ai95 * 1.18;
-      fuels.push({
-        type: 'ai100',
-        price: Number((p100 + priceDelta).toFixed(2)),
-        isAvailable: idx % 2 === 0,
-      });
-    }
-
-    if (tmpl.hasGas) {
-      fuels.push({
-        type: 'gas',
-        price: Number(((basePrices.gas || 34.5) + priceDelta * 0.5).toFixed(2)),
-        isAvailable: true,
-      });
-    }
 
     const hasAnyFuelAvailable = fuels.some((f) => f.isAvailable);
     const street = STREET_NAMES[idx % STREET_NAMES.length];
     const building = (idx * 7 + 12).toString();
+
+    // Правдоподобный километраж от центра города (1.2 км, 2.4 км и т.д.)
+    const distanceKm = Number((1.1 + idx * 0.65 + (idx % 2 === 0 ? 0.2 : 0)).toFixed(2));
 
     return {
       id: `${regionId.toLowerCase()}-${cityName.toLowerCase()}-${tmpl.brand.toLowerCase()}-${idx}`,
@@ -129,12 +93,8 @@ export function generateStationsForCity(
       city: cityName,
       regionId: regionId,
       coordinates: [cityLat + latOffset, cityLon + lonOffset],
-      rating: Number((4.4 + ((idx * 0.1) % 0.5)).toFixed(1)),
-      reviewsCount: 35 + idx * 19,
+      distanceKm,
       fuels,
-      amenities: {
-        paymentInCar: tmpl.paymentInCar,
-      },
       status: hasAnyFuelAvailable ? 'open' : 'closed',
     };
   });

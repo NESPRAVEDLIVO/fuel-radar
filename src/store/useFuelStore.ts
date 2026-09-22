@@ -1,6 +1,6 @@
 // src/store/useFuelStore.ts
 import { create } from 'zustand';
-import { FuelType, GasStation, StationAmenities } from '@/types/fuel';
+import { FuelType, GasStation } from '@/types/fuel';
 import { mockRegions } from '@/data/mockRegions';
 import { generateStationsForCity } from '@/data/mockStations';
 import { getCitiesForRegion, REGION_CITIES_MAP } from '@/data/citiesData';
@@ -22,23 +22,16 @@ interface FuelStore {
   stations: GasStation[];
   selectedStationId: string | null;
 
-  // Конкретное выбранное топливо (по умолчанию АИ-95, без «Все виды»)
   selectedFuel: FuelType;
   setSelectedFuel: (fuel: FuelType) => void;
 
-  // Фильтр по сетям АЗС
   selectedBrand: string;
   setSelectedBrand: (brand: string) => void;
-
-  onlyAvailable: boolean;
-  amenitiesFilter: Partial<StationAmenities>;
 
   setSelectedRegion: (regionId: string) => void;
   setSelectedCity: (city: string) => void;
   setViewMode: (mode: 'macro' | 'micro') => void;
   setSelectedStation: (stationId: string | null) => void;
-  toggleOnlyAvailable: () => void;
-  toggleAmenityFilter: (amenity: keyof StationAmenities) => void;
   getFilteredStations: () => GasStation[];
 }
 
@@ -57,14 +50,11 @@ export const useFuelStore = create<FuelStore>((set, get) => ({
   setStationsViewMode: (mode) => set({ stationsViewMode: mode }),
 
   selectedStationId: null,
-  selectedFuel: 'ai95',
+  selectedFuel: 'ai92',
   selectedBrand: 'all',
 
   setSelectedFuel: (fuel) => set({ selectedFuel: fuel }),
   setSelectedBrand: (brand) => set({ selectedBrand: brand }),
-
-  onlyAvailable: false,
-  amenitiesFilter: {},
 
   setSelectedRegion: (regionId) => {
     if (!regionId) {
@@ -137,15 +127,6 @@ export const useFuelStore = create<FuelStore>((set, get) => ({
 
   setViewMode: (mode) => set({ viewMode: mode }),
   setSelectedStation: (stationId) => set({ selectedStationId: stationId }),
-  toggleOnlyAvailable: () =>
-    set((state) => ({ onlyAvailable: !state.onlyAvailable })),
-  toggleAmenityFilter: (amenity) =>
-    set((state) => ({
-      amenitiesFilter: {
-        ...state.amenitiesFilter,
-        [amenity]: !state.amenitiesFilter[amenity],
-      },
-    })),
 
   getFilteredStations: () => {
     const {
@@ -153,19 +134,15 @@ export const useFuelStore = create<FuelStore>((set, get) => ({
       selectedCity,
       selectedFuel,
       selectedBrand,
-      onlyAvailable,
-      amenitiesFilter = {},
       selectedRegionId,
     } = get();
 
     if (!selectedCity) return [];
 
-    // Базовая выборка станций города
     let list = stations.filter(
       (station) => station.city.toLowerCase() === selectedCity.toLowerCase()
     );
 
-    // Защита от пустого первого рендера (генерируем станции сразу, если массив еще не наполнился)
     if (list.length === 0 && selectedRegionId) {
       const cities = getCitiesForRegion(selectedRegionId);
       const targetCity =
@@ -179,29 +156,16 @@ export const useFuelStore = create<FuelStore>((set, get) => ({
       );
     }
 
-    // 1. Фильтрация по бренду
     if (selectedBrand && selectedBrand !== 'all') {
       list = list.filter((station) =>
         station.brand.toLowerCase().includes(selectedBrand.toLowerCase())
       );
     }
 
-    // 2. Фильтрация по топливу и наличию
     list = list.filter((station) => {
       const targetFuel = station.fuels.find((f) => f.type === selectedFuel);
-      if (!targetFuel) return false;
-      if (onlyAvailable && !targetFuel.isAvailable) return false;
-      return true;
+      return Boolean(targetFuel);
     });
-
-    // 3. Дополнительные фильтры
-    for (const [key, value] of Object.entries(amenitiesFilter)) {
-      if (value) {
-        list = list.filter(
-          (station) => station.amenities[key as keyof StationAmenities]
-        );
-      }
-    }
 
     return list;
   },

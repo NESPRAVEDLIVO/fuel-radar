@@ -4,7 +4,7 @@
 import React from 'react';
 import { motion, AnimatePresence } from 'framer-motion';
 import { useFuelStore } from '@/store/useFuelStore';
-import { X, CheckCircle2, XCircle, MapPin, Star } from 'lucide-react';
+import { X, CheckCircle2, XCircle, MapPin, Navigation } from 'lucide-react';
 import styles from './StationDetails.module.css';
 
 export const StationDetails: React.FC = () => {
@@ -56,12 +56,9 @@ export const StationDetails: React.FC = () => {
             </div>
 
             <div className={styles.metaRow}>
-              <div className={styles.ratingBadge}>
-                <Star className="w-3.5 h-3.5 fill-amber-400 text-amber-400" />
-                <span>{station.rating}</span>
-                <span className={styles.reviewsCount}>
-                  ({station.reviewsCount} отзывов)
-                </span>
+              <div className="flex items-center gap-1.5 text-xs text-zinc-400">
+                <Navigation className="w-3.5 h-3.5 text-sky-400" />
+                <span>{station.distanceKm} км от центра</span>
               </div>
 
               <div
@@ -110,7 +107,6 @@ export const StationDetails: React.FC = () => {
               </div>
             </div>
 
-            {/* Фирменная желтая кнопка Т-Банка */}
             <button
               type="button"
               className={styles.tbankCtaBtn}

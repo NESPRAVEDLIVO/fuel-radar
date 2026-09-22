@@ -1,7 +1,7 @@
 // src/app/page.tsx
 'use client';
 
-import React, { useEffect } from 'react';
+import React, { useEffect, useMemo } from 'react';
 import dynamic from 'next/dynamic';
 import { motion } from 'framer-motion';
 import { CrisisHeader } from '@/components/analytics/Header';
@@ -46,11 +46,21 @@ export default function HomePage() {
     document.documentElement.setAttribute('data-theme', theme);
   }, [theme]);
 
-  // Сброс переключает на АИ-92
   const handleResetFilters = () => {
     setSelectedFuel('ai92');
     setSelectedBrand('all');
   };
+
+  // Вычисляем минимальную цену выбранного топлива в городе для бейджа "Лучшая цена"
+  const minFuelPrice = useMemo(() => {
+    const availablePrices = filteredStations
+      .map((s) => s.fuels.find((f) => f.type === selectedFuel))
+      .filter((f) => f && f.isAvailable)
+      .map((f) => f!.price);
+
+    if (availablePrices.length === 0) return null;
+    return Math.min(...availablePrices);
+  }, [filteredStations, selectedFuel]);
 
   return (
     <div className={styles.page} data-theme={theme}>
@@ -63,7 +73,6 @@ export default function HomePage() {
         <section className={styles.filtersSection}>
           <div className={styles.sectionHeader}>
             <div className="flex flex-col gap-1">
-              {/* Без иконки перед заголовком */}
               <h3 className={styles.sectionTitle}>
                 <span>
                   {selectedCity
@@ -71,7 +80,6 @@ export default function HomePage() {
                     : 'Проверенные АЗС (город не выбран)'}
                 </span>
               </h3>
-              {/* "Найдено АЗС:" */}
               <span className={styles.stationsCount}>
                 Найдено АЗС: <strong>{filteredStations.length}</strong>
               </span>
@@ -79,7 +87,6 @@ export default function HomePage() {
           </div>
 
           <FuelFilterBar />
-          {/* Внутри BrandFilterBar теперь находится и переключатель Списком / На карте */}
           <BrandFilterBar />
         </section>
 
@@ -93,13 +100,22 @@ export default function HomePage() {
                 transition={{ duration: 0.18, ease: 'easeOut' }}
                 className={styles.cardsGrid}
               >
-                {filteredStations.map((station) => (
-                  <StationCard
-                    key={station.id}
-                    station={station}
-                    onClick={() => setSelectedStation(station.id)}
-                  />
-                ))}
+                {filteredStations.map((station) => {
+                  const currentFuel = station.fuels.find((f) => f.type === selectedFuel);
+                  const isBest =
+                    minFuelPrice !== null &&
+                    currentFuel?.isAvailable &&
+                    currentFuel.price === minFuelPrice;
+
+                  return (
+                    <StationCard
+                      key={station.id}
+                      station={station}
+                      isBestPrice={Boolean(isBest)}
+                      onClick={() => setSelectedStation(station.id)}
+                    />
+                  );
+                })}
               </motion.section>
             ) : (
               <motion.div
@@ -117,7 +133,6 @@ export default function HomePage() {
                 <p className={styles.emptyDesc}>
                   Попробуйте выбрать другую марку топлива или сбросить фильтрацию по сети АЗС
                 </p>
-                {/* Кнопка сброса на АИ-92 */}
                 <button
                   type="button"
                   onClick={handleResetFilters}

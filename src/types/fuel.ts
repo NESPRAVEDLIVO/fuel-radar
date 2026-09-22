@@ -10,10 +10,6 @@ export interface FuelItem {
   isAvailable: boolean;
 }
 
-export interface StationAmenities {
-  paymentInCar?: boolean; // Оплата топлива онлайн / через приложение
-}
-
 export interface GasStation {
   id: string;
   brand: string;
@@ -22,10 +18,8 @@ export interface GasStation {
   city: string;
   regionId: string;
   coordinates: [number, number];
-  rating: number;
-  reviewsCount: number;
+  distanceKm: number; // Расстояние до заправки (как в Т-Банке)
   fuels: FuelItem[];
-  amenities: StationAmenities;
   status: 'open' | 'limited' | 'closed';
 }
 

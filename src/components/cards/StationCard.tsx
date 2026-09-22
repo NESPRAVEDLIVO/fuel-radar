@@ -2,87 +2,97 @@
 'use client';
 
 import React from 'react';
-import { GasStation } from '@/types/fuel';
-import { Star, Smartphone, CheckCircle2, XCircle } from 'lucide-react';
+import { GasStation, FuelType } from '@/types/fuel';
+import { useFuelStore } from '@/store/useFuelStore';
+import { BrandAvatar } from '@/components/ui/BrandAvatar';
 import styles from './StationCard.module.css';
 
 interface StationCardProps {
   station: GasStation;
   onClick?: () => void;
+  isBestPrice?: boolean;
 }
 
-const FUEL_NAMES: Record<string, string> = {
-  ai92: 'AI-92',
-  ai95: 'AI-95',
-  ai98: 'AI-98',
-  ai100: 'AI-100',
-  dt: 'DT',
-  gas: 'GAS',
+const FUEL_LABELS: Record<FuelType, string> = {
+  ai92: 'АИ-92',
+  ai95: 'АИ-95',
+  ai98: 'АИ-98',
+  ai100: 'АИ-100',
+  dt: 'ДТ',
+  gas: 'Газ',
 };
 
-export const StationCard: React.FC<StationCardProps> = ({ station, onClick }) => {
-  const isOpen = station.status !== 'closed';
+export const StationCard: React.FC<StationCardProps> = ({
+  station,
+  onClick,
+  isBestPrice = false,
+}) => {
+  const { selectedFuel } = useFuelStore();
+
+  // Находим выбранное в верхнем фильтре топливо
+  const activeFuelItem = station.fuels.find((f) => f.type === selectedFuel);
+  const fuelName = FUEL_LABELS[selectedFuel] || selectedFuel.toUpperCase();
 
   return (
     <div className={styles.card} onClick={onClick}>
-      <div className={styles.header}>
-        <div>
-          <span className={styles.brandBadge}>{station.brand}</span>
-          <h4 className={styles.address}>{station.address}</h4>
+      <div className={styles.mainRow}>
+        {/* Аватарка бренда слева (46px) + Инфо */}
+        <div className={styles.leftBlock}>
+          <BrandAvatar brand={station.brand} size={46} />
+
+          <div className={styles.metaInfo}>
+            <span className={styles.brandName}>{station.brand}</span>
+            <div className={styles.subRow}>
+              <span className={styles.distance}>{station.distanceKm} км</span>
+              <span className={styles.bullet}>•</span>
+              <span className={styles.address}>{station.address}</span>
+            </div>
+          </div>
         </div>
-        <div
-          className={`${styles.statusBadge} ${
-            !isOpen ? styles.statusClosed : ''
-          }`}
-        >
-          {isOpen ? (
+
+        {/* Цена выбранного топлива справа (как на фото Т-Банка) */}
+        <div className={styles.priceBlock}>
+          {activeFuelItem && activeFuelItem.isAvailable ? (
             <>
-              <CheckCircle2 className="w-3.5 h-3.5 text-emerald-400" />
-              <span>Есть</span>
+              <span className={styles.mainPrice}>
+                {activeFuelItem.price.toFixed(2)} ₽
+              </span>
+              <div className={styles.fuelBadgeSubtitle}>
+                {isBestPrice && (
+                  <span className={styles.bestPriceTag}>Лучшая цена</span>
+                )}
+                <span>{fuelName}</span>
+              </div>
             </>
           ) : (
             <>
-              <XCircle className="w-3.5 h-3.5 text-rose-400" />
-              <span>Закрыто</span>
+              <span className={styles.priceUnavailable}>Нет данных</span>
+              <span className={styles.fuelBadgeSubtitle}>{fuelName}</span>
             </>
           )}
         </div>
       </div>
 
-      <div className={styles.fuelsGrid}>
+      {/* Компактный ряд остальных видов топлива */}
+      <div className={styles.fuelsStrip}>
         {station.fuels.map((fuel) => {
-          const isAvail = fuel.isAvailable;
-          const label = FUEL_NAMES[fuel.type] || fuel.type.toUpperCase();
+          const isSelected = fuel.type === selectedFuel;
+          const label = FUEL_LABELS[fuel.type] || fuel.type.toUpperCase();
 
           return (
             <div
               key={fuel.type}
-              className={`${styles.fuelChip} ${
-                !isAvail ? styles.fuelChipDisabled : ''
-              }`}
+              className={`${styles.miniFuelPill} ${
+                isSelected ? styles.miniFuelPillActive : ''
+              } ${!fuel.isAvailable ? styles.miniFuelDisabled : ''}`}
             >
-              <span className={styles.fuelType}>{label}:</span>
-              <span className={styles.fuelPrice}>
-                {isAvail ? `${fuel.price.toFixed(2)} ₽` : '—'}
+              <span className={styles.miniFuelType}>{label}:</span>
+              <span className={styles.miniFuelPrice}>
+                {fuel.isAvailable ? `${fuel.price.toFixed(2)} ₽` : '—'}
               </span>
             </div>
           );
         })}
-      </div>
-
-      <div className={styles.footer}>
-        <div className={styles.rating}>
-          <Star className="w-3.5 h-3.5 fill-amber-400 text-amber-400" />
-          <span>{station.rating}</span>
-          <span className={styles.reviewsCount}>({station.reviewsCount})</span>
-        </div>
-
-        {station.amenities?.paymentInCar && (
-          <div className={styles.amenityTag} title="Оплата из машины">
-            <Smartphone className="w-3.5 h-3.5 text-sky-400" />
-            <span>Оплата в авто</span>
-          </div>
-        )}
       </div>
     </div>
   );
