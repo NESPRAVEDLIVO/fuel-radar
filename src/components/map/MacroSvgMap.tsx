@@ -8,7 +8,8 @@ import { ALL_RUSSIA_REGIONS, RegionPriceInfo } from '@/data/allRegionsData';
 import { TrendingUp, ZoomIn, X, Navigation } from 'lucide-react';
 import styles from './MacroSvgMap.module.css';
 
-type MapFuelMode = 'avg' | 'ai92' | 'ai95' | 'ai100' | 'dt';
+// Только реальные марки топлива
+type MapFuelMode = 'ai92' | 'ai95' | 'ai100' | 'dt';
 
 interface TooltipState {
   region: RegionPriceInfo;
@@ -58,6 +59,7 @@ export const MacroSvgMap: React.FC = () => {
   const mapContainerRef = useRef<HTMLDivElement>(null);
   const svgLoadedRef = useRef<boolean>(false);
 
+  // По умолчанию сразу выбран АИ-95
   const [mapFuel, setMapFuel] = useState<MapFuelMode>('ai95');
   const [tooltip, setTooltip] = useState<TooltipState | null>(null);
   const [selectedCardRegion, setSelectedCardRegion] = useState<RegionPriceInfo | null>(null);
@@ -75,13 +77,7 @@ export const MacroSvgMap: React.FC = () => {
     if (mode === 'ai95') return info.prices.ai95;
     if (mode === 'ai100') return info.prices.ai100 || Number((info.prices.ai95 * 1.18).toFixed(2));
     if (mode === 'dt') return info.prices.dt;
-    return (
-      (info.prices.ai92 +
-        info.prices.ai95 +
-        (info.prices.ai100 || info.prices.ai95 * 1.18) +
-        info.prices.dt) /
-      4
-    );
+    return info.prices.ai95;
   }, []);
 
   const { minPrice, maxPrice } = useMemo(() => {
@@ -98,7 +94,6 @@ export const MacroSvgMap: React.FC = () => {
     };
   }, [mapFuel, getPriceForRegion]);
 
-  // Расчет цены и процента смещения для выбранного региона на шкале
   const selectedRegionPrice = useMemo(() => {
     if (!selectedCardRegion) return null;
     return getPriceForRegion(selectedCardRegion, mapFuel);
@@ -340,7 +335,6 @@ export const MacroSvgMap: React.FC = () => {
   };
 
   const fuelLabels: Record<MapFuelMode, string> = {
-    avg: 'Средняя цена',
     ai92: 'АИ-92',
     ai95: 'АИ-95',
     ai100: 'АИ-100',
@@ -376,8 +370,9 @@ export const MacroSvgMap: React.FC = () => {
           </p>
         </div>
 
+        {/* Только 4 реальные марки бензина */}
         <div className={styles.fuelChipsGroup}>
-          {(['avg', 'ai92', 'ai95', 'ai100', 'dt'] as MapFuelMode[]).map((mode) => (
+          {(['ai92', 'ai95', 'ai100', 'dt'] as MapFuelMode[]).map((mode) => (
             <button
               key={mode}
               type="button"
@@ -407,14 +402,13 @@ export const MacroSvgMap: React.FC = () => {
           className="w-full h-full flex items-center justify-center pointer-events-auto"
         />
 
-        {/* Шкала цен с интерактивным бегунком выбранного региона */}
+        {/* Шкала цен под выбранную марку */}
         <div className={styles.gradientLegend}>
           <span className={styles.legendFuelLabel}>{fuelLabels[mapFuel]}:</span>
           <div className={styles.legendBarWrapper}>
             <span className={styles.legendPriceVal}>{minPrice.toFixed(2)} ₽</span>
-            
+
             <div className={styles.legendBar} style={{ background: legendGradient }}>
-              {/* Если регион выбран — рисуем динамический маркер */}
               {markerPercent !== null && (
                 <div
                   className={styles.legendMarker}
@@ -472,7 +466,7 @@ export const MacroSvgMap: React.FC = () => {
           </div>
         )}
 
-        {/* Плавающее окно региона */}
+        {/* Плавающее окно с 4 плитками */}
         <AnimatePresence>
           {selectedCardRegion && (
             <motion.div
