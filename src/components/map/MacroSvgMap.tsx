@@ -8,7 +8,6 @@ import { ALL_RUSSIA_REGIONS, RegionPriceInfo } from '@/data/allRegionsData';
 import { TrendingUp, ZoomIn, X } from 'lucide-react';
 import styles from './MacroSvgMap.module.css';
 
-// Только реальные марки топлива
 type MapFuelMode = 'ai92' | 'ai95' | 'ai100' | 'dt';
 
 interface TooltipState {
@@ -26,15 +25,16 @@ function interpolateColor(color1: number[], color2: number[], factor: number): s
 
 function getRegionColor(val: number, min: number, max: number, isLight: boolean): string {
   if (min === max || isNaN(val)) {
-    return isLight ? '#f97316' : '#be123c';
+    return isLight ? '#e11d48' : '#be123c';
   }
 
   const t = Math.max(0, Math.min(1, (val - min) / (max - min)));
 
   if (isLight) {
-    const cLow = [254, 215, 170];
-    const cMid = [234, 88, 12];
-    const cHigh = [112, 26, 117];
+    // Светлая палитра: теплый персик -> рубиновый -> глубокий винный
+    const cLow = [254, 215, 170];  // #fed7aa
+    const cMid = [225, 29, 72];    // #e11d48
+    const cHigh = [136, 19, 55];   // #881337
 
     if (t < 0.5) {
       return interpolateColor(cLow, cMid, t * 2);
@@ -42,6 +42,7 @@ function getRegionColor(val: number, min: number, max: number, isLight: boolean)
       return interpolateColor(cMid, cHigh, (t - 0.5) * 2);
     }
   } else {
+    // Темная палитра
     const cLow = [251, 146, 60];
     const cMid = [190, 18, 60];
     const cHigh = [76, 5, 25];
@@ -59,7 +60,6 @@ export const MacroSvgMap: React.FC = () => {
   const mapContainerRef = useRef<HTMLDivElement>(null);
   const svgLoadedRef = useRef<boolean>(false);
 
-  // По умолчанию сразу выбран АИ-92
   const [mapFuel, setMapFuel] = useState<MapFuelMode>('ai92');
   const [tooltip, setTooltip] = useState<TooltipState | null>(null);
   const [selectedCardRegion, setSelectedCardRegion] = useState<RegionPriceInfo | null>(null);
@@ -125,11 +125,11 @@ export const MacroSvgMap: React.FC = () => {
           const price = getPriceForRegion(info, fuelMode);
           path.setAttribute('fill', getRegionColor(price, min, max, isLight));
         } else {
-          path.setAttribute('fill', isLight ? '#fde68a' : '#3f3f46');
+          path.setAttribute('fill', isLight ? '#e2e8f0' : '#3f3f46');
         }
 
         path.setAttribute('stroke', defaultStroke);
-        path.setAttribute('stroke-width', '0.75');
+        path.setAttribute('stroke-width', isLight ? '0.85' : '0.75');
       });
     },
     [getPriceForRegion]
@@ -154,7 +154,7 @@ export const MacroSvgMap: React.FC = () => {
       if (d) {
         selectedOverlay.setAttribute('d', d);
         selectedOverlay.setAttribute('stroke', theme === 'light' ? '#0f172a' : '#ffffff');
-        selectedOverlay.setAttribute('stroke-width', '2');
+        selectedOverlay.setAttribute('stroke-width', '2.2');
         selectedOverlay.style.display = 'block';
       }
     }
@@ -226,7 +226,7 @@ export const MacroSvgMap: React.FC = () => {
               currentHoverPath.style.filter = 'none';
             }
             currentHoverPath = path;
-            path.style.filter = 'brightness(1.18)';
+            path.style.filter = 'brightness(1.15)';
 
             const d = path.getAttribute('d');
             if (d) {
@@ -270,12 +270,10 @@ export const MacroSvgMap: React.FC = () => {
             }
           });
 
-          // КЛИК ПО РЕГИОНУ НА КАРТЕ
           path.addEventListener('click', () => {
             if (info) {
               setSelectedCardRegion(info);
               setSelectedRegion(info.id);
-              // УБРАНО setSelectedCity(info.city) — ГОРОД БОЛЬШЕ НЕ ВЫБИРАЕТСЯ САМ!
 
               setTooltip(null);
               hoverOverlay.style.display = 'none';
@@ -284,7 +282,7 @@ export const MacroSvgMap: React.FC = () => {
               if (d) {
                 selectedOverlay.setAttribute('d', d);
                 selectedOverlay.setAttribute('stroke', theme === 'light' ? '#0f172a' : '#ffffff');
-                selectedOverlay.setAttribute('stroke-width', '2');
+                selectedOverlay.setAttribute('stroke-width', '2.2');
                 selectedOverlay.style.display = 'block';
               }
             }
@@ -344,7 +342,7 @@ export const MacroSvgMap: React.FC = () => {
 
   const isLight = theme === 'light';
   const legendGradient = isLight
-    ? 'linear-gradient(to right, #fed7aa, #ea580c, #701a75)'
+    ? 'linear-gradient(to right, #fed7aa, #e11d48, #881337)'
     : 'linear-gradient(to right, #fb923c, #be123c, #4c0519)';
 
   const handleCloseCard = () => {
@@ -353,7 +351,6 @@ export const MacroSvgMap: React.FC = () => {
     setSelectedRegion('');
   };
 
-  // Кнопка в карточке "Найти АЗС с бензином" активирует город и скроллит к заправкам
   const handleScrollToStations = () => {
     if (selectedCardRegion?.city) {
       setSelectedCity(selectedCardRegion.city);
@@ -381,7 +378,6 @@ export const MacroSvgMap: React.FC = () => {
           </p>
         </div>
 
-        {/* Переключатель марок топлива */}
         <div className={styles.fuelChipsGroup}>
           {(['ai92', 'ai95', 'ai100', 'dt'] as MapFuelMode[]).map((mode) => (
             <button
@@ -413,7 +409,6 @@ export const MacroSvgMap: React.FC = () => {
           className="w-full h-full flex items-center justify-center pointer-events-auto"
         />
 
-        {/* Шкала цен под выбранную марку */}
         <div className={styles.gradientLegend}>
           <span className={styles.legendFuelLabel}>{fuelLabels[mapFuel]}:</span>
           <div className={styles.legendBarWrapper}>
@@ -437,7 +432,6 @@ export const MacroSvgMap: React.FC = () => {
           </div>
         </div>
 
-        {/* Тултип за курсором */}
         {tooltip && (!selectedCardRegion || selectedCardRegion.id !== tooltip.region.id) && (
           <div className={styles.tooltip} style={getTooltipStyle()}>
             <div className={styles.tooltipHeader}>
@@ -477,7 +471,6 @@ export const MacroSvgMap: React.FC = () => {
           </div>
         )}
 
-        {/* Плавающее окно с 4 плитками цен */}
         <AnimatePresence>
           {selectedCardRegion && (
             <motion.div
