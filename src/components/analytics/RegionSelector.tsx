@@ -1,82 +1,93 @@
-// src/components/analytics/RegionSelector.tsx
 'use client';
 
 import React from 'react';
-import { useFuelStore } from '../../store/useFuelStore';
-import { MapPin } from 'lucide-react';
+import { useFuelStore } from '@/store/useFuelStore';
+import { MapPin, Navigation } from 'lucide-react';
+import styles from './RegionSelector.module.css';
 
 export const RegionSelector: React.FC = () => {
-  const { regions, selectedRegionId, setSelectedRegion, selectedCity, setSelectedCity } = useFuelStore();
+  const {
+    regions,
+    selectedRegionId,
+    selectedCity,
+    setSelectedRegion,
+    setSelectedCity,
+  } = useFuelStore();
 
-  // Привязка доступных городов к регионам
   const getCitiesForRegion = (regionId: string): string[] => {
     switch (regionId) {
       case 'khmao-yugra':
+      case 'RU-KHM':
         return ['Сургут', 'Нижневартовск'];
       case 'tyumen-obl':
+      case 'RU-TYU':
         return ['Тюмень'];
       case 'sverdlovsk-obl':
+      case 'RU-SVE':
         return ['Екатеринбург'];
       case 'moscow-region':
-        return ['Москва'];
+      case 'RU-MOW':
+        return ['Москва', 'Химки'];
       default:
-        return [];
+        return ['Тюмень'];
     }
   };
 
-  const availableCities = getCitiesForRegion(selectedRegionId);
+  const cities = getCitiesForRegion(selectedRegionId);
 
   return (
-    <nav className="w-full bg-[#0a0a0c] border-b border-[#27272a] px-4 py-3 md:px-8">
-      <div className="max-w-7xl mx-auto flex flex-col md:flex-row md:items-center justify-between gap-3">
-        {/* Горизонтальный скролл регионов для смартфонов, чипы для ПК */}
-        <div className="flex items-center gap-2 overflow-x-auto pb-1 md:pb-0">
-          <span className="text-xs text-zinc-500 font-medium shrink-0 flex items-center gap-1">
-            <MapPin className="w-3.5 h-3.5 text-zinc-400" />
-            Регион:
-          </span>
+    <div className={styles.container}>
+      {/* Выбор региона */}
+      <div className={styles.selectorGroup}>
+        <span className={styles.label}>
+          <MapPin className="w-3.5 h-3.5 text-zinc-400" />
+          Регион:
+        </span>
+        <div className={styles.chipsWrapper}>
           {regions.map((region) => {
-            const isSelected = region.id === selectedRegionId;
+            const isActive = region.id === selectedRegionId;
             return (
               <button
                 key={region.id}
+                type="button"
                 onClick={() => {
                   setSelectedRegion(region.id);
-                  const cities = getCitiesForRegion(region.id);
-                  if (cities.length > 0) setSelectedCity(cities[0]);
+                  const regionCities = getCitiesForRegion(region.id);
+                  if (regionCities.length > 0) {
+                    setSelectedCity(regionCities[0]);
+                  }
                 }}
-                className={`text-xs px-3 py-1.5 rounded-full font-medium whitespace-nowrap transition-all border ${
-                  isSelected
-                    ? 'bg-zinc-100 text-zinc-950 border-white'
-                    : 'bg-[#18181b] text-zinc-400 border-zinc-800 hover:border-zinc-700'
-                }`}
+                className={`${styles.chipBtn} ${isActive ? styles.chipBtnActive : ''}`}
               >
                 {region.name}
               </button>
             );
           })}
         </div>
+      </div>
 
-        {/* Выбор конкретного города */}
-        <div className="flex items-center gap-2">
-          <span className="text-xs text-zinc-500 font-medium shrink-0">Город:</span>
-          <div className="flex items-center gap-1.5">
-            {availableCities.map((city) => (
+      {/* Выбор города */}
+      <div className={styles.selectorGroup}>
+        <span className={styles.label}>
+          <Navigation className="w-3.5 h-3.5 text-emerald-400" />
+          Город:
+        </span>
+        <div className={styles.chipsWrapper}>
+          {cities.map((city) => {
+            const isActive = city === selectedCity;
+            return (
               <button
                 key={city}
+                type="button"
                 onClick={() => setSelectedCity(city)}
-                className={`text-xs px-3 py-1 rounded-md font-medium transition-all ${
-                  selectedCity === city
-                    ? 'bg-emerald-500/20 text-emerald-400 border border-emerald-500/40'
-                    : 'bg-zinc-900 text-zinc-400 border border-zinc-800 hover:text-white'
-                }`}
+                className={`${styles.chipBtn} ${isActive ? styles.cityChipActive : ''}`}
               >
                 {city}
               </button>
-            ))}
-          </div>
+            );
+          })}
         </div>
       </div>
-    </nav>
+    </div>
   );
 };

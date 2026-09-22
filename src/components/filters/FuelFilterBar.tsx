@@ -1,9 +1,10 @@
 'use client';
 
 import React from 'react';
-import { useFuelStore } from '../../store/useFuelStore';
-import { FuelType } from '../../types/fuel';
-import { Fuel, CheckCircle2, SlidersHorizontal } from 'lucide-react';
+import { useFuelStore } from '@/store/useFuelStore';
+import { FuelType } from '@/types/fuel';
+import { Fuel, CheckCircle2 } from 'lucide-react';
+import styles from './FuelFilterBar.module.css';
 
 interface FuelOption {
   type: FuelType | 'all';
@@ -24,11 +25,11 @@ export const FuelFilterBar: React.FC = () => {
   const { selectedFuel, setSelectedFuel, onlyAvailable, toggleOnlyAvailable } = useFuelStore();
 
   return (
-    <div className="w-full bg-[#121316] border border-[#27272a] rounded-xl p-3 md:p-4">
-      <div className="flex flex-col md:flex-row md:items-center justify-between gap-3">
-        {/* Горизонтальный скролл марок бензина */}
-        <div className="flex items-center gap-1.5 overflow-x-auto pb-1 md:pb-0">
-          <span className="text-xs text-zinc-500 font-semibold shrink-0 flex items-center gap-1 mr-1">
+    <div className={styles.container}>
+      <div className={styles.flexWrapper}>
+        {/* Горизонтальная лента марок топлива */}
+        <div className={styles.scrollGroup}>
+          <span className={styles.label}>
             <Fuel className="w-3.5 h-3.5 text-zinc-400" />
             Топливо:
           </span>
@@ -38,12 +39,9 @@ export const FuelFilterBar: React.FC = () => {
             return (
               <button
                 key={option.type}
+                type="button"
                 onClick={() => setSelectedFuel(option.type)}
-                className={`text-xs px-3 py-1.5 rounded-lg font-medium whitespace-nowrap transition-all border ${
-                  isActive
-                    ? 'bg-emerald-500/20 text-emerald-400 border-emerald-500/50 shadow-sm'
-                    : 'bg-[#18181b] text-zinc-400 border-zinc-800 hover:text-white hover:border-zinc-700'
-                }`}
+                className={`${styles.chipBtn} ${isActive ? styles.chipBtnActive : ''}`}
               >
                 {option.label}
               </button>
@@ -51,15 +49,12 @@ export const FuelFilterBar: React.FC = () => {
           })}
         </div>
 
-        {/* Тумблер 100% аппаратного подтверждения */}
-        <div className="flex items-center justify-end shrink-0 pt-2 md:pt-0 border-t md:border-t-0 border-[#27272a]">
+        {/* Тумблер отсечения сухих баков */}
+        <div className={styles.toggleArea}>
           <button
+            type="button"
             onClick={toggleOnlyAvailable}
-            className={`flex items-center gap-2 text-xs px-3 py-1.5 rounded-lg font-medium transition-all border ${
-              onlyAvailable
-                ? 'bg-emerald-950/60 text-emerald-300 border-emerald-700/60'
-                : 'bg-[#18181b] text-zinc-500 border-zinc-800 hover:text-zinc-300'
-            }`}
+            className={`${styles.toggleBtn} ${onlyAvailable ? styles.toggleBtnActive : ''}`}
           >
             <CheckCircle2 className={`w-3.5 h-3.5 ${onlyAvailable ? 'text-emerald-400' : 'text-zinc-600'}`} />
             <span>Только в наличии (без сухих баков)</span>

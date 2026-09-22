@@ -1,9 +1,10 @@
 'use client';
 
 import React from 'react';
-import { useFuelStore } from '../../store/useFuelStore';
-import { StationAmenities } from '../../types/fuel';
-import { Clock, Smartphone, UserCheck, Bot, Coffee, ShieldCheck } from 'lucide-react';
+import { useFuelStore } from '@/store/useFuelStore';
+import { StationAmenities } from '@/types/fuel';
+import { Clock, Smartphone, UserCheck, Bot, Coffee } from 'lucide-react';
+import styles from './AmenitiesFilter.module.css';
 
 interface AmenityOption {
   key: keyof StationAmenities;
@@ -23,8 +24,8 @@ export const AmenitiesFilter: React.FC = () => {
   const { amenitiesFilter, toggleAmenityFilter } = useFuelStore();
 
   return (
-    <div className="flex items-center gap-1.5 overflow-x-auto pb-1 md:pb-0">
-      <span className="text-xs text-zinc-500 font-semibold shrink-0 mr-1">
+    <div className={styles.container}>
+      <span className={styles.label}>
         Услуги:
       </span>
       {AMENITY_OPTIONS.map((item) => {
@@ -32,12 +33,9 @@ export const AmenitiesFilter: React.FC = () => {
         return (
           <button
             key={item.key}
+            type="button"
             onClick={() => toggleAmenityFilter(item.key)}
-            className={`flex items-center gap-1.5 text-xs px-2.5 py-1.5 rounded-lg font-medium whitespace-nowrap transition-all border ${
-              isSelected
-                ? 'bg-sky-500/20 text-sky-300 border-sky-500/40'
-                : 'bg-[#18181b] text-zinc-400 border-zinc-800 hover:text-white hover:border-zinc-700'
-            }`}
+            className={`${styles.amenityBtn} ${isSelected ? styles.amenityBtnActive : ''}`}
           >
             {item.icon}
             <span>{item.label}</span>
