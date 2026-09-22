@@ -4,7 +4,7 @@
 import React from 'react';
 import { motion, AnimatePresence } from 'framer-motion';
 import { useFuelStore } from '@/store/useFuelStore';
-import { X, CheckCircle2, XCircle, CreditCard, MapPin, Star } from 'lucide-react';
+import { X, CheckCircle2, XCircle, MapPin, Star } from 'lucide-react';
 import styles from './StationDetails.module.css';
 
 export const StationDetails: React.FC = () => {
@@ -33,7 +33,6 @@ export const StationDetails: React.FC = () => {
             className={styles.drawer}
             onClick={(e) => e.stopPropagation()}
           >
-            {/* Верхняя панель */}
             <div className={styles.header}>
               <div>
                 <span className={styles.brandBadge}>{station.brand}</span>
@@ -56,7 +55,6 @@ export const StationDetails: React.FC = () => {
               </button>
             </div>
 
-            {/* Рейтинг и статус АЗС */}
             <div className={styles.metaRow}>
               <div className={styles.ratingBadge}>
                 <Star className="w-3.5 h-3.5 fill-amber-400 text-amber-400" />
@@ -77,7 +75,6 @@ export const StationDetails: React.FC = () => {
               </div>
             </div>
 
-            {/* Цены и статус наличия колонок */}
             <div className={styles.section}>
               <h4 className={styles.sectionTitle}>Цены и наличие топлива</h4>
               <div className={styles.fuelsList}>
@@ -100,7 +97,7 @@ export const StationDetails: React.FC = () => {
                       ) : (
                         <span className={styles.fuelUnavailableTag}>
                           <XCircle className="w-3 h-3 text-rose-500" />
-                          Временно нет
+                          Нет данных
                         </span>
                       )}
                     </div>
@@ -113,37 +110,18 @@ export const StationDetails: React.FC = () => {
               </div>
             </div>
 
-            {/* Оплата топлива */}
-            <div className={styles.section}>
-              <h4 className={styles.sectionTitle}>Оплата топлива</h4>
-              <div className={styles.paymentBox}>
-                {station.amenities.paymentInCar ? (
-                  <div className={styles.paymentOnline}>
-                    <CreditCard className="w-4 h-4 text-emerald-400 shrink-0" />
-                    <div>
-                      <div className="font-semibold text-emerald-400 text-xs">
-                        Оплата онлайн / из машины доступна
-                      </div>
-                      <div className="text-[11px] text-zinc-400 mt-0.5">
-                        Можно заправиться и оплатить заказ без очереди на кассе
-                      </div>
-                    </div>
-                  </div>
-                ) : (
-                  <div className={styles.paymentCashier}>
-                    <CreditCard className="w-4 h-4 text-zinc-400 shrink-0" />
-                    <div>
-                      <div className="font-semibold text-zinc-300 text-xs">
-                        Оплата только на кассе АЗС
-                      </div>
-                      <div className="text-[11px] text-zinc-500 mt-0.5">
-                        Банковской картой или наличными у оператора
-                      </div>
-                    </div>
-                  </div>
-                )}
-              </div>
-            </div>
+            {/* Фирменная желтая кнопка Т-Банка */}
+            <button
+              type="button"
+              className={styles.tbankCtaBtn}
+              onClick={() => {
+                const [lat, lon] = station.coordinates;
+                window.open(`https://yandex.ru/maps/?rtext=~${lat},${lon}`, '_blank');
+              }}
+            >
+              <span>Построить маршрут</span>
+              <span className={styles.tbankCtaSub}>Открыть в навигаторе</span>
+            </button>
           </motion.div>
         </div>
       )}
