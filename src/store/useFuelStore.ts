@@ -156,15 +156,17 @@ export const useFuelStore = create<FuelStore>((set, get) => ({
       );
     }
 
+    // Фильтр по бренду
     if (selectedBrand && selectedBrand !== 'all') {
       list = list.filter((station) =>
         station.brand.toLowerCase().includes(selectedBrand.toLowerCase())
       );
     }
 
+    // Фильтр по топливу: скрываем заправки, где топлива нет или нет данных
     list = list.filter((station) => {
       const targetFuel = station.fuels.find((f) => f.type === selectedFuel);
-      return Boolean(targetFuel);
+      return Boolean(targetFuel && targetFuel.isAvailable);
     });
 
     return list;

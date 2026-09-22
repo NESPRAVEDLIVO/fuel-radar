@@ -76,11 +76,12 @@ export const CityStationsMap: React.FC = () => {
           </div>
         `;
 
+        // Размер увеличен в 1.3 раза: [180, 48]
         const icon = L.divIcon({
           className: 'tbank-pin-wrapper',
           html,
-          iconSize: [145, 36],
-          iconAnchor: [16, 18],
+          iconSize: [180, 48],
+          iconAnchor: [24, 24],
         });
 
         const marker = L.marker(station.coordinates, { icon });
@@ -112,10 +113,8 @@ export const CityStationsMap: React.FC = () => {
         zoomControl: false,
       });
 
-      // 1. Кнопки зума в правом верхнем углу
       L.control.zoom({ position: 'topright' }).addTo(map);
 
-      // 2. Кнопка возврата к центру города прямо под зумом
       const RecenterControl = L.Control.extend({
         options: { position: 'topright' },
         onAdd: function () {
@@ -126,7 +125,6 @@ export const CityStationsMap: React.FC = () => {
           const link = L.DomUtil.create('a', styles.recenterLink, container);
           link.href = '#';
           link.title = 'Вернуться к центру города';
-          // Векторная иконка навигации/прицела
           link.innerHTML = `
             <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
               <polygon points="3 11 22 2 13 21 11 13 3 11" />

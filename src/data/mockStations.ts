@@ -31,6 +31,16 @@ const STREETS = [
   'Северное шоссе, 3',
 ];
 
+// Хэш-функция для генерации уникальной топологии каждого города
+function getCityHash(str: string): number {
+  let hash = 0;
+  for (let i = 0; i < str.length; i++) {
+    hash = (hash << 5) - hash + str.charCodeAt(i);
+    hash |= 0;
+  }
+  return Math.abs(hash);
+}
+
 export function generateStationsForCity(
   regionId: string,
   cityName: string,
@@ -39,22 +49,25 @@ export function generateStationsForCity(
 ): GasStation[] {
   const regionInfo = ALL_RUSSIA_REGIONS[regionId] || ALL_RUSSIA_REGIONS['RU-TYU'];
   const basePrices = regionInfo.prices;
+  const citySeed = getCityHash(cityName);
 
   const result: GasStation[] = [];
   let stationIndex = 0;
 
-  // Генерируем по 2 станции на каждый бренд (итого 12 станций в городе с разницей в цене)
   BRAND_TEMPLATES.forEach((tmpl) => {
     for (let variant = 0; variant < 2; variant++) {
       const idx = stationIndex;
       stationIndex++;
 
-      const latOffset = Math.sin(idx * 1.5) * 0.038;
-      const lonOffset = Math.cos(idx * 2.1) * 0.058;
+      // Уникальный угол и радиус разброса для каждой станции в конкретном городе
+      const angle = ((citySeed % 360) + idx * 58.7) * (Math.PI / 180);
+      const radiusKm = 1.4 + ((citySeed + idx * 11) % 48) / 10; // от 1.4 до 6.2 км
 
-      // Дельта цены: первая станция бренда чуть дешевле (-0.35 ₽), вторая чуть дороже (+0.25 ₽)
+      const latOffset = (radiusKm / 111) * Math.sin(angle);
+      const lonOffset =
+        (radiusKm / (111 * Math.cos((cityLat * Math.PI) / 180))) * Math.cos(angle);
+
       const priceDelta = Number((variant === 0 ? -0.35 : 0.25 + (idx % 3) * 0.1).toFixed(2));
-
       const p98 = Number((basePrices.ai95 * 1.12 + priceDelta).toFixed(2));
       const p100 = Number(((basePrices.ai100 || basePrices.ai95 * 1.18) + priceDelta).toFixed(2));
       const pGas = Number(((basePrices.gas || 34.5) + priceDelta * 0.4).toFixed(2));
@@ -73,12 +86,12 @@ export function generateStationsForCity(
         {
           type: 'ai98',
           price: p98,
-          isAvailable: idx % 2 === 0,
+          isAvailable: idx % 2 === 0, // на половине станций АИ-98 отсутствует
         },
         {
           type: 'ai100',
           price: p100,
-          isAvailable: true,
+          isAvailable: idx % 3 !== 0,
         },
         {
           type: 'dt',
@@ -92,13 +105,13 @@ export function generateStationsForCity(
         },
       ];
 
-      const street = STREETS[idx % STREETS.length];
-      const distanceKm = Number((1.2 + idx * 0.7).toFixed(1));
+      const street = STREETS[(citySeed + idx) % STREETS.length];
+      const distanceKm = Number(radiusKm.toFixed(1));
 
       result.push({
         id: `${regionId.toLowerCase()}-${cityName.toLowerCase()}-${tmpl.brand.toLowerCase()}-${variant}`,
         brand: tmpl.brand,
-        name: `${tmpl.namePrefix} №${100 + idx * 12}`,
+        name: `${tmpl.namePrefix} №${100 + ((citySeed + idx * 14) % 900)}`,
         address: street,
         city: cityName,
         regionId: regionId,

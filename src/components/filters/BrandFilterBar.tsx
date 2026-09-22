@@ -9,17 +9,18 @@ import styles from './BrandFilterBar.module.css';
 interface BrandOption {
   id: string;
   name: string;
-  color?: string;
+  file?: string;
+  fallbackColor?: string;
 }
 
 const BRAND_OPTIONS: BrandOption[] = [
   { id: 'all', name: 'Все бренды' },
-  { id: 'газпром', name: 'Газпромнефть', color: '#0078d2' },
-  { id: 'лукойл', name: 'Лукойл', color: '#ee1c25' },
-  { id: 'роснефть', name: 'Роснефть', color: '#ffd000' },
-  { id: 'татнефть', name: 'Татнефть', color: '#059669' },
-  { id: 'башнефть', name: 'Башнефть', color: '#00985f' },
-  { id: 'teboil', name: 'Teboil', color: '#0284c7' },
+  { id: 'газпром', name: 'Газпромнефть', file: 'gazprom', fallbackColor: '#0078d2' },
+  { id: 'лукойл', name: 'Лукойл', file: 'lukoil', fallbackColor: '#ee1c25' },
+  { id: 'роснефть', name: 'Роснефть', file: 'rosneft', fallbackColor: '#ffd000' },
+  { id: 'татнефть', name: 'Татнефть', file: 'tatneft', fallbackColor: '#059669' },
+  { id: 'башнефть', name: 'Башнефть', file: 'bashneft', fallbackColor: '#00985f' },
+  { id: 'teboil', name: 'Teboil', file: 'teboil', fallbackColor: '#0284c7' },
 ];
 
 export const BrandFilterBar: React.FC = () => {
@@ -41,12 +42,23 @@ export const BrandFilterBar: React.FC = () => {
                   isActive ? styles.brandChipActive : ''
                 }`}
               >
-                {item.color && (
+                {item.file ? (
+                  <span className={styles.brandIconWrap}>
+                    <img
+                      src={`/brands/${item.file}.png`}
+                      alt={item.name}
+                      className={styles.brandImg}
+                      onError={(e) => {
+                        e.currentTarget.style.display = 'none';
+                      }}
+                    />
+                  </span>
+                ) : item.fallbackColor ? (
                   <span
-                    className={styles.brandDot}
-                    style={{ backgroundColor: item.color }}
+                    className={styles.brandDotFallback}
+                    style={{ backgroundColor: item.fallbackColor }}
                   />
-                )}
+                ) : null}
                 <span>{item.name}</span>
               </button>
             );
@@ -54,7 +66,6 @@ export const BrandFilterBar: React.FC = () => {
         </div>
       </div>
 
-      {/* Тумблер Списком / На карте справа в одной линии */}
       <div className={styles.switcherWrap}>
         <StationsViewSwitcher />
       </div>
