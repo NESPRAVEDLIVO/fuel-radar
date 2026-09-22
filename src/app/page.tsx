@@ -4,10 +4,9 @@
 import React, { useEffect } from 'react';
 import { motion, AnimatePresence } from 'framer-motion';
 import { CrisisHeader } from '@/components/analytics/Header';
-import { RegionSelector } from '@/components/analytics/RegionSelector';
+import { RegionCityBar } from '@/components/analytics/RegionCityBar';
 import { MacroSvgMap } from '@/components/map/MacroSvgMap';
 import { FuelFilterBar } from '@/components/filters/FuelFilterBar';
-import { AmenitiesFilter } from '@/components/filters/AmenitiesFilter';
 import { StationCard } from '@/components/cards/StationCard';
 import { StationDetails } from '@/components/cards/StationDetails';
 import { useFuelStore } from '@/store/useFuelStore';
@@ -28,10 +27,10 @@ export default function HomePage() {
       <MacroSvgMap />
 
       <main className={styles.mainContent}>
-        {/* Селектор региона и города */}
-        <RegionSelector />
+        {/* Интерактивный блок выбора региона и поиска городов */}
+        <RegionCityBar />
 
-        {/* Фильтры и заправки выбранного города */}
+        {/* Секция списка проверенных АЗС */}
         <section className={styles.filtersSection}>
           <div className={styles.sectionHeader}>
             <h3 className={styles.sectionTitle}>
@@ -44,7 +43,6 @@ export default function HomePage() {
           </div>
 
           <FuelFilterBar />
-          <AmenitiesFilter />
         </section>
 
         <motion.section layout className={styles.cardsGrid}>

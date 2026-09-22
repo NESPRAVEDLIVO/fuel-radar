@@ -1,260 +1,205 @@
-.portal {
+/* src/components/cards/StationDetails.module.css */
+
+.overlay {
   position: fixed;
   inset: 0;
-  z-index: 50;
-  display: flex;
-  align-items: flex-end;
-  justify-content: center;
-  padding: 0;
-}
-
-@media (min-width: 768px) {
-  .portal {
-    align-items: center;
-    padding: 1rem;
-  }
-}
-
-.backdrop {
-  position: fixed;
-  inset: 0;
-  background-color: rgba(0, 0, 0, 0.7);
+  z-index: 100;
+  background-color: rgba(0, 0, 0, 0.6);
   backdrop-filter: blur(4px);
-  cursor: pointer;
+  display: flex;
+  justify-content: flex-end;
 }
 
-.modal {
-  position: relative;
-  z-index: 10;
+.drawer {
   width: 100%;
-  background-color: #121316;
-  border-top: 1px solid #27272a;
-  border-top-left-radius: 1.5rem;
-  border-top-right-radius: 1.5rem;
-  box-shadow: 0 25px 50px -12px rgba(0, 0, 0, 0.7);
-  padding: 1.25rem;
-  max-height: 85vh;
+  max-width: 26rem;
+  height: 100%;
+  background-color: var(--bg-card, #121316);
+  border-left: 1px solid var(--border-color, #27272a);
+  padding: 1.5rem;
+  display: flex;
+  flex-direction: column;
+  gap: 1.25rem;
   overflow-y: auto;
-}
-
-@media (min-width: 768px) {
-  .modal {
-    max-width: 32rem;
-    border: 1px solid #27272a;
-    border-radius: 1rem;
-    padding: 1.5rem;
-  }
-}
-
-.dragHandle {
-  width: 3rem;
-  height: 0.375rem;
-  background-color: rgba(113, 113, 122, 0.8);
-  border-radius: 9999px;
-  margin: 0 auto 1rem auto;
-  cursor: grab;
-}
-
-@media (min-width: 768px) {
-  .dragHandle {
-    display: none;
-  }
+  box-shadow: -15px 0 35px rgba(0, 0, 0, 0.5);
 }
 
 .header {
   display: flex;
   align-items: flex-start;
   justify-content: space-between;
-  gap: 0.75rem;
-  border-bottom: 1px solid #27272a;
+  gap: 1rem;
+  border-bottom: 1px solid var(--border-color, #27272a);
   padding-bottom: 1rem;
 }
 
-.metaRow {
-  display: flex;
-  align-items: center;
-  gap: 0.5rem;
-}
-
 .brandBadge {
-  font-size: 0.75rem;
+  font-size: 0.6875rem;
   font-weight: 700;
-  padding: 0.125rem 0.5rem;
-  border-radius: 0.25rem;
-  background-color: #27272a;
-  color: #f4f4f5;
-  border: 1px solid #3f3f46;
+  text-transform: uppercase;
+  color: #e11d48;
+  letter-spacing: 0.05em;
 }
 
-.rating {
+.title {
+  font-size: 1.125rem;
+  font-weight: 800;
+  color: var(--text-primary, #ffffff);
+  margin: 0.25rem 0 0.375rem 0;
+}
+
+.addressRow {
   display: flex;
   align-items: center;
-  gap: 0.25rem;
-  color: #fbbf24;
-  font-size: 0.75rem;
-  font-weight: 600;
-}
-
-.reviewsCount {
-  color: #71717a;
-  font-weight: 400;
-}
-
-.address {
-  font-size: 1rem;
-  font-weight: 700;
-  color: #ffffff;
-  margin: 0.375rem 0 0 0;
-  display: flex;
-  align-items: flex-start;
   gap: 0.375rem;
-}
-
-@media (min-width: 768px) {
-  .address {
-    font-size: 1.125rem;
-  }
+  font-size: 0.75rem;
+  color: var(--text-secondary, #a1a1aa);
 }
 
 .closeBtn {
-  padding: 0.375rem;
-  border-radius: 0.5rem;
-  background-color: rgba(39, 39, 42, 0.8);
-  color: #a1a1aa;
+  background: transparent;
   border: none;
+  color: var(--text-secondary, #a1a1aa);
+  padding: 0.25rem;
+  border-radius: 0.5rem;
   cursor: pointer;
   transition: all 0.15s ease;
 }
 
 .closeBtn:hover {
-  color: #ffffff;
-  background-color: #3f3f46;
+  color: var(--text-primary, #ffffff);
+  background-color: var(--bg-hover, #18181b);
 }
 
-.sectionBlock {
-  margin: 1rem 0;
-}
-
-.sectionLabel {
-  font-size: 0.75rem;
-  font-weight: 600;
-  color: #a1a1aa;
-  text-transform: uppercase;
-  letter-spacing: 0.05em;
-  margin-bottom: 0.5rem;
-}
-
-.fuelGrid {
-  display: grid;
-  grid-template-columns: repeat(2, minmax(0, 1fr));
-  gap: 0.625rem;
-}
-
-.fuelCard {
-  padding: 0.75rem;
-  border-radius: 0.75rem;
-  border: 1px solid #27272a;
-  background-color: #18181b;
-  display: flex;
-  flex-direction: column;
-  justify-content: space-between;
-}
-
-.fuelCardUnavailable {
-  background-color: rgba(24, 24, 27, 0.4);
-  border-color: rgba(39, 39, 42, 0.6);
-  opacity: 0.6;
-}
-
-.fuelCardTop {
+.metaRow {
   display: flex;
   align-items: center;
   justify-content: space-between;
+}
+
+.ratingBadge {
+  display: flex;
+  align-items: center;
+  gap: 0.375rem;
   font-size: 0.75rem;
-  margin-bottom: 0.25rem;
+  font-weight: 700;
+  color: var(--text-primary, #ffffff);
+}
+
+.reviewsCount {
+  font-weight: 400;
+  color: var(--text-secondary, #a1a1aa);
+}
+
+.statusBadge {
+  font-size: 0.6875rem;
+  font-weight: 600;
+  padding: 0.25rem 0.625rem;
+  border-radius: 9999px;
+}
+
+.statusOpen {
+  background-color: rgba(16, 185, 129, 0.15);
+  color: #10b981;
+  border: 1px solid rgba(16, 185, 129, 0.3);
+}
+
+.statusLimited {
+  background-color: rgba(245, 158, 11, 0.15);
+  color: #f59e0b;
+  border: 1px solid rgba(245, 158, 11, 0.3);
+}
+
+.section {
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+}
+
+.sectionTitle {
+  font-size: 0.75rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  color: var(--text-secondary, #a1a1aa);
+  margin: 0;
+}
+
+.fuelsList {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+}
+
+.fuelItem {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0.625rem 0.875rem;
+  background-color: var(--bg-hover, #18181b);
+  border: 1px solid var(--border-color, #27272a);
+  border-radius: 0.75rem;
+}
+
+.fuelItemDisabled {
+  opacity: 0.45;
+  filter: grayscale(0.8);
+}
+
+.fuelInfo {
+  display: flex;
+  flex-direction: column;
+  gap: 0.125rem;
 }
 
 .fuelName {
-  color: #a1a1aa;
+  font-size: 0.8125rem;
+  font-weight: 700;
+  color: var(--text-primary, #ffffff);
+}
+
+.fuelAvailableTag,
+.fuelUnavailableTag {
+  display: flex;
+  align-items: center;
+  gap: 0.25rem;
+  font-size: 0.6875rem;
   font-weight: 500;
 }
 
-.statusAvailableMini {
-  display: flex;
-  align-items: center;
-  gap: 0.25rem;
-  font-size: 0.625rem;
-  color: #34d399;
-  font-weight: 600;
+.fuelAvailableTag {
+  color: #10b981;
 }
 
-.statusUnavailableMini {
-  display: flex;
-  align-items: center;
-  gap: 0.25rem;
-  font-size: 0.625rem;
-  color: #f87171;
-  font-weight: 600;
-  text-decoration: line-through;
+.fuelUnavailableTag {
+  color: #f43f5e;
 }
 
-.priceValue {
+.fuelPrice {
   font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
-  font-size: 1rem;
-  font-weight: 700;
-  color: #ffffff;
+  font-size: 0.9375rem;
+  font-weight: 800;
+  color: var(--text-primary, #ffffff);
 }
 
-.amenitiesWrap {
-  border-top: 1px solid #27272a;
-  padding-top: 0.75rem;
-}
-
-.amenitiesList {
-  display: flex;
-  flex-wrap: wrap;
-  gap: 0.5rem;
-  font-size: 0.75rem;
-}
-
-.amenityTag {
-  display: flex;
-  align-items: center;
-  gap: 0.25rem;
-  padding: 0.25rem 0.625rem;
-  border-radius: 0.375rem;
-  background-color: #18181b;
-  color: #d4d4d8;
-  border: 1px solid #27272a;
-}
-
-.footerWrap {
-  margin-top: 1.25rem;
-  padding-top: 0.75rem;
-  border-top: 1px solid #27272a;
-}
-
-.routeBtn {
-  width: 100%;
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  gap: 0.5rem;
-  background-color: #059669;
-  color: #ffffff;
-  font-size: 0.8125rem;
-  font-weight: 600;
-  padding: 0.625rem 1rem;
+.paymentBox {
   border-radius: 0.75rem;
-  text-decoration: none;
-  transition: all 0.15s ease;
-  box-shadow: 0 10px 15px -3px rgba(6, 78, 59, 0.4);
+  overflow: hidden;
+  border: 1px solid var(--border-color, #27272a);
 }
 
-.routeBtn:hover {
-  background-color: #10b981;
+.paymentOnline {
+  display: flex;
+  align-items: flex-start;
+  gap: 0.75rem;
+  padding: 0.75rem;
+  background-color: rgba(16, 185, 129, 0.08);
 }
 
-.routeBtn:active {
-  transform: scale(0.99);
+.paymentCashier {
+  display: flex;
+  align-items: flex-start;
+  gap: 0.75rem;
+  padding: 0.75rem;
+  background-color: var(--bg-hover, #18181b);
 }
