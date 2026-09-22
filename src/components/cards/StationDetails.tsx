@@ -1,16 +1,35 @@
 // src/components/cards/StationDetails.tsx
 'use client';
 
-import React from 'react';
+import React, { useEffect } from 'react';
 import { motion, AnimatePresence } from 'framer-motion';
 import { useFuelStore } from '@/store/useFuelStore';
-import { X, CheckCircle2, XCircle, MapPin, Navigation } from 'lucide-react';
+import { ALL_RUSSIA_REGIONS } from '@/data/allRegionsData';
+import { X } from 'lucide-react';
 import styles from './StationDetails.module.css';
 
 export const StationDetails: React.FC = () => {
-  const { selectedStationId, stations, setSelectedStation } = useFuelStore();
+  const {
+    selectedStationId,
+    stations,
+    setSelectedStation,
+    selectedCity,
+    selectedRegionId,
+  } = useFuelStore();
 
   const station = stations.find((s) => s.id === selectedStationId);
+
+  // Закрытие шторки по клавише Escape
+  useEffect(() => {
+    const handleKeyDown = (e: KeyboardEvent) => {
+      if (e.key === 'Escape') {
+        setSelectedStation(null);
+      }
+    };
+
+    window.addEventListener('keydown', handleKeyDown);
+    return () => window.removeEventListener('keydown', handleKeyDown);
+  }, [setSelectedStation]);
 
   const fuelLabels: Record<string, string> = {
     ai92: 'АИ-92',
@@ -19,6 +38,67 @@ export const StationDetails: React.FC = () => {
     ai100: 'АИ-100',
     dt: 'Дизель (ДТ)',
     gas: 'Газ (LPG)',
+  };
+
+  // Форматирование заголовка: бренд впереди, без кавычек (например: "Лукойл АЗС №202")
+  const getFormattedTitle = (name: string, brand: string) => {
+    const numberMatch = name.match(/№\s*\d+/);
+    if (numberMatch) {
+      return `${brand} АЗС ${numberMatch[0]}`;
+    }
+    const clean = name
+      .replace(/«|»|"/g, '')
+      .replace(/^АЗС\s*/i, '')
+      .replace(new RegExp(brand, 'i'), '')
+      .trim();
+    return `${brand} АЗС ${clean}`.trim();
+  };
+
+  // 1. ЖЕЛЕЗОБЕТОННОЕ ПОЛУЧЕНИЕ ГОРОДА ИЗ ВСЕХ СЛОЕВ МОКОВ:
+  // станция -> текущий фильтр -> субъект станции -> текущий субъект карты
+  const stationRegionId = station?.regionId || selectedRegionId;
+  const regionData = stationRegionId ? ALL_RUSSIA_REGIONS[stationRegionId] : null;
+
+  const rawCity =
+    station?.city ||
+    selectedCity ||
+    regionData?.city ||
+    '';
+
+  const cleanCity = rawCity.replace(/^г\.\s*/i, '').trim();
+  const regionName = regionData?.name || '';
+
+  // Очищаем улицу от возможных случайных повторов города в строке
+  let cleanStreet = (station?.address || '').trim();
+  if (cleanCity) {
+    cleanStreet = cleanStreet
+      .replace(new RegExp(`,?\\s*г\\.?\\s*${cleanCity}`, 'gi'), '')
+      .replace(new RegExp(`г\\.?\\s*${cleanCity},?\\s*`, 'gi'), '')
+      .trim();
+  }
+
+  // Адрес для верхушки карточки (например: "г. Красноярск, Северное шоссе, 5Гс23")
+  const displayAddress = cleanCity
+    ? `г. ${cleanCity}, ${cleanStreet}`
+    : cleanStreet;
+
+  // 2. ПОСТРОЕНИЕ МАРШРУТА В ЯНДЕКС КАРТЫ
+  const handleNavigate = () => {
+    if (!station) return;
+
+    // В точку Б отдаем полную геолокацию с субъектом и городом:
+    // "Красноярский край, г. Красноярск, Северное шоссе 5Гс23"
+    const destinationParts = [
+      regionName,
+      cleanCity ? `г. ${cleanCity}` : '',
+      cleanStreet.replace(/,/g, ' '),
+    ].filter(Boolean);
+
+    const fullDestinationQuery = destinationParts.join(' ').replace(/\s+/g, ' ').trim();
+
+    // rtext=~{destination}: точка А берется из GPS устройства, точка Б фиксируется жестко
+    const yandexMapsUrl = `https://yandex.ru/maps/?rtext=~${encodeURIComponent(fullDestinationQuery)}&rtt=auto`;
+    window.open(yandexMapsUrl, '_blank', 'noopener,noreferrer');
   };
 
   return (
@@ -35,13 +115,11 @@ export const StationDetails: React.FC = () => {
           >
             <div className={styles.header}>
               <div>
-                <span className={styles.brandBadge}>{station.brand}</span>
-                <h3 className={styles.title}>{station.name}</h3>
+                <h3 className={styles.title}>
+                  {getFormattedTitle(station.name, station.brand)}
+                </h3>
                 <div className={styles.addressRow}>
-                  <MapPin className="w-3.5 h-3.5 text-zinc-400" />
-                  <span>
-                    {station.address}, г. {station.city}
-                  </span>
+                  <span>{displayAddress}</span>
                 </div>
               </div>
 
@@ -49,27 +127,10 @@ export const StationDetails: React.FC = () => {
                 type="button"
                 onClick={() => setSelectedStation(null)}
                 className={styles.closeBtn}
-                title="Закрыть"
+                title="Закрыть (ESC)"
               >
                 <X className="w-5 h-5" />
               </button>
-            </div>
-
-            <div className={styles.metaRow}>
-              <div className="flex items-center gap-1.5 text-xs text-zinc-400">
-                <Navigation className="w-3.5 h-3.5 text-sky-400" />
-                <span>{station.distanceKm} км от центра</span>
-              </div>
-
-              <div
-                className={`${styles.statusBadge} ${
-                  station.status === 'open'
-                    ? styles.statusOpen
-                    : styles.statusLimited
-                }`}
-              >
-                {station.status === 'open' ? 'АЗС открыта' : 'Ограниченный режим'}
-              </div>
             </div>
 
             <div className={styles.section}>
@@ -88,12 +149,10 @@ export const StationDetails: React.FC = () => {
                       </span>
                       {fuel.isAvailable ? (
                         <span className={styles.fuelAvailableTag}>
-                          <CheckCircle2 className="w-3 h-3 text-emerald-500" />
                           В наличии
                         </span>
                       ) : (
                         <span className={styles.fuelUnavailableTag}>
-                          <XCircle className="w-3 h-3 text-rose-500" />
                           Нет данных
                         </span>
                       )}
@@ -110,10 +169,7 @@ export const StationDetails: React.FC = () => {
             <button
               type="button"
               className={styles.tbankCtaBtn}
-              onClick={() => {
-                const [lat, lon] = station.coordinates;
-                window.open(`https://yandex.ru/maps/?rtext=~${lat},${lon}`, '_blank');
-              }}
+              onClick={handleNavigate}
             >
               <span>Построить маршрут</span>
               <span className={styles.tbankCtaSub}>Открыть в навигаторе</span>
