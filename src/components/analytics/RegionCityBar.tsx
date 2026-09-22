@@ -5,7 +5,7 @@ import React, { useState, useRef, useEffect, useMemo } from 'react';
 import { useFuelStore } from '@/store/useFuelStore';
 import { ALL_RUSSIA_REGIONS } from '@/data/allRegionsData';
 import { getCitiesForRegion, REGION_CITIES_MAP } from '@/data/citiesData';
-import { MapPin, Search, X, Check, Building2 } from 'lucide-react';
+import { MapPin, Search, X, Check, Building2, HelpCircle } from 'lucide-react';
 import styles from './RegionCityBar.module.css';
 
 interface SearchItem {
@@ -26,15 +26,16 @@ export const RegionCityBar: React.FC = () => {
   const [isOpen, setIsOpen] = useState(false);
   const containerRef = useRef<HTMLDivElement>(null);
 
-  // Информация о текущем регионе
-  const currentRegion = ALL_RUSSIA_REGIONS[selectedRegionId] || ALL_RUSSIA_REGIONS['RU-TYU'];
+  // Информация о выбранном субъекте (если ничего не выбрано — null)
+  const currentRegion = selectedRegionId ? ALL_RUSSIA_REGIONS[selectedRegionId] : null;
 
-  // Список городов текущего региона
+  // Список городов для чипов
   const regionCities = useMemo(() => {
+    if (!selectedRegionId || !currentRegion) return [];
     return getCitiesForRegion(selectedRegionId, currentRegion.city);
-  }, [selectedRegionId, currentRegion.city]);
+  }, [selectedRegionId, currentRegion]);
 
-  // Общий пул городов для поиска по всей РФ
+  // Общий пул городов для глобального поиска по РФ
   const allSearchableCities = useMemo<SearchItem[]>(() => {
     const list: SearchItem[] = [];
     Object.entries(REGION_CITIES_MAP).forEach(([regId, cities]) => {
@@ -50,24 +51,24 @@ export const RegionCityBar: React.FC = () => {
     return list;
   }, []);
 
-  // Фильтрация результатов в автодополнении
   const searchResults = useMemo(() => {
     const q = searchQuery.trim().toLowerCase();
     if (!q) {
-      // Если строка пустая — показываем города текущего региона
-      return regionCities.map((c) => ({
-        cityName: c.name,
-        regionId: selectedRegionId,
-        regionName: currentRegion.name,
-      }));
+      if (regionCities.length > 0 && currentRegion) {
+        return regionCities.map((c) => ({
+          cityName: c.name,
+          regionId: selectedRegionId,
+          regionName: currentRegion.name,
+        }));
+      }
+      return allSearchableCities.slice(0, 8);
     }
 
     return allSearchableCities
       .filter((item) => item.cityName.toLowerCase().includes(q))
       .slice(0, 10);
-  }, [searchQuery, regionCities, selectedRegionId, currentRegion.name, allSearchableCities]);
+  }, [searchQuery, regionCities, selectedRegionId, currentRegion, allSearchableCities]);
 
-  // Закрытие выпадающего списка при клике вне компонента
   useEffect(() => {
     const handleClickOutside = (e: MouseEvent) => {
       if (containerRef.current && !containerRef.current.contains(e.target as Node)) {
@@ -98,20 +99,28 @@ export const RegionCityBar: React.FC = () => {
           <div className={styles.regionText}>
             <span className={styles.regionLabel}>Текущий регион РФ:</span>
             <div className={styles.regionTitleRow}>
-              <h3 className={styles.regionName}>{currentRegion.name}</h3>
-              <span className={styles.regionBadge}>{currentRegion.id}</span>
+              <h3 className={styles.regionName}>
+                {currentRegion ? currentRegion.name : 'Регион не выбран'}
+              </h3>
+              {currentRegion && (
+                <span className={styles.regionBadge}>{currentRegion.id}</span>
+              )}
             </div>
           </div>
         </div>
 
-        {/* Поиск города с автодополнением */}
+        {/* Поле поиска города */}
         <div className={styles.searchWrapper}>
           <div className={styles.inputContainer}>
             <Search className={styles.searchIcon} />
             <input
               type="text"
               className={styles.input}
-              placeholder={`Поиск города (сейчас: ${selectedCity})...`}
+              placeholder={
+                selectedCity
+                  ? `Поиск города (выбран: ${selectedCity})...`
+                  : 'Введите название города...'
+              }
               value={searchQuery}
               onChange={(e) => {
                 setSearchQuery(e.target.value);
@@ -130,7 +139,7 @@ export const RegionCityBar: React.FC = () => {
             )}
           </div>
 
-          {/* Дропдаун автодополнения */}
+          {/* Автодополнение */}
           {isOpen && (
             <div className={styles.dropdown}>
               {searchResults.length > 0 ? (
@@ -148,11 +157,9 @@ export const RegionCityBar: React.FC = () => {
                       <div className={styles.itemCityInfo}>
                         <Building2 className="w-3.5 h-3.5 text-zinc-400" />
                         <span>{item.cityName}</span>
-                        {item.regionId !== selectedRegionId && (
-                          <span className={styles.itemRegionTag}>
-                            ({item.regionName})
-                          </span>
-                        )}
+                        <span className={styles.itemRegionTag}>
+                          ({item.regionName})
+                        </span>
                       </div>
                       {isSelected && <Check className="w-4 h-4 text-emerald-500" />}
                     </button>
@@ -166,24 +173,31 @@ export const RegionCityBar: React.FC = () => {
         </div>
       </div>
 
-      {/* Быстрые чипы городов текущего субъекта */}
+      {/* Быстрые чипы городов или подсказка */}
       <div className={styles.bottomRow}>
         <span className={styles.chipsLabel}>Города региона:</span>
-        <div className={styles.chipsScrollArea}>
-          {regionCities.map((city) => {
-            const isActive = city.name === selectedCity;
-            return (
-              <button
-                key={city.name}
-                type="button"
-                onClick={() => setSelectedCity(city.name)}
-                className={`${styles.cityChip} ${isActive ? styles.cityChipActive : ''}`}
-              >
-                {city.name}
-              </button>
-            );
-          })}
-        </div>
+        {regionCities.length > 0 ? (
+          <div className={styles.chipsScrollArea}>
+            {regionCities.map((city) => {
+              const isActive = city.name === selectedCity;
+              return (
+                <button
+                  key={city.name}
+                  type="button"
+                  onClick={() => setSelectedCity(city.name)}
+                  className={`${styles.cityChip} ${isActive ? styles.cityChipActive : ''}`}
+                >
+                  {city.name}
+                </button>
+              );
+            })}
+          </div>
+        ) : (
+          <div className="flex items-center gap-1.5 text-xs text-zinc-500 py-1">
+            <HelpCircle className="w-3.5 h-3.5 text-zinc-400" />
+            <span>Выберите субъект на карте выше или найдите город через поиск</span>
+          </div>
+        )}
       </div>
     </div>
   );

@@ -2,10 +2,10 @@
 import { create } from 'zustand';
 import { FuelType, GasStation, StationAmenities } from '@/types/fuel';
 import { mockRegions } from '@/data/mockRegions';
-import { mockStations, generateStationsForCity } from '@/data/mockStations';
-import { getCitiesForRegion } from '@/data/citiesData';
+import { generateStationsForCity } from '@/data/mockStations';
+import { getCitiesForRegion, REGION_CITIES_MAP } from '@/data/citiesData';
 
-export type RegionItem = typeof mockRegions[0];
+export type RegionItem = (typeof mockRegions)[0];
 
 interface FuelStore {
   theme: 'dark' | 'light';
@@ -37,17 +37,25 @@ export const useFuelStore = create<FuelStore>((set, get) => ({
     set((state) => ({ theme: state.theme === 'dark' ? 'light' : 'dark' })),
 
   regions: mockRegions,
-  selectedRegionId: 'RU-TYU',
-  selectedCity: 'Тюмень',
+  
+  // Изначально ничего не выбрано
+  selectedRegionId: '',
+  selectedCity: '',
+  stations: [],
+
   viewMode: 'macro',
-  stations: mockStations,
   selectedStationId: null,
   selectedFuel: 'all',
   onlyAvailable: false,
   amenitiesFilter: {},
 
-  // При смене региона — автоматически выставляем столицу и генерируем её станции
+  // При выборе региона устанавливаем его столицу и генерируем станции
   setSelectedRegion: (regionId) => {
+    if (!regionId) {
+      set({ selectedRegionId: '', selectedCity: '', stations: [] });
+      return;
+    }
+
     const cities = getCitiesForRegion(regionId);
     const capital = cities[0];
     const cityName = capital ? capital.name : 'Главный город';
@@ -65,26 +73,47 @@ export const useFuelStore = create<FuelStore>((set, get) => ({
     }));
   },
 
-  // При выборе города — проверяем наличие станций и при необходимости догенерируем
+  // При выборе города находим его регион или генерируем станции
   setSelectedCity: (city) => {
+    if (!city) {
+      set({ selectedCity: '' });
+      return;
+    }
+
     const { stations, selectedRegionId } = get();
+
+    // Если регион еще не выбран, пытаемся найти какому региону принадлежит этот город
+    let targetRegionId = selectedRegionId;
+    if (!targetRegionId) {
+      for (const [regId, cityList] of Object.entries(REGION_CITIES_MAP)) {
+        if (cityList.some((c) => c.name.toLowerCase() === city.toLowerCase())) {
+          targetRegionId = regId;
+          break;
+        }
+      }
+    }
+
     const existing = stations.filter((s) => s.city === city);
 
-    if (existing.length === 0) {
-      const cities = getCitiesForRegion(selectedRegionId);
+    if (existing.length === 0 && targetRegionId) {
+      const cities = getCitiesForRegion(targetRegionId);
       const targetCity = cities.find((c) => c.name === city) || cities[0];
       const generated = generateStationsForCity(
-        selectedRegionId,
+        targetRegionId,
         city,
         targetCity?.lat,
         targetCity?.lon
       );
       set({
+        selectedRegionId: targetRegionId,
         selectedCity: city,
         stations: [...stations, ...generated],
       });
     } else {
-      set({ selectedCity: city });
+      set({
+        selectedRegionId: targetRegionId || selectedRegionId,
+        selectedCity: city,
+      });
     }
   },
 
@@ -110,10 +139,12 @@ export const useFuelStore = create<FuelStore>((set, get) => ({
       amenitiesFilter = {},
     } = get();
 
+    // Если город не выбран — список пуст
+    if (!selectedCity) return [];
     if (!stations || !Array.isArray(stations)) return [];
 
     return stations.filter((station) => {
-      if (selectedCity && station.city !== selectedCity) return false;
+      if (station.city !== selectedCity) return false;
 
       if (selectedFuel !== 'all') {
         const targetFuel = station.fuels.find((f) => f.type === selectedFuel);
