@@ -31,15 +31,23 @@ export const RegionCityBar: React.FC = () => {
   const currentRegion = selectedRegionId ? ALL_RUSSIA_REGIONS[selectedRegionId] : null;
   const [activeChips, setActiveChips] = useState<CityInfo[]>([]);
 
-  // При смене региона загружаем базовый ТОП-10 городов
+  // Отслеживаем смену региона для сброса выбора города
+  const prevRegionIdRef = useRef<string | null>(null);
+
   useEffect(() => {
     if (!selectedRegionId || !currentRegion) {
       setActiveChips([]);
       return;
     }
+
+    if (prevRegionIdRef.current !== selectedRegionId) {
+      prevRegionIdRef.current = selectedRegionId;
+      setSelectedCity('');
+    }
+
     const defaultCities = getCitiesForRegion(selectedRegionId, currentRegion.city);
     setActiveChips(defaultCities);
-  }, [selectedRegionId, currentRegion]);
+  }, [selectedRegionId, currentRegion, setSelectedCity]);
 
   const allSearchableCities = useMemo<SearchItem[]>(() => {
     const list: SearchItem[] = [];
@@ -98,27 +106,24 @@ export const RegionCityBar: React.FC = () => {
     return () => document.removeEventListener('mousedown', handleClickOutside);
   }, []);
 
-  // Выбор города из поиска
   const handleSelectCity = (item: SearchItem) => {
     if (item.regionId !== selectedRegionId) {
+      prevRegionIdRef.current = item.regionId;
       setSelectedRegion(item.regionId);
     }
+
     setSelectedCity(item.cityName);
 
-    // Проверяем, есть ли уже этот город в текущем списке ТОП-10
     const alreadyExists = activeChips.some(
       (c) => c.name.toLowerCase() === item.cityName.toLowerCase()
     );
 
-    // Если город УЖЕ в списке — оставляем порядок без изменений!
-    // Если города НЕТ в списке — ставим его на 1-е место, сдвигая остальные вправо
     if (!alreadyExists) {
       const newCityObj: CityInfo = {
         name: item.cityName,
         lat: item.lat || 56.0,
         lon: item.lon || 60.0,
       };
-
       setActiveChips((prev) => [newCityObj, ...prev].slice(0, 10));
     }
 
@@ -130,6 +135,7 @@ export const RegionCityBar: React.FC = () => {
     <div className={styles.container} ref={containerRef}>
       <div className={styles.topRow}>
         <div className={styles.regionInfo}>
+          {/* Зеленый значок пина региона */}
           <div className={styles.regionIconWrap}>
             <MapPin className="w-5 h-5" />
           </div>
@@ -152,7 +158,7 @@ export const RegionCityBar: React.FC = () => {
               placeholder={
                 selectedCity
                   ? `Поиск города (выбран: ${selectedCity})...`
-                  : 'Введите название города...'
+                  : 'Поиск города...'
               }
               value={searchQuery}
               onChange={(e) => {
@@ -209,12 +215,14 @@ export const RegionCityBar: React.FC = () => {
         {activeChips.length > 0 ? (
           <div className={styles.chipsScrollArea}>
             {activeChips.map((city) => {
-              const isActive = city.name === selectedCity;
+              const isActive =
+                Boolean(selectedCity) &&
+                city.name.toLowerCase() === selectedCity.toLowerCase();
+
               return (
                 <button
                   key={city.name}
                   type="button"
-                  /* Клик по чипу НЕ меняет порядок в списке, а только выбирает город */
                   onClick={() => setSelectedCity(city.name)}
                   className={`${styles.cityChip} ${isActive ? styles.cityChipActive : ''}`}
                 >

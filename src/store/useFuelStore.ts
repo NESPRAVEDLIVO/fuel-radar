@@ -42,7 +42,7 @@ export const useFuelStore = create<FuelStore>((set, get) => ({
 
   regions: mockRegions,
   selectedRegionId: '',
-  selectedCity: '',
+  selectedCity: '', // При старте город пустой
   stations: [],
 
   viewMode: 'macro',
@@ -50,7 +50,7 @@ export const useFuelStore = create<FuelStore>((set, get) => ({
   setStationsViewMode: (mode) => set({ stationsViewMode: mode }),
 
   selectedStationId: null,
-  selectedFuel: 'ai92',
+  selectedFuel: 'ai92', // Стартовое топливо по умолчанию — АИ-92
   selectedBrand: 'all',
 
   setSelectedFuel: (fuel) => set({ selectedFuel: fuel }),
@@ -58,33 +58,20 @@ export const useFuelStore = create<FuelStore>((set, get) => ({
 
   setSelectedRegion: (regionId) => {
     if (!regionId) {
-      set({ selectedRegionId: '', selectedCity: '', stations: [] });
+      set({ selectedRegionId: '', selectedCity: '', stations: [], selectedStationId: null });
       return;
     }
 
-    const cities = getCitiesForRegion(regionId);
-    const capital = cities[0];
-    const cityName = capital ? capital.name : 'Главный город';
-    const newStations = generateStationsForCity(
-      regionId,
-      cityName,
-      capital?.lat,
-      capital?.lon
-    );
-
-    set((state) => ({
+    set({
       selectedRegionId: regionId,
-      selectedCity: cityName,
-      stations: [
-        ...state.stations.filter((s) => s.city.toLowerCase() !== cityName.toLowerCase()),
-        ...newStations,
-      ],
-    }));
+      selectedCity: '', // Город НЕ выбирается при клике по региону
+      selectedStationId: null,
+    });
   },
 
   setSelectedCity: (city) => {
     if (!city) {
-      set({ selectedCity: '' });
+      set({ selectedCity: '', selectedStationId: null });
       return;
     }
 
@@ -100,7 +87,9 @@ export const useFuelStore = create<FuelStore>((set, get) => ({
       }
     }
 
-    const existing = stations.filter((s) => s.city.toLowerCase() === city.toLowerCase());
+    const existing = stations.filter(
+      (s) => s.city.toLowerCase() === city.toLowerCase()
+    );
 
     if (existing.length === 0 && targetRegionId) {
       const cities = getCitiesForRegion(targetRegionId);
@@ -156,14 +145,12 @@ export const useFuelStore = create<FuelStore>((set, get) => ({
       );
     }
 
-    // Фильтр по бренду
     if (selectedBrand && selectedBrand !== 'all') {
       list = list.filter((station) =>
         station.brand.toLowerCase().includes(selectedBrand.toLowerCase())
       );
     }
 
-    // Фильтр по топливу: скрываем заправки, где топлива нет или нет данных
     list = list.filter((station) => {
       const targetFuel = station.fuels.find((f) => f.type === selectedFuel);
       return Boolean(targetFuel && targetFuel.isAvailable);

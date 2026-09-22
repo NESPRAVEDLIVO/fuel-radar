@@ -1,27 +1,21 @@
 /* src/components/analytics/RegionCityBar.module.css */
 
 .container {
-  width: 100%;
   display: flex;
   flex-direction: column;
   gap: 1rem;
-  background-color: var(--bg-card, #121316);
-  border: 1px solid var(--border-color, #27272a);
+  width: 100%;
+  background-color: #121316;
+  border: 1px solid #27272a;
   border-radius: 1.25rem;
-  padding: 1.125rem 1.25rem;
-  transition: background-color 0.2s ease, border-color 0.2s ease;
-}
-
-@media (min-width: 768px) {
-  .container {
-    padding: 1.25rem 1.5rem;
-  }
+  padding: 1rem 1.25rem;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.4);
 }
 
 .topRow {
   display: flex;
   flex-direction: column;
-  gap: 0.875rem;
+  gap: 1rem;
 }
 
 @media (min-width: 768px) {
@@ -32,38 +26,47 @@
   }
 }
 
-/* Информация о текущем регионе */
 .regionInfo {
   display: flex;
   align-items: center;
-  gap: 0.75rem;
-  flex-wrap: wrap;
+  gap: 0.875rem;
+  min-width: 0;
 }
 
+/* ======================================================== */
+/* ЗЕЛЕНЫЙ КРУГЛЫЙ ЗНАЧОК (В ТОЧНОСТИ КАК НА НИЖНЕМ ФОТО)   */
+/* ======================================================== */
 .regionIconWrap {
-  width: 2.25rem;
-  height: 2.25rem;
-  border-radius: 0.75rem;
-  background-color: rgba(225, 29, 72, 0.12);
-  border: 1px solid rgba(225, 29, 72, 0.25);
+  width: 2.35rem;
+  height: 2.35rem;
+  border-radius: 9999px;
+  background-color: rgba(16, 185, 129, 0.12);
+  color: #34d399;
+  border: 1px solid rgba(52, 211, 153, 0.2);
   display: flex;
   align-items: center;
   justify-content: center;
-  color: #f43f5e;
   flex-shrink: 0;
+  box-shadow: 0 0 12px rgba(16, 185, 129, 0.15);
+}
+
+.regionIconWrap svg {
+  stroke: #34d399;
 }
 
 .regionText {
   display: flex;
   flex-direction: column;
+  gap: 0.15rem;
+  min-width: 0;
 }
 
 .regionLabel {
   font-size: 0.6875rem;
-  font-weight: 600;
+  font-weight: 700;
   text-transform: uppercase;
   letter-spacing: 0.05em;
-  color: var(--text-secondary, #a1a1aa);
+  color: #a1a1aa;
 }
 
 .regionTitleRow {
@@ -73,25 +76,17 @@
 }
 
 .regionName {
-  font-size: 1.0625rem;
+  font-size: 1rem;
   font-weight: 800;
-  color: var(--text-primary, #ffffff);
+  color: #ffffff;
+  letter-spacing: -0.01em;
   margin: 0;
-  line-height: 1.3;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
 }
 
-.regionBadge {
-  font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
-  font-size: 0.6875rem;
-  font-weight: 700;
-  background-color: var(--bg-hover, #18181b);
-  border: 1px solid var(--border-color, #27272a);
-  color: var(--text-secondary, #a1a1aa);
-  padding: 0.125rem 0.375rem;
-  border-radius: 0.375rem;
-}
-
-/* Поле поиска города */
+/* Поисковая строка */
 .searchWrapper {
   position: relative;
   width: 100%;
@@ -99,7 +94,8 @@
 
 @media (min-width: 768px) {
   .searchWrapper {
-    max-width: 20rem;
+    width: 20rem;
+    flex-shrink: 0;
   }
 }
 
@@ -115,61 +111,67 @@
   left: 0.875rem;
   width: 1rem;
   height: 1rem;
-  color: var(--text-secondary, #a1a1aa);
+  color: #71717a;
   pointer-events: none;
 }
 
 .input {
   width: 100%;
-  height: 2.5rem;
-  padding: 0 2.25rem 0 2.5rem;
-  background-color: var(--bg-primary, #0a0a0c);
-  border: 1px solid var(--border-color, #27272a);
+  height: 2.35rem;
+  padding: 0 2.25rem 0 2.35rem;
+  background-color: #18181b;
+  border: 1px solid #27272a;
   border-radius: 0.75rem;
   font-size: 0.8125rem;
-  color: var(--text-primary, #ffffff);
+  color: #ffffff;
   outline: none;
   transition: all 0.15s ease;
 }
 
+.input::placeholder {
+  color: #71717a;
+}
+
 .input:focus {
-  border-color: #e11d48;
-  box-shadow: 0 0 0 2px rgba(225, 29, 72, 0.2);
+  border-color: #38bdf8;
+  box-shadow: 0 0 10px rgba(56, 189, 248, 0.2);
 }
 
 .clearBtn {
   position: absolute;
   right: 0.75rem;
-  background: transparent;
-  border: none;
-  color: var(--text-secondary, #a1a1aa);
-  padding: 0.25rem;
-  cursor: pointer;
   display: flex;
   align-items: center;
   justify-content: center;
-  border-radius: 0.375rem;
+  width: 1.25rem;
+  height: 1.25rem;
+  border-radius: 9999px;
+  background-color: #27272a;
+  color: #a1a1aa;
+  border: none;
+  cursor: pointer;
+  transition: all 0.15s ease;
 }
 
 .clearBtn:hover {
-  color: var(--text-primary, #ffffff);
+  background-color: #3f3f46;
+  color: #ffffff;
 }
 
-/* Выпадающий список городов */
+/* Выпадающий список поиска */
 .dropdown {
   position: absolute;
-  top: calc(100% + 0.375rem);
+  top: calc(100% + 0.5rem);
   left: 0;
   right: 0;
-  z-index: 60;
-  background-color: var(--tooltip-bg, rgba(24, 24, 27, 0.98));
-  border: 1px solid var(--border-color, #3f3f46);
-  border-radius: 0.875rem;
   max-height: 16rem;
   overflow-y: auto;
-  box-shadow: 0 15px 35px rgba(0, 0, 0, 0.5);
-  backdrop-filter: blur(16px);
+  background-color: #18181b;
+  border: 1px solid #27272a;
+  border-radius: 0.875rem;
   padding: 0.375rem;
+  z-index: 50;
+  box-shadow: 0 12px 30px rgba(0, 0, 0, 0.6);
 }
 
 .dropdownItem {
@@ -177,58 +179,61 @@
   display: flex;
   align-items: center;
   justify-content: space-between;
-  padding: 0.5rem 0.75rem;
+  padding: 0.55rem 0.75rem;
   border-radius: 0.5rem;
   background: transparent;
   border: none;
-  cursor: pointer;
-  color: var(--text-primary, #ffffff);
+  color: #ffffff;
   font-size: 0.8125rem;
-  transition: background-color 0.15s ease;
+  cursor: pointer;
   text-align: left;
+  transition: background-color 0.12s ease;
 }
 
 .dropdownItem:hover {
-  background-color: var(--bg-hover, #27272a);
+  background-color: #27272a;
 }
 
 .dropdownItemActive {
-  background-color: rgba(16, 185, 129, 0.15);
-  color: #10b981;
-  font-weight: 600;
+  background-color: #222c3d;
+  color: #38bdf8;
 }
 
 .itemCityInfo {
   display: flex;
   align-items: center;
-  gap: 0.5rem;
+  gap: 0.35rem;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
 }
 
 .itemRegionTag {
   font-size: 0.6875rem;
-  color: var(--text-secondary, #a1a1aa);
+  color: #71717a;
 }
 
 .noResults {
   padding: 0.75rem;
   text-align: center;
   font-size: 0.75rem;
-  color: var(--text-secondary, #a1a1aa);
+  color: #71717a;
 }
 
-/* Лента чипов городов региона */
+/* Нижняя строка: список городов */
 .bottomRow {
   display: flex;
   align-items: center;
-  gap: 0.5rem;
-  border-top: 1px solid var(--border-color, #27272a);
-  padding-top: 0.875rem;
+  gap: 0.75rem;
+  border-top: 1px solid #27272a;
+  padding-top: 0.75rem;
+  min-width: 0;
 }
 
 .chipsLabel {
   font-size: 0.75rem;
   font-weight: 600;
-  color: var(--text-secondary, #a1a1aa);
+  color: #a1a1aa;
   white-space: nowrap;
 }
 
@@ -238,9 +243,9 @@
   gap: 0.375rem;
   overflow-x: auto;
   max-width: 100%;
+  padding-bottom: 0.125rem;
   -webkit-overflow-scrolling: touch;
   scrollbar-width: none;
-  padding-bottom: 0.125rem;
 }
 
 .chipsScrollArea::-webkit-scrollbar {
@@ -248,30 +253,30 @@
 }
 
 .cityChip {
-  font-size: 0.75rem;
-  font-weight: 600;
-  padding: 0.375rem 0.875rem;
-  border-radius: 0.625rem;
-  white-space: nowrap;
-  background-color: var(--bg-hover, #18181b);
-  border: 1px solid var(--border-color, #27272a);
-  color: var(--text-secondary, #a1a1aa);
-  cursor: pointer;
-  min-height: 2rem;
   display: inline-flex;
   align-items: center;
   justify-content: center;
+  font-size: 0.75rem;
+  font-weight: 600;
+  padding: 0.35rem 0.75rem;
+  border-radius: 0.625rem;
+  white-space: nowrap;
+  background-color: #18181b;
+  border: 1px solid #27272a;
+  color: #a1a1aa;
+  cursor: pointer;
   transition: all 0.15s ease;
+  user-select: none;
 }
 
 .cityChip:hover {
-  color: var(--text-primary, #ffffff);
+  color: #ffffff;
   border-color: #3f3f46;
 }
 
 .cityChipActive {
-  background-color: #10b981;
-  color: #ffffff;
-  border-color: #059669;
-  box-shadow: 0 2px 8px rgba(16, 185, 129, 0.35);
+  background-color: rgba(16, 185, 129, 0.18);
+  color: #34d399;
+  border-color: #10b981;
+  box-shadow: 0 0 10px rgba(16, 185, 129, 0.25);
 }

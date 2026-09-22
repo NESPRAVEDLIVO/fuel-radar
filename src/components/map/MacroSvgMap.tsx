@@ -552,8 +552,7 @@ export const MacroSvgMap: React.FC = () => {
                 onClick={handleScrollToStations}
                 className={styles.goToStationsBtn}
               >
-                <Navigation className="w-4 h-4" />
-                <span>Проверенные АЗС в г. {selectedCardRegion.city}</span>
+                <span>Найти АЗС с бензином</span>
               </button>
             </motion.div>
           )}

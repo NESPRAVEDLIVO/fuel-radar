@@ -12,7 +12,8 @@ import { BrandFilterBar } from '@/components/filters/BrandFilterBar';
 import { StationCard } from '@/components/cards/StationCard';
 import { StationDetails } from '@/components/cards/StationDetails';
 import { useFuelStore } from '@/store/useFuelStore';
-import { Navigation, Fuel } from 'lucide-react';
+import { ALL_RUSSIA_REGIONS } from '@/data/allRegionsData';
+import { Navigation, Fuel, MapPin } from 'lucide-react';
 import styles from './page.module.css';
 
 const CityStationsMap = dynamic(
@@ -30,6 +31,7 @@ const CityStationsMap = dynamic(
 export default function HomePage() {
   const {
     theme,
+    selectedRegionId,
     selectedCity,
     selectedFuel,
     selectedBrand,
@@ -41,6 +43,7 @@ export default function HomePage() {
   } = useFuelStore();
 
   const filteredStations = getFilteredStations();
+  const currentRegion = selectedRegionId ? ALL_RUSSIA_REGIONS[selectedRegionId] : null;
 
   useEffect(() => {
     document.documentElement.setAttribute('data-theme', theme);
@@ -51,16 +54,13 @@ export default function HomePage() {
     setSelectedBrand('all');
   };
 
-  // Расчет минимальной цены:
-  // Если выбран конкретный бренд — ищем минимальную цену внутри этого бренда
-  // Если выбраны "Все бренды" — ищем минимальную цену по всему городу
   const minFuelPrice = useMemo(() => {
     const prices = filteredStations
       .map((s) => s.fuels.find((f) => f.type === selectedFuel))
       .filter((f) => f && f.isAvailable)
       .map((f) => f!.price);
 
-    if (prices.length <= 1) return null; // Если станция всего одна, бейдж не нужен
+    if (prices.length <= 1) return null;
     return Math.min(...prices);
   }, [filteredStations, selectedFuel]);
 
@@ -70,84 +70,98 @@ export default function HomePage() {
       <MacroSvgMap />
 
       <main className={styles.mainContent}>
+        {/* Блок выбора региона, ТОП-10 городов и поиска */}
         <RegionCityBar />
 
-        <section className={styles.filtersSection}>
-          <div className={styles.sectionHeader}>
-            <div className="flex flex-col gap-1">
-              <h3 className={styles.sectionTitle}>
-                <span>
-                  {selectedCity
-                    ? `Проверенные АЗС города ${selectedCity}`
-                    : 'Проверенные АЗС (город не выбран)'}
-                </span>
-              </h3>
-              <span className={styles.stationsCount}>
-                Найдено АЗС: <strong>{filteredStations.length}</strong>
-              </span>
-            </div>
-          </div>
-
-          <FuelFilterBar />
-          <BrandFilterBar />
-        </section>
-
+        {/* Заправки и фильтры появляются ТОЛЬКО тогда, когда пользователь САМ нажал город */}
         {selectedCity ? (
-          stationsViewMode === 'list' ? (
-            filteredStations.length > 0 ? (
-              <motion.section
-                key={`${selectedCity}-${selectedFuel}-${selectedBrand}`}
-                initial={{ opacity: 0 }}
-                animate={{ opacity: 1 }}
-                transition={{ duration: 0.18, ease: 'easeOut' }}
-                className={styles.cardsGrid}
-              >
-                {filteredStations.map((station) => {
-                  const fuelItem = station.fuels.find((f) => f.type === selectedFuel);
-                  const isBest =
-                    minFuelPrice !== null &&
-                    fuelItem?.isAvailable &&
-                    fuelItem.price === minFuelPrice;
-
-                  return (
-                    <StationCard
-                      key={station.id}
-                      station={station}
-                      isBestPrice={Boolean(isBest)}
-                      onClick={() => setSelectedStation(station.id)}
-                    />
-                  );
-                })}
-              </motion.section>
-            ) : (
-              <motion.div
-                initial={{ opacity: 0 }}
-                animate={{ opacity: 1 }}
-                transition={{ duration: 0.15 }}
-                className={styles.emptyState}
-              >
-                <div className={styles.emptyIconWrap}>
-                  <Fuel className="w-5 h-5" />
+          <>
+            <section className={styles.filtersSection}>
+              <div className={styles.sectionHeader}>
+                <div className="flex flex-col gap-1">
+                  <h3 className={styles.sectionTitle}>
+                    <span>Проверенные АЗС города {selectedCity}</span>
+                  </h3>
+                  <span className={styles.stationsCount}>
+                    Найдено АЗС: <strong>{filteredStations.length}</strong>
+                  </span>
                 </div>
-                <h4 className={styles.emptyTitle}>
-                  Нет заправок с выбранными параметрами
-                </h4>
-                <p className={styles.emptyDesc}>
-                  Попробуйте выбрать другую марку топлива или сбросить фильтрацию по сети АЗС
-                </p>
-                <button
-                  type="button"
-                  onClick={handleResetFilters}
-                  className={styles.resetBtn}
+              </div>
+
+              <FuelFilterBar />
+              <BrandFilterBar />
+            </section>
+
+            {stationsViewMode === 'list' ? (
+              filteredStations.length > 0 ? (
+                <motion.section
+                  key={`${selectedCity}-${selectedFuel}-${selectedBrand}`}
+                  initial={{ opacity: 0 }}
+                  animate={{ opacity: 1 }}
+                  transition={{ duration: 0.18, ease: 'easeOut' }}
+                  className={styles.cardsGrid}
                 >
-                  Сбросить фильтры (выбрать АИ-92)
-                </button>
-              </motion.div>
-            )
-          ) : (
-            <CityStationsMap />
-          )
+                  {filteredStations.map((station) => {
+                    const fuelItem = station.fuels.find((f) => f.type === selectedFuel);
+                    const isBest =
+                      minFuelPrice !== null &&
+                      fuelItem?.isAvailable &&
+                      fuelItem.price === minFuelPrice;
+
+                    return (
+                      <StationCard
+                        key={station.id}
+                        station={station}
+                        isBestPrice={Boolean(isBest)}
+                        onClick={() => setSelectedStation(station.id)}
+                      />
+                    );
+                  })}
+                </motion.section>
+              ) : (
+                <motion.div
+                  initial={{ opacity: 0 }}
+                  animate={{ opacity: 1 }}
+                  transition={{ duration: 0.15 }}
+                  className={styles.emptyState}
+                >
+                  <div className={styles.emptyIconWrap}>
+                    <Fuel className="w-5 h-5" />
+                  </div>
+                  <h4 className={styles.emptyTitle}>
+                    Нет заправок с выбранными параметрами
+                  </h4>
+                  <p className={styles.emptyDesc}>
+                    Попробуйте выбрать другую марку топлива или сбросить фильтрацию по сети АЗС
+                  </p>
+                  <button
+                    type="button"
+                    onClick={handleResetFilters}
+                    className={styles.resetBtn}
+                  >
+                    Сбросить фильтры (выбрать АИ-92)
+                  </button>
+                </motion.div>
+              )
+            ) : (
+              <CityStationsMap />
+            )}
+          </>
+        ) : selectedRegionId ? (
+          /* Регион на карте выбран, но город пользователь пока НЕ выбрал */
+          <div className="flex flex-col items-center justify-center p-10 text-center bg-zinc-900/40 rounded-2xl border border-zinc-800/80">
+            <div className="w-12 h-12 rounded-full bg-emerald-500/10 text-emerald-400 flex items-center justify-center mb-3">
+              <MapPin className="w-6 h-6" />
+            </div>
+            <h4 className="text-base font-bold text-white mb-1">
+              Регион выбран: {currentRegion?.name || 'Субъект РФ'}
+            </h4>
+            <p className="text-xs text-zinc-400 max-w-md">
+              Выберите нужный город из списка ТОП-10 выше или воспользуйтесь поиском, чтобы увидеть проверенные заправки и карту.
+            </p>
+          </div>
         ) : (
+          /* Ни регион, ни город еще не выбраны */
           <div className="flex flex-col items-center justify-center p-12 text-center bg-zinc-900/40 rounded-2xl border border-zinc-800/80">
             <div className="w-12 h-12 rounded-full bg-rose-500/10 text-rose-500 flex items-center justify-center mb-3">
               <Navigation className="w-6 h-6" />
@@ -156,7 +170,7 @@ export default function HomePage() {
               Регион и город еще не выбраны
             </h4>
             <p className="text-xs text-zinc-400 max-w-md">
-              Нажмите на интересующий субъект на карте России выше или воспользуйтесь строкой поиска, чтобы открыть актуальный список проверенных заправок с ценами.
+              Нажмите на интересующий субъект на карте России выше или воспользуйтесь поиском, чтобы открыть проверенные АЗС с ценами.
             </p>
           </div>
         )}
