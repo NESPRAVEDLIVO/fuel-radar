@@ -8,6 +8,7 @@ import { CrisisHeader } from '@/components/analytics/Header';
 import { RegionCityBar } from '@/components/analytics/RegionCityBar';
 import { MacroSvgMap } from '@/components/map/MacroSvgMap';
 import { FuelFilterBar } from '@/components/filters/FuelFilterBar';
+import { BrandFilterBar } from '@/components/filters/BrandFilterBar';
 import { StationCard } from '@/components/cards/StationCard';
 import { StationDetails } from '@/components/cards/StationDetails';
 import { StationsViewSwitcher } from '@/components/cards/StationsViewSwitcher';
@@ -15,13 +16,13 @@ import { useFuelStore } from '@/store/useFuelStore';
 import { MapPin, Navigation } from 'lucide-react';
 import styles from './page.module.css';
 
-// Динамический импорт без SSR
+// Динамический импорт Leaflet-карты без SSR
 const CityStationsMap = dynamic(
   () => import('@/components/map/CityStationsMap').then((mod) => mod.CityStationsMap),
   {
     ssr: false,
     loading: () => (
-      <div className="w-full h-[460px] md:h-[560px] rounded-2xl border border-zinc-800 bg-zinc-950 flex items-center justify-center text-zinc-500 text-xs">
+      <div className="w-full h-[480px] md:h-[580px] rounded-2xl border border-zinc-800 bg-[#17212f] flex items-center justify-center text-zinc-500 text-xs">
         Загрузка карты заправок...
       </div>
     ),
@@ -70,7 +71,11 @@ export default function HomePage() {
             {selectedCity && <StationsViewSwitcher />}
           </div>
 
+          {/* Фильтр топлива (без лишнего «Все виды») */}
           <FuelFilterBar />
+
+          {/* Фильтр по конкретным сетям АЗС */}
+          <BrandFilterBar />
         </section>
 
         {selectedCity ? (

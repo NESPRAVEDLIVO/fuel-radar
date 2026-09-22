@@ -11,7 +11,7 @@ export interface FuelItem {
 }
 
 export interface StationAmenities {
-  paymentInCar?: boolean; // Оплата топлива прямо в приложении / из машины
+  paymentInCar?: boolean; // Оплата топлива онлайн / через приложение
 }
 
 export interface GasStation {

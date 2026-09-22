@@ -15,14 +15,21 @@ interface FuelStore {
   selectedRegionId: string;
   selectedCity: string;
   viewMode: 'macro' | 'micro';
-  
-  // Режим отображения городских заправок: список или интерактивная карта
+
   stationsViewMode: 'list' | 'map';
   setStationsViewMode: (mode: 'list' | 'map') => void;
 
   stations: GasStation[];
   selectedStationId: string | null;
-  selectedFuel: FuelType | 'all';
+
+  // Конкретное выбранное топливо (по умолчанию АИ-95, без «Все виды»)
+  selectedFuel: FuelType;
+  setSelectedFuel: (fuel: FuelType) => void;
+
+  // Фильтр по сетям АЗС
+  selectedBrand: string;
+  setSelectedBrand: (brand: string) => void;
+
   onlyAvailable: boolean;
   amenitiesFilter: Partial<StationAmenities>;
 
@@ -30,7 +37,6 @@ interface FuelStore {
   setSelectedCity: (city: string) => void;
   setViewMode: (mode: 'macro' | 'micro') => void;
   setSelectedStation: (stationId: string | null) => void;
-  setSelectedFuel: (fuel: FuelType | 'all') => void;
   toggleOnlyAvailable: () => void;
   toggleAmenityFilter: (amenity: keyof StationAmenities) => void;
   getFilteredStations: () => GasStation[];
@@ -51,7 +57,12 @@ export const useFuelStore = create<FuelStore>((set, get) => ({
   setStationsViewMode: (mode) => set({ stationsViewMode: mode }),
 
   selectedStationId: null,
-  selectedFuel: 'all',
+  selectedFuel: 'ai95',
+  selectedBrand: 'all',
+
+  setSelectedFuel: (fuel) => set({ selectedFuel: fuel }),
+  setSelectedBrand: (brand) => set({ selectedBrand: brand }),
+
   onlyAvailable: false,
   amenitiesFilter: {},
 
@@ -74,7 +85,10 @@ export const useFuelStore = create<FuelStore>((set, get) => ({
     set((state) => ({
       selectedRegionId: regionId,
       selectedCity: cityName,
-      stations: [...state.stations.filter((s) => s.city !== cityName), ...newStations],
+      stations: [
+        ...state.stations.filter((s) => s.city.toLowerCase() !== cityName.toLowerCase()),
+        ...newStations,
+      ],
     }));
   },
 
@@ -96,11 +110,12 @@ export const useFuelStore = create<FuelStore>((set, get) => ({
       }
     }
 
-    const existing = stations.filter((s) => s.city === city);
+    const existing = stations.filter((s) => s.city.toLowerCase() === city.toLowerCase());
 
     if (existing.length === 0 && targetRegionId) {
       const cities = getCitiesForRegion(targetRegionId);
-      const targetCity = cities.find((c) => c.name === city) || cities[0];
+      const targetCity =
+        cities.find((c) => c.name.toLowerCase() === city.toLowerCase()) || cities[0];
       const generated = generateStationsForCity(
         targetRegionId,
         city,
@@ -122,7 +137,6 @@ export const useFuelStore = create<FuelStore>((set, get) => ({
 
   setViewMode: (mode) => set({ viewMode: mode }),
   setSelectedStation: (stationId) => set({ selectedStationId: stationId }),
-  setSelectedFuel: (fuel) => set({ selectedFuel: fuel }),
   toggleOnlyAvailable: () =>
     set((state) => ({ onlyAvailable: !state.onlyAvailable })),
   toggleAmenityFilter: (amenity) =>
@@ -138,32 +152,57 @@ export const useFuelStore = create<FuelStore>((set, get) => ({
       stations = [],
       selectedCity,
       selectedFuel,
+      selectedBrand,
       onlyAvailable,
       amenitiesFilter = {},
+      selectedRegionId,
     } = get();
 
     if (!selectedCity) return [];
-    if (!stations || !Array.isArray(stations)) return [];
 
-    return stations.filter((station) => {
-      if (station.city !== selectedCity) return false;
+    // Базовая выборка станций города
+    let list = stations.filter(
+      (station) => station.city.toLowerCase() === selectedCity.toLowerCase()
+    );
 
-      if (selectedFuel !== 'all') {
-        const targetFuel = station.fuels.find((f) => f.type === selectedFuel);
-        if (!targetFuel) return false;
-        if (onlyAvailable && !targetFuel.isAvailable) return false;
-      } else if (onlyAvailable) {
-        const hasAnyFuel = station.fuels.some((f) => f.isAvailable);
-        if (!hasAnyFuel) return false;
-      }
+    // Защита от пустого первого рендера (генерируем станции сразу, если массив еще не наполнился)
+    if (list.length === 0 && selectedRegionId) {
+      const cities = getCitiesForRegion(selectedRegionId);
+      const targetCity =
+        cities.find((c) => c.name.toLowerCase() === selectedCity.toLowerCase()) ||
+        cities[0];
+      list = generateStationsForCity(
+        selectedRegionId,
+        selectedCity,
+        targetCity?.lat,
+        targetCity?.lon
+      );
+    }
 
-      for (const [key, value] of Object.entries(amenitiesFilter)) {
-        if (value && !station.amenities[key as keyof StationAmenities]) {
-          return false;
-        }
-      }
+    // 1. Фильтрация по бренду
+    if (selectedBrand && selectedBrand !== 'all') {
+      list = list.filter((station) =>
+        station.brand.toLowerCase().includes(selectedBrand.toLowerCase())
+      );
+    }
 
+    // 2. Фильтрация по топливу и наличию
+    list = list.filter((station) => {
+      const targetFuel = station.fuels.find((f) => f.type === selectedFuel);
+      if (!targetFuel) return false;
+      if (onlyAvailable && !targetFuel.isAvailable) return false;
       return true;
     });
+
+    // 3. Дополнительные фильтры
+    for (const [key, value] of Object.entries(amenitiesFilter)) {
+      if (value) {
+        list = list.filter(
+          (station) => station.amenities[key as keyof StationAmenities]
+        );
+      }
+    }
+
+    return list;
   },
 }));

@@ -16,7 +16,7 @@ export function getBrandIconSvg(brand: string, isAvailable: boolean): string {
     `;
   }
 
-  // 1. Газпромнефть — ярко-синий круг с белым пламенем G (как на фото Т-Банка)
+  // 1. Газпромнефть — ярко-синий круг с белым пламенем G
   if (norm.includes('газпром')) {
     return `
       <div style="width: 28px; height: 28px; border-radius: 9999px; background: #0078d2; border: 1.5px solid rgba(255,255,255,0.4); display: flex; align-items: center; justify-content: center; flex-shrink: 0; box-shadow: 0 2px 8px rgba(0, 120, 210, 0.6);">
@@ -28,7 +28,7 @@ export function getBrandIconSvg(brand: string, isAvailable: boolean): string {
     `;
   }
 
-  // 2. Лукойл — красный круг с каплей
+  // 2. Лукойл — красный круг с белой каплей
   if (norm.includes('лукойл') || norm.includes('lukoil')) {
     return `
       <div style="width: 28px; height: 28px; border-radius: 9999px; background: #ee1c25; border: 1.5px solid rgba(255,255,255,0.4); display: flex; align-items: center; justify-content: center; flex-shrink: 0; box-shadow: 0 2px 8px rgba(238, 28, 37, 0.6);">
@@ -39,7 +39,7 @@ export function getBrandIconSvg(brand: string, isAvailable: boolean): string {
     `;
   }
 
-  // 3. Роснефть / Varta — желтый круг с черной эмблемой (как на фото Т-Банка)
+  // 3. Роснефть / Varta — желтый круг с черной эмблемой
   if (norm.includes('роснефть') || norm.includes('varta')) {
     return `
       <div style="width: 28px; height: 28px; border-radius: 9999px; background: #ffd000; border: 1.5px solid rgba(255,255,255,0.4); display: flex; align-items: center; justify-content: center; flex-shrink: 0; box-shadow: 0 2px 8px rgba(255, 208, 0, 0.5);">
@@ -62,7 +62,7 @@ export function getBrandIconSvg(brand: string, isAvailable: boolean): string {
     `;
   }
 
-  // 5. Башнефть — насыщенный изумрудный
+  // 5. Башнефть — насыщенный зеленый круг
   if (norm.includes('башнефть')) {
     return `
       <div style="width: 28px; height: 28px; border-radius: 9999px; background: #00985f; border: 1.5px solid rgba(255,255,255,0.4); display: flex; align-items: center; justify-content: center; flex-shrink: 0; box-shadow: 0 2px 8px rgba(0, 152, 95, 0.5);">
@@ -73,7 +73,7 @@ export function getBrandIconSvg(brand: string, isAvailable: boolean): string {
     `;
   }
 
-  // 6. Teboil / Прочие сети
+  // 6. Teboil / Прочие бренды
   return `
     <div style="width: 28px; height: 28px; border-radius: 9999px; background: #0284c7; border: 1.5px solid rgba(255,255,255,0.4); display: flex; align-items: center; justify-content: center; flex-shrink: 0; box-shadow: 0 2px 8px rgba(2, 132, 199, 0.5);">
       <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="#ffffff" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
