@@ -16,15 +16,19 @@ const BRAND_TEMPLATES: BrandTemplate[] = [
   { brand: 'Teboil', namePrefix: 'АЗС «Teboil»' },
 ];
 
-const STREET_NAMES = [
-  'ул. Ленина',
-  'пр-кт Мира',
-  'ул. Советская',
-  'Шоссе Космонавтов',
-  'ул. Гагарина',
-  'ул. Магистральная',
-  'Объездная дорога',
-  'ул. Промышленная',
+const STREETS = [
+  'ул. Ленина, 12',
+  'пр-кт Мира, 45',
+  'ул. Советская, 8',
+  'Шоссе Космонавтов, 102',
+  'ул. Гагарина, 31',
+  'ул. Магистральная, 74',
+  'Объездная дорога, 19',
+  'ул. Промышленная, 5',
+  'ул. Заводская, 22',
+  'пр-кт Победы, 88',
+  'ул. Энергетиков, 14',
+  'Северное шоссе, 3',
 ];
 
 export function generateStationsForCity(
@@ -36,68 +40,77 @@ export function generateStationsForCity(
   const regionInfo = ALL_RUSSIA_REGIONS[regionId] || ALL_RUSSIA_REGIONS['RU-TYU'];
   const basePrices = regionInfo.prices;
 
-  return BRAND_TEMPLATES.map((tmpl, idx) => {
-    const latOffset = Math.sin(idx * 1.7) * 0.035;
-    const lonOffset = Math.cos(idx * 2.3) * 0.055;
-    const priceDelta = Number(((idx % 3 === 0 ? 0.35 : -0.25) + idx * 0.05).toFixed(2));
+  const result: GasStation[] = [];
+  let stationIndex = 0;
 
-    const p98 = Number((basePrices.ai95 * 1.12 + priceDelta).toFixed(2));
-    const p100 = Number(((basePrices.ai100 || basePrices.ai95 * 1.18) + priceDelta).toFixed(2));
-    const pGas = Number(((basePrices.gas || 34.5) + priceDelta * 0.4).toFixed(2));
+  // Генерируем по 2 станции на каждый бренд (итого 12 станций в городе с разницей в цене)
+  BRAND_TEMPLATES.forEach((tmpl) => {
+    for (let variant = 0; variant < 2; variant++) {
+      const idx = stationIndex;
+      stationIndex++;
 
-    const fuels: GasStation['fuels'] = [
-      {
-        type: 'ai92',
-        price: Number((basePrices.ai92 + priceDelta).toFixed(2)),
-        isAvailable: idx !== 4,
-      },
-      {
-        type: 'ai95',
-        price: Number((basePrices.ai95 + priceDelta).toFixed(2)),
-        isAvailable: idx !== 1,
-      },
-      {
-        type: 'ai98',
-        price: p98,
-        isAvailable: idx % 2 === 0,
-      },
-      {
-        type: 'ai100',
-        price: p100,
-        isAvailable: idx % 3 !== 0,
-      },
-      {
-        type: 'dt',
-        price: Number((basePrices.dt + priceDelta).toFixed(2)),
-        isAvailable: idx !== 2,
-      },
-      {
-        type: 'gas',
-        price: pGas,
-        isAvailable: true,
-      },
-    ];
+      const latOffset = Math.sin(idx * 1.5) * 0.038;
+      const lonOffset = Math.cos(idx * 2.1) * 0.058;
 
-    const hasAnyFuelAvailable = fuels.some((f) => f.isAvailable);
-    const street = STREET_NAMES[idx % STREET_NAMES.length];
-    const building = (idx * 7 + 12).toString();
+      // Дельта цены: первая станция бренда чуть дешевле (-0.35 ₽), вторая чуть дороже (+0.25 ₽)
+      const priceDelta = Number((variant === 0 ? -0.35 : 0.25 + (idx % 3) * 0.1).toFixed(2));
 
-    // Правдоподобный километраж от центра города (1.2 км, 2.4 км и т.д.)
-    const distanceKm = Number((1.1 + idx * 0.65 + (idx % 2 === 0 ? 0.2 : 0)).toFixed(2));
+      const p98 = Number((basePrices.ai95 * 1.12 + priceDelta).toFixed(2));
+      const p100 = Number(((basePrices.ai100 || basePrices.ai95 * 1.18) + priceDelta).toFixed(2));
+      const pGas = Number(((basePrices.gas || 34.5) + priceDelta * 0.4).toFixed(2));
 
-    return {
-      id: `${regionId.toLowerCase()}-${cityName.toLowerCase()}-${tmpl.brand.toLowerCase()}-${idx}`,
-      brand: tmpl.brand,
-      name: `${tmpl.namePrefix} №${100 + idx * 14}`,
-      address: `${street}, ${building}`,
-      city: cityName,
-      regionId: regionId,
-      coordinates: [cityLat + latOffset, cityLon + lonOffset],
-      distanceKm,
-      fuels,
-      status: hasAnyFuelAvailable ? 'open' : 'closed',
-    };
+      const fuels: GasStation['fuels'] = [
+        {
+          type: 'ai92',
+          price: Number((basePrices.ai92 + priceDelta).toFixed(2)),
+          isAvailable: true,
+        },
+        {
+          type: 'ai95',
+          price: Number((basePrices.ai95 + priceDelta).toFixed(2)),
+          isAvailable: true,
+        },
+        {
+          type: 'ai98',
+          price: p98,
+          isAvailable: idx % 2 === 0,
+        },
+        {
+          type: 'ai100',
+          price: p100,
+          isAvailable: true,
+        },
+        {
+          type: 'dt',
+          price: Number((basePrices.dt + priceDelta).toFixed(2)),
+          isAvailable: true,
+        },
+        {
+          type: 'gas',
+          price: pGas,
+          isAvailable: true,
+        },
+      ];
+
+      const street = STREETS[idx % STREETS.length];
+      const distanceKm = Number((1.2 + idx * 0.7).toFixed(1));
+
+      result.push({
+        id: `${regionId.toLowerCase()}-${cityName.toLowerCase()}-${tmpl.brand.toLowerCase()}-${variant}`,
+        brand: tmpl.brand,
+        name: `${tmpl.namePrefix} №${100 + idx * 12}`,
+        address: street,
+        city: cityName,
+        regionId: regionId,
+        coordinates: [cityLat + latOffset, cityLon + lonOffset],
+        distanceKm,
+        fuels,
+        status: 'open',
+      });
+    }
   });
+
+  return result;
 }
 
 export const mockStations: GasStation[] = [

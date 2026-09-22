@@ -51,15 +51,17 @@ export default function HomePage() {
     setSelectedBrand('all');
   };
 
-  // Вычисляем минимальную цену выбранного топлива в городе для бейджа "Лучшая цена"
+  // Расчет минимальной цены:
+  // Если выбран конкретный бренд — ищем минимальную цену внутри этого бренда
+  // Если выбраны "Все бренды" — ищем минимальную цену по всему городу
   const minFuelPrice = useMemo(() => {
-    const availablePrices = filteredStations
+    const prices = filteredStations
       .map((s) => s.fuels.find((f) => f.type === selectedFuel))
       .filter((f) => f && f.isAvailable)
       .map((f) => f!.price);
 
-    if (availablePrices.length === 0) return null;
-    return Math.min(...availablePrices);
+    if (prices.length <= 1) return null; // Если станция всего одна, бейдж не нужен
+    return Math.min(...prices);
   }, [filteredStations, selectedFuel]);
 
   return (
@@ -101,11 +103,11 @@ export default function HomePage() {
                 className={styles.cardsGrid}
               >
                 {filteredStations.map((station) => {
-                  const currentFuel = station.fuels.find((f) => f.type === selectedFuel);
+                  const fuelItem = station.fuels.find((f) => f.type === selectedFuel);
                   const isBest =
                     minFuelPrice !== null &&
-                    currentFuel?.isAvailable &&
-                    currentFuel.price === minFuelPrice;
+                    fuelItem?.isAvailable &&
+                    fuelItem.price === minFuelPrice;
 
                   return (
                     <StationCard

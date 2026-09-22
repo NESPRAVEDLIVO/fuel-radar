@@ -1,3 +1,4 @@
+// src/components/ui/BrandAvatar.tsx
 'use client';
 
 import React, { useState } from 'react';
@@ -8,7 +9,6 @@ interface BrandAvatarProps {
   size?: number;
 }
 
-// Соответствие названий сетей именам PNG файлов в public/brands/
 const BRAND_FILE_MAP: Record<string, string> = {
   газпром: 'gazprom',
   лукойл: 'lukoil',
@@ -18,7 +18,8 @@ const BRAND_FILE_MAP: Record<string, string> = {
   teboil: 'teboil',
 };
 
-export const BrandAvatar: React.FC<BrandAvatarProps> = ({ brand, size = 48 }) => {
+// Базовый размер увеличен в 2.5 раза (до 68px)
+export const BrandAvatar: React.FC<BrandAvatarProps> = ({ brand, size = 68 }) => {
   const [imgError, setImgError] = useState(false);
 
   const norm = brand.toLowerCase();
@@ -30,8 +31,7 @@ export const BrandAvatar: React.FC<BrandAvatarProps> = ({ brand, size = 48 }) =>
     }
   }
 
-  // Если файл загружен в public/brands/gazprom.png — используем его
-  // Если файла нет или ошибка загрузки — плавно отображаем фирменный векторный круг
+  // Если файл загружен в public/brands/
   if (fileName && !imgError) {
     return (
       <div
@@ -41,12 +41,13 @@ export const BrandAvatar: React.FC<BrandAvatarProps> = ({ brand, size = 48 }) =>
           borderRadius: '9999px',
           overflow: 'hidden',
           flexShrink: 0,
-          backgroundColor: '#1a222d',
-          border: '1.5px solid rgba(255, 255, 255, 0.12)',
+          backgroundColor: '#ffffff',
+          border: '1.5px solid rgba(255, 255, 255, 0.15)',
           display: 'flex',
           alignItems: 'center',
           justifyContent: 'center',
-          boxShadow: '0 4px 14px rgba(0, 0, 0, 0.4)',
+          padding: '6px',
+          boxShadow: '0 6px 18px rgba(0, 0, 0, 0.5)',
         }}
       >
         <img
@@ -54,14 +55,18 @@ export const BrandAvatar: React.FC<BrandAvatarProps> = ({ brand, size = 48 }) =>
           alt={brand}
           width={size}
           height={size}
-          style={{ width: '100%', height: '100%', objectFit: 'cover' }}
+          style={{
+            width: '100%',
+            height: '100%',
+            objectFit: 'contain',
+          }}
           onError={() => setImgError(true)}
         />
       </div>
     );
   }
 
-  // Векторный фоллбек из stationIcons
+  // Векторный фоллбек с увеличенным масштабом
   const svgHtml = getBrandIconSvg(brand, true);
 
   return (
@@ -74,6 +79,8 @@ export const BrandAvatar: React.FC<BrandAvatarProps> = ({ brand, size = 48 }) =>
         display: 'flex',
         alignItems: 'center',
         justifyContent: 'center',
+        transform: `scale(${size / 28})`,
+        transformOrigin: 'center center',
       }}
       dangerouslySetInnerHTML={{ __html: svgHtml }}
     />
