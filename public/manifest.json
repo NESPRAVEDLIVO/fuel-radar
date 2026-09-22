@@ -1,0 +1,17 @@
+{
+  "name": "FuelRadar — Мониторинг наличия топлива",
+  "short_name": "FuelRadar",
+  "description": "Фактическое наличие бензина на АЗС и топливный статус регионов РФ",
+  "start_url": "/",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#0a0a0c",
+  "theme_color": "#121316",
+  "icons": [
+    {
+      "src": "/favicon.ico",
+      "sizes": "64x64 32x32 24x24 16x16",
+      "type": "image/x-icon"
+    }
+  ]
+}
