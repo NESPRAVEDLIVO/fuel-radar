@@ -5,7 +5,7 @@ import React, { useEffect, useRef, useState, useMemo, useCallback } from 'react'
 import { motion, AnimatePresence } from 'framer-motion';
 import { useFuelStore } from '@/store/useFuelStore';
 import { ALL_RUSSIA_REGIONS, RegionPriceInfo } from '@/data/allRegionsData';
-import { TrendingUp, ZoomIn, X, Navigation } from 'lucide-react';
+import { TrendingUp, ZoomIn, X } from 'lucide-react';
 import styles from './MacroSvgMap.module.css';
 
 // Только реальные марки топлива
@@ -59,7 +59,7 @@ export const MacroSvgMap: React.FC = () => {
   const mapContainerRef = useRef<HTMLDivElement>(null);
   const svgLoadedRef = useRef<boolean>(false);
 
-  // По умолчанию сразу выбран АИ-95
+  // По умолчанию сразу выбран АИ-92
   const [mapFuel, setMapFuel] = useState<MapFuelMode>('ai92');
   const [tooltip, setTooltip] = useState<TooltipState | null>(null);
   const [selectedCardRegion, setSelectedCardRegion] = useState<RegionPriceInfo | null>(null);
@@ -270,11 +270,12 @@ export const MacroSvgMap: React.FC = () => {
             }
           });
 
+          // КЛИК ПО РЕГИОНУ НА КАРТЕ
           path.addEventListener('click', () => {
             if (info) {
               setSelectedCardRegion(info);
               setSelectedRegion(info.id);
-              setSelectedCity(info.city);
+              // УБРАНО setSelectedCity(info.city) — ГОРОД БОЛЬШЕ НЕ ВЫБИРАЕТСЯ САМ!
 
               setTooltip(null);
               hoverOverlay.style.display = 'none';
@@ -307,7 +308,7 @@ export const MacroSvgMap: React.FC = () => {
         setLoadError(err.message);
         setIsLoading(false);
       });
-  }, [theme, mapFuel, minPrice, maxPrice, applyMapColors, setSelectedRegion, setSelectedCity]);
+  }, [theme, mapFuel, minPrice, maxPrice, applyMapColors, setSelectedRegion]);
 
   useEffect(() => {
     const mapNode = mapContainerRef.current;
@@ -349,13 +350,23 @@ export const MacroSvgMap: React.FC = () => {
   const handleCloseCard = () => {
     setSelectedCardRegion(null);
     updateSelectedOverlay(null);
+    setSelectedRegion('');
   };
 
+  // Кнопка в карточке "Найти АЗС с бензином" активирует город и скроллит к заправкам
   const handleScrollToStations = () => {
-    window.scrollTo({
-      top: window.innerHeight * 0.75,
-      behavior: 'smooth',
-    });
+    if (selectedCardRegion?.city) {
+      setSelectedCity(selectedCardRegion.city);
+    }
+    const target = document.getElementById('stations-section');
+    if (target) {
+      target.scrollIntoView({ behavior: 'smooth' });
+    } else {
+      window.scrollTo({
+        top: window.innerHeight * 0.75,
+        behavior: 'smooth',
+      });
+    }
   };
 
   return (
@@ -370,7 +381,7 @@ export const MacroSvgMap: React.FC = () => {
           </p>
         </div>
 
-        {/* Только 4 реальные марки бензина */}
+        {/* Переключатель марок топлива */}
         <div className={styles.fuelChipsGroup}>
           {(['ai92', 'ai95', 'ai100', 'dt'] as MapFuelMode[]).map((mode) => (
             <button
@@ -466,7 +477,7 @@ export const MacroSvgMap: React.FC = () => {
           </div>
         )}
 
-        {/* Плавающее окно с 4 плитками */}
+        {/* Плавающее окно с 4 плитками цен */}
         <AnimatePresence>
           {selectedCardRegion && (
             <motion.div
@@ -502,6 +513,8 @@ export const MacroSvgMap: React.FC = () => {
                   className={`${styles.cardPriceTile} ${
                     mapFuel === 'ai92' ? styles.cardPriceTileActive : ''
                   }`}
+                  onClick={() => setMapFuel('ai92')}
+                  style={{ cursor: 'pointer' }}
                 >
                   <div className={styles.tileLabel}>АИ-92</div>
                   <div className={styles.tilePrice}>
@@ -513,6 +526,8 @@ export const MacroSvgMap: React.FC = () => {
                   className={`${styles.cardPriceTile} ${
                     mapFuel === 'ai95' ? styles.cardPriceTileActive : ''
                   }`}
+                  onClick={() => setMapFuel('ai95')}
+                  style={{ cursor: 'pointer' }}
                 >
                   <div className={styles.tileLabel}>АИ-95</div>
                   <div className={styles.tilePrice}>
@@ -524,6 +539,8 @@ export const MacroSvgMap: React.FC = () => {
                   className={`${styles.cardPriceTile} ${
                     mapFuel === 'ai100' ? styles.cardPriceTileActive : ''
                   }`}
+                  onClick={() => setMapFuel('ai100')}
+                  style={{ cursor: 'pointer' }}
                 >
                   <div className={styles.tileLabel}>АИ-100</div>
                   <div className={styles.tilePrice}>
@@ -539,6 +556,8 @@ export const MacroSvgMap: React.FC = () => {
                   className={`${styles.cardPriceTile} ${
                     mapFuel === 'dt' ? styles.cardPriceTileActive : ''
                   }`}
+                  onClick={() => setMapFuel('dt')}
+                  style={{ cursor: 'pointer' }}
                 >
                   <div className={styles.tileLabel}>Дизель</div>
                   <div className={styles.tilePrice}>
@@ -561,3 +580,5 @@ export const MacroSvgMap: React.FC = () => {
     </section>
   );
 };
+
+export default MacroSvgMap;
