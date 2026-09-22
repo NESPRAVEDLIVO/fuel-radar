@@ -60,7 +60,7 @@ export const MacroSvgMap: React.FC = () => {
   const svgLoadedRef = useRef<boolean>(false);
 
   // По умолчанию сразу выбран АИ-95
-  const [mapFuel, setMapFuel] = useState<MapFuelMode>('ai95');
+  const [mapFuel, setMapFuel] = useState<MapFuelMode>('ai92');
   const [tooltip, setTooltip] = useState<TooltipState | null>(null);
   const [selectedCardRegion, setSelectedCardRegion] = useState<RegionPriceInfo | null>(null);
 
