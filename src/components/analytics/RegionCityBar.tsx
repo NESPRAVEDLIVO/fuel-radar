@@ -4,7 +4,7 @@
 import React, { useState, useRef, useEffect, useMemo } from 'react';
 import { useFuelStore } from '@/store/useFuelStore';
 import { ALL_RUSSIA_REGIONS } from '@/data/allRegionsData';
-import { getCitiesForRegion, REGION_CITIES_MAP } from '@/data/citiesData';
+import { getCitiesForRegion, REGION_CITIES_MAP, CityInfo } from '@/data/citiesData';
 import { MapPin, Search, X, Check, Building2, HelpCircle } from 'lucide-react';
 import styles from './RegionCityBar.module.css';
 
@@ -12,6 +12,8 @@ interface SearchItem {
   cityName: string;
   regionId: string;
   regionName: string;
+  lat?: number;
+  lon?: number;
 }
 
 export const RegionCityBar: React.FC = () => {
@@ -26,16 +28,18 @@ export const RegionCityBar: React.FC = () => {
   const [isOpen, setIsOpen] = useState(false);
   const containerRef = useRef<HTMLDivElement>(null);
 
-  // Информация о выбранном субъекте (если ничего не выбрано — null)
   const currentRegion = selectedRegionId ? ALL_RUSSIA_REGIONS[selectedRegionId] : null;
+  const [activeChips, setActiveChips] = useState<CityInfo[]>([]);
 
-  // Список городов для чипов
-  const regionCities = useMemo(() => {
-    if (!selectedRegionId || !currentRegion) return [];
-    return getCitiesForRegion(selectedRegionId, currentRegion.city);
+  useEffect(() => {
+    if (!selectedRegionId || !currentRegion) {
+      setActiveChips([]);
+      return;
+    }
+    const defaultCities = getCitiesForRegion(selectedRegionId, currentRegion.city);
+    setActiveChips(defaultCities);
   }, [selectedRegionId, currentRegion]);
 
-  // Общий пул городов для глобального поиска по РФ
   const allSearchableCities = useMemo<SearchItem[]>(() => {
     const list: SearchItem[] = [];
     Object.entries(REGION_CITIES_MAP).forEach(([regId, cities]) => {
@@ -45,29 +49,45 @@ export const RegionCityBar: React.FC = () => {
           cityName: c.name,
           regionId: regId,
           regionName: regName,
+          lat: c.lat,
+          lon: c.lon,
         });
       });
     });
     return list;
   }, []);
 
+  // Умный поиск: точные совпадения с начала слова идут первыми
   const searchResults = useMemo(() => {
     const q = searchQuery.trim().toLowerCase();
     if (!q) {
-      if (regionCities.length > 0 && currentRegion) {
-        return regionCities.map((c) => ({
+      if (activeChips.length > 0 && currentRegion) {
+        return activeChips.map((c) => ({
           cityName: c.name,
           regionId: selectedRegionId,
           regionName: currentRegion.name,
+          lat: c.lat,
+          lon: c.lon,
         }));
       }
       return allSearchableCities.slice(0, 8);
     }
 
-    return allSearchableCities
-      .filter((item) => item.cityName.toLowerCase().includes(q))
+    const matches = allSearchableCities.filter((item) =>
+      item.cityName.toLowerCase().includes(q)
+    );
+
+    // Сортировка: startsWith выше, чем includes в середине слова
+    return matches
+      .sort((a, b) => {
+        const aStarts = a.cityName.toLowerCase().startsWith(q);
+        const bStarts = b.cityName.toLowerCase().startsWith(q);
+        if (aStarts && !bStarts) return -1;
+        if (!aStarts && bStarts) return 1;
+        return a.cityName.localeCompare(b.cityName, 'ru');
+      })
       .slice(0, 10);
-  }, [searchQuery, regionCities, selectedRegionId, currentRegion, allSearchableCities]);
+  }, [searchQuery, activeChips, selectedRegionId, currentRegion, allSearchableCities]);
 
   useEffect(() => {
     const handleClickOutside = (e: MouseEvent) => {
@@ -84,6 +104,21 @@ export const RegionCityBar: React.FC = () => {
       setSelectedRegion(item.regionId);
     }
     setSelectedCity(item.cityName);
+
+    setActiveChips((prev) => {
+      const filtered = prev.filter(
+        (c) => c.name.toLowerCase() !== item.cityName.toLowerCase()
+      );
+
+      const newCityObj: CityInfo = {
+        name: item.cityName,
+        lat: item.lat || 56.0,
+        lon: item.lon || 60.0,
+      };
+
+      return [newCityObj, ...filtered].slice(0, 10);
+    });
+
     setSearchQuery('');
     setIsOpen(false);
   };
@@ -91,25 +126,20 @@ export const RegionCityBar: React.FC = () => {
   return (
     <div className={styles.container} ref={containerRef}>
       <div className={styles.topRow}>
-        {/* Индикатор текущего региона */}
         <div className={styles.regionInfo}>
           <div className={styles.regionIconWrap}>
             <MapPin className="w-5 h-5" />
           </div>
           <div className={styles.regionText}>
-            <span className={styles.regionLabel}>Текущий регион РФ:</span>
+            <span className={styles.regionLabel}>Текущий регион:</span>
             <div className={styles.regionTitleRow}>
               <h3 className={styles.regionName}>
                 {currentRegion ? currentRegion.name : 'Регион не выбран'}
               </h3>
-              {currentRegion && (
-                <span className={styles.regionBadge}>{currentRegion.id}</span>
-              )}
             </div>
           </div>
         </div>
 
-        {/* Поле поиска города */}
         <div className={styles.searchWrapper}>
           <div className={styles.inputContainer}>
             <Search className={styles.searchIcon} />
@@ -139,7 +169,6 @@ export const RegionCityBar: React.FC = () => {
             )}
           </div>
 
-          {/* Автодополнение */}
           {isOpen && (
             <div className={styles.dropdown}>
               {searchResults.length > 0 ? (
@@ -173,12 +202,11 @@ export const RegionCityBar: React.FC = () => {
         </div>
       </div>
 
-      {/* Быстрые чипы городов или подсказка */}
       <div className={styles.bottomRow}>
-        <span className={styles.chipsLabel}>Города региона:</span>
-        {regionCities.length > 0 ? (
+        <span className={styles.chipsLabel}>Выберите город:</span>
+        {activeChips.length > 0 ? (
           <div className={styles.chipsScrollArea}>
-            {regionCities.map((city) => {
+            {activeChips.map((city) => {
               const isActive = city.name === selectedCity;
               return (
                 <button

@@ -3,7 +3,7 @@
 
 import React, { useEffect } from 'react';
 import dynamic from 'next/dynamic';
-import { motion, AnimatePresence } from 'framer-motion';
+import { motion } from 'framer-motion';
 import { CrisisHeader } from '@/components/analytics/Header';
 import { RegionCityBar } from '@/components/analytics/RegionCityBar';
 import { MacroSvgMap } from '@/components/map/MacroSvgMap';
@@ -32,6 +32,9 @@ export default function HomePage() {
   const {
     theme,
     selectedCity,
+    selectedFuel,
+    selectedBrand,
+    onlyAvailable,
     getFilteredStations,
     setSelectedStation,
     stationsViewMode,
@@ -83,41 +86,49 @@ export default function HomePage() {
 
         {selectedCity ? (
           stationsViewMode === 'list' ? (
-            <motion.section layout className={styles.cardsGrid}>
-              <AnimatePresence mode="popLayout">
-                {filteredStations.length > 0 ? (
-                  filteredStations.map((station) => (
-                    <StationCard
-                      key={station.id}
-                      station={station}
-                      onClick={() => setSelectedStation(station.id)}
-                    />
-                  ))
-                ) : (
-                  <motion.div
-                    initial={{ opacity: 0, y: 10 }}
-                    animate={{ opacity: 1, y: 0 }}
-                    exit={{ opacity: 0 }}
-                    className={styles.emptyState}
-                  >
-                    <div className={styles.emptyIconWrap}>
-                      <Fuel className="w-5 h-5" />
-                    </div>
-                    <h4 className={styles.emptyTitle}>Нет заправок с выбранными параметрами</h4>
-                    <p className={styles.emptyDesc}>
-                      Попробуйте выбрать другую марку топлива или сбросить фильтрацию по сети АЗС
-                    </p>
-                    <button
-                      type="button"
-                      onClick={handleResetFilters}
-                      className={styles.resetBtn}
-                    >
-                      Сбросить фильтры (выбрать АИ-95)
-                    </button>
-                  </motion.div>
-                )}
-              </AnimatePresence>
-            </motion.section>
+            filteredStations.length > 0 ? (
+              /* Плавный фейд всего списка при смене фильтров без скачков */
+              <motion.section
+                key={`${selectedCity}-${selectedFuel}-${selectedBrand}-${onlyAvailable}`}
+                initial={{ opacity: 0 }}
+                animate={{ opacity: 1 }}
+                transition={{ duration: 0.18, ease: 'easeOut' }}
+                className={styles.cardsGrid}
+              >
+                {filteredStations.map((station) => (
+                  <StationCard
+                    key={station.id}
+                    station={station}
+                    onClick={() => setSelectedStation(station.id)}
+                  />
+                ))}
+              </motion.section>
+            ) : (
+              /* Заглушка появляется сразу на месте сетки без ожидания ухода старых карточек */
+              <motion.div
+                initial={{ opacity: 0 }}
+                animate={{ opacity: 1 }}
+                transition={{ duration: 0.15 }}
+                className={styles.emptyState}
+              >
+                <div className={styles.emptyIconWrap}>
+                  <Fuel className="w-5 h-5" />
+                </div>
+                <h4 className={styles.emptyTitle}>
+                  Нет заправок с выбранными параметрами
+                </h4>
+                <p className={styles.emptyDesc}>
+                  Попробуйте выбрать другую марку топлива или сбросить фильтрацию по сети АЗС
+                </p>
+                <button
+                  type="button"
+                  onClick={handleResetFilters}
+                  className={styles.resetBtn}
+                >
+                  Сбросить фильтры (выбрать АИ-95)
+                </button>
+              </motion.div>
+            )
           ) : (
             <CityStationsMap />
           )
