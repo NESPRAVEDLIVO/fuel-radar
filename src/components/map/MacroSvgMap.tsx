@@ -98,7 +98,18 @@ export const MacroSvgMap: React.FC = () => {
     };
   }, [mapFuel, getPriceForRegion]);
 
-  // Функция применения цветовой раскраски ко всем регионам
+  // Расчет цены и процента смещения для выбранного региона на шкале
+  const selectedRegionPrice = useMemo(() => {
+    if (!selectedCardRegion) return null;
+    return getPriceForRegion(selectedCardRegion, mapFuel);
+  }, [selectedCardRegion, mapFuel, getPriceForRegion]);
+
+  const markerPercent = useMemo(() => {
+    if (selectedRegionPrice === null || maxPrice === minPrice) return null;
+    const pct = ((selectedRegionPrice - minPrice) / (maxPrice - minPrice)) * 100;
+    return Math.max(0, Math.min(100, pct));
+  }, [selectedRegionPrice, minPrice, maxPrice]);
+
   const applyMapColors = useCallback(
     (rootNode: Element | null, fuelMode: MapFuelMode, min: number, max: number, isLight: boolean) => {
       if (!rootNode) return;
@@ -154,7 +165,6 @@ export const MacroSvgMap: React.FC = () => {
     }
   }, [theme]);
 
-  // Загрузка SVG с немедленным окрашиванием на первом кадре (предотвращает черную карту)
   useEffect(() => {
     const mapNode = mapContainerRef.current;
     const canvasNode = canvasRef.current;
@@ -177,7 +187,6 @@ export const MacroSvgMap: React.FC = () => {
         svg.setAttribute('viewBox', '0 0 1000 600');
         svg.setAttribute('preserveAspectRatio', 'xMidYMid meet');
 
-        // Создаем оверлеи
         const selectedOverlay = document.createElementNS('http://www.w3.org/2000/svg', 'path');
         selectedOverlay.setAttribute('id', 'map-selected-overlay');
         selectedOverlay.setAttribute('fill', 'none');
@@ -196,7 +205,6 @@ export const MacroSvgMap: React.FC = () => {
         hoverOverlay.style.display = 'none';
         svg.appendChild(hoverOverlay);
 
-        // Применяем цвета СРАЗУ же при инъекции в DOM
         applyMapColors(svg, mapFuel, minPrice, maxPrice, theme === 'light');
 
         let currentHoverPath: SVGPathElement | null = null;
@@ -306,7 +314,6 @@ export const MacroSvgMap: React.FC = () => {
       });
   }, [theme, mapFuel, minPrice, maxPrice, applyMapColors, setSelectedRegion, setSelectedCity]);
 
-  // Реактивное обновление цветов при смене марки топлива или темы
   useEffect(() => {
     const mapNode = mapContainerRef.current;
     if (!mapNode || !svgLoadedRef.current) return;
@@ -400,11 +407,27 @@ export const MacroSvgMap: React.FC = () => {
           className="w-full h-full flex items-center justify-center pointer-events-auto"
         />
 
+        {/* Шкала цен с интерактивным бегунком выбранного региона */}
         <div className={styles.gradientLegend}>
           <span className={styles.legendFuelLabel}>{fuelLabels[mapFuel]}:</span>
           <div className={styles.legendBarWrapper}>
             <span className={styles.legendPriceVal}>{minPrice.toFixed(2)} ₽</span>
-            <div className={styles.legendBar} style={{ background: legendGradient }} />
+            
+            <div className={styles.legendBar} style={{ background: legendGradient }}>
+              {/* Если регион выбран — рисуем динамический маркер */}
+              {markerPercent !== null && (
+                <div
+                  className={styles.legendMarker}
+                  style={{ left: `${markerPercent}%` }}
+                >
+                  <div className={styles.legendMarkerBadge}>
+                    {selectedRegionPrice?.toFixed(2)} ₽
+                  </div>
+                  <div className={styles.legendMarkerPin} />
+                </div>
+              )}
+            </div>
+
             <span className={styles.legendPriceVal}>{maxPrice.toFixed(2)} ₽</span>
           </div>
         </div>
@@ -449,7 +472,7 @@ export const MacroSvgMap: React.FC = () => {
           </div>
         )}
 
-        {/* Плавающее окно с 4 плитками без диаграммы */}
+        {/* Плавающее окно региона */}
         <AnimatePresence>
           {selectedCardRegion && (
             <motion.div
@@ -480,7 +503,6 @@ export const MacroSvgMap: React.FC = () => {
 
               <div className={styles.sectionHeading}>Текущие цены:</div>
 
-              {/* Сетка из 4 плиток: 92, 95, 100, ДТ с подсветкой активного топлива */}
               <div className={styles.cardPricesGrid}>
                 <div
                   className={`${styles.cardPriceTile} ${
