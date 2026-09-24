@@ -380,7 +380,7 @@ export const MacroSvgMap: React.FC = () => {
       <div className={styles.controlsBar}>
         <div>
           <h2 className={styles.title}>
-            Цены на топливо по субъектам РФ ({fuelLabels[mapFuel]})
+            Региональные индексы розничных цен на топливо по субъектам РФ ({fuelLabels[mapFuel]})
           </h2>
           <p className={styles.subtitle}>
             Интерактивная карта 89 регионов. Нажмите на субъект для открытия карточки с ценами
@@ -508,7 +508,7 @@ export const MacroSvgMap: React.FC = () => {
                 </button>
               </div>
 
-              <div className={styles.sectionHeading}>Текущие цены:</div>
+              <div className={styles.sectionHeading}>Средняя цена:</div>
 
               <div className={styles.cardPricesGrid}>
                 <div
