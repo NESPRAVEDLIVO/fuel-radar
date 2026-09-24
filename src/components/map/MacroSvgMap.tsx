@@ -4,7 +4,7 @@
 import React, { useEffect, useRef, useState, useMemo, useCallback } from 'react';
 import { motion, AnimatePresence } from 'framer-motion';
 import { useFuelStore } from '@/store/useFuelStore';
-import { ALL_RUSSIA_REGIONS, RegionPriceInfo } from '@/data/allRegionsData';
+import { ALL_RUSSIA_REGIONS, RegionPriceInfo, OMT_DATE } from '@/data/allRegionsData';
 import { TrendingUp, ZoomIn, X } from 'lucide-react';
 import styles from './MacroSvgMap.module.css';
 
@@ -24,7 +24,7 @@ function interpolateColor(color1: number[], color2: number[], factor: number): s
 }
 
 function getRegionColor(val: number, min: number, max: number, isLight: boolean): string {
-  if (min === max || isNaN(val)) {
+  if (min === max || isNaN(val) || val <= 0) {
     return isLight ? '#e11d48' : '#be123c';
   }
 
@@ -41,9 +41,9 @@ function getRegionColor(val: number, min: number, max: number, isLight: boolean)
       return interpolateColor(cMid, cHigh, (t - 0.5) * 2);
     }
   } else {
-    const cLow = [251, 146, 60];
-    const cMid = [190, 18, 60];
-    const cHigh = [76, 5, 25];
+    const cLow = [251, 146, 60];  // оранжевый
+    const cMid = [190, 18, 60];   // рубин
+    const cHigh = [76, 5, 25];    // темное вино
 
     if (t < 0.5) {
       return interpolateColor(cLow, cMid, t * 2);
@@ -51,6 +51,11 @@ function getRegionColor(val: number, min: number, max: number, isLight: boolean)
       return interpolateColor(cMid, cHigh, (t - 0.5) * 2);
     }
   }
+}
+
+function formatPrice(val?: number): string {
+  if (!val || val <= 0) return '—';
+  return `${val.toFixed(2)} ₽`;
 }
 
 export const MacroSvgMap: React.FC = () => {
@@ -73,11 +78,12 @@ export const MacroSvgMap: React.FC = () => {
   const getPriceForRegion = useCallback((info: RegionPriceInfo, mode: MapFuelMode): number => {
     if (mode === 'ai92') return info.prices.ai92;
     if (mode === 'ai95') return info.prices.ai95;
-    if (mode === 'ai100') return info.prices.ai100 || Number((info.prices.ai95 * 1.18).toFixed(2));
+    if (mode === 'ai100') return info.prices.ai100 || (info.prices.ai95 > 0 ? Number((info.prices.ai95 * 1.18).toFixed(2)) : 0);
     if (mode === 'dt') return info.prices.dt;
     return info.prices.ai95;
   }, []);
 
+  // Диапазон цен рассчитывается строго по реальным ненулевым значениям
   const { minPrice, maxPrice } = useMemo(() => {
     const values: number[] = [];
     Object.values(ALL_RUSSIA_REGIONS).forEach((item) => {
@@ -85,7 +91,7 @@ export const MacroSvgMap: React.FC = () => {
       if (p > 0) values.push(p);
     });
 
-    if (values.length === 0) return { minPrice: 52, maxPrice: 85 };
+    if (values.length === 0) return { minPrice: 60, maxPrice: 90 };
     return {
       minPrice: Math.min(...values),
       maxPrice: Math.max(...values),
@@ -98,7 +104,7 @@ export const MacroSvgMap: React.FC = () => {
   }, [selectedCardRegion, mapFuel, getPriceForRegion]);
 
   const markerPercent = useMemo(() => {
-    if (selectedRegionPrice === null || maxPrice === minPrice) return null;
+    if (selectedRegionPrice === null || selectedRegionPrice <= 0 || maxPrice === minPrice) return null;
     const pct = ((selectedRegionPrice - minPrice) / (maxPrice - minPrice)) * 100;
     return Math.max(0, Math.min(100, pct));
   }, [selectedRegionPrice, minPrice, maxPrice]);
@@ -121,9 +127,14 @@ export const MacroSvgMap: React.FC = () => {
         const info = ALL_RUSSIA_REGIONS[code];
         if (info) {
           const price = getPriceForRegion(info, fuelMode);
-          path.setAttribute('fill', getRegionColor(price, min, max, isLight));
+          if (price > 0) {
+            path.setAttribute('fill', getRegionColor(price, min, max, isLight));
+          } else {
+            // Если по субъекту нет данных в ОМТ
+            path.setAttribute('fill', isLight ? '#e2e8f0' : '#27272a');
+          }
         } else {
-          path.setAttribute('fill', isLight ? '#e2e8f0' : '#3f3f46');
+          path.setAttribute('fill', isLight ? '#e2e8f0' : '#27272a');
         }
 
         path.setAttribute('stroke', defaultStroke);
@@ -349,7 +360,6 @@ export const MacroSvgMap: React.FC = () => {
     setSelectedRegion('');
   };
 
-  // Плавный скролл к блоку выбора городов без навязывания автоматического города
   const handleScrollToStations = () => {
     const target =
       document.getElementById('region-city-bar') ||
@@ -362,16 +372,10 @@ export const MacroSvgMap: React.FC = () => {
       const y = target.getBoundingClientRect().top + window.pageYOffset + yOffset;
       window.scrollTo({ top: y, behavior: 'smooth' });
     } else {
-      const mapSection = canvasRef.current?.closest('section');
-      if (mapSection) {
-        const targetY = mapSection.offsetTop + mapSection.offsetHeight;
-        window.scrollTo({ top: targetY - 20, behavior: 'smooth' });
-      } else {
-        window.scrollTo({
-          top: window.innerHeight * 0.85,
-          behavior: 'smooth',
-        });
-      }
+      window.scrollTo({
+        top: window.innerHeight * 0.85,
+        behavior: 'smooth',
+      });
     }
   };
 
@@ -380,7 +384,7 @@ export const MacroSvgMap: React.FC = () => {
       <div className={styles.controlsBar}>
         <div>
           <h2 className={styles.title}>
-            Региональные индексы розничных цен на топливо по субъектам РФ ({fuelLabels[mapFuel]})
+            Цены на топливо по субъектам РФ ({fuelLabels[mapFuel]})
           </h2>
           <p className={styles.subtitle}>
             Интерактивная карта 89 регионов. Нажмите на субъект для открытия карточки с ценами
@@ -430,7 +434,7 @@ export const MacroSvgMap: React.FC = () => {
                   style={{ left: `${markerPercent}%` }}
                 >
                   <div className={styles.legendMarkerBadge}>
-                    {selectedRegionPrice?.toFixed(2)} ₽
+                    {selectedRegionPrice ? `${selectedRegionPrice.toFixed(2)} ₽` : '—'}
                   </div>
                   <div className={styles.legendMarkerPin} />
                 </div>
@@ -450,26 +454,26 @@ export const MacroSvgMap: React.FC = () => {
             <div className={styles.priceList}>
               <div className={`${styles.priceRow} ${mapFuel === 'ai92' ? styles.priceRowActive : ''}`}>
                 <span className={styles.priceLabel}>АИ-92</span>
-                <span className={styles.priceVal}>{tooltip.region.prices.ai92.toFixed(2)} ₽</span>
+                <span className={styles.priceVal}>{formatPrice(tooltip.region.prices.ai92)}</span>
               </div>
               <div className={`${styles.priceRow} ${mapFuel === 'ai95' ? styles.priceRowActive : ''}`}>
                 <span className={styles.priceLabel}>АИ-95</span>
-                <span className={styles.priceVal}>{tooltip.region.prices.ai95.toFixed(2)} ₽</span>
+                <span className={styles.priceVal}>{formatPrice(tooltip.region.prices.ai95)}</span>
               </div>
               <div className={`${styles.priceRow} ${mapFuel === 'ai100' ? styles.priceRowActive : ''}`}>
                 <span className={styles.priceLabel}>АИ-100</span>
                 <span className={styles.priceVal}>
-                  {(tooltip.region.prices.ai100 || tooltip.region.prices.ai95 * 1.18).toFixed(2)} ₽
+                  {formatPrice(tooltip.region.prices.ai100 || (tooltip.region.prices.ai95 > 0 ? tooltip.region.prices.ai95 * 1.18 : 0))}
                 </span>
               </div>
               <div className={`${styles.priceRow} ${mapFuel === 'dt' ? styles.priceRowActive : ''}`}>
                 <span className={styles.priceLabel}>Дизель</span>
-                <span className={styles.priceVal}>{tooltip.region.prices.dt.toFixed(2)} ₽</span>
+                <span className={styles.priceVal}>{formatPrice(tooltip.region.prices.dt)}</span>
               </div>
 
               <div className={styles.trendMeta}>
                 <TrendingUp className="w-3.5 h-3.5 text-rose-500" />
-                <span>Индексы ОМТ benzup.ru · 21.09.2026</span>
+                <span>Индексы ОМТ benzup.ru · {OMT_DATE}</span>
               </div>
             </div>
 
@@ -496,7 +500,7 @@ export const MacroSvgMap: React.FC = () => {
               <div className={styles.cardDragHeader}>
                 <div className={styles.cardTitleBlock}>
                   <h3 className={styles.cardTitle}>{selectedCardRegion.name}</h3>
-                  <div className={styles.cardDate}>Данные на 21.09.2026 · Индексы ОМТ</div>
+                  <div className={styles.cardDate}>Данные на {OMT_DATE} · Индексы ОМТ</div>
                 </div>
                 <button
                   type="button"
@@ -508,55 +512,29 @@ export const MacroSvgMap: React.FC = () => {
                 </button>
               </div>
 
-              <div className={styles.sectionHeading}>Средняя цена:</div>
+              <div className={styles.sectionHeading}>Текущие цены:</div>
 
               <div className={styles.cardPricesGrid}>
-                <div
-                  className={`${styles.cardPriceTile} ${
-                    mapFuel === 'ai92' ? styles.cardPriceTileActive : ''
-                  }`}
-                >
+                <div className={`${styles.cardPriceTile} ${mapFuel === 'ai92' ? styles.cardPriceTileActive : ''}`}>
                   <div className={styles.tileLabel}>АИ-92</div>
-                  <div className={styles.tilePrice}>
-                    {selectedCardRegion.prices.ai92.toFixed(2)} ₽
-                  </div>
+                  <div className={styles.tilePrice}>{formatPrice(selectedCardRegion.prices.ai92)}</div>
                 </div>
 
-                <div
-                  className={`${styles.cardPriceTile} ${
-                    mapFuel === 'ai95' ? styles.cardPriceTileActive : ''
-                  }`}
-                >
+                <div className={`${styles.cardPriceTile} ${mapFuel === 'ai95' ? styles.cardPriceTileActive : ''}`}>
                   <div className={styles.tileLabel}>АИ-95</div>
-                  <div className={styles.tilePrice}>
-                    {selectedCardRegion.prices.ai95.toFixed(2)} ₽
-                  </div>
+                  <div className={styles.tilePrice}>{formatPrice(selectedCardRegion.prices.ai95)}</div>
                 </div>
 
-                <div
-                  className={`${styles.cardPriceTile} ${
-                    mapFuel === 'ai100' ? styles.cardPriceTileActive : ''
-                  }`}
-                >
+                <div className={`${styles.cardPriceTile} ${mapFuel === 'ai100' ? styles.cardPriceTileActive : ''}`}>
                   <div className={styles.tileLabel}>АИ-100</div>
                   <div className={styles.tilePrice}>
-                    {(
-                      selectedCardRegion.prices.ai100 ||
-                      selectedCardRegion.prices.ai95 * 1.18
-                    ).toFixed(2)}{' '}
-                    ₽
+                    {formatPrice(selectedCardRegion.prices.ai100 || (selectedCardRegion.prices.ai95 > 0 ? selectedCardRegion.prices.ai95 * 1.18 : 0))}
                   </div>
                 </div>
 
-                <div
-                  className={`${styles.cardPriceTile} ${
-                    mapFuel === 'dt' ? styles.cardPriceTileActive : ''
-                  }`}
-                >
+                <div className={`${styles.cardPriceTile} ${mapFuel === 'dt' ? styles.cardPriceTileActive : ''}`}>
                   <div className={styles.tileLabel}>Дизель</div>
-                  <div className={styles.tilePrice}>
-                    {selectedCardRegion.prices.dt.toFixed(2)} ₽
-                  </div>
+                  <div className={styles.tilePrice}>{formatPrice(selectedCardRegion.prices.dt)}</div>
                 </div>
               </div>
 

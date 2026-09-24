@@ -1,18 +1,19 @@
 // src/store/useFuelStore.ts
 import { create } from 'zustand';
 import { FuelType, GasStation } from '@/types/fuel';
-import { mockRegions } from '@/data/mockRegions';
+import { ALL_RUSSIA_REGIONS, RegionPriceInfo } from '@/data/allRegionsData';
 import { generateStationsForCity } from '@/data/mockStations';
 import { getCitiesForRegion, REGION_CITIES_MAP } from '@/data/citiesData';
 
-export type RegionItem = (typeof mockRegions)[0];
+export type RegionItem = RegionPriceInfo;
 
 interface FuelStore {
   theme: 'dark' | 'light';
   toggleTheme: () => void;
 
-  regions: typeof mockRegions;
+  regions: RegionPriceInfo[];
   selectedRegionId: string;
+  selectedRegion: string;
   selectedCity: string;
   viewMode: 'macro' | 'micro';
 
@@ -38,11 +39,19 @@ interface FuelStore {
 export const useFuelStore = create<FuelStore>((set, get) => ({
   theme: 'dark',
   toggleTheme: () =>
-    set((state) => ({ theme: state.theme === 'dark' ? 'light' : 'dark' })),
+    set((state) => {
+      const nextTheme = state.theme === 'dark' ? 'light' : 'dark';
+      if (typeof document !== 'undefined') {
+        document.documentElement.setAttribute('data-theme', nextTheme);
+      }
+      return { theme: nextTheme };
+    }),
 
-  regions: mockRegions,
+  // Список всех субъектов РФ с актуальными ценами ОМТ
+  regions: Object.values(ALL_RUSSIA_REGIONS),
   selectedRegionId: '',
-  selectedCity: '', // При старте город пустой
+  selectedRegion: '',
+  selectedCity: '',
   stations: [],
 
   viewMode: 'macro',
@@ -50,7 +59,7 @@ export const useFuelStore = create<FuelStore>((set, get) => ({
   setStationsViewMode: (mode) => set({ stationsViewMode: mode }),
 
   selectedStationId: null,
-  selectedFuel: 'ai92', // Стартовое топливо по умолчанию — АИ-92
+  selectedFuel: 'ai92',
   selectedBrand: 'all',
 
   setSelectedFuel: (fuel) => set({ selectedFuel: fuel }),
@@ -58,13 +67,20 @@ export const useFuelStore = create<FuelStore>((set, get) => ({
 
   setSelectedRegion: (regionId) => {
     if (!regionId) {
-      set({ selectedRegionId: '', selectedCity: '', stations: [], selectedStationId: null });
+      set({
+        selectedRegionId: '',
+        selectedRegion: '',
+        selectedCity: '',
+        stations: [],
+        selectedStationId: null,
+      });
       return;
     }
 
     set({
       selectedRegionId: regionId,
-      selectedCity: '', // Город НЕ выбирается при клике по региону
+      selectedRegion: regionId,
+      selectedCity: '',
       selectedStationId: null,
     });
   },
@@ -103,12 +119,14 @@ export const useFuelStore = create<FuelStore>((set, get) => ({
       );
       set({
         selectedRegionId: targetRegionId,
+        selectedRegion: targetRegionId,
         selectedCity: city,
         stations: [...stations, ...generated],
       });
     } else {
       set({
         selectedRegionId: targetRegionId || selectedRegionId,
+        selectedRegion: targetRegionId || selectedRegionId,
         selectedCity: city,
       });
     }

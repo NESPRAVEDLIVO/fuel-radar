@@ -1,3 +1,4 @@
+// src/components/analytics/RegionSelector.tsx
 'use client';
 
 import React from 'react';
@@ -91,3 +92,5 @@ export const RegionSelector: React.FC = () => {
     </div>
   );
 };
+
+export default RegionSelector;
