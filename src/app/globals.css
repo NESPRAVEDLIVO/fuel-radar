@@ -1,3 +1,4 @@
+/* src/app/globals.css */
 @tailwind base;
 @tailwind components;
 @tailwind utilities;
@@ -54,4 +55,79 @@ body {
 ::-webkit-scrollbar-thumb {
   background: var(--border-color);
   border-radius: 9999px;
+}
+
+/* ========================================================================== */
+/* СВЕТЛАЯ ТЕМА: КОНТРОЛЫ КАРТЫ СПРАВА СВЕРХУ (ЗУМ +/− И ГЕОЛОКАЦИЯ)          */
+/* ========================================================================== */
+
+/* 1. Внешние капсулы всех элементов в правом верхнем углу карты */
+[data-theme='light'] .leaflet-top.leaflet-right > div,
+[data-theme='light'] .leaflet-top.leaflet-right .leaflet-control,
+[data-theme='light'] .leaflet-top.leaflet-right [class*='zoom'],
+[data-theme='light'] [class*='zoom']:not([class*='pane']):not([class*='animated']) {
+  background-color: #ffffff !important;
+  background: #ffffff !important;
+  border: 1px solid #cbd5e1 !important;
+  box-shadow: 0 4px 14px rgba(15, 23, 42, 0.12) !important;
+  border-radius: 0.75rem !important;
+  overflow: hidden !important;
+}
+
+/* 2. Сами кнопки зума (+ и −) и их внутренности */
+[data-theme='light'] .leaflet-top.leaflet-right button,
+[data-theme='light'] .leaflet-top.leaflet-right a,
+[data-theme='light'] [class*='zoom']:not([class*='pane']):not([class*='animated']) button,
+[data-theme='light'] [class*='zoom']:not([class*='pane']):not([class*='animated']) a {
+  background-color: #ffffff !important;
+  background: #ffffff !important;
+  color: #0f172a !important;
+  fill: #0f172a !important;
+  border: none !important;
+  transition: background-color 0.15s ease, color 0.15s ease !important;
+}
+
+/* 3. Горизонтальный разделитель между кнопками + и − */
+[data-theme='light'] .leaflet-top.leaflet-right button:first-child,
+[data-theme='light'] .leaflet-top.leaflet-right a:first-child,
+[data-theme='light'] [class*='zoom']:not([class*='pane']):not([class*='animated']) button:first-child,
+[data-theme='light'] [class*='zoom']:not([class*='pane']):not([class*='animated']) a:first-child {
+  border-bottom: 1px solid #e2e8f0 !important;
+}
+
+/* 4. Наведение курсора (ховер) */
+[data-theme='light'] .leaflet-top.leaflet-right button:hover,
+[data-theme='light'] .leaflet-top.leaflet-right a:hover,
+[data-theme='light'] [class*='zoom']:not([class*='pane']):not([class*='animated']) button:hover,
+[data-theme='light'] [class*='zoom']:not([class*='pane']):not([class*='animated']) a:hover {
+  background-color: #f1f5f9 !important;
+  background: #f1f5f9 !important;
+  color: #0284c7 !important;
+}
+
+/* 5. Значки, плюсы, минусы и векторные иконки */
+[data-theme='light'] .leaflet-top.leaflet-right svg,
+[data-theme='light'] .leaflet-top.leaflet-right span,
+[data-theme='light'] [class*='zoom']:not([class*='pane']):not([class*='animated']) svg {
+  color: #0f172a !important;
+  stroke: #0f172a !important;
+}
+
+[data-theme='light'] .leaflet-top.leaflet-right button:hover svg,
+[data-theme='light'] .leaflet-top.leaflet-right a:hover svg,
+[data-theme='light'] [class*='zoom']:not([class*='pane']):not([class*='animated']) button:hover svg {
+  color: #0284c7 !important;
+  stroke: #0284c7 !important;
+}
+
+/* 6. Кнопка геолокации (стрелка под зумом) */
+[data-theme='light'] [class*='locateBtn'],
+[data-theme='light'] [class*='locateControl'],
+[data-theme='light'] [class*='geoBtn'],
+[data-theme='light'] [class*='mapControlBtn'] {
+  background-color: #ffffff !important;
+  border: 1px solid #cbd5e1 !important;
+  color: #0f172a !important;
+  box-shadow: 0 4px 14px rgba(15, 23, 42, 0.12) !important;
+  border-radius: 0.75rem !important;
 }
