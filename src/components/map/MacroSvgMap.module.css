@@ -688,3 +688,62 @@
   border-top: 1px solid #e2e8f0;
   color: #64748b;
 }
+
+/* Информационная плашка ОМТ слева снизу */
+.omtInfoBadge {
+  position: absolute;
+  bottom: 1rem;
+  left: 1rem;
+  display: inline-flex;
+  align-items: center;
+  gap: 0.45rem;
+  padding: 0.45rem 0.8rem;
+  border-radius: 0.6rem;
+  background-color: var(--bg-card, rgba(24, 24, 27, 0.85));
+  backdrop-filter: blur(10px);
+  -webkit-backdrop-filter: blur(10px);
+  border: 1px solid var(--border-color, rgba(63, 63, 70, 0.45));
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.12);
+  z-index: 10;
+  pointer-events: auto;
+  user-select: none;
+  transition: background-color 0.2s ease, border-color 0.2s ease;
+}
+
+.omtInfoDot {
+  width: 0.45rem;
+  height: 0.45rem;
+  border-radius: 9999px;
+  background-color: #3b82f6;
+  flex-shrink: 0;
+  box-shadow: 0 0 6px rgba(59, 130, 246, 0.6);
+}
+
+.omtInfoText {
+  position: absolute;
+  bottom: 1rem;
+  left: 1.25rem;
+  max-width: 20rem; /* max-w-xs */
+  font-size: 11px;  /* text-[11px] */
+  line-height: 1.375; /* leading-snug */
+  text-wrap: pretty; /* text-pretty */
+  color: var(--text-secondary, #71717a);
+  pointer-events: auto;
+  user-select: none;
+  z-index: 10;
+}
+
+@media (max-width: 768px) {
+  .omtInfoText {
+    bottom: 0.75rem;
+    left: 0.75rem;
+    max-width: 14rem;
+    font-size: 10px;
+  }
+}
+
+@media (max-width: 520px) {
+  .omtInfoText {
+    display: none;
+  }
+}
