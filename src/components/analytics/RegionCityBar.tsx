@@ -45,7 +45,8 @@ export const RegionCityBar: React.FC = () => {
       setSelectedCity('');
     }
 
-    const defaultCities = getCitiesForRegion(selectedRegionId, currentRegion.city);
+    // ИСПРАВЛЕНИЕ ТУТ: getCitiesForRegion вторым аргументом принимает лимит (число), либо ничего
+    const defaultCities = getCitiesForRegion(selectedRegionId, 30);
     setActiveChips(defaultCities);
   }, [selectedRegionId, currentRegion, setSelectedCity]);
 

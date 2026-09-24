@@ -7,7 +7,9 @@
   "build": "next build",
   "start": "next start",
   "lint": "next lint",
-  "sync:omt": "tsx scripts/fetch-omt.ts"
+  "sync:omt": "tsx scripts/fetch-omt.ts",
+  "sync:cities": "tsx scripts/fetch-cities.ts"
+  
 },
   "dependencies": {
     "@types/leaflet.markercluster": "^1.5.6",

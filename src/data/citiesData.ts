@@ -1,253 +1,70 @@
 // src/data/citiesData.ts
+import citiesJson from './citiesData.json';
 
 export interface CityInfo {
   name: string;
   lat: number;
   lon: number;
+  population?: number;
   isCapital?: boolean;
 }
 
-// ТОП-10 городов по численности населения для ключевых субъектов РФ
-export const REGION_CITIES_MAP: Record<string, CityInfo[]> = {
-  // Алтайский край (ТОП-10)
-  'RU-ALT': [
-    { name: 'Барнаул', lat: 53.3548, lon: 83.7698, isCapital: true },
-    { name: 'Бийск', lat: 52.5409, lon: 85.2197 },
-    { name: 'Рубцовск', lat: 51.5332, lon: 81.2066 },
-    { name: 'Новоалтайск', lat: 53.4116, lon: 83.9317 },
-    { name: 'Заринск', lat: 53.7058, lon: 84.9304 },
-    { name: 'Камень-на-Оби', lat: 53.7894, lon: 81.3444 },
-    { name: 'Славгород', lat: 52.9978, lon: 78.6447 },
-    { name: 'Алейск', lat: 52.4925, lon: 82.7797 },
-    { name: 'Яровое', lat: 52.9286, lon: 78.5772 },
-    { name: 'Горняк', lat: 50.9986, lon: 81.4678 },
-  ],
+// База всех городов РФ
+export const REGION_CITIES_MAP: Record<string, CityInfo[]> = citiesJson as Record<
+  string,
+  CityInfo[]
+>;
 
-  // Красноярский край (ТОП-10)
-  'RU-KYA': [
-    { name: 'Красноярск', lat: 56.0153, lon: 92.8932, isCapital: true },
-    { name: 'Норильск', lat: 69.3535, lon: 88.2027 },
-    { name: 'Ачинск', lat: 56.2694, lon: 90.4993 },
-    { name: 'Канск', lat: 56.2046, lon: 95.7061 },
-    { name: 'Железногорск', lat: 56.2514, lon: 93.5328 },
-    { name: 'Минусинск', lat: 53.7088, lon: 91.6872 },
-    { name: 'Зеленогорск', lat: 56.1136, lon: 94.5939 },
-    { name: 'Лесосибирск', lat: 58.2356, lon: 92.4828 },
-    { name: 'Назарово', lat: 56.0064, lon: 90.3908 },
-    { name: 'Шарыпово', lat: 55.3406, lon: 89.1869 },
-  ],
-
-  // Томская область (ТОП-10)
-  'RU-TOM': [
-    { name: 'Томск', lat: 56.4977, lon: 84.9744, isCapital: true },
-    { name: 'Северск', lat: 56.6014, lon: 84.8519 },
-    { name: 'Стрежевой', lat: 60.7333, lon: 77.5889 },
-    { name: 'Колпашево', lat: 58.3131, lon: 82.9089 },
-    { name: 'Асино', lat: 57.0017, lon: 86.1558 },
-    { name: 'Мельниково', lat: 56.5564, lon: 84.0044 },
-    { name: 'Кожевниково', lat: 56.2589, lon: 83.9933 },
-    { name: 'Белый Яр', lat: 58.4486, lon: 85.0322 },
-    { name: 'Тогур', lat: 58.3619, lon: 82.8364 },
-    { name: 'Зырянское', lat: 56.9786, lon: 86.6711 },
-  ],
-
-  // Тюменская область (ТОП-10)
-  'RU-TYU': [
-    { name: 'Тюмень', lat: 57.153, lon: 65.5343, isCapital: true },
-    { name: 'Тобольск', lat: 58.198, lon: 68.254 },
-    { name: 'Ишим', lat: 56.112, lon: 69.497 },
-    { name: 'Ялуторовск', lat: 56.653, lon: 66.311 },
-    { name: 'Заводоуковск', lat: 56.503, lon: 66.552 },
-    { name: 'Боровский', lat: 57.0378, lon: 65.7172 },
-    { name: 'Винзили', lat: 56.9575, lon: 65.7667 },
-    { name: 'Голышманово', lat: 56.3933, lon: 68.375 },
-    { name: 'Богандинский', lat: 56.9011, lon: 65.8978 },
-    { name: 'Омутинский', lat: 56.4528, lon: 67.6833 },
-  ],
-
-  // Москва и агломерация (ТОП-10)
-  'RU-MOW': [
-    { name: 'Москва', lat: 55.7558, lon: 37.6173, isCapital: true },
-    { name: 'Зеленоград', lat: 55.9875, lon: 37.1934 },
-    { name: 'Троицк', lat: 55.4851, lon: 37.3061 },
-    { name: 'Щербинка', lat: 55.5094, lon: 37.5658 },
-    { name: 'Московский', lat: 55.5975, lon: 37.3517 },
-    { name: 'Коммунарка', lat: 55.5719, lon: 37.4839 },
-    { name: 'Солнцево', lat: 55.6508, lon: 37.3917 },
-    { name: 'Митино', lat: 55.8458, lon: 37.3619 },
-    { name: 'Бутово', lat: 55.5489, lon: 37.5458 },
-    { name: 'Внуково', lat: 55.6067, lon: 37.2889 },
-  ],
-
-  // Московская область (ТОП-10)
-  'RU-MOS': [
-    { name: 'Балашиха', lat: 55.7963, lon: 37.9381, isCapital: true },
-    { name: 'Подольск', lat: 55.4312, lon: 37.5457 },
-    { name: 'Химки', lat: 55.8893, lon: 37.4449 },
-    { name: 'Мытищи', lat: 55.9116, lon: 37.7308 },
-    { name: 'Королёв', lat: 55.9142, lon: 37.8256 },
-    { name: 'Люберцы', lat: 55.6775, lon: 37.8931 },
-    { name: 'Красногорск', lat: 55.8314, lon: 37.3297 },
-    { name: 'Электросталь', lat: 55.7892, lon: 38.4419 },
-    { name: 'Коломна', lat: 55.0939, lon: 38.7683 },
-    { name: 'Одинцово', lat: 55.6789, lon: 37.2642 },
-  ],
-
-  // Санкт-Петербург (ТОП-10)
-  'RU-SPE': [
-    { name: 'Санкт-Петербург', lat: 59.9343, lon: 30.3351, isCapital: true },
-    { name: 'Колпино', lat: 59.7439, lon: 30.5989 },
-    { name: 'Пушкин', lat: 59.7188, lon: 30.4137 },
-    { name: 'Петергоф', lat: 59.8837, lon: 29.9079 },
-    { name: 'Красное Село', lat: 59.7297, lon: 30.0864 },
-    { name: 'Ломоносов', lat: 59.9119, lon: 29.7719 },
-    { name: 'Кронштадт', lat: 59.9969, lon: 29.7644 },
-    { name: 'Сестрорецк', lat: 60.0983, lon: 29.9686 },
-    { name: 'Зеленогорск', lat: 60.1983, lon: 29.7042 },
-    { name: 'Павловск', lat: 59.6833, lon: 30.4333 },
-  ],
-
-  // Свердловская область (ТОП-10)
-  'RU-SVE': [
-    { name: 'Екатеринбург', lat: 56.8389, lon: 60.6057, isCapital: true },
-    { name: 'Нижний Тагил', lat: 57.9194, lon: 59.965 },
-    { name: 'Каменск-Уральский', lat: 56.4185, lon: 61.9163 },
-    { name: 'Первоуральск', lat: 56.9083, lon: 59.9431 },
-    { name: 'Серов', lat: 59.6033, lon: 60.5786 },
-    { name: 'Новоуральск', lat: 57.2458, lon: 60.0833 },
-    { name: 'Верхняя Пышма', lat: 56.9744, lon: 60.5806 },
-    { name: 'Асбест', lat: 57.0094, lon: 61.4644 },
-    { name: 'Ревда', lat: 56.8014, lon: 59.9306 },
-    { name: 'Полевской', lat: 56.4528, lon: 60.1878 },
-  ],
-
-  // Республика Татарстан (ТОП-10)
-  'RU-TA': [
-    { name: 'Казань', lat: 55.7887, lon: 49.1221, isCapital: true },
-    { name: 'Набережные Челны', lat: 55.7437, lon: 52.4082 },
-    { name: 'Нижнекамск', lat: 55.6366, lon: 51.8219 },
-    { name: 'Альметьевск', lat: 54.9014, lon: 52.2974 },
-    { name: 'Зеленодольск', lat: 55.8544, lon: 48.5133 },
-    { name: 'Бугульма', lat: 54.5367, lon: 52.7964 },
-    { name: 'Елабуга', lat: 55.7608, lon: 52.0494 },
-    { name: 'Лениногорск', lat: 54.5986, lon: 52.4578 },
-    { name: 'Чистополь', lat: 55.3628, lon: 50.6436 },
-    { name: 'Заинск', lat: 55.2972, lon: 52.0164 },
-  ],
-
-  // Краснодарский край (ТОП-10)
-  'RU-KDA': [
-    { name: 'Краснодар', lat: 45.0355, lon: 38.9753, isCapital: true },
-    { name: 'Сочи', lat: 43.6028, lon: 39.7342 },
-    { name: 'Новороссийск', lat: 44.7154, lon: 37.7619 },
-    { name: 'Армавир', lat: 44.9969, lon: 41.1258 },
-    { name: 'Ейск', lat: 46.7056, lon: 38.2739 },
-    { name: 'Кропоткин', lat: 45.4333, lon: 40.5667 },
-    { name: 'Геленджик', lat: 44.5611, lon: 38.0767 },
-    { name: 'Анапа', lat: 44.8948, lon: 37.3163 },
-    { name: 'Славянск-на-Кубани', lat: 45.2575, lon: 38.125 },
-    { name: 'Туапсе', lat: 44.0989, lon: 39.075 },
-  ],
-
-  // Новосибирская область (ТОП-10)
-  'RU-NVS': [
-    { name: 'Новосибирск', lat: 55.0084, lon: 82.9357, isCapital: true },
-    { name: 'Бердск', lat: 54.7578, lon: 83.1064 },
-    { name: 'Искитим', lat: 54.6344, lon: 83.3056 },
-    { name: 'Куйбышев', lat: 55.45, lon: 78.3 },
-    { name: 'Барабинск', lat: 55.3556, lon: 78.3556 },
-    { name: 'Карасук', lat: 53.7333, lon: 78.0333 },
-    { name: 'Обь', lat: 54.9833, lon: 82.7167 },
-    { name: 'Татарск', lat: 55.2167, lon: 75.9833 },
-    { name: 'Тогучин', lat: 55.2333, lon: 84.3833 },
-    { name: 'Черепаново', lat: 54.2167, lon: 83.3833 },
-  ],
-
-  // Республика Саха (Якутия) (ТОП-10)
-  'RU-SA': [
-    { name: 'Якутск', lat: 62.0355, lon: 129.6755, isCapital: true },
-    { name: 'Нерюнгри', lat: 56.6711, lon: 124.7214 },
-    { name: 'Мирный', lat: 62.5353, lon: 113.961 },
-    { name: 'Ленск', lat: 60.7167, lon: 114.9333 },
-    { name: 'Алдан', lat: 58.6033, lon: 125.3888 },
-    { name: 'Удачный', lat: 66.4167, lon: 112.4 },
-    { name: 'Вилюйск', lat: 63.75, lon: 121.6167 },
-    { name: 'Нюрба', lat: 63.2833, lon: 118.3333 },
-    { name: 'Покровск', lat: 61.4833, lon: 129.1333 },
-    { name: 'Олёкминск', lat: 60.3833, lon: 120.4333 },
-  ],
-
-  // Ханты-Мансийский АО — Югра (ТОП-10)
-  'RU-KHM': [
-    { name: 'Сургут', lat: 61.254, lon: 73.3962, isCapital: true },
-    { name: 'Нижневартовск', lat: 60.9385, lon: 76.5589 },
-    { name: 'Нефтеюганск', lat: 61.0998, lon: 72.6027 },
-    { name: 'Ханты-Мансийск', lat: 61.0025, lon: 69.0186 },
-    { name: 'Когалым', lat: 62.2656, lon: 74.4789 },
-    { name: 'Нягань', lat: 62.1411, lon: 65.3944 },
-    { name: 'Мегион', lat: 61.0333, lon: 76.1 },
-    { name: 'Радужный', lat: 62.1333, lon: 77.4667 },
-    { name: 'Лангепас', lat: 61.25, lon: 75.1833 },
-    { name: 'Пыть-Ях', lat: 60.75, lon: 72.7833 },
-  ],
-
-  // Ямало-Ненецкий АО (ТОП-10)
-  'RU-YAN': [
-    { name: 'Новый Уренгой', lat: 66.0843, lon: 76.6808, isCapital: true },
-    { name: 'Ноябрьск', lat: 63.1974, lon: 75.4509 },
-    { name: 'Салехард', lat: 66.5299, lon: 66.6145 },
-    { name: 'Надым', lat: 65.5333, lon: 72.5167 },
-    { name: 'Муравленко', lat: 63.7833, lon: 74.5 },
-    { name: 'Губкинский', lat: 64.4333, lon: 76.5 },
-    { name: 'Лабытнанги', lat: 66.65, lon: 66.4 },
-    { name: 'Тарко-Сале', lat: 64.9167, lon: 77.7833 },
-    { name: 'Пангоды', lat: 65.85, lon: 74.4833 },
-    { name: 'Уренгой', lat: 65.9667, lon: 78.3667 },
-  ],
-
-  // Челябинская область (ТОП-10)
-  'RU-CHE': [
-    { name: 'Челябинск', lat: 55.1644, lon: 61.4368, isCapital: true },
-    { name: 'Магнитогорск', lat: 53.4186, lon: 58.9739 },
-    { name: 'Златоуст', lat: 55.1711, lon: 59.6508 },
-    { name: 'Миасс', lat: 55.0458, lon: 60.1083 },
-    { name: 'Копейск', lat: 55.1167, lon: 61.6167 },
-    { name: 'Озёрск', lat: 55.7564, lon: 60.7028 },
-    { name: 'Троицк', lat: 54.0833, lon: 61.5667 },
-    { name: 'Снежинск', lat: 56.0833, lon: 60.7333 },
-    { name: 'Сатка', lat: 55.05, lon: 59.05 },
-    { name: 'Чебаркуль', lat: 54.9833, lon: 60.3667 },
-  ],
-
-  // Ростовская область (ТОП-10)
-  'RU-ROV': [
-    { name: 'Ростов-на-Дону', lat: 47.2357, lon: 39.7015, isCapital: true },
-    { name: 'Таганрог', lat: 47.2362, lon: 38.8969 },
-    { name: 'Шахты', lat: 47.7086, lon: 40.2158 },
-    { name: 'Новочеркасск', lat: 47.4222, lon: 40.0939 },
-    { name: 'Волгодонск', lat: 47.5139, lon: 42.1528 },
-    { name: 'Батайск', lat: 47.1397, lon: 39.7519 },
-    { name: 'Новошахтинск', lat: 47.7594, lon: 39.9328 },
-    { name: 'Каменск-Шахтинский', lat: 48.3167, lon: 40.2667 },
-    { name: 'Азов', lat: 47.1111, lon: 39.4236 },
-    { name: 'Гуково', lat: 48.05, lon: 39.9333 },
-  ],
+// Нормализация ID регионов для обратной совместимости
+const REGION_ID_NORM: Record<string, string> = {
+  'khmao-yugra': 'RU-KHM',
+  'tyumen-obl': 'RU-TYU',
+  'sverdlovsk-obl': 'RU-SVE',
+  'moscow-region': 'RU-MOW',
+  'RU-DON': 'RU-DNR',
+  'RU-LUG': 'RU-LNR',
+  'RU-ZO': 'RU-ZAP',
+  'RU-HRS': 'RU-KHE',
 };
 
-// Безопасное получение списка городов региона
-export function getCitiesForRegion(regionId: string, defaultCityName?: string): CityInfo[] {
-  const list = REGION_CITIES_MAP[regionId];
-  if (list && list.length > 0) {
-    return list;
+// Топ-10 мегаполисов России
+export const CITIES_TOP10: CityInfo[] = [
+  { name: 'Москва', lat: 55.7558, lon: 37.6173, isCapital: true },
+  { name: 'Санкт-Петербург', lat: 59.9343, lon: 30.3351, isCapital: true },
+  { name: 'Новосибирск', lat: 55.0084, lon: 82.9357, isCapital: true },
+  { name: 'Екатеринбург', lat: 56.8389, lon: 60.6057, isCapital: true },
+  { name: 'Казань', lat: 55.7887, lon: 49.1221, isCapital: true },
+  { name: 'Нижний Новгород', lat: 56.3269, lon: 44.0059, isCapital: true },
+  { name: 'Челябинск', lat: 55.1644, lon: 61.4368, isCapital: true },
+  { name: 'Красноярск', lat: 56.0153, lon: 92.8932, isCapital: true },
+  { name: 'Самара', lat: 53.1959, lon: 50.1002, isCapital: true },
+  { name: 'Уфа', lat: 54.7388, lon: 55.9721, isCapital: true },
+];
+
+// Получить города конкретного региона
+export function getCitiesForRegion(regionId: string, limit: number = 30): CityInfo[] {
+  if (!regionId) return [];
+  const canonical = REGION_ID_NORM[regionId] || regionId;
+  const list = REGION_CITIES_MAP[canonical] || REGION_CITIES_MAP[regionId] || [];
+  return list.slice(0, limit);
+}
+
+// Быстрый поиск координат города
+export function findCityByName(cityName: string, targetRegionId?: string): CityInfo | null {
+  if (!cityName) return null;
+  const clean = cityName.toLowerCase().trim();
+
+  if (targetRegionId) {
+    const canonical = REGION_ID_NORM[targetRegionId] || targetRegionId;
+    const list = REGION_CITIES_MAP[canonical] || [];
+    const inRegion = list.find((c) => c.name.toLowerCase() === clean);
+    if (inRegion) return inRegion;
   }
 
-  const fallbackName = defaultCityName || 'Главный город';
-  return [
-    {
-      name: fallbackName,
-      lat: 56.0,
-      lon: 60.0,
-      isCapital: true,
-    },
-  ];
+  for (const list of Object.values(REGION_CITIES_MAP)) {
+    const found = list.find((c) => c.name.toLowerCase() === clean);
+    if (found) return found;
+  }
+
+  return null;
 }
