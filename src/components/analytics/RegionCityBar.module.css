@@ -10,6 +10,7 @@
   border-radius: 1.25rem;
   padding: 1rem 1.25rem;
   box-shadow: 0 10px 30px rgba(0, 0, 0, 0.4);
+  transition: background-color 0.2s ease, border-color 0.2s ease, box-shadow 0.2s ease;
 }
 
 .topRow {
@@ -33,9 +34,6 @@
   min-width: 0;
 }
 
-/* ======================================================== */
-/* ЗЕЛЕНЫЙ КРУГЛЫЙ ЗНАЧОК (В ТОЧНОСТИ КАК НА НИЖНЕМ ФОТО)   */
-/* ======================================================== */
 .regionIconWrap {
   width: 2.35rem;
   height: 2.35rem;
@@ -86,7 +84,6 @@
   text-overflow: ellipsis;
 }
 
-/* Поисковая строка */
 .searchWrapper {
   position: relative;
   width: 100%;
@@ -158,7 +155,7 @@
   color: #ffffff;
 }
 
-/* Выпадающий список поиска */
+/* ВЫПАДАЮЩИЙ СПИСОК ГОРОДОВ */
 .dropdown {
   position: absolute;
   top: calc(100% + 0.5rem);
@@ -220,7 +217,6 @@
   color: #71717a;
 }
 
-/* Нижняя строка: список городов */
 .bottomRow {
   display: flex;
   align-items: center;
@@ -279,4 +275,115 @@
   color: #34d399;
   border-color: #10b981;
   box-shadow: 0 0 10px rgba(16, 185, 129, 0.25);
+}
+
+/* ========================================================================== */
+/* СВЕТЛАЯ ТЕМА: ТОЛЬКО ДЛЯ [data-theme='light']                              */
+/* ========================================================================== */
+
+:global([data-theme='light']) .container {
+  background-color: #ffffff;
+  border: 1px solid #e2e8f0;
+  box-shadow: 0 4px 20px rgba(15, 23, 42, 0.05);
+}
+
+:global([data-theme='light']) .regionIconWrap {
+  background-color: #ecfdf5;
+  color: #059669;
+  border: 1px solid #a7f3d0;
+  box-shadow: 0 0 12px rgba(16, 185, 129, 0.1);
+}
+
+:global([data-theme='light']) .regionIconWrap svg {
+  stroke: #059669;
+}
+
+:global([data-theme='light']) .regionName {
+  color: #0f172a;
+}
+
+:global([data-theme='light']) .regionLabel,
+:global([data-theme='light']) .chipsLabel {
+  color: #64748b;
+}
+
+:global([data-theme='light']) .bottomRow {
+  border-top: 1px solid #f1f5f9;
+}
+
+:global([data-theme='light']) .input {
+  background-color: #f8fafc;
+  border: 1px solid #cbd5e1;
+  color: #0f172a;
+}
+
+:global([data-theme='light']) .input::placeholder {
+  color: #94a3b8;
+}
+
+:global([data-theme='light']) .input:focus {
+  background-color: #ffffff;
+  border-color: #0284c7;
+  box-shadow: 0 0 0 3px rgba(2, 132, 199, 0.15);
+}
+
+:global([data-theme='light']) .searchIcon {
+  color: #94a3b8;
+}
+
+:global([data-theme='light']) .clearBtn {
+  background-color: #e2e8f0;
+  color: #64748b;
+}
+
+:global([data-theme='light']) .clearBtn:hover {
+  background-color: #cbd5e1;
+  color: #0f172a;
+}
+
+/* Выпадающий список поиска городов в светлой теме */
+:global([data-theme='light']) .dropdown {
+  background-color: #ffffff;
+  border: 1px solid #cbd5e1;
+  box-shadow: 0 12px 30px rgba(15, 23, 42, 0.12);
+}
+
+:global([data-theme='light']) .dropdownItem {
+  color: #0f172a;
+}
+
+:global([data-theme='light']) .dropdownItem:hover {
+  background-color: #f1f5f9;
+}
+
+:global([data-theme='light']) .dropdownItemActive {
+  background-color: #ecfdf5;
+  color: #047857;
+}
+
+:global([data-theme='light']) .itemRegionTag {
+  color: #64748b;
+}
+
+:global([data-theme='light']) .noResults {
+  color: #94a3b8;
+}
+
+/* Чипы городов в светлой теме */
+:global([data-theme='light']) .cityChip {
+  background-color: #f8fafc;
+  border: 1px solid #e2e8f0;
+  color: #475569;
+}
+
+:global([data-theme='light']) .cityChip:hover {
+  background-color: #e2e8f0;
+  color: #0f172a;
+}
+
+:global([data-theme='light']) .cityChipActive {
+  background-color: #ecfdf5;
+  border-color: #10b981;
+  color: #047857;
+  box-shadow: 0 2px 8px rgba(16, 185, 129, 0.2);
 }

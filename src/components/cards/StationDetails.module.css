@@ -221,7 +221,6 @@
   color: #ffffff;
 }
 
-/* Нижняя панель с кнопкой навигатора */
 .footer {
   padding: 0.875rem 1.25rem calc(0.875rem + env(safe-area-inset-bottom, 0px)) 1.25rem;
   background-color: #121820;
@@ -266,4 +265,92 @@
   font-size: 0.75rem;
   font-weight: 600;
   color: #334155;
+}
+
+/* ========================================================================== */
+/* СВЕТЛАЯ ТЕМА: ВЫДВИЖНОЕ ОКНО ДЕТАЛЕЙ АЗС                                   */
+/* ========================================================================== */
+
+:global([data-theme='light']) .overlay {
+  background-color: rgba(15, 23, 42, 0.35);
+  backdrop-filter: blur(4px);
+}
+
+:global([data-theme='light']) .drawer {
+  background-color: #ffffff;
+  border-top: 1px solid #e2e8f0;
+  box-shadow: 0 -10px 40px rgba(15, 23, 42, 0.12);
+}
+
+@media (min-width: 768px) {
+  :global([data-theme='light']) .drawer {
+    border-top: none;
+    border-left: 1px solid #e2e8f0;
+    box-shadow: -10px 0 35px rgba(15, 23, 42, 0.1);
+  }
+}
+
+:global([data-theme='light']) .dragHandle {
+  background-color: #cbd5e1;
+}
+
+:global([data-theme='light']) .dragHandleBar:hover .dragHandle {
+  background-color: #94a3b8;
+}
+
+:global([data-theme='light']) .header {
+  border-bottom: 1px solid #f1f5f9;
+}
+
+:global([data-theme='light']) .title {
+  color: #0f172a;
+}
+
+:global([data-theme='light']) .addressRow span {
+  color: #475569;
+}
+
+:global([data-theme='light']) .closeBtn {
+  background: #f1f5f9;
+  color: #64748b;
+}
+
+:global([data-theme='light']) .closeBtn:hover {
+  background: #e2e8f0;
+  color: #0f172a;
+}
+
+:global([data-theme='light']) .sectionTitle {
+  color: #64748b;
+}
+
+:global([data-theme='light']) .fuelItem {
+  background-color: #f8fafc;
+  border: 1px solid #e2e8f0;
+}
+
+:global([data-theme='light']) .fuelItemDisabled {
+  background-color: #f1f5f9;
+  opacity: 0.6;
+}
+
+:global([data-theme='light']) .fuelName {
+  color: #0f172a;
+}
+
+:global([data-theme='light']) .fuelAvailableTag {
+  color: #059669;
+}
+
+:global([data-theme='light']) .fuelUnavailableTag {
+  color: #64748b;
+}
+
+:global([data-theme='light']) .fuelPrice {
+  color: #0f172a;
+}
+
+:global([data-theme='light']) .footer {
+  background-color: #ffffff;
+  border-top: 1px solid #f1f5f9;
 }

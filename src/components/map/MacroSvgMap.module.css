@@ -460,6 +460,8 @@
   padding: 0.5rem 0.25rem;
   text-align: center;
   transition: all 0.2s ease;
+  cursor: default;
+  user-select: none;
 }
 
 .cardPriceTileActive {
@@ -514,4 +516,175 @@
 
 .goToStationsBtn:active {
   transform: scale(0.99);
+}
+
+/* ========================================================================== */
+/* СВЕТЛАЯ ТЕМА: ТОЛЬКО ДЛЯ [data-theme='light'] (ТЕМНАЯ ТЕМА НЕ ЗАТРАГИВАЕТСЯ) */
+/* ========================================================================== */
+
+:global([data-theme='light']) .section {
+  background-color: #f0f3f7;
+  border-bottom: 1px solid #e2e8f0;
+}
+
+:global([data-theme='light']) .title {
+  color: #0f172a;
+}
+
+:global([data-theme='light']) .subtitle {
+  color: #64748b;
+}
+
+:global([data-theme='light']) .fuelChipsGroup {
+  background-color: #ffffff;
+  border: 1px solid #e2e8f0;
+  box-shadow: 0 1px 3px rgba(15, 23, 42, 0.05);
+}
+
+:global([data-theme='light']) .fuelChip {
+  color: #475569;
+}
+
+:global([data-theme='light']) .fuelChip:hover {
+  color: #0f172a;
+  background-color: #f1f5f9;
+}
+
+:global([data-theme='light']) .fuelChipActive {
+  background-color: #e11d48;
+  color: #ffffff;
+  border-color: #e11d48;
+}
+
+:global([data-theme='light']) .canvas {
+  background-color: #f0f3f7;
+}
+
+/* Шкала в светлой теме */
+:global([data-theme='light']) .gradientLegend {
+  background-color: rgba(255, 255, 255, 0.95);
+  border: 1px solid #cbd5e1;
+  box-shadow: 0 4px 14px rgba(15, 23, 42, 0.08);
+}
+
+:global([data-theme='light']) .legendFuelLabel {
+  color: #0f172a;
+}
+
+:global([data-theme='light']) .legendPriceVal {
+  color: #475569;
+}
+
+:global([data-theme='light']) .legendMarkerBadge {
+  background-color: #ffffff;
+  color: #0f172a;
+  border: 1px solid #cbd5e1;
+  box-shadow: 0 4px 12px rgba(15, 23, 42, 0.15);
+}
+
+:global([data-theme='light']) .legendMarkerBadge::after {
+  border-color: #cbd5e1 transparent transparent transparent;
+}
+
+:global([data-theme='light']) .legendMarkerPin {
+  background-color: #0284c7;
+  border-color: #ffffff;
+}
+
+/* Окно региона: светлое, четкий темный текст цен */
+:global([data-theme='light']) .floatingCard {
+  background-color: rgba(255, 255, 255, 0.98);
+  border: 1px solid #cbd5e1;
+  box-shadow: 0 20px 40px -10px rgba(15, 23, 42, 0.15);
+}
+
+:global([data-theme='light']) .cardDragHeader {
+  border-bottom: 1px solid #e2e8f0;
+}
+
+:global([data-theme='light']) .cardTitle {
+  color: #0f172a;
+}
+
+:global([data-theme='light']) .cardDate {
+  color: #64748b;
+}
+
+:global([data-theme='light']) .cardCloseBtn {
+  color: #64748b;
+}
+
+:global([data-theme='light']) .cardCloseBtn:hover {
+  color: #0f172a;
+  background-color: #e2e8f0;
+}
+
+:global([data-theme='light']) .sectionHeading {
+  color: #64748b;
+}
+
+:global([data-theme='light']) .cardPriceTile {
+  background-color: #f8fafc;
+  border: 1px solid #e2e8f0;
+}
+
+:global([data-theme='light']) .tileLabel {
+  color: #64748b;
+}
+
+:global([data-theme='light']) .tilePrice {
+  color: #0f172a;
+}
+
+/* Активная плитка в светлой теме: мягкий розовый фон, красная рамка, НО ЦЕНА ЧЕРНАЯ/ГРАФИТОВАЯ */
+:global([data-theme='light']) .cardPriceTileActive {
+  background-color: #ffe4e6 !important;
+  border: 1.5px solid #e11d48 !important;
+  box-shadow: 0 0 10px rgba(225, 29, 72, 0.15) !important;
+}
+
+:global([data-theme='light']) .cardPriceTileActive .tileLabel {
+  color: #e11d48 !important;
+}
+
+:global([data-theme='light']) .cardPriceTileActive .tilePrice {
+  color: #0f172a !important; /* ТЕМНЫЙ ГРАФИТ ВМЕСТО БЕЛОГО */
+  font-weight: 800 !important;
+}
+
+/* Тултип */
+:global([data-theme='light']) .tooltip {
+  background-color: rgba(255, 255, 255, 0.98);
+  border: 1px solid #cbd5e1;
+  box-shadow: 0 12px 30px rgba(15, 23, 42, 0.12);
+}
+
+:global([data-theme='light']) .tooltipHeader {
+  border-bottom: 1px solid #e2e8f0;
+}
+
+:global([data-theme='light']) .regionTitle {
+  color: #0f172a;
+}
+
+:global([data-theme='light']) .priceRow {
+  background-color: #f8fafc;
+}
+
+:global([data-theme='light']) .priceRowActive {
+  background-color: #fff1f2;
+  color: #e11d48;
+}
+
+:global([data-theme='light']) .priceLabel {
+  color: #64748b;
+}
+
+:global([data-theme='light']) .priceVal {
+  color: #0f172a;
+}
+
+:global([data-theme='light']) .trendMeta {
+  border-top: 1px solid #e2e8f0;
+  color: #64748b;
 }

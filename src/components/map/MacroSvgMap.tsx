@@ -31,10 +31,9 @@ function getRegionColor(val: number, min: number, max: number, isLight: boolean)
   const t = Math.max(0, Math.min(1, (val - min) / (max - min)));
 
   if (isLight) {
-    // Светлая палитра: теплый персик -> рубиновый -> глубокий винный
-    const cLow = [254, 215, 170];  // #fed7aa
-    const cMid = [225, 29, 72];    // #e11d48
-    const cHigh = [136, 19, 55];   // #881337
+    const cLow = [254, 215, 170];
+    const cMid = [225, 29, 72];
+    const cHigh = [136, 19, 55];
 
     if (t < 0.5) {
       return interpolateColor(cLow, cMid, t * 2);
@@ -42,7 +41,6 @@ function getRegionColor(val: number, min: number, max: number, isLight: boolean)
       return interpolateColor(cMid, cHigh, (t - 0.5) * 2);
     }
   } else {
-    // Темная палитра
     const cLow = [251, 146, 60];
     const cMid = [190, 18, 60];
     const cHigh = [76, 5, 25];
@@ -501,13 +499,12 @@ export const MacroSvgMap: React.FC = () => {
 
               <div className={styles.sectionHeading}>Текущие цены:</div>
 
+              {/* Плитки только отображают цены: клики отключены, активный тип выбирается кнопками над картой */}
               <div className={styles.cardPricesGrid}>
                 <div
                   className={`${styles.cardPriceTile} ${
                     mapFuel === 'ai92' ? styles.cardPriceTileActive : ''
                   }`}
-                  onClick={() => setMapFuel('ai92')}
-                  style={{ cursor: 'pointer' }}
                 >
                   <div className={styles.tileLabel}>АИ-92</div>
                   <div className={styles.tilePrice}>
@@ -519,8 +516,6 @@ export const MacroSvgMap: React.FC = () => {
                   className={`${styles.cardPriceTile} ${
                     mapFuel === 'ai95' ? styles.cardPriceTileActive : ''
                   }`}
-                  onClick={() => setMapFuel('ai95')}
-                  style={{ cursor: 'pointer' }}
                 >
                   <div className={styles.tileLabel}>АИ-95</div>
                   <div className={styles.tilePrice}>
@@ -532,8 +527,6 @@ export const MacroSvgMap: React.FC = () => {
                   className={`${styles.cardPriceTile} ${
                     mapFuel === 'ai100' ? styles.cardPriceTileActive : ''
                   }`}
-                  onClick={() => setMapFuel('ai100')}
-                  style={{ cursor: 'pointer' }}
                 >
                   <div className={styles.tileLabel}>АИ-100</div>
                   <div className={styles.tilePrice}>
@@ -549,8 +542,6 @@ export const MacroSvgMap: React.FC = () => {
                   className={`${styles.cardPriceTile} ${
                     mapFuel === 'dt' ? styles.cardPriceTileActive : ''
                   }`}
-                  onClick={() => setMapFuel('dt')}
-                  style={{ cursor: 'pointer' }}
                 >
                   <div className={styles.tileLabel}>Дизель</div>
                   <div className={styles.tilePrice}>
