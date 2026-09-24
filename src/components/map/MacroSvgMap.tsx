@@ -10,6 +10,7 @@ import {
   OMT_DATE,
   getRegionInfoFromSvgPath,
 } from '@/data/allRegionsData';
+import { REGION_CITIES_MAP } from '@/data/citiesData';
 import { X } from 'lucide-react';
 import styles from './MacroSvgMap.module.css';
 
@@ -72,7 +73,9 @@ export const MacroSvgMap: React.FC = () => {
   const [isLoading, setIsLoading] = useState<boolean>(true);
   const [loadError, setLoadError] = useState<string | null>(null);
 
-  const { theme, setSelectedRegion } = useFuelStore();
+  // Подключаем регион и город из стора для двусторонней синхронизации
+  const { theme, selectedRegionId, selectedRegion, selectedCity, setSelectedRegion } = useFuelStore();
+  const activeRegionId = selectedRegionId || selectedRegion || '';
 
   const hasFuelData = useMemo(() => {
     if (!selectedCardRegion) return false;
@@ -151,9 +154,11 @@ export const MacroSvgMap: React.FC = () => {
 
     const paths = mapNode.querySelectorAll<SVGPathElement>('path');
     let targetPath: SVGPathElement | null = null;
+    const regName = ALL_RUSSIA_REGIONS[regionId]?.name;
 
     for (let i = 0; i < paths.length; i++) {
-      if (getRegionInfoFromSvgPath(paths[i]).id === regionId) {
+      const info = getRegionInfoFromSvgPath(paths[i]);
+      if (info.id === regionId || (regName && info.name === regName)) {
         targetPath = paths[i];
         break;
       }
@@ -169,6 +174,34 @@ export const MacroSvgMap: React.FC = () => {
       }
     }
   }, [theme]);
+
+  // Синхронизация выбора региона со стором (поиск в RegionCityBar или клик по чипсам)
+  useEffect(() => {
+    if (!svgLoadedRef.current) return;
+
+    let targetId = activeRegionId;
+
+    // Если код региона в сторе пуст, но выбран город — определяем регион по городу
+    if (!targetId && selectedCity) {
+      for (const [rId, cList] of Object.entries(REGION_CITIES_MAP)) {
+        if (cList.some((c) => c.name.toLowerCase() === selectedCity.toLowerCase())) {
+          targetId = rId;
+          break;
+        }
+      }
+    }
+
+    if (targetId) {
+      const regionInfo = ALL_RUSSIA_REGIONS[targetId];
+      if (regionInfo) {
+        setSelectedCardRegion(regionInfo);
+        updateSelectedOverlay(regionInfo.id);
+      }
+    } else {
+      setSelectedCardRegion(null);
+      updateSelectedOverlay(null);
+    }
+  }, [activeRegionId, selectedCity, updateSelectedOverlay]);
 
   useEffect(() => {
     const mapNode = mapContainerRef.current;
@@ -303,13 +336,32 @@ export const MacroSvgMap: React.FC = () => {
 
         svgLoadedRef.current = true;
         setIsLoading(false);
+
+        // Если при загрузке SVG в сторе уже выбран регион/город — сразу подсвечиваем его
+        const storeState = useFuelStore.getState();
+        let initRegId = storeState.selectedRegionId || storeState.selectedRegion;
+        if (!initRegId && storeState.selectedCity) {
+          for (const [rId, cList] of Object.entries(REGION_CITIES_MAP)) {
+            if (cList.some((c) => c.name.toLowerCase() === storeState.selectedCity.toLowerCase())) {
+              initRegId = rId;
+              break;
+            }
+          }
+        }
+
+        if (initRegId && ALL_RUSSIA_REGIONS[initRegId]) {
+          setSelectedCardRegion(ALL_RUSSIA_REGIONS[initRegId]);
+          setTimeout(() => {
+            updateSelectedOverlay(initRegId);
+          }, 40);
+        }
       })
       .catch((err: Error) => {
         console.error('Ошибка загрузки карты РФ:', err);
         setLoadError(err.message);
         setIsLoading(false);
       });
-  }, [theme, mapFuel, minPrice, maxPrice, applyMapColors, setSelectedRegion]);
+  }, [theme, mapFuel, minPrice, maxPrice, applyMapColors, setSelectedRegion, updateSelectedOverlay]);
 
   useEffect(() => {
     const mapNode = mapContainerRef.current;
@@ -319,8 +371,10 @@ export const MacroSvgMap: React.FC = () => {
 
     if (selectedCardRegion) {
       updateSelectedOverlay(selectedCardRegion.id);
+    } else if (activeRegionId) {
+      updateSelectedOverlay(activeRegionId);
     }
-  }, [theme, mapFuel, minPrice, maxPrice, selectedCardRegion, applyMapColors, updateSelectedOverlay]);
+  }, [theme, mapFuel, minPrice, maxPrice, selectedCardRegion, activeRegionId, applyMapColors, updateSelectedOverlay]);
 
   const getTooltipStyle = () => {
     if (!tooltip || !canvasRef.current) return {};
@@ -421,12 +475,10 @@ export const MacroSvgMap: React.FC = () => {
           className="w-full h-full flex items-center justify-center pointer-events-auto"
         />
 
-        {/* Чистый текст ОМТ слева снизу как на оригинале */}
         <p className={styles.omtInfoText}>
           ОМТ — это региональные индексы розничных цен на топливо
         </p>
 
-        {/* Градиентная шкала справа снизу */}
         <div className={styles.gradientLegend}>
           <span className={styles.legendFuelLabel}>{fuelLabels[mapFuel]}:</span>
           <div className={styles.legendBarWrapper}>
@@ -499,7 +551,7 @@ export const MacroSvgMap: React.FC = () => {
           </div>
         )}
 
-        {/* Карточка по клику */}
+        {/* Карточка по клику или выбору из поиска */}
         <AnimatePresence>
           {selectedCardRegion && (
             <motion.div

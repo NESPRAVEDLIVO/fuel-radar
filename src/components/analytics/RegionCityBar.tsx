@@ -14,6 +14,7 @@ interface SearchItem {
   regionName: string;
   lat?: number;
   lon?: number;
+  population?: number;
 }
 
 export const RegionCityBar: React.FC = () => {
@@ -45,11 +46,11 @@ export const RegionCityBar: React.FC = () => {
       setSelectedCity('');
     }
 
-    // ИСПРАВЛЕНИЕ ТУТ: getCitiesForRegion вторым аргументом принимает лимит (число), либо ничего
     const defaultCities = getCitiesForRegion(selectedRegionId, 30);
     setActiveChips(defaultCities);
   }, [selectedRegionId, currentRegion, setSelectedCity]);
 
+  // Все города с сортировкой по населению
   const allSearchableCities = useMemo<SearchItem[]>(() => {
     const list: SearchItem[] = [];
     Object.entries(REGION_CITIES_MAP).forEach(([regId, cities]) => {
@@ -61,14 +62,18 @@ export const RegionCityBar: React.FC = () => {
           regionName: regName,
           lat: c.lat,
           lon: c.lon,
+          population: c.population || 0,
         });
       });
     });
-    return list;
+
+    return list.sort((a, b) => (b.population || 0) - (a.population || 0));
   }, []);
 
   const searchResults = useMemo(() => {
     const q = searchQuery.trim().toLowerCase();
+
+    // Если поле поиска пустое
     if (!q) {
       if (activeChips.length > 0 && currentRegion) {
         return activeChips.map((c) => ({
@@ -77,11 +82,13 @@ export const RegionCityBar: React.FC = () => {
           regionName: currentRegion.name,
           lat: c.lat,
           lon: c.lon,
+          population: c.population || 0,
         }));
       }
-      return allSearchableCities.slice(0, 8);
+      return allSearchableCities.slice(0, 10);
     }
 
+    // Если введен поисковый запрос
     const matches = allSearchableCities.filter((item) =>
       item.cityName.toLowerCase().includes(q)
     );
@@ -92,7 +99,7 @@ export const RegionCityBar: React.FC = () => {
         const bStarts = b.cityName.toLowerCase().startsWith(q);
         if (aStarts && !bStarts) return -1;
         if (!aStarts && bStarts) return 1;
-        return a.cityName.localeCompare(b.cityName, 'ru');
+        return (b.population || 0) - (a.population || 0);
       })
       .slice(0, 10);
   }, [searchQuery, activeChips, selectedRegionId, currentRegion, allSearchableCities]);
@@ -108,11 +115,8 @@ export const RegionCityBar: React.FC = () => {
   }, []);
 
   const handleSelectCity = (item: SearchItem) => {
-    if (item.regionId !== selectedRegionId) {
-      prevRegionIdRef.current = item.regionId;
-      setSelectedRegion(item.regionId);
-    }
-
+    prevRegionIdRef.current = item.regionId;
+    setSelectedRegion(item.regionId);
     setSelectedCity(item.cityName);
 
     const alreadyExists = activeChips.some(
@@ -124,6 +128,7 @@ export const RegionCityBar: React.FC = () => {
         name: item.cityName,
         lat: item.lat || 56.0,
         lon: item.lon || 60.0,
+        population: item.population || 0,
       };
       setActiveChips((prev) => [newCityObj, ...prev].slice(0, 10));
     }
@@ -136,7 +141,6 @@ export const RegionCityBar: React.FC = () => {
     <div className={styles.container} ref={containerRef}>
       <div className={styles.topRow}>
         <div className={styles.regionInfo}>
-          {/* Зеленый значок пина региона */}
           <div className={styles.regionIconWrap}>
             <MapPin className="w-5 h-5" />
           </div>
@@ -224,7 +228,12 @@ export const RegionCityBar: React.FC = () => {
                 <button
                   key={city.name}
                   type="button"
-                  onClick={() => setSelectedCity(city.name)}
+                  onClick={() => {
+                    if (selectedRegionId) {
+                      setSelectedRegion(selectedRegionId);
+                    }
+                    setSelectedCity(city.name);
+                  }}
                   className={`${styles.cityChip} ${isActive ? styles.cityChipActive : ''}`}
                 >
                   {city.name}
