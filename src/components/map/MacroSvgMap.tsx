@@ -68,7 +68,7 @@ export const MacroSvgMap: React.FC = () => {
   const [isLoading, setIsLoading] = useState<boolean>(true);
   const [loadError, setLoadError] = useState<string | null>(null);
 
-  const { theme, setSelectedRegion, setSelectedCity } = useFuelStore();
+  const { theme, setSelectedRegion } = useFuelStore();
 
   const getPriceForRegion = useCallback((info: RegionPriceInfo, mode: MapFuelMode): number => {
     if (mode === 'ai92') return info.prices.ai92;
@@ -349,18 +349,29 @@ export const MacroSvgMap: React.FC = () => {
     setSelectedRegion('');
   };
 
+  // Плавный скролл к блоку выбора городов без навязывания автоматического города
   const handleScrollToStations = () => {
-    if (selectedCardRegion?.city) {
-      setSelectedCity(selectedCardRegion.city);
-    }
-    const target = document.getElementById('stations-section');
+    const target =
+      document.getElementById('region-city-bar') ||
+      document.getElementById('stations-section') ||
+      document.querySelector("[class*='RegionCityBar_container']") ||
+      document.querySelector("[class*='container']");
+
     if (target) {
-      target.scrollIntoView({ behavior: 'smooth' });
+      const yOffset = -24;
+      const y = target.getBoundingClientRect().top + window.pageYOffset + yOffset;
+      window.scrollTo({ top: y, behavior: 'smooth' });
     } else {
-      window.scrollTo({
-        top: window.innerHeight * 0.75,
-        behavior: 'smooth',
-      });
+      const mapSection = canvasRef.current?.closest('section');
+      if (mapSection) {
+        const targetY = mapSection.offsetTop + mapSection.offsetHeight;
+        window.scrollTo({ top: targetY - 20, behavior: 'smooth' });
+      } else {
+        window.scrollTo({
+          top: window.innerHeight * 0.85,
+          behavior: 'smooth',
+        });
+      }
     }
   };
 
@@ -499,7 +510,6 @@ export const MacroSvgMap: React.FC = () => {
 
               <div className={styles.sectionHeading}>Текущие цены:</div>
 
-              {/* Плитки только отображают цены: клики отключены, активный тип выбирается кнопками над картой */}
               <div className={styles.cardPricesGrid}>
                 <div
                   className={`${styles.cardPriceTile} ${

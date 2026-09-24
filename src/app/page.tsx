@@ -80,7 +80,7 @@ export default function HomePage() {
               <div className={styles.sectionHeader}>
                 <div className="flex flex-col gap-1">
                   <h3 className={styles.sectionTitle}>
-                    <span>Проверенные АЗС города {selectedCity}</span>
+                    <span>Заправки города {selectedCity}</span>
                   </h3>
                   <span className={styles.stationsCount}>
                     Найдено АЗС: <strong>{filteredStations.length}</strong>
