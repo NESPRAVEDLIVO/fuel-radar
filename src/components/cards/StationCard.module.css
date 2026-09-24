@@ -4,17 +4,17 @@
   background-color: #141a24;
   border: 1px solid rgba(255, 255, 255, 0.08);
   border-radius: 1.25rem;
-  padding: 1.125rem 1.35rem;
+  padding: 1rem 1.15rem; /* Оптимальные отступы: дают дополнительное место для названий */
   display: flex;
   align-items: center;
   justify-content: space-between;
-  gap: 1rem;
+  gap: 0.875rem;
   cursor: pointer;
   transition: transform 0.18s cubic-bezier(0.16, 1, 0.3, 1),
               border-color 0.18s ease,
               box-shadow 0.18s ease;
   user-select: none;
-  min-height: 5.75rem;
+  min-height: 5.85rem; /* Фиксированная высота: сетка всегда идеально ровная */
 }
 
 .card:hover {
@@ -27,7 +27,7 @@
 .leftBlock {
   display: flex;
   align-items: center;
-  gap: 1.125rem;
+  gap: 0.875rem; /* Компактный зазор между логотипом и текстом */
   min-width: 0;
   flex: 1;
 }
@@ -36,30 +36,35 @@
   display: flex;
   flex-direction: column;
   min-width: 0;
-  gap: 0.25rem;
+  gap: 0.2rem;
+  flex: 1;
 }
 
+/* Название сети АЗС: помещается полностью в одну строку */
 .brandName {
-  font-size: 1.125rem;
+  font-size: 1.05rem;
   font-weight: 800;
   color: #ffffff;
-  letter-spacing: -0.01em;
+  letter-spacing: -0.02em;
   white-space: nowrap;
   overflow: hidden;
   text-overflow: ellipsis;
   line-height: 1.2;
 }
 
+/* Адрес: пишется в 2 строки без обрезания */
 .address {
   font-size: 0.8125rem;
   color: #94a3b8;
-  white-space: nowrap;
+  line-height: 1.25;
+  display: -webkit-box;
+  -webkit-line-clamp: 2; /* Максимум 2 строки */
+  -webkit-box-orient: vertical;
   overflow: hidden;
-  text-overflow: ellipsis;
-  line-height: 1.2;
+  word-break: break-word;
 }
 
-/* Правая часть: Крупная цена + статус (в стиле Т-Банка) */
+/* Правая часть: Крупная цена + статус */
 .priceBlock {
   display: flex;
   flex-direction: column;
@@ -67,6 +72,7 @@
   flex-shrink: 0;
   text-align: right;
   gap: 0.15rem;
+  margin-left: 0.25rem;
 }
 
 .mainPrice {
@@ -76,12 +82,14 @@
   color: #ffffff;
   letter-spacing: -0.02em;
   line-height: 1.15;
+  white-space: nowrap;
 }
 
 .priceUnavailable {
   font-size: 0.9375rem;
   font-weight: 700;
   color: #f43f5e;
+  white-space: nowrap;
 }
 
 /* Подпись под ценой */
@@ -93,6 +101,7 @@
   font-weight: 600;
   color: #94a3b8;
   line-height: 1.2;
+  white-space: nowrap;
 }
 
 /* Бейдж "Лучшая цена" */
@@ -107,4 +116,53 @@
 
 .fuelLabel {
   color: #94a3b8;
+}
+
+/* ========================================================================== */
+/* СВЕТЛАЯ ТЕМА: ТОЛЬКО ПЕРЕОПРЕДЕЛЕНИЕ ЦВЕТОВ (ВЕРСТКА НЕ МЕНЯЕТСЯ)          */
+/* ========================================================================== */
+
+:global([data-theme='light']) .card {
+  background-color: #ffffff;
+  border: 1px solid #e2e8f0;
+  box-shadow: 0 1px 3px rgba(15, 23, 42, 0.04), 0 4px 12px rgba(15, 23, 42, 0.03);
+}
+
+@media (hover: hover) and (pointer: fine) {
+  :global([data-theme='light']) .card:hover {
+    border-color: #cbd5e1;
+    box-shadow: 0 12px 28px rgba(15, 23, 42, 0.08), 0 0 14px rgba(56, 189, 248, 0.12);
+  }
+}
+
+:global([data-theme='light']) .brandName {
+  color: #0f172a;
+}
+
+:global([data-theme='light']) .address {
+  color: #475569;
+}
+
+:global([data-theme='light']) .mainPrice {
+  color: #0f172a;
+}
+
+:global([data-theme='light']) .priceUnavailable {
+  color: #e11d48;
+}
+
+:global([data-theme='light']) .subPriceRow {
+  color: #64748b;
+}
+
+:global([data-theme='light']) .bestPriceText {
+  color: #0284c7;
+}
+
+:global([data-theme='light']) .dotSeparator {
+  color: #94a3b8;
+}
+
+:global([data-theme='light']) .fuelLabel {
+  color: #64748b;
 }
