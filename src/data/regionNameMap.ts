@@ -28,6 +28,9 @@ export const BENZUP_TO_SVG_CODE: Record<string, string> = {
   'чеченская республика': 'RU-CE',
   'чувашская республика': 'RU-CU',
   'республика крым': 'RU-CR',
+  'донецкая народная республика': 'RU-DNR',
+  'луганская народная республика': 'RU-LNR',
+
 
   // Края
   'алтайский край': 'RU-ALT',
@@ -89,6 +92,8 @@ export const BENZUP_TO_SVG_CODE: Record<string, string> = {
   'ульяновская область': 'RU-ULY',
   'челябинская область': 'RU-CHE',
   'ярославская область': 'RU-YAR',
+  'запорожская область': 'RU-ZAP',
+  'херсонская область': 'RU-KHE',
 
   // Города федерального значения
   'г. москва': 'RU-MOW',
@@ -108,11 +113,6 @@ export const BENZUP_TO_SVG_CODE: Record<string, string> = {
   'ямало-ненецкий автономный округ': 'RU-YAN',
   'янао': 'RU-YAN',
 
-  // Новые субъекты
-  'донецкая народная республика': 'RU-DNR',
-  'луганская народная республика': 'RU-LNR',
-  'запорожская область': 'RU-ZAP',
-  'херсонская область': 'RU-KHE',
 };
 
 export function getRegionCodeByName(rawName: string): string | null {

@@ -5,7 +5,7 @@ import React, { useEffect, useRef, useState, useMemo, useCallback } from 'react'
 import { motion, AnimatePresence } from 'framer-motion';
 import { useFuelStore } from '@/store/useFuelStore';
 import { ALL_RUSSIA_REGIONS, RegionPriceInfo, OMT_DATE } from '@/data/allRegionsData';
-import { TrendingUp, ZoomIn, X } from 'lucide-react';
+import { X } from 'lucide-react';
 import styles from './MacroSvgMap.module.css';
 
 type MapFuelMode = 'ai92' | 'ai95' | 'ai100' | 'dt';
@@ -14,6 +14,132 @@ interface TooltipState {
   region: RegionPriceInfo;
   x: number;
   y: number;
+}
+
+// Таблица всех вариантов кодов из любых SVG-карт
+const CODE_ALIASES: Record<string, string> = {
+  // Донецк
+  'UA-14': 'RU-DNR',
+  'UA14': 'RU-DNR',
+  'UA-DO': 'RU-DNR',
+  'UA.DO': 'RU-DNR',
+  'UA_DO': 'RU-DNR',
+  'UA_14': 'RU-DNR',
+  'RU-DON': 'RU-DNR',
+  'RU-DN': 'RU-DNR',
+  'RU-DPR': 'RU-DNR',
+  'RU_DNR': 'RU-DNR',
+  'RU_DON': 'RU-DNR',
+  'RU_DN': 'RU-DNR',
+  'RU_DPR': 'RU-DNR',
+  'DNR': 'RU-DNR',
+  'DPR': 'RU-DNR',
+  'RU-80': 'RU-DNR',
+  '80': 'RU-DNR',
+  'ДОНЕЦК': 'RU-DNR',
+  'ДОНЕЦКАЯ': 'RU-DNR',
+
+  // Луганск
+  'UA-09': 'RU-LNR',
+  'UA09': 'RU-LNR',
+  'UA-LH': 'RU-LNR',
+  'UA.LH': 'RU-LNR',
+  'UA_LH': 'RU-LNR',
+  'UA_09': 'RU-LNR',
+  'UA-LU': 'RU-LNR',
+  'RU-LUG': 'RU-LNR',
+  'RU-LN': 'RU-LNR',
+  'RU-LPR': 'RU-LNR',
+  'RU_LNR': 'RU-LNR',
+  'RU_LUG': 'RU-LNR',
+  'RU_LN': 'RU-LNR',
+  'RU_LPR': 'RU-LNR',
+  'LNR': 'RU-LNR',
+  'LPR': 'RU-LNR',
+  'RU-81': 'RU-LNR',
+  '81': 'RU-LNR',
+  'ЛУГАНСК': 'RU-LNR',
+  'ЛУГАНСКАЯ': 'RU-LNR',
+
+  // Крым и Севастополь
+  'UA-43': 'RU-CR',
+  'UA43': 'RU-CR',
+  'UA-KR': 'RU-CR',
+  'UA.KR': 'RU-CR',
+  'RU-KRY': 'RU-CR',
+  'RU_CR': 'RU-CR',
+  'RU-82': 'RU-CR',
+  '82': 'RU-CR',
+  'UA-40': 'RU-SEV',
+  'UA40': 'RU-SEV',
+  'UA-SC': 'RU-SEV',
+  'UA.SC': 'RU-SEV',
+  'RU-92': 'RU-SEV',
+  '92': 'RU-SEV',
+
+  // Запорожье и Херсон
+  'UA-23': 'RU-ZAP',
+  'UA23': 'RU-ZAP',
+  'UA-ZP': 'RU-ZAP',
+  'UA.ZP': 'RU-ZAP',
+  'RU-ZO': 'RU-ZAP',
+  'RU_ZAP': 'RU-ZAP',
+  'RU-85': 'RU-ZAP',
+  '85': 'RU-ZAP',
+  'UA-65': 'RU-KHE',
+  'UA65': 'RU-KHE',
+  'UA-KS': 'RU-KHE',
+  'UA.KS': 'RU-KHE',
+  'RU-HRS': 'RU-KHE',
+  'RU_KHE': 'RU-KHE',
+  'RU-84': 'RU-KHE',
+  '84': 'RU-KHE',
+
+  // Ростовская область
+  'RU-RO': 'RU-ROS',
+  'RO': 'RU-ROS',
+  'RU-61': 'RU-ROS',
+  '61': 'RU-ROS',
+};
+
+function resolveRegionCode(path: SVGPathElement): string {
+  const rawCode = (
+    path.getAttribute('data-code') ||
+    path.getAttribute('id') ||
+    path.parentElement?.getAttribute('data-code') ||
+    path.parentElement?.getAttribute('id') ||
+    ''
+  ).toUpperCase().trim();
+
+  if (CODE_ALIASES[rawCode]) return CODE_ALIASES[rawCode];
+  if (ALL_RUSSIA_REGIONS[rawCode]) return rawCode;
+
+  const cleanCode = rawCode.replace(/^(PATH|REGION|SVG)[_-]/i, '').replace(/_/g, '-');
+  if (CODE_ALIASES[cleanCode]) return CODE_ALIASES[cleanCode];
+  if (ALL_RUSSIA_REGIONS[cleanCode]) return cleanCode;
+
+  const rawName = (
+    path.getAttribute('data-name') ||
+    path.getAttribute('name') ||
+    path.getAttribute('title') ||
+    path.parentElement?.getAttribute('data-name') ||
+    path.parentElement?.getAttribute('name') ||
+    path.parentElement?.getAttribute('title') ||
+    path.querySelector('title')?.textContent ||
+    ''
+  ).toLowerCase().trim();
+
+  if (rawName) {
+    if (rawName.includes('донецк') || rawName.includes('днр')) return 'RU-DNR';
+    if (rawName.includes('луганск') || rawName.includes('лнр')) return 'RU-LNR';
+    if (rawName.includes('крым')) return 'RU-CR';
+    if (rawName.includes('севастопол')) return 'RU-SEV';
+    if (rawName.includes('запорож')) return 'RU-ZAP';
+    if (rawName.includes('херсон')) return 'RU-KHE';
+    if (rawName.includes('ростов')) return 'RU-ROS';
+  }
+
+  return cleanCode || rawCode;
 }
 
 function interpolateColor(color1: number[], color2: number[], factor: number): string {
@@ -34,22 +160,16 @@ function getRegionColor(val: number, min: number, max: number, isLight: boolean)
     const cLow = [254, 215, 170];
     const cMid = [225, 29, 72];
     const cHigh = [136, 19, 55];
-
-    if (t < 0.5) {
-      return interpolateColor(cLow, cMid, t * 2);
-    } else {
-      return interpolateColor(cMid, cHigh, (t - 0.5) * 2);
-    }
+    return t < 0.5
+      ? interpolateColor(cLow, cMid, t * 2)
+      : interpolateColor(cMid, cHigh, (t - 0.5) * 2);
   } else {
-    const cLow = [251, 146, 60];  // оранжевый
-    const cMid = [190, 18, 60];   // рубин
-    const cHigh = [76, 5, 25];    // темное вино
-
-    if (t < 0.5) {
-      return interpolateColor(cLow, cMid, t * 2);
-    } else {
-      return interpolateColor(cMid, cHigh, (t - 0.5) * 2);
-    }
+    const cLow = [251, 146, 60];
+    const cMid = [190, 18, 60];
+    const cHigh = [76, 5, 25];
+    return t < 0.5
+      ? interpolateColor(cLow, cMid, t * 2)
+      : interpolateColor(cMid, cHigh, (t - 0.5) * 2);
   }
 }
 
@@ -83,7 +203,6 @@ export const MacroSvgMap: React.FC = () => {
     return info.prices.ai95;
   }, []);
 
-  // Диапазон цен рассчитывается строго по реальным ненулевым значениям
   const { minPrice, maxPrice } = useMemo(() => {
     const values: number[] = [];
     Object.values(ALL_RUSSIA_REGIONS).forEach((item) => {
@@ -118,19 +237,14 @@ export const MacroSvgMap: React.FC = () => {
       paths.forEach((path) => {
         if (path.id === 'map-hover-overlay' || path.id === 'map-selected-overlay') return;
 
-        const code = (
-          path.getAttribute('data-code') ||
-          path.getAttribute('id') ||
-          ''
-        ).toUpperCase().trim();
-
+        const code = resolveRegionCode(path);
         const info = ALL_RUSSIA_REGIONS[code];
+
         if (info) {
           const price = getPriceForRegion(info, fuelMode);
           if (price > 0) {
             path.setAttribute('fill', getRegionColor(price, min, max, isLight));
           } else {
-            // Если по субъекту нет данных в ОМТ
             path.setAttribute('fill', isLight ? '#e2e8f0' : '#27272a');
           }
         } else {
@@ -155,9 +269,16 @@ export const MacroSvgMap: React.FC = () => {
       return;
     }
 
-    const targetPath = mapNode.querySelector<SVGPathElement>(
-      `path[data-code="${regionId}"], path[id="${regionId}"]`
-    );
+    const paths = mapNode.querySelectorAll<SVGPathElement>('path');
+    let targetPath: SVGPathElement | null = null;
+
+    for (let i = 0; i < paths.length; i++) {
+      if (resolveRegionCode(paths[i]) === regionId) {
+        targetPath = paths[i];
+        break;
+      }
+    }
+
     if (targetPath) {
       const d = targetPath.getAttribute('d');
       if (d) {
@@ -217,16 +338,11 @@ export const MacroSvgMap: React.FC = () => {
         paths.forEach((path) => {
           if (path.id === 'map-hover-overlay' || path.id === 'map-selected-overlay') return;
 
-          const code = (
-            path.getAttribute('data-code') ||
-            path.getAttribute('id') ||
-            ''
-          ).toUpperCase().trim();
-
-          const info = ALL_RUSSIA_REGIONS[code];
-
           path.addEventListener('mouseenter', (e: MouseEvent) => {
-            if (selectedCardRegionRef.current && selectedCardRegionRef.current.id === code) {
+            const currentCode = resolveRegionCode(path);
+            const currentInfo = ALL_RUSSIA_REGIONS[currentCode];
+
+            if (selectedCardRegionRef.current && selectedCardRegionRef.current.id === currentCode) {
               setTooltip(null);
               return;
             }
@@ -245,10 +361,10 @@ export const MacroSvgMap: React.FC = () => {
               hoverOverlay.style.display = 'block';
             }
 
-            if (info) {
+            if (currentInfo) {
               const bounds = canvasNode.getBoundingClientRect();
               setTooltip({
-                region: info,
+                region: currentInfo,
                 x: e.clientX - bounds.left,
                 y: e.clientY - bounds.top,
               });
@@ -256,15 +372,18 @@ export const MacroSvgMap: React.FC = () => {
           });
 
           path.addEventListener('mousemove', (e: MouseEvent) => {
-            if (selectedCardRegionRef.current && selectedCardRegionRef.current.id === code) {
+            const currentCode = resolveRegionCode(path);
+            const currentInfo = ALL_RUSSIA_REGIONS[currentCode];
+
+            if (selectedCardRegionRef.current && selectedCardRegionRef.current.id === currentCode) {
               setTooltip(null);
               return;
             }
-            if (!info) return;
+            if (!currentInfo) return;
 
             const bounds = canvasNode.getBoundingClientRect();
             setTooltip({
-              region: info,
+              region: currentInfo,
               x: e.clientX - bounds.left,
               y: e.clientY - bounds.top,
             });
@@ -280,9 +399,12 @@ export const MacroSvgMap: React.FC = () => {
           });
 
           path.addEventListener('click', () => {
-            if (info) {
-              setSelectedCardRegion(info);
-              setSelectedRegion(info.id);
+            const currentCode = resolveRegionCode(path);
+            const currentInfo = ALL_RUSSIA_REGIONS[currentCode];
+
+            if (currentInfo) {
+              setSelectedCardRegion(currentInfo);
+              setSelectedRegion(currentInfo.id);
 
               setTooltip(null);
               hoverOverlay.style.display = 'none';
@@ -328,13 +450,21 @@ export const MacroSvgMap: React.FC = () => {
     }
   }, [theme, mapFuel, minPrice, maxPrice, selectedCardRegion, applyMapColors, updateSelectedOverlay]);
 
+  // Умный расчёт координат тултипа с защитой от вылета за границы
   const getTooltipStyle = () => {
     if (!tooltip || !canvasRef.current) return {};
     const containerWidth = canvasRef.current.clientWidth;
+    const containerHeight = canvasRef.current.clientHeight;
 
-    const isRightEdge = tooltip.x > containerWidth - 290;
-    const posX = isRightEdge ? tooltip.x - 285 : tooltip.x + 16;
-    const posY = tooltip.y + 12;
+    // Горизонталь: сдвиг влево у правого края
+    const isRightEdge = tooltip.x > containerWidth - 280;
+    let posX = isRightEdge ? tooltip.x - 275 : tooltip.x + 16;
+    if (posX < 12) posX = 12;
+
+    // Вертикаль: если курсор в нижней части (южные регионы), ПЕРЕВОРАЧИВАЕМ ТУЛТИП НАВЕРХ
+    const isBottomEdge = tooltip.y > containerHeight - 250;
+    let posY = isBottomEdge ? tooltip.y - 235 : tooltip.y + 12;
+    if (posY < 12) posY = 12;
 
     return {
       left: `${posX}px`,
@@ -445,8 +575,16 @@ export const MacroSvgMap: React.FC = () => {
           </div>
         </div>
 
+        {/* Тултип при наведении (защищен от вылета за край и перехвата мыши) */}
         {tooltip && (!selectedCardRegion || selectedCardRegion.id !== tooltip.region.id) && (
-          <div className={styles.tooltip} style={getTooltipStyle()}>
+          <div
+            className={styles.tooltip}
+            style={{
+              ...getTooltipStyle(),
+              pointerEvents: 'none',
+              zIndex: 9999,
+            }}
+          >
             <div className={styles.tooltipHeader}>
               <h4 className={styles.regionTitle}>{tooltip.region.name}</h4>
             </div>
@@ -472,14 +610,12 @@ export const MacroSvgMap: React.FC = () => {
               </div>
 
               <div className={styles.trendMeta}>
-                <TrendingUp className="w-3.5 h-3.5 text-rose-500" />
-                <span>Индексы ОМТ benzup.ru · {OMT_DATE}</span>
+                <span>Индексы ОМТ на {OMT_DATE}</span>
               </div>
             </div>
 
             <div className={styles.clickHint}>
-              <ZoomIn className="w-3.5 h-3.5" />
-              <span>Нажмите, чтобы закрепить окно</span>
+              <span>Нажмите, чтобы открыть дополнительную информацию</span>
             </div>
           </div>
         )}

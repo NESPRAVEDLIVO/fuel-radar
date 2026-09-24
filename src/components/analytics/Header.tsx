@@ -1,35 +1,27 @@
 // src/components/analytics/Header.tsx
 'use client';
 
-import React, { useEffect, useState } from 'react';
-import { Sun, Moon, ExternalLink } from 'lucide-react';
+import React from 'react';
+import { Sun, Moon } from 'lucide-react';
 import { useFuelStore } from '@/store/useFuelStore';
+import { OMT_DATE } from '@/data/allRegionsData';
 import styles from './Header.module.css';
 
 export const CrisisHeader: React.FC = () => {
-  const { theme, setTheme, toggleTheme } = useFuelStore() as {
-    theme?: string;
-    setTheme?: (t: 'dark' | 'light') => void;
-    toggleTheme?: () => void;
-  };
-
-  const [currentDate, setCurrentDate] = useState<string>('');
-
-  useEffect(() => {
-    const now = new Date();
-    const formatted = now.toLocaleDateString('ru-RU', {
-      day: '2-digit',
-      month: '2-digit',
-      year: 'numeric',
-    });
-    setCurrentDate(formatted);
-  }, []);
+  const store = useFuelStore() as any;
+  const theme = store?.theme || 'dark';
 
   const handleToggleTheme = () => {
-    if (typeof toggleTheme === 'function') {
-      toggleTheme();
-    } else if (typeof setTheme === 'function') {
-      setTheme(theme === 'dark' ? 'light' : 'dark');
+    const nextTheme = theme === 'dark' ? 'light' : 'dark';
+
+    if (typeof store?.toggleTheme === 'function') {
+      store.toggleTheme();
+    } else if (typeof store?.setTheme === 'function') {
+      store.setTheme(nextTheme);
+    }
+
+    if (typeof document !== 'undefined') {
+      document.documentElement.setAttribute('data-theme', nextTheme);
     }
   };
 
@@ -38,7 +30,7 @@ export const CrisisHeader: React.FC = () => {
   return (
     <header className={styles.header}>
       <div className={styles.container}>
-        {/* Левая часть: логотип и описание */}
+        {/* Логотип и подзаголовок */}
         <div className={styles.brandBlock}>
           <div className={styles.titleRow}>
             <span className={styles.statusDot} />
@@ -49,7 +41,7 @@ export const CrisisHeader: React.FC = () => {
           </p>
         </div>
 
-        {/* Правая часть: источник данных в одну строку + переключатель темы */}
+        {/* Источник и единая дата ОМТ из JSON */}
         <div className={styles.rightBlock}>
           <div className={styles.metaRow}>
             <span className={styles.metaText}>
@@ -60,11 +52,10 @@ export const CrisisHeader: React.FC = () => {
                 rel="noopener noreferrer"
                 className={styles.link}
               >
-                benzup.ru
-                <ExternalLink className={styles.linkIcon} />
+                benzup.ru ↗
               </a>
-              {currentDate && <span className={styles.dateDot}>·</span>}
-              {currentDate && <span>{currentDate}</span>}
+              <span className={styles.separator}>·</span>
+              <span className={styles.dateText}>{OMT_DATE}</span>
             </span>
           </div>
 
