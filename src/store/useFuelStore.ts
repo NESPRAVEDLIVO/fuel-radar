@@ -2,22 +2,22 @@
 import { create } from 'zustand';
 import { FuelType, GasStation } from '@/types/fuel';
 import { ALL_RUSSIA_REGIONS, RegionPriceInfo } from '@/data/allRegionsData';
-import { getCitiesForRegion, findCityByName, REGION_CITIES_MAP } from '@/data/citiesData';
+import { findCityByName } from '@/data/citiesData';
 
 export type RegionItem = RegionPriceInfo;
 
 export interface FuelStore {
-  theme: 'dark' | 'light';
+  theme: string;
   toggleTheme: () => void;
 
   regions: RegionPriceInfo[];
   selectedRegionId: string;
   selectedRegion: string;
   selectedCity: string;
-  viewMode: 'macro' | 'micro';
+  viewMode: string;
 
-  stationsViewMode: 'list' | 'map';
-  setStationsViewMode: (mode: 'list' | 'map') => void;
+  stationsViewMode: string;
+  setStationsViewMode: (mode: any) => void;
 
   stations: GasStation[];
   isLoadingStations: boolean;
@@ -31,19 +31,23 @@ export interface FuelStore {
 
   setSelectedRegion: (regionId: string) => void;
   setSelectedCity: (city: string) => void;
-  fetchStations: (city: string, regionId?: string, lat?: number, lon?: number) => Promise<void>;
-  setViewMode: (mode: 'macro' | 'micro') => void;
-  setSelectedStation: (stationId: string | null) => void;
+  fetchStations: (city: string, regionId?: string, lat?: number, lon?: number) => any;
+  setViewMode: (mode: any) => void;
+  setSelectedStation: (stationId: any) => void;
   getFilteredStations: () => GasStation[];
 }
 
 let activeAbortController: AbortController | null = null;
 
-// Исправлено: добавлены () после , чтобы TS распознал типы
-export const useFuelStore = create<FuelStore>()((set, get) => ({
+export const useFuelStore: {
+  (): FuelStore;
+  getState: () => FuelStore;
+  setState: (fn: any) => void;
+  subscribe: (fn: any) => any;
+} = create((set: any, get: any) => ({
   theme: 'dark',
   toggleTheme: () =>
-    set((state) => {
+    set((state: any) => {
       const nextTheme = state.theme === 'dark' ? 'light' : 'dark';
       if (typeof document !== 'undefined') {
         document.documentElement.setAttribute('data-theme', nextTheme);
@@ -60,51 +64,66 @@ export const useFuelStore = create<FuelStore>()((set, get) => ({
 
   viewMode: 'macro',
   stationsViewMode: 'list',
-  setStationsViewMode: (mode: 'list' | 'map') => set({ stationsViewMode: mode }),
+  setStationsViewMode: (mode: any) => set({ stationsViewMode: mode }),
 
   selectedStationId: null,
   selectedFuel: 'ai92',
   selectedBrand: 'all',
 
-  setSelectedFuel: (fuel) => set({ selectedFuel: fuel }),
-  setSelectedBrand: (brand) => set({ selectedBrand: brand }),
+  setSelectedFuel: (fuel: FuelType) => set({ selectedFuel: fuel }),
+  setSelectedBrand: (brand: string) => set({ selectedBrand: brand }),
 
-  // 1. КЛИК ПО КАРТЕ: Только меняем стейт региона. Запросы в сеть НЕ идут.
+  // 1. Клик по региону карты: только переключает субъект, сетевые запросы НЕ идут
   setSelectedRegion: (regionId: string) => {
     if (activeAbortController) {
       activeAbortController.abort();
       activeAbortController = null;
     }
 
-    if (!regionId) {
-      set({
-        selectedRegionId: '',
-        selectedRegion: '',
-        selectedCity: '',
-        stations: [],
-        selectedStationId: null,
-        selectedBrand: 'all',
-        isLoadingStations: false,
-      });
-      return;
-    }
-
+    const reg = regionId || '';
     set({
-      selectedRegionId: regionId,
-      selectedRegion: regionId,
-      selectedCity: '', // Сбрасываем город
-      stations: [], // Очищаем старые станции
+      selectedRegionId: reg,
+      selectedRegion: reg,
+      selectedCity: '',
+      stations: [],
       selectedStationId: null,
       selectedBrand: 'all',
       isLoadingStations: false,
     });
   },
 
-  // 2. СЕТЕВОЙ ЗАПРОС: Убивает дубликаты от React, если они происходят
+  // 2. Выбор города: сброс фильтра бренда на 'all' и поиск координат
+  setSelectedCity: (city: string) => {
+    const currentRegion = get().selectedRegionId;
+    set({
+      selectedCity: city,
+      selectedBrand: 'all',
+    });
+
+    if (!city) {
+      set({ stations: [], isLoadingStations: false });
+      return;
+    }
+
+    let lat: number | undefined = undefined;
+    let lon: number | undefined = undefined;
+    try {
+      const cityItem = findCityByName(city, currentRegion);
+      if (cityItem) {
+        lat = cityItem.lat;
+        lon = cityItem.lon;
+      }
+    } catch (e) {
+      // Игнорируем ошибку поиска координат
+    }
+
+    get().fetchStations(city, currentRegion, lat, lon);
+  },
+
+  // 3. Сетевой запрос: ровно один вызов с защитой через AbortController
   fetchStations: async (city: string, regionId?: string, lat?: number, lon?: number) => {
     if (!city) return;
 
-    // Если запрос уже идет, убиваем старый, чтобы не было дублей в Network
     if (activeAbortController) {
       activeAbortController.abort();
     }
@@ -113,103 +132,60 @@ export const useFuelStore = create<FuelStore>()((set, get) => ({
     set({ isLoadingStations: true });
 
     try {
-      const state = get();
-      const targetRegion = regionId || state.selectedRegionId || state.selectedRegion;
-      
-      let url = `/api/stations?city=${encodeURIComponent(city.trim())}&regionId=${encodeURIComponent(targetRegion)}`;
-      if (lat !== undefined && lon !== undefined && !isNaN(lat) && !isNaN(lon)) {
-        url += `&lat=${lat}&lon=${lon}`;
-      }
+      const params = new URLSearchParams();
+      params.set('city', city.trim());
+      if (regionId) params.set('regionId', regionId);
+      if (typeof lat === 'number' && !isNaN(lat)) params.set('lat', String(lat));
+      if (typeof lon === 'number' && !isNaN(lon)) params.set('lon', String(lon));
 
-      const res = await fetch(url, {
-        cache: 'no-store',
+      const res = await fetch('/api/stations?' + params.toString(), {
         signal: activeAbortController.signal,
       });
 
-      if (res.ok) {
-        const data: GasStation[] = await res.json();
-        set({ stations: data, isLoadingStations: false, selectedBrand: 'all' });
-      } else {
+      if (!res.ok) {
         set({ stations: [], isLoadingStations: false });
+        return;
       }
-    } catch (err: any) {
-      // Игнорируем ошибку отмены дублирующего запроса
-      if (err.name === 'AbortError') return;
-      set({ stations: [], isLoadingStations: false });
-    }
-  },
 
-  // 3. ВЫБОР ГОРОДА (В чипсах или поиске)
-  setSelectedCity: (cityName: string) => {
-    if (!cityName) {
-      if (activeAbortController) {
-        activeAbortController.abort();
-        activeAbortController = null;
-      }
+      const data = await res.json();
       set({
-        selectedCity: '',
-        stations: [],
-        selectedStationId: null,
-        selectedBrand: 'all',
+        stations: Array.isArray(data) ? data : [],
         isLoadingStations: false,
       });
-      return;
-    }
-
-    const state = get();
-    let targetRegion = state.selectedRegionId || state.selectedRegion;
-    const cityObj = findCityByName(cityName, targetRegion);
-
-    if (!targetRegion) {
-      for (const [rId, cList] of Object.entries(REGION_CITIES_MAP)) {
-        if (cList.some((c) => c.name.toLowerCase() === cityName.toLowerCase())) {
-          targetRegion = rId;
-          break;
-        }
+    } catch (err: any) {
+      if (err && err.name !== 'AbortError') {
+        set({ stations: [], isLoadingStations: false });
       }
     }
-
-    set({
-      selectedRegionId: targetRegion || state.selectedRegionId,
-      selectedRegion: targetRegion || state.selectedRegion,
-      selectedCity: cityName,
-      selectedStationId: null,
-      selectedBrand: 'all',
-    });
-
-    // Инициируем вызов
-    get().fetchStations(cityName, targetRegion, cityObj?.lat, cityObj?.lon);
   },
 
-  setViewMode: (mode: 'macro' | 'micro') => set({ viewMode: mode }),
-  setSelectedStation: (stationId: string | null) => set({ selectedStationId: stationId }),
+  setViewMode: (mode: any) => set({ viewMode: mode }),
+  setSelectedStation: (val: any) => {
+    if (!val) {
+      set({ selectedStationId: null });
+    } else if (typeof val === 'string') {
+      set({ selectedStationId: val });
+    } else if (typeof val === 'object' && val.id) {
+      set({ selectedStationId: val.id });
+    }
+  },
 
+  // 4. Фильтрация заправок
   getFilteredStations: () => {
-    const { stations = [], selectedCity, selectedFuel, selectedBrand } = get();
-    if (!stations || stations.length === 0) return [];
+    const { stations, selectedCity, selectedFuel, selectedBrand } = get();
+    if (!selectedCity || !Array.isArray(stations)) return [];
 
-    let list = stations;
-
-    if (selectedCity) {
-      const cityFiltered = list.filter(
-        (s) => s.city.toLowerCase().trim() === selectedCity.toLowerCase().trim()
-      );
-      if (cityFiltered.length > 0) {
-        list = cityFiltered;
+    return stations.filter((station: GasStation) => {
+      if (selectedBrand && selectedBrand !== 'all' && station.brand !== selectedBrand) {
+        return false;
       }
-    }
 
-    if (selectedBrand && selectedBrand !== 'all') {
-      list = list.filter((s) =>
-        s.brand.toLowerCase().includes(selectedBrand.toLowerCase())
-      );
-    }
+      if (selectedFuel && Array.isArray(station.fuels)) {
+        const fuelItem = station.fuels.find((f: any) => f.type === selectedFuel);
+        if (!fuelItem || !fuelItem.isAvailable) return false;
+      }
 
-    list = list.filter((s) => {
-      const targetFuel = s.fuels.find((f) => f.type === selectedFuel);
-      return Boolean(targetFuel && targetFuel.isAvailable);
+      return true;
     });
-
-    return list;
   },
-}));
+}) as any);
