@@ -7,17 +7,17 @@ import { findCityByName } from '@/data/citiesData';
 export type RegionItem = RegionPriceInfo;
 
 export interface FuelStore {
-  theme: string;
+  theme: 'dark' | 'light';
   toggleTheme: () => void;
 
   regions: RegionPriceInfo[];
   selectedRegionId: string;
   selectedRegion: string;
   selectedCity: string;
-  viewMode: string;
+  viewMode: 'macro' | 'micro';
 
-  stationsViewMode: string;
-  setStationsViewMode: (mode: any) => void;
+  stationsViewMode: 'list' | 'map';
+  setStationsViewMode: (mode: 'list' | 'map') => void;
 
   stations: GasStation[];
   isLoadingStations: boolean;
@@ -31,23 +31,28 @@ export interface FuelStore {
 
   setSelectedRegion: (regionId: string) => void;
   setSelectedCity: (city: string) => void;
-  fetchStations: (city: string, regionId?: string, lat?: number, lon?: number) => any;
-  setViewMode: (mode: any) => void;
-  setSelectedStation: (stationId: any) => void;
+  fetchStations: (city: string, regionId?: string, lat?: number, lon?: number) => Promise<void>;
+  setViewMode: (mode: 'macro' | 'micro') => void;
+  setSelectedStation: (stationId: string | null) => void;
   getFilteredStations: () => GasStation[];
 }
 
+const BRAND_ALIASES: Record<string, string[]> = {
+  газпром: ['газпром', 'gazprom', 'газпромнефть'],
+  лукойл: ['лукойл', 'lukoil'],
+  роснефть: ['роснефть', 'rosneft'],
+  татнефть: ['татнефть', 'tatneft'],
+  башнефть: ['башнефть', 'bashneft'],
+  teboil: ['teboil', 'тебойл', 'shell'],
+  сургутнефтегаз: ['сургутнефтегаз', 'surgut'],
+};
+
 let activeAbortController: AbortController | null = null;
 
-export const useFuelStore: {
-  (): FuelStore;
-  getState: () => FuelStore;
-  setState: (fn: any) => void;
-  subscribe: (fn: any) => any;
-} = create((set: any, get: any) => ({
+export const useFuelStore = create<FuelStore>()((set, get) => ({
   theme: 'dark',
   toggleTheme: () =>
-    set((state: any) => {
+    set((state) => {
       const nextTheme = state.theme === 'dark' ? 'light' : 'dark';
       if (typeof document !== 'undefined') {
         document.documentElement.setAttribute('data-theme', nextTheme);
@@ -64,26 +69,37 @@ export const useFuelStore: {
 
   viewMode: 'macro',
   stationsViewMode: 'list',
-  setStationsViewMode: (mode: any) => set({ stationsViewMode: mode }),
+  setStationsViewMode: (mode) => set({ stationsViewMode: mode }),
 
   selectedStationId: null,
   selectedFuel: 'ai92',
   selectedBrand: 'all',
 
-  setSelectedFuel: (fuel: FuelType) => set({ selectedFuel: fuel }),
-  setSelectedBrand: (brand: string) => set({ selectedBrand: brand }),
+  setSelectedFuel: (fuel) => set({ selectedFuel: fuel }),
+  setSelectedBrand: (brand) => set({ selectedBrand: brand }),
 
-  // 1. Клик по региону карты: только переключает субъект, сетевые запросы НЕ идут
   setSelectedRegion: (regionId: string) => {
     if (activeAbortController) {
       activeAbortController.abort();
       activeAbortController = null;
     }
 
-    const reg = regionId || '';
+    if (!regionId) {
+      set({
+        selectedRegionId: '',
+        selectedRegion: '',
+        selectedCity: '',
+        stations: [],
+        selectedStationId: null,
+        selectedBrand: 'all',
+        isLoadingStations: false,
+      });
+      return;
+    }
+
     set({
-      selectedRegionId: reg,
-      selectedRegion: reg,
+      selectedRegionId: regionId,
+      selectedRegion: regionId,
       selectedCity: '',
       stations: [],
       selectedStationId: null,
@@ -92,7 +108,6 @@ export const useFuelStore: {
     });
   },
 
-  // 2. Выбор города: сброс фильтра бренда на 'all' и поиск координат
   setSelectedCity: (city: string) => {
     const currentRegion = get().selectedRegionId;
     set({
@@ -113,14 +128,11 @@ export const useFuelStore: {
         lat = cityItem.lat;
         lon = cityItem.lon;
       }
-    } catch (e) {
-      // Игнорируем ошибку поиска координат
-    }
+    } catch {}
 
     get().fetchStations(city, currentRegion, lat, lon);
   },
 
-  // 3. Сетевой запрос: ровно один вызов с защитой через AbortController
   fetchStations: async (city: string, regionId?: string, lat?: number, lon?: number) => {
     if (!city) return;
 
@@ -138,7 +150,7 @@ export const useFuelStore: {
       if (typeof lat === 'number' && !isNaN(lat)) params.set('lat', String(lat));
       if (typeof lon === 'number' && !isNaN(lon)) params.set('lon', String(lon));
 
-      const res = await fetch('/api/stations?' + params.toString(), {
+      const res = await fetch(`/api/stations?${params.toString()}`, {
         signal: activeAbortController.signal,
       });
 
@@ -153,39 +165,36 @@ export const useFuelStore: {
         isLoadingStations: false,
       });
     } catch (err: any) {
-      if (err && err.name !== 'AbortError') {
+      if (err.name !== 'AbortError') {
         set({ stations: [], isLoadingStations: false });
       }
     }
   },
 
-  setViewMode: (mode: any) => set({ viewMode: mode }),
-  setSelectedStation: (val: any) => {
-    if (!val) {
-      set({ selectedStationId: null });
-    } else if (typeof val === 'string') {
-      set({ selectedStationId: val });
-    } else if (typeof val === 'object' && val.id) {
-      set({ selectedStationId: val.id });
-    }
-  },
+  setViewMode: (mode) => set({ viewMode: mode }),
+  setSelectedStation: (stationId) => set({ selectedStationId: stationId }),
 
-  // 4. Фильтрация заправок
   getFilteredStations: () => {
     const { stations, selectedCity, selectedFuel, selectedBrand } = get();
     if (!selectedCity || !Array.isArray(stations)) return [];
 
-    return stations.filter((station: GasStation) => {
-      if (selectedBrand && selectedBrand !== 'all' && station.brand !== selectedBrand) {
-        return false;
+    return stations.filter((station) => {
+      // 1. Фильтр по сети АЗС с поддержкой синонимов и регистра
+      if (selectedBrand && selectedBrand !== 'all') {
+        const sBrand = (station.brand || '').toLowerCase();
+        const fBrand = selectedBrand.toLowerCase();
+        const aliases = BRAND_ALIASES[fBrand] || [fBrand];
+        const isMatch = aliases.some((a) => sBrand.includes(a) || a.includes(sBrand));
+        if (!isMatch) return false;
       }
 
+      // 2. Фильтр по доступности топлива
       if (selectedFuel && Array.isArray(station.fuels)) {
-        const fuelItem = station.fuels.find((f: any) => f.type === selectedFuel);
+        const fuelItem = station.fuels.find((f) => f.type === selectedFuel);
         if (!fuelItem || !fuelItem.isAvailable) return false;
       }
 
       return true;
     });
   },
-}) as any);
+}));

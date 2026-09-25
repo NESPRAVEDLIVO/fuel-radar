@@ -188,7 +188,7 @@ function parseOverpassElements(elements: OverpassElement[], city: string, region
 }
 
 // Универсальный параллельный гонщик (кто первый ответил — тот победил)
-function raceAny(promises: any[]): Promise {
+function raceAny(promises: Promise<GasStation[]>[]): Promise<GasStation[]> {
   return new Promise((resolve) => {
     let completed = 0;
     let hasResolved = false;
@@ -243,7 +243,7 @@ async function fetchFromOverpassLive(city: string, lat: number, lon: number, reg
     'https://overpass.kumi.systems/api/interpreter',
   ];
 
-  const fetchMirror = async (mirrorUrl: string): Promise => {
+  const fetchMirror = async (mirrorUrl: string): Promise<GasStation[]> => {
     const res = await fetch(mirrorUrl, {
       method: 'POST',
       headers: {
