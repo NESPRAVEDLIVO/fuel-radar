@@ -1,104 +1,105 @@
+// src/components/analytics/MacroRegionCard.tsx
 'use client';
 
 import React from 'react';
 import { useFuelStore } from '@/store/useFuelStore';
-import { AlertCircle, Info, CheckCircle2 } from 'lucide-react';
+import { ALL_RUSSIA_REGIONS, OMT_DATE } from '@/data/allRegionsData';
 import styles from './MacroRegionCard.module.css';
 
 export const MacroRegionCard: React.FC = () => {
-  const { regions, selectedRegionId } = useFuelStore();
+  const { selectedRegionId, selectedRegion } = useFuelStore();
+  const activeId = selectedRegionId || selectedRegion;
 
-  const currentRegion =
-    regions.find((r) => r.id === selectedRegionId) || regions[0];
+  const rawRegion = activeId ? ALL_RUSSIA_REGIONS[activeId] : null;
+
+  // Адаптер: сопоставляет данные ОМТ со старой структурой карточки без ломки верстки
+  const currentRegion = rawRegion
+    ? {
+        ...rawRegion,
+        code: rawRegion.id,
+        lastUpdated: OMT_DATE,
+        restrictionLevel: 'none' as 'full' | 'partial' | 'none',
+        restrictionDetails: undefined as string | undefined,
+        averagePrices: {
+          ai92: rawRegion.prices.ai92 || undefined,
+          ai95: rawRegion.prices.ai95 || undefined,
+          ai100: rawRegion.prices.ai100 || undefined,
+          dt: rawRegion.prices.dt || undefined,
+          gas: undefined as number | undefined,
+        },
+      }
+    : null;
 
   if (!currentRegion) return null;
 
   return (
-    <section className={styles.card}>
-      {/* Шапка карточки */}
-      <div className={styles.headerRow}>
-        <div>
-          <div className={styles.titleArea}>
-            <h2 className={styles.regionName}>{currentRegion.name}</h2>
-            <span className={styles.codeBadge}>{currentRegion.code}</span>
-          </div>
-          <div className={styles.subDate}>
-            Сводка розничных цен оптового рынка (ОМТ) на дату: {currentRegion.lastUpdated}
-          </div>
+    <div className={styles.container}>
+      <div className={styles.header}>
+        <div className={styles.titleRow}>
+          <h3 className={styles.regionTitle}>{currentRegion.name}</h3>
+          <span className={styles.codeBadge}>{currentRegion.code}</span>
         </div>
-
-        {/* Бейдж ограничения */}
-        <div>
-          {currentRegion.restrictionLevel === 'full' && (
-            <span className={styles.statusBadgeFull}>
-              <AlertCircle className="w-4 h-4 shrink-0" />
-              Полное ограничение отпуска
-            </span>
-          )}
-          {currentRegion.restrictionLevel === 'partial' && (
-            <span className={styles.statusBadgePartial}>
-              <Info className="w-4 h-4 shrink-0" />
-              Частичные лимиты отпуска
-            </span>
-          )}
-          {currentRegion.restrictionLevel === 'none' && (
-            <span className={styles.statusBadgeNone}>
-              <CheckCircle2 className="w-4 h-4 shrink-0" />
-              Свободный отпуск топлива
-            </span>
-          )}
-        </div>
+        <p className={styles.dateLabel}>
+          Сводка розничных цен оптового рынка (ОМТ) на дату: {currentRegion.lastUpdated}
+        </p>
       </div>
 
-      {/* Оперативная сводка ограничений */}
+      <div className={styles.statusBlock}>
+        {currentRegion.restrictionLevel === 'full' && (
+          <span className={`${styles.badge} ${styles.badgeFull}`}>Полные ограничения</span>
+        )}
+        {currentRegion.restrictionLevel === 'partial' && (
+          <span className={`${styles.badge} ${styles.badgePartial}`}>Частичные ограничения</span>
+        )}
+        {currentRegion.restrictionLevel === 'none' && (
+          <span className={`${styles.badge} ${styles.badgeNone}`}>Без ограничений</span>
+        )}
+      </div>
+
       {currentRegion.restrictionDetails && (
-        <div className={styles.memoBox}>
-          <div className={styles.memoLabel}>Оперативная сводка СМИ:</div>
+        <div className={styles.memoBlock}>
           <p className={styles.memoText}>{currentRegion.restrictionDetails}</p>
         </div>
       )}
 
-      {/* Розничная стоимость топлива */}
-      <div className={styles.pricesBlock}>
-        <div className={styles.pricesLabel}>
-          Средняя розничная стоимость топлива:
-        </div>
-        <div className={styles.priceGrid}>
+      <div className={styles.pricesSection}>
+        <h4 className={styles.pricesHeading}>Средние розничные цены:</h4>
+        <div className={styles.pricesGrid}>
           {currentRegion.averagePrices.ai92 && (
-            <div className={styles.priceItem}>
-              <span className={styles.fuelName}>АИ-92</span>
+            <div className={styles.priceCard}>
+              <span className={styles.fuelLabel}>АИ-92</span>
               <span className={styles.fuelPrice}>
                 {currentRegion.averagePrices.ai92.toFixed(2)} ₽
               </span>
             </div>
           )}
           {currentRegion.averagePrices.ai95 && (
-            <div className={styles.priceItem}>
-              <span className={styles.fuelName}>АИ-95</span>
+            <div className={styles.priceCard}>
+              <span className={styles.fuelLabel}>АИ-95</span>
               <span className={styles.fuelPrice}>
                 {currentRegion.averagePrices.ai95.toFixed(2)} ₽
               </span>
             </div>
           )}
           {currentRegion.averagePrices.ai100 && (
-            <div className={styles.priceItem}>
-              <span className={styles.fuelName}>АИ-100</span>
+            <div className={styles.priceCard}>
+              <span className={styles.fuelLabel}>АИ-100</span>
               <span className={styles.fuelPrice}>
                 {currentRegion.averagePrices.ai100.toFixed(2)} ₽
               </span>
             </div>
           )}
           {currentRegion.averagePrices.dt && (
-            <div className={styles.priceItem}>
-              <span className={styles.fuelName}>Дизель (ДТ)</span>
+            <div className={styles.priceCard}>
+              <span className={styles.fuelLabel}>ДТ</span>
               <span className={styles.fuelPrice}>
                 {currentRegion.averagePrices.dt.toFixed(2)} ₽
               </span>
             </div>
           )}
           {currentRegion.averagePrices.gas && (
-            <div className={styles.priceItem}>
-              <span className={styles.fuelName}>Газ (LPG)</span>
+            <div className={styles.priceCard}>
+              <span className={styles.fuelLabel}>Газ</span>
               <span className={styles.fuelPrice}>
                 {currentRegion.averagePrices.gas.toFixed(2)} ₽
               </span>
@@ -106,6 +107,8 @@ export const MacroRegionCard: React.FC = () => {
           )}
         </div>
       </div>
-    </section>
+    </div>
   );
 };
+
+export default MacroRegionCard;

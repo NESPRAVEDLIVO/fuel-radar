@@ -72,10 +72,9 @@ export const StationDetails: React.FC = () => {
   const regionData = stationRegionId ? ALL_RUSSIA_REGIONS[stationRegionId] : null;
 
   const rawCity =
-    station?.city ||
-    selectedCity ||
-    regionData?.city ||
-    '';
+  station?.city ||
+  selectedCity ||
+  '';
 
   const cleanCity = rawCity.replace(/^г\.\s*/i, '').trim();
   const regionName = regionData?.name || '';

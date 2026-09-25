@@ -41,7 +41,7 @@ export const CityStationsMap: React.FC = () => {
     if (stations.length > 0 && stations[0].coordinates) {
       return stations[0].coordinates;
     }
-    const cities = getCitiesForRegion(selectedRegionId, selectedCity);
+    const cities = getCitiesForRegion(selectedRegionId, 30);
     const target = cities.find((c) => c.name === selectedCity) || cities[0];
     return target ? [target.lat, target.lon] : [56.0153, 92.8932];
   }, [stations, selectedRegionId, selectedCity]);

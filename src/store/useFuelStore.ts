@@ -2,8 +2,7 @@
 import { create } from 'zustand';
 import { FuelType, GasStation } from '@/types/fuel';
 import { ALL_RUSSIA_REGIONS, RegionPriceInfo } from '@/data/allRegionsData';
-import { generateStationsForCity } from '@/data/mockStations';
-import { getCitiesForRegion, REGION_CITIES_MAP } from '@/data/citiesData';
+import { getCitiesForRegion, findCityByName, REGION_CITIES_MAP } from '@/data/citiesData';
 
 export type RegionItem = RegionPriceInfo;
 
@@ -21,6 +20,7 @@ interface FuelStore {
   setStationsViewMode: (mode: 'list' | 'map') => void;
 
   stations: GasStation[];
+  isLoadingStations: boolean;
   selectedStationId: string | null;
 
   selectedFuel: FuelType;
@@ -31,6 +31,7 @@ interface FuelStore {
 
   setSelectedRegion: (regionId: string) => void;
   setSelectedCity: (city: string) => void;
+  fetchStations: (city: string, regionId?: string, lat?: number, lon?: number) => Promise<void>;
   setViewMode: (mode: 'macro' | 'micro') => void;
   setSelectedStation: (stationId: string | null) => void;
   getFilteredStations: () => GasStation[];
@@ -47,12 +48,12 @@ export const useFuelStore = create<FuelStore>((set, get) => ({
       return { theme: nextTheme };
     }),
 
-  // Список всех субъектов РФ с актуальными ценами ОМТ
   regions: Object.values(ALL_RUSSIA_REGIONS),
   selectedRegionId: '',
   selectedRegion: '',
   selectedCity: '',
   stations: [],
+  isLoadingStations: false,
 
   viewMode: 'macro',
   stationsViewMode: 'list',
@@ -73,104 +74,106 @@ export const useFuelStore = create<FuelStore>((set, get) => ({
         selectedCity: '',
         stations: [],
         selectedStationId: null,
+        selectedBrand: 'all',
       });
       return;
     }
 
+    const cities = getCitiesForRegion(regionId, 30);
+    const defaultCity = cities[0]?.name || '';
+
     set({
       selectedRegionId: regionId,
       selectedRegion: regionId,
-      selectedCity: '',
+      selectedCity: defaultCity,
       selectedStationId: null,
+      selectedBrand: 'all',
     });
+
+    if (defaultCity) {
+      get().fetchStations(defaultCity, regionId, cities[0]?.lat, cities[0]?.lon);
+    }
   },
 
-  setSelectedCity: (city) => {
-    if (!city) {
-      set({ selectedCity: '', selectedStationId: null });
+  fetchStations: async (city: string, regionId?: string, lat?: number, lon?: number) => {
+    if (!city) return;
+    set({ isLoadingStations: true });
+
+    try {
+      const targetRegion = regionId || get().selectedRegionId || get().selectedRegion;
+      let url = `/api/stations?city=${encodeURIComponent(city)}&regionId=${encodeURIComponent(targetRegion)}`;
+      if (lat && lon) {
+        url += `&lat=${lat}&lon=${lon}`;
+      }
+
+      const res = await fetch(url, { cache: 'no-store' });
+      if (res.ok) {
+        const data: GasStation[] = await res.json();
+        set({ stations: data, isLoadingStations: false, selectedBrand: 'all' });
+      } else {
+        set({ stations: [], isLoadingStations: false });
+      }
+    } catch {
+      set({ stations: [], isLoadingStations: false });
+    }
+  },
+
+  setSelectedCity: (cityName) => {
+    if (!cityName) {
+      set({ selectedCity: '', stations: [], selectedStationId: null, selectedBrand: 'all' });
       return;
     }
 
-    const { stations, selectedRegionId } = get();
+    const { selectedRegionId, selectedRegion } = get();
+    let targetRegion = selectedRegionId || selectedRegion;
+    const cityObj = findCityByName(cityName, targetRegion);
 
-    let targetRegionId = selectedRegionId;
-    if (!targetRegionId) {
-      for (const [regId, cityList] of Object.entries(REGION_CITIES_MAP)) {
-        if (cityList.some((c) => c.name.toLowerCase() === city.toLowerCase())) {
-          targetRegionId = regId;
+    if (!targetRegion) {
+      for (const [rId, cList] of Object.entries(REGION_CITIES_MAP)) {
+        if (cList.some((c) => c.name.toLowerCase() === cityName.toLowerCase())) {
+          targetRegion = rId;
           break;
         }
       }
     }
 
-    const existing = stations.filter(
-      (s) => s.city.toLowerCase() === city.toLowerCase()
-    );
+    set({
+      selectedRegionId: targetRegion || selectedRegionId,
+      selectedRegion: targetRegion || selectedRegion,
+      selectedCity: cityName,
+      selectedStationId: null,
+      selectedBrand: 'all',
+    });
 
-    if (existing.length === 0 && targetRegionId) {
-      const cities = getCitiesForRegion(targetRegionId);
-      const targetCity =
-        cities.find((c) => c.name.toLowerCase() === city.toLowerCase()) || cities[0];
-      const generated = generateStationsForCity(
-        targetRegionId,
-        city,
-        targetCity?.lat,
-        targetCity?.lon
-      );
-      set({
-        selectedRegionId: targetRegionId,
-        selectedRegion: targetRegionId,
-        selectedCity: city,
-        stations: [...stations, ...generated],
-      });
-    } else {
-      set({
-        selectedRegionId: targetRegionId || selectedRegionId,
-        selectedRegion: targetRegionId || selectedRegionId,
-        selectedCity: city,
-      });
-    }
+    get().fetchStations(cityName, targetRegion, cityObj?.lat, cityObj?.lon);
   },
 
   setViewMode: (mode) => set({ viewMode: mode }),
   setSelectedStation: (stationId) => set({ selectedStationId: stationId }),
 
   getFilteredStations: () => {
-    const {
-      stations = [],
-      selectedCity,
-      selectedFuel,
-      selectedBrand,
-      selectedRegionId,
-    } = get();
+    const { stations = [], selectedCity, selectedFuel, selectedBrand } = get();
+    if (!stations || stations.length === 0) return [];
 
-    if (!selectedCity) return [];
+    let list = stations;
 
-    let list = stations.filter(
-      (station) => station.city.toLowerCase() === selectedCity.toLowerCase()
-    );
-
-    if (list.length === 0 && selectedRegionId) {
-      const cities = getCitiesForRegion(selectedRegionId);
-      const targetCity =
-        cities.find((c) => c.name.toLowerCase() === selectedCity.toLowerCase()) ||
-        cities[0];
-      list = generateStationsForCity(
-        selectedRegionId,
-        selectedCity,
-        targetCity?.lat,
-        targetCity?.lon
+    if (selectedCity) {
+      const cityFiltered = list.filter(
+        (s) => s.city.toLowerCase().trim() === selectedCity.toLowerCase().trim()
       );
+      if (cityFiltered.length > 0) {
+        list = cityFiltered;
+      }
     }
 
     if (selectedBrand && selectedBrand !== 'all') {
-      list = list.filter((station) =>
-        station.brand.toLowerCase().includes(selectedBrand.toLowerCase())
+      list = list.filter((s) =>
+        s.brand.toLowerCase().includes(selectedBrand.toLowerCase())
       );
     }
 
-    list = list.filter((station) => {
-      const targetFuel = station.fuels.find((f) => f.type === selectedFuel);
+    list = list.filter((s) => {
+      const targetFuel = s.fuels.find((f) => f.type === selectedFuel);
       return Boolean(targetFuel && targetFuel.isAvailable);
     });
 
