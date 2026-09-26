@@ -233,38 +233,39 @@
   }
 }
 
-.tbankCtaBtn {
+.routeButtonsRow {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 0.75rem;
+}
+
+.routeBtn {
   width: 100%;
   background: #ffdd2d;
   color: #0f172a;
   border: none;
   border-radius: 0.875rem;
-  padding: 0.875rem;
-  display: flex;
-  flex-direction: column;
-  align-items: center;
-  justify-content: center;
-  gap: 0.125rem;
+  padding: 0.875rem 0.75rem;
   font-weight: 800;
-  font-size: 1rem;
+  font-size: 0.95rem;
   cursor: pointer;
-  box-shadow: 0 4px 14px rgba(255, 221, 45, 0.35);
+  box-shadow: 0 4px 14px rgba(255, 221, 45, 0.3);
   transition: all 0.15s ease;
 }
 
-.tbankCtaBtn:hover {
+.routeBtn:hover:not(:disabled) {
   background: #fcc520;
   transform: translateY(-1px);
 }
 
-.tbankCtaBtn:active {
+.routeBtn:active:not(:disabled) {
   transform: scale(0.99);
 }
 
-.tbankCtaSub {
-  font-size: 0.75rem;
-  font-weight: 600;
-  color: #334155;
+.routeBtn:disabled {
+  opacity: 0.45;
+  cursor: not-allowed;
+  box-shadow: none;
 }
 
 /* ========================================================================== */

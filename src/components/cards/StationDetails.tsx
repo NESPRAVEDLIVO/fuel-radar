@@ -67,14 +67,13 @@ export const StationDetails: React.FC = () => {
     return `${brand} АЗС ${clean}`.trim();
   };
 
+  if (!station) return null;
+
   // Получение города и адреса
   const stationRegionId = station?.regionId || selectedRegionId;
   const regionData = stationRegionId ? ALL_RUSSIA_REGIONS[stationRegionId] : null;
 
-  const rawCity =
-  station?.city ||
-  selectedCity ||
-  '';
+  const rawCity = station.city || selectedCity || '';
 
   const cleanCity = rawCity.replace(/^г\.\s*/i, '').trim();
   const regionName = regionData?.name || '';
@@ -91,19 +90,24 @@ export const StationDetails: React.FC = () => {
     ? `г. ${cleanCity}, ${cleanStreet}`
     : cleanStreet;
 
-  // Построение маршрута в Яндекс Карты
-  const handleNavigate = () => {
-    if (!station) return;
+  // Search for the station in the map service. Do not use route deeplinks here:
+  // the user should choose the starting point and build the route in the map app.
+  const mapSearchQuery = [station.name, displayAddress, regionName]
+    .map((part) => part.trim())
+    .filter(Boolean)
+    .join(', ');
+  const hasSearchQuery = mapSearchQuery.length > 0;
 
-    const destinationParts = [
-      regionName,
-      cleanCity ? `г. ${cleanCity}` : '',
-      cleanStreet.replace(/,/g, ' '),
-    ].filter(Boolean);
+  const yandexMapsUrl = hasSearchQuery
+    ? `https://yandex.ru/maps/?text=${encodeURIComponent(mapSearchQuery)}`
+    : '';
+  const twoGisUrl = hasSearchQuery
+    ? `https://2gis.ru/search/${encodeURIComponent(mapSearchQuery)}`
+    : '';
 
-    const fullDestinationQuery = destinationParts.join(' ').replace(/\s+/g, ' ').trim();
-    const yandexMapsUrl = `https://yandex.ru/maps/?rtext=~${encodeURIComponent(fullDestinationQuery)}&rtt=auto`;
-    window.open(yandexMapsUrl, '_blank', 'noopener,noreferrer');
+  const handleNavigate = (url: string) => {
+    if (!url) return;
+    window.open(url, '_blank', 'noopener,noreferrer');
   };
 
   // Обработка свайпа вниз на смартфонах
@@ -203,14 +207,26 @@ export const StationDetails: React.FC = () => {
             </div>
 
             <div className={styles.footer}>
-              <button
-                type="button"
-                className={styles.tbankCtaBtn}
-                onClick={handleNavigate}
-              >
-                <span>Построить маршрут</span>
-                <span className={styles.tbankCtaSub}>Открыть в навигаторе</span>
-              </button>
+              <div className={styles.routeButtonsRow}>
+                <button
+                  type="button"
+                  className={styles.routeBtn}
+                  onClick={() => handleNavigate(yandexMapsUrl)}
+                  disabled={!hasSearchQuery}
+                  aria-label={`Найти ${station.name} в Яндекс.Картах`}
+                >
+                  Яндекс.Карты
+                </button>
+                <button
+                  type="button"
+                  className={styles.routeBtn}
+                  onClick={() => handleNavigate(twoGisUrl)}
+                  disabled={!hasSearchQuery}
+                  aria-label={`Найти ${station.name} в 2ГИС`}
+                >
+                  2ГИС
+                </button>
+              </div>
             </div>
           </motion.div>
         </div>

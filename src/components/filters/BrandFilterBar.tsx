@@ -1,7 +1,7 @@
 // src/components/filters/BrandFilterBar.tsx
 'use client';
 
-import React from 'react';
+import React, { useMemo, useEffect, useCallback, useState } from 'react';
 import { useFuelStore } from '@/store/useFuelStore';
 import { StationsViewSwitcher } from '@/components/cards/StationsViewSwitcher';
 import styles from './BrandFilterBar.module.css';
@@ -23,8 +23,76 @@ const BRAND_OPTIONS: BrandOption[] = [
   { id: 'teboil', name: 'Teboil', file: 'teboil', fallbackColor: '#0284c7' },
 ];
 
+const BrandIcon: React.FC<{ file?: string; fallbackColor?: string; brandName: string }> = ({
+  file,
+  fallbackColor,
+  brandName,
+}) => {
+  const [imgFailed, setImgFailed] = useState(false);
+
+  if (file && !imgFailed) {
+    return (
+      <span className={styles.brandIconWrap}>
+        <img
+          src={`/brands/${file}.png`}
+          alt={brandName}
+          className={styles.brandImg}
+          onError={() => setImgFailed(true)}
+        />
+      </span>
+    );
+  }
+
+  if (fallbackColor) {
+    return (
+      <span className={styles.brandIconWrap}>
+        <span
+          className={styles.brandDotFallback}
+          style={{ backgroundColor: fallbackColor }}
+          aria-hidden="true"
+        />
+      </span>
+    );
+  }
+
+  return null;
+};
+
 export const BrandFilterBar: React.FC = () => {
-  const { selectedBrand, setSelectedBrand } = useFuelStore();
+  const { selectedBrand, setSelectedBrand, stations, selectedCity, selectedFuel } = useFuelStore();
+
+  const currentCityStations = useMemo(() => {
+    if (!stations || stations.length === 0) return [];
+    if (!selectedCity) return stations;
+
+    const filtered = stations.filter(
+      (station) => station.city && station.city.toLowerCase().trim() === selectedCity.toLowerCase().trim()
+    );
+
+    return filtered.length > 0 ? filtered : stations;
+  }, [stations, selectedCity]);
+
+  const getBrandCount = useCallback(
+    (brandId: string) => {
+      if (brandId === 'all') return currentCityStations.length;
+
+      return currentCityStations.filter((station) => {
+        const brandMatches =
+          station.brand && station.brand.toLowerCase().includes(brandId.toLowerCase());
+        const fuelMatches =
+          station.fuels && station.fuels.some((fuel) => fuel.type === selectedFuel && fuel.isAvailable);
+
+        return Boolean(brandMatches && fuelMatches);
+      }).length;
+    },
+    [currentCityStations, selectedFuel]
+  );
+
+  useEffect(() => {
+    if (selectedBrand !== 'all' && stations.length > 0 && getBrandCount(selectedBrand) === 0) {
+      setSelectedBrand('all');
+    }
+  }, [selectedBrand, stations, getBrandCount, setSelectedBrand]);
 
   return (
     <div className={styles.container}>
@@ -33,31 +101,32 @@ export const BrandFilterBar: React.FC = () => {
         <div className={styles.chipsScroll}>
           {BRAND_OPTIONS.map((item) => {
             const isActive = selectedBrand === item.id;
+            const count = getBrandCount(item.id);
+            const isDisabled = stations.length > 0 && item.id !== 'all' && count === 0;
+
             return (
               <button
                 key={item.id}
                 type="button"
-                onClick={() => setSelectedBrand(item.id)}
-                className={`${styles.brandChip} ${
-                  isActive ? styles.brandChipActive : ''
-                }`}
+                onClick={() => {
+                  if (!isDisabled) setSelectedBrand(item.id);
+                }}
+                className={`${styles.brandChip} ${isActive ? styles.brandChipActive : ''}`}
+                style={
+                  isDisabled
+                    ? {
+                        opacity: 0.35,
+                        cursor: 'not-allowed',
+                        filter: 'grayscale(1)',
+                        pointerEvents: 'none',
+                      }
+                    : undefined
+                }
+                aria-pressed={isActive}
+                disabled={isDisabled}
               >
-                {item.file ? (
-                  <span className={styles.brandIconWrap}>
-                    <img
-                      src={`/brands/${item.file}.png`}
-                      alt={item.name}
-                      className={styles.brandImg}
-                      onError={(e) => {
-                        e.currentTarget.style.display = 'none';
-                      }}
-                    />
-                  </span>
-                ) : item.fallbackColor ? (
-                  <span
-                    className={styles.brandDotFallback}
-                    style={{ backgroundColor: item.fallbackColor }}
-                  />
+                {item.file || item.fallbackColor ? (
+                  <BrandIcon file={item.file} fallbackColor={item.fallbackColor} brandName={item.name} />
                 ) : null}
                 <span>{item.name}</span>
               </button>
