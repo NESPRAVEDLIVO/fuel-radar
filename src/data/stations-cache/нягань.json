@@ -1,0 +1,738 @@
+[
+  {
+    "id": "osm-1704717662",
+    "name": "Сургутнефтегаз АЗС №1",
+    "brand": "Сургутнефтегаз",
+    "address": "г. Нягань, АЗС №1",
+    "city": "Нягань",
+    "regionId": "RU-KHM",
+    "coordinates": [
+      62.128174,
+      65.3695638
+    ],
+    "distanceKm": 0,
+    "status": "open",
+    "fuels": [
+      {
+        "type": "ai92",
+        "price": 78.31,
+        "isAvailable": true
+      },
+      {
+        "type": "ai95",
+        "price": 79.1,
+        "isAvailable": true
+      },
+      {
+        "type": "ai98",
+        "price": 85.89,
+        "isAvailable": true
+      },
+      {
+        "type": "ai100",
+        "price": 93.34,
+        "isAvailable": true
+      },
+      {
+        "type": "dt",
+        "price": 95.24,
+        "isAvailable": true
+      },
+      {
+        "type": "gas",
+        "price": 37.44,
+        "isAvailable": true
+      }
+    ]
+  },
+  {
+    "id": "osm-1410000386",
+    "name": "ОПТИ АЗС №2",
+    "brand": "ОПТИ",
+    "address": "г. Нягань, АЗС №2",
+    "city": "Нягань",
+    "regionId": "RU-KHM",
+    "coordinates": [
+      62.1358944,
+      65.4014437
+    ],
+    "distanceKm": 0,
+    "status": "open",
+    "fuels": [
+      {
+        "type": "ai92",
+        "price": 78.01,
+        "isAvailable": true
+      },
+      {
+        "type": "ai95",
+        "price": 78.8,
+        "isAvailable": true
+      },
+      {
+        "type": "ai98",
+        "price": 85.89,
+        "isAvailable": true
+      },
+      {
+        "type": "ai100",
+        "price": 92.98,
+        "isAvailable": true
+      },
+      {
+        "type": "dt",
+        "price": 94.94,
+        "isAvailable": true
+      },
+      {
+        "type": "gas",
+        "price": 37.44,
+        "isAvailable": true
+      }
+    ]
+  },
+  {
+    "id": "osm-1275416834",
+    "name": "Эллиа АЗС №3",
+    "brand": "Эллиа",
+    "address": "г. Нягань, Сибирская улица, 17А",
+    "city": "Нягань",
+    "regionId": "RU-KHM",
+    "coordinates": [
+      62.1233511,
+      65.4181699
+    ],
+    "distanceKm": 0,
+    "status": "open",
+    "fuels": [
+      {
+        "type": "ai92",
+        "price": 78.01,
+        "isAvailable": true
+      },
+      {
+        "type": "ai95",
+        "price": 78.8,
+        "isAvailable": true
+      },
+      {
+        "type": "ai98",
+        "price": 85.89,
+        "isAvailable": true
+      },
+      {
+        "type": "ai100",
+        "price": 92.98,
+        "isAvailable": true
+      },
+      {
+        "type": "dt",
+        "price": 94.94,
+        "isAvailable": true
+      },
+      {
+        "type": "gas",
+        "price": 37.44,
+        "isAvailable": true
+      }
+    ]
+  },
+  {
+    "id": "osm-1275453769",
+    "name": "Сургутнефтегаз АЗС №4",
+    "brand": "Сургутнефтегаз",
+    "address": "г. Нягань, АЗС №4",
+    "city": "Нягань",
+    "regionId": "RU-KHM",
+    "coordinates": [
+      62.119959,
+      65.4244537
+    ],
+    "distanceKm": 0,
+    "status": "open",
+    "fuels": [
+      {
+        "type": "ai92",
+        "price": 78.31,
+        "isAvailable": true
+      },
+      {
+        "type": "ai95",
+        "price": 79.1,
+        "isAvailable": true
+      },
+      {
+        "type": "ai98",
+        "price": 85.89,
+        "isAvailable": true
+      },
+      {
+        "type": "ai100",
+        "price": 93.34,
+        "isAvailable": true
+      },
+      {
+        "type": "dt",
+        "price": 95.24,
+        "isAvailable": true
+      },
+      {
+        "type": "gas",
+        "price": 37.44,
+        "isAvailable": true
+      }
+    ]
+  },
+  {
+    "id": "osm-6967175852",
+    "name": "СИБ ОЙЛ АЗС №5",
+    "brand": "СИБ ОЙЛ",
+    "address": "г. Нягань, АЗС №5",
+    "city": "Нягань",
+    "regionId": "RU-KHM",
+    "coordinates": [
+      62.1191729,
+      65.4181366
+    ],
+    "distanceKm": 0,
+    "status": "open",
+    "fuels": [
+      {
+        "type": "ai92",
+        "price": 78.01,
+        "isAvailable": true
+      },
+      {
+        "type": "ai95",
+        "price": 78.8,
+        "isAvailable": true
+      },
+      {
+        "type": "ai98",
+        "price": 85.89,
+        "isAvailable": true
+      },
+      {
+        "type": "ai100",
+        "price": 92.98,
+        "isAvailable": true
+      },
+      {
+        "type": "dt",
+        "price": 94.94,
+        "isAvailable": true
+      },
+      {
+        "type": "gas",
+        "price": 37.44,
+        "isAvailable": true
+      }
+    ]
+  },
+  {
+    "id": "osm-1409985591",
+    "name": "Лорд АЗС №6",
+    "brand": "Лорд",
+    "address": "г. Нягань, АЗС №6",
+    "city": "Нягань",
+    "regionId": "RU-KHM",
+    "coordinates": [
+      62.1249425,
+      65.4214184
+    ],
+    "distanceKm": 0,
+    "status": "open",
+    "fuels": [
+      {
+        "type": "ai92",
+        "price": 78.01,
+        "isAvailable": true
+      },
+      {
+        "type": "ai95",
+        "price": 78.8,
+        "isAvailable": true
+      },
+      {
+        "type": "ai98",
+        "price": 85.89,
+        "isAvailable": true
+      },
+      {
+        "type": "ai100",
+        "price": 92.98,
+        "isAvailable": true
+      },
+      {
+        "type": "dt",
+        "price": 94.94,
+        "isAvailable": true
+      },
+      {
+        "type": "gas",
+        "price": 37.44,
+        "isAvailable": true
+      }
+    ]
+  },
+  {
+    "id": "osm-1410000414",
+    "name": "НяганьНефтеПродукт АЗС №7",
+    "brand": "НяганьНефтеПродукт",
+    "address": "г. Нягань, АЗС №7",
+    "city": "Нягань",
+    "regionId": "RU-KHM",
+    "coordinates": [
+      62.1371837,
+      65.410606
+    ],
+    "distanceKm": 0,
+    "status": "open",
+    "fuels": [
+      {
+        "type": "ai92",
+        "price": 78.01,
+        "isAvailable": true
+      },
+      {
+        "type": "ai95",
+        "price": 78.8,
+        "isAvailable": true
+      },
+      {
+        "type": "ai98",
+        "price": 85.89,
+        "isAvailable": true
+      },
+      {
+        "type": "ai100",
+        "price": 92.98,
+        "isAvailable": true
+      },
+      {
+        "type": "dt",
+        "price": 94.94,
+        "isAvailable": true
+      },
+      {
+        "type": "gas",
+        "price": 37.44,
+        "isAvailable": true
+      }
+    ]
+  },
+  {
+    "id": "osm-1410000432",
+    "name": "СТК АЗС №8",
+    "brand": "СТК",
+    "address": "г. Нягань, АЗС №8",
+    "city": "Нягань",
+    "regionId": "RU-KHM",
+    "coordinates": [
+      62.1328987,
+      65.411049
+    ],
+    "distanceKm": 0,
+    "status": "open",
+    "fuels": [
+      {
+        "type": "ai92",
+        "price": 78.01,
+        "isAvailable": true
+      },
+      {
+        "type": "ai95",
+        "price": 78.8,
+        "isAvailable": true
+      },
+      {
+        "type": "ai98",
+        "price": 85.89,
+        "isAvailable": true
+      },
+      {
+        "type": "ai100",
+        "price": 92.98,
+        "isAvailable": true
+      },
+      {
+        "type": "dt",
+        "price": 94.94,
+        "isAvailable": true
+      },
+      {
+        "type": "gas",
+        "price": 37.44,
+        "isAvailable": true
+      }
+    ]
+  },
+  {
+    "id": "osm-10171745341",
+    "name": "Лукойл АЗС №86801",
+    "brand": "Лукойл",
+    "address": "г. Нягань, АЗС №86801",
+    "city": "Нягань",
+    "regionId": "RU-KHM",
+    "coordinates": [
+      62.1412537,
+      65.4143893
+    ],
+    "distanceKm": 0,
+    "status": "open",
+    "fuels": [
+      {
+        "type": "ai92",
+        "price": 78.81,
+        "isAvailable": true
+      },
+      {
+        "type": "ai95",
+        "price": 79.6,
+        "isAvailable": true
+      },
+      {
+        "type": "ai98",
+        "price": 85.89,
+        "isAvailable": true
+      },
+      {
+        "type": "ai100",
+        "price": 93.94,
+        "isAvailable": true
+      },
+      {
+        "type": "dt",
+        "price": 95.74,
+        "isAvailable": true
+      },
+      {
+        "type": "gas",
+        "price": 37.44,
+        "isAvailable": true
+      }
+    ]
+  },
+  {
+    "id": "osm-6965526002",
+    "name": "НяганьНефтеПродукт АЗС №10",
+    "brand": "НяганьНефтеПродукт",
+    "address": "г. Нягань, АЗС №10",
+    "city": "Нягань",
+    "regionId": "RU-KHM",
+    "coordinates": [
+      62.1448687,
+      65.4090435
+    ],
+    "distanceKm": 0,
+    "status": "open",
+    "fuels": [
+      {
+        "type": "ai92",
+        "price": 78.01,
+        "isAvailable": true
+      },
+      {
+        "type": "ai95",
+        "price": 78.8,
+        "isAvailable": true
+      },
+      {
+        "type": "ai98",
+        "price": 85.89,
+        "isAvailable": true
+      },
+      {
+        "type": "ai100",
+        "price": 92.98,
+        "isAvailable": true
+      },
+      {
+        "type": "dt",
+        "price": 94.94,
+        "isAvailable": true
+      },
+      {
+        "type": "gas",
+        "price": 37.44,
+        "isAvailable": true
+      }
+    ]
+  },
+  {
+    "id": "osm-1223712852",
+    "name": "Independent АЗС №11",
+    "brand": "Independent",
+    "address": "г. Нягань, АЗС №11",
+    "city": "Нягань",
+    "regionId": "RU-KHM",
+    "coordinates": [
+      62.1530515,
+      65.4207698
+    ],
+    "distanceKm": 0,
+    "status": "open",
+    "fuels": [
+      {
+        "type": "ai92",
+        "price": 78.01,
+        "isAvailable": true
+      },
+      {
+        "type": "ai95",
+        "price": 78.8,
+        "isAvailable": true
+      },
+      {
+        "type": "ai98",
+        "price": 85.89,
+        "isAvailable": true
+      },
+      {
+        "type": "ai100",
+        "price": 92.98,
+        "isAvailable": true
+      },
+      {
+        "type": "dt",
+        "price": 94.94,
+        "isAvailable": true
+      },
+      {
+        "type": "gas",
+        "price": 37.44,
+        "isAvailable": true
+      }
+    ]
+  },
+  {
+    "id": "osm-1410048270",
+    "name": "Independent АЗС №12",
+    "brand": "Independent",
+    "address": "г. Нягань, АЗС №12",
+    "city": "Нягань",
+    "regionId": "RU-KHM",
+    "coordinates": [
+      62.1084047,
+      65.4525775
+    ],
+    "distanceKm": 0,
+    "status": "open",
+    "fuels": [
+      {
+        "type": "ai92",
+        "price": 78.01,
+        "isAvailable": true
+      },
+      {
+        "type": "ai95",
+        "price": 78.8,
+        "isAvailable": true
+      },
+      {
+        "type": "ai98",
+        "price": 85.89,
+        "isAvailable": true
+      },
+      {
+        "type": "ai100",
+        "price": 92.98,
+        "isAvailable": true
+      },
+      {
+        "type": "dt",
+        "price": 94.94,
+        "isAvailable": true
+      },
+      {
+        "type": "gas",
+        "price": 37.44,
+        "isAvailable": true
+      }
+    ]
+  },
+  {
+    "id": "osm-1223712514",
+    "name": "Independent АЗС №13",
+    "brand": "Independent",
+    "address": "г. Нягань, АЗС №13",
+    "city": "Нягань",
+    "regionId": "RU-KHM",
+    "coordinates": [
+      62.1607195,
+      65.4683805
+    ],
+    "distanceKm": 0,
+    "status": "open",
+    "fuels": [
+      {
+        "type": "ai92",
+        "price": 78.01,
+        "isAvailable": true
+      },
+      {
+        "type": "ai95",
+        "price": 78.8,
+        "isAvailable": true
+      },
+      {
+        "type": "ai98",
+        "price": 85.89,
+        "isAvailable": true
+      },
+      {
+        "type": "ai100",
+        "price": 92.98,
+        "isAvailable": true
+      },
+      {
+        "type": "dt",
+        "price": 94.94,
+        "isAvailable": true
+      },
+      {
+        "type": "gas",
+        "price": 37.44,
+        "isAvailable": true
+      }
+    ]
+  },
+  {
+    "id": "osm-458997420",
+    "name": "Oil Box АЗС №14",
+    "brand": "Oil Box",
+    "address": "г. Нягань, Сибирская улица, 19Б к6",
+    "city": "Нягань",
+    "regionId": "RU-KHM",
+    "coordinates": [
+      62.1183542,
+      65.4264936
+    ],
+    "distanceKm": 0,
+    "status": "open",
+    "fuels": [
+      {
+        "type": "ai92",
+        "price": 78.01,
+        "isAvailable": true
+      },
+      {
+        "type": "ai95",
+        "price": 78.8,
+        "isAvailable": true
+      },
+      {
+        "type": "ai98",
+        "price": 85.89,
+        "isAvailable": true
+      },
+      {
+        "type": "ai100",
+        "price": 92.98,
+        "isAvailable": true
+      },
+      {
+        "type": "dt",
+        "price": 94.94,
+        "isAvailable": true
+      },
+      {
+        "type": "gas",
+        "price": 37.44,
+        "isAvailable": true
+      }
+    ]
+  },
+  {
+    "id": "osm-742259314",
+    "name": "Oil Box АЗС №15",
+    "brand": "Oil Box",
+    "address": "г. Нягань, АЗС №15",
+    "city": "Нягань",
+    "regionId": "RU-KHM",
+    "coordinates": [
+      62.1342094,
+      65.4225966
+    ],
+    "distanceKm": 0,
+    "status": "open",
+    "fuels": [
+      {
+        "type": "ai92",
+        "price": 78.01,
+        "isAvailable": true
+      },
+      {
+        "type": "ai95",
+        "price": 78.8,
+        "isAvailable": true
+      },
+      {
+        "type": "ai98",
+        "price": 85.89,
+        "isAvailable": true
+      },
+      {
+        "type": "ai100",
+        "price": 92.98,
+        "isAvailable": true
+      },
+      {
+        "type": "dt",
+        "price": 94.94,
+        "isAvailable": true
+      },
+      {
+        "type": "gas",
+        "price": 37.44,
+        "isAvailable": true
+      }
+    ]
+  },
+  {
+    "id": "osm-454036317",
+    "name": "Сургутнефтегаз АЗС №16",
+    "brand": "Сургутнефтегаз",
+    "address": "г. Нягань, Авиационная улица, 24",
+    "city": "Нягань",
+    "regionId": "RU-KHM",
+    "coordinates": [
+      62.1485645,
+      65.4712949
+    ],
+    "distanceKm": 0,
+    "status": "open",
+    "fuels": [
+      {
+        "type": "ai92",
+        "price": 78.31,
+        "isAvailable": true
+      },
+      {
+        "type": "ai95",
+        "price": 79.1,
+        "isAvailable": true
+      },
+      {
+        "type": "ai98",
+        "price": 85.89,
+        "isAvailable": true
+      },
+      {
+        "type": "ai100",
+        "price": 93.34,
+        "isAvailable": true
+      },
+      {
+        "type": "dt",
+        "price": 95.24,
+        "isAvailable": true
+      },
+      {
+        "type": "gas",
+        "price": 37.44,
+        "isAvailable": true
+      }
+    ]
+  }
+]

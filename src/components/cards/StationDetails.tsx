@@ -5,7 +5,7 @@ import React, { useEffect, useState } from 'react';
 import { motion, AnimatePresence, PanInfo } from 'framer-motion';
 import { useFuelStore } from '@/store/useFuelStore';
 import { ALL_RUSSIA_REGIONS } from '@/data/allRegionsData';
-import { X } from 'lucide-react';
+import { X, Navigation } from 'lucide-react';
 import styles from './StationDetails.module.css';
 
 export const StationDetails: React.FC = () => {
@@ -90,29 +90,87 @@ export const StationDetails: React.FC = () => {
     ? `г. ${cleanCity}, ${cleanStreet}`
     : cleanStreet;
 
-  // Search for the station in the map service. Do not use route deeplinks here:
-  // the user should choose the starting point and build the route in the map app.
+  // Получение координат АЗС
+  const [lat, lon] = station.coordinates || [];
+  const hasCoordinates =
+    typeof lat === 'number' &&
+    typeof lon === 'number' &&
+    !isNaN(lat) &&
+    !isNaN(lon) &&
+    lat !== 0 &&
+    lon !== 0;
+
+  // Резервный текстовый поисковый запрос (если вдруг нет координат)
   const mapSearchQuery = [station.name, displayAddress, regionName]
     .map((part) => part.trim())
     .filter(Boolean)
     .join(', ');
   const hasSearchQuery = mapSearchQuery.length > 0;
 
-  const yandexMapsUrl = hasSearchQuery
-    ? `https://yandex.ru/maps/?text=${encodeURIComponent(mapSearchQuery)}`
-    : '';
-  const twoGisUrl = hasSearchQuery
-    ? `https://2gis.ru/search/${encodeURIComponent(mapSearchQuery)}`
-    : '';
+  // Построение маршрута в Яндекс Карты / Навигатор
+  const handleOpenYandexRoute = () => {
+    if (!hasCoordinates && !hasSearchQuery) return;
 
-  const handleNavigate = (url: string) => {
-    if (!url) return;
-    window.open(url, '_blank', 'noopener,noreferrer');
+    // Автомобильный маршрут от текущего положения (~) до точки АЗС
+    const webUrl = hasCoordinates
+      ? `https://yandex.ru/maps/?rtext=~${lat}%2C${lon}&rtt=auto`
+      : `https://yandex.ru/maps/?text=${encodeURIComponent(mapSearchQuery)}`;
+
+    if (isMobile && hasCoordinates) {
+      // Deeplink для мобильного приложения Яндекс Карты / Навигатор
+      const appUrl = `yandexmaps://build_route_on_map?lat_to=${lat}&lon_to=${lon}`;
+
+      const timer = window.setTimeout(() => {
+        window.open(webUrl, '_blank', 'noopener,noreferrer');
+      }, 1000);
+
+      const onVisibilityChange = () => {
+        if (document.hidden) {
+          window.clearTimeout(timer);
+          document.removeEventListener('visibilitychange', onVisibilityChange);
+        }
+      };
+      document.addEventListener('visibilitychange', onVisibilityChange);
+
+      window.location.href = appUrl;
+    } else {
+      window.open(webUrl, '_blank', 'noopener,noreferrer');
+    }
+  };
+
+  // Построение маршрута в 2ГИС
+  const handleOpen2GisRoute = () => {
+    if (!hasCoordinates && !hasSearchQuery) return;
+
+    // В 2ГИС координаты передаются в формате lon,lat
+    const webUrl = hasCoordinates
+      ? `https://2gis.ru/routeSearch/rsType/car/to/${lon}%2C${lat}`
+      : `https://2gis.ru/search/${encodeURIComponent(mapSearchQuery)}`;
+
+    if (isMobile && hasCoordinates) {
+      // Deeplink для мобильного приложения 2ГИС
+      const appUrl = `dgis://2gis.ru/routeSearch/rsType/car/to/${lon}%2C${lat}`;
+
+      const timer = window.setTimeout(() => {
+        window.open(webUrl, '_blank', 'noopener,noreferrer');
+      }, 1000);
+
+      const onVisibilityChange = () => {
+        if (document.hidden) {
+          window.clearTimeout(timer);
+          document.removeEventListener('visibilitychange', onVisibilityChange);
+        }
+      };
+      document.addEventListener('visibilitychange', onVisibilityChange);
+
+      window.location.href = appUrl;
+    } else {
+      window.open(webUrl, '_blank', 'noopener,noreferrer');
+    }
   };
 
   // Обработка свайпа вниз на смартфонах
   const handleDragEnd = (_e: MouseEvent | TouchEvent | PointerEvent, info: PanInfo) => {
-    // Если потянули вниз больше чем на 100px или смахнули с высокой скоростью
     if (info.offset.y > 100 || info.velocity.y > 450) {
       setSelectedStation(null);
     }
@@ -211,20 +269,21 @@ export const StationDetails: React.FC = () => {
                 <button
                   type="button"
                   className={styles.routeBtn}
-                  onClick={() => handleNavigate(yandexMapsUrl)}
-                  disabled={!hasSearchQuery}
-                  aria-label={`Найти ${station.name} в Яндекс.Картах`}
+                  onClick={handleOpenYandexRoute}
+                  disabled={!hasCoordinates && !hasSearchQuery}
+                  aria-label={`Построить маршрут к ${station.name} в Яндекс Картах`}
                 >
-                  Яндекс.Карты
+                  <Navigation className="w-4 h-4" />
+                  <span>Яндекс Карты</span>
                 </button>
                 <button
                   type="button"
-                  className={styles.routeBtn}
-                  onClick={() => handleNavigate(twoGisUrl)}
-                  disabled={!hasSearchQuery}
-                  aria-label={`Найти ${station.name} в 2ГИС`}
+                  className={styles.twoGisBtn}
+                  onClick={handleOpen2GisRoute}
+                  disabled={!hasCoordinates && !hasSearchQuery}
+                  aria-label={`Построить маршрут к ${station.name} в 2ГИС`}
                 >
-                  2ГИС
+                  <span>2ГИС</span>
                 </button>
               </div>
             </div>

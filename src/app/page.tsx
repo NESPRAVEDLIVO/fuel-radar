@@ -11,6 +11,7 @@ import { FuelFilterBar } from '@/components/filters/FuelFilterBar';
 import { BrandFilterBar } from '@/components/filters/BrandFilterBar';
 import { StationCard } from '@/components/cards/StationCard';
 import { StationDetails } from '@/components/cards/StationDetails';
+import { StationSkeleton } from '@/components/ui/StationSkeleton';
 import { useFuelStore } from '@/store/useFuelStore';
 import { ALL_RUSSIA_REGIONS } from '@/data/allRegionsData';
 import { Navigation, Fuel, MapPin } from 'lucide-react';
@@ -35,6 +36,7 @@ export default function HomePage() {
     selectedCity,
     selectedFuel,
     selectedBrand,
+    isLoadingStations,
     getFilteredStations,
     setSelectedStation,
     stationsViewMode,
@@ -83,7 +85,13 @@ export default function HomePage() {
                     <span>Заправки города {selectedCity}</span>
                   </h3>
                   <span className={styles.stationsCount}>
-                    Найдено АЗС: <strong>{filteredStations.length}</strong>
+                    {isLoadingStations ? (
+                      'Загрузка проверенных АЗС...'
+                    ) : (
+                      <>
+                        Найдено АЗС: <strong>{filteredStations.length}</strong>
+                      </>
+                    )}
                   </span>
                 </div>
               </div>
@@ -92,7 +100,13 @@ export default function HomePage() {
               <BrandFilterBar />
             </section>
 
-            {stationsViewMode === 'list' ? (
+            {isLoadingStations ? (
+              <section className={styles.cardsGrid} aria-label="Загрузка заправок">
+                {Array.from({ length: 6 }).map((_, idx) => (
+                  <StationSkeleton key={idx} />
+                ))}
+              </section>
+            ) : stationsViewMode === 'list' ? (
               filteredStations.length > 0 ? (
                 <motion.section
                   key={`${selectedCity}-${selectedFuel}-${selectedBrand}`}

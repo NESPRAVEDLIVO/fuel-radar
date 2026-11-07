@@ -23,6 +23,16 @@ const BRAND_OPTIONS: BrandOption[] = [
   { id: 'teboil', name: 'Teboil', file: 'teboil', fallbackColor: '#0284c7' },
 ];
 
+const BRAND_ALIASES: Record<string, string[]> = {
+  газпром: ['газпром', 'gazprom', 'газпромнефть'],
+  лукойл: ['лукойл', 'lukoil'],
+  роснефть: ['роснефть', 'rosneft'],
+  татнефть: ['татнефть', 'tatneft'],
+  башнефть: ['башнефть', 'bashneft'],
+  teboil: ['teboil', 'тебойл', 'shell'],
+  сургутнефтегаз: ['сургутнефтегаз', 'surgut'],
+};
+
 const BrandIcon: React.FC<{ file?: string; fallbackColor?: string; brandName: string }> = ({
   file,
   fallbackColor,
@@ -65,9 +75,12 @@ export const BrandFilterBar: React.FC = () => {
     if (!stations || stations.length === 0) return [];
     if (!selectedCity) return stations;
 
-    const filtered = stations.filter(
-      (station) => station.city && station.city.toLowerCase().trim() === selectedCity.toLowerCase().trim()
-    );
+    const normSelected = selectedCity.replace(/^г\.\s*/i, '').trim().toLowerCase();
+
+    const filtered = stations.filter((station) => {
+      const normCity = (station.city || '').replace(/^г\.\s*/i, '').trim().toLowerCase();
+      return normCity === normSelected;
+    });
 
     return filtered.length > 0 ? filtered : stations;
   }, [stations, selectedCity]);
@@ -76,9 +89,12 @@ export const BrandFilterBar: React.FC = () => {
     (brandId: string) => {
       if (brandId === 'all') return currentCityStations.length;
 
+      const fBrand = brandId.toLowerCase();
+      const aliases = BRAND_ALIASES[fBrand] || [fBrand];
+
       return currentCityStations.filter((station) => {
-        const brandMatches =
-          station.brand && station.brand.toLowerCase().includes(brandId.toLowerCase());
+        const sBrand = (station.brand || '').toLowerCase();
+        const brandMatches = aliases.some((a) => sBrand.includes(a) || a.includes(sBrand));
         const fuelMatches =
           station.fuels && station.fuels.some((fuel) => fuel.type === selectedFuel && fuel.isAvailable);
 

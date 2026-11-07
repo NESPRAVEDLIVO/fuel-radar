@@ -1,0 +1,3176 @@
+[
+  {
+    "id": "osm-2926171368",
+    "name": "Эталон АЗС №1",
+    "brand": "Эталон",
+    "address": "г. Сургут, АЗС №1",
+    "city": "Сургут",
+    "regionId": "RU-KHM",
+    "coordinates": [
+      61.2531247,
+      73.347878
+    ],
+    "distanceKm": 0,
+    "status": "open",
+    "fuels": [
+      {
+        "type": "ai92",
+        "price": 78.01,
+        "isAvailable": true
+      },
+      {
+        "type": "ai95",
+        "price": 78.8,
+        "isAvailable": true
+      },
+      {
+        "type": "ai98",
+        "price": 85.89,
+        "isAvailable": true
+      },
+      {
+        "type": "ai100",
+        "price": 92.98,
+        "isAvailable": true
+      },
+      {
+        "type": "dt",
+        "price": 94.94,
+        "isAvailable": true
+      },
+      {
+        "type": "gas",
+        "price": 37.44,
+        "isAvailable": true
+      }
+    ]
+  },
+  {
+    "id": "osm-3401392666",
+    "name": "Петролстарт АЗС №2",
+    "brand": "Петролстарт",
+    "address": "г. Сургут, АЗС №2",
+    "city": "Сургут",
+    "regionId": "RU-KHM",
+    "coordinates": [
+      61.247752,
+      73.3513117
+    ],
+    "distanceKm": 0,
+    "status": "open",
+    "fuels": [
+      {
+        "type": "ai92",
+        "price": 78.01,
+        "isAvailable": true
+      },
+      {
+        "type": "ai95",
+        "price": 78.8,
+        "isAvailable": true
+      },
+      {
+        "type": "ai98",
+        "price": 85.89,
+        "isAvailable": true
+      },
+      {
+        "type": "ai100",
+        "price": 92.98,
+        "isAvailable": true
+      },
+      {
+        "type": "dt",
+        "price": 94.94,
+        "isAvailable": true
+      },
+      {
+        "type": "gas",
+        "price": 37.44,
+        "isAvailable": true
+      }
+    ]
+  },
+  {
+    "id": "osm-2891555495",
+    "name": "Лукойл АЗС №86623",
+    "brand": "Лукойл",
+    "address": "г. Сургут, АЗС №86623",
+    "city": "Сургут",
+    "regionId": "RU-KHM",
+    "coordinates": [
+      61.2517441,
+      73.3575155
+    ],
+    "distanceKm": 0,
+    "status": "open",
+    "fuels": [
+      {
+        "type": "ai92",
+        "price": 78.81,
+        "isAvailable": true
+      },
+      {
+        "type": "ai95",
+        "price": 79.6,
+        "isAvailable": true
+      },
+      {
+        "type": "ai98",
+        "price": 85.89,
+        "isAvailable": true
+      },
+      {
+        "type": "ai100",
+        "price": 93.94,
+        "isAvailable": true
+      },
+      {
+        "type": "dt",
+        "price": 95.74,
+        "isAvailable": true
+      },
+      {
+        "type": "gas",
+        "price": 37.44,
+        "isAvailable": true
+      }
+    ]
+  },
+  {
+    "id": "osm-4056405126",
+    "name": "Петролстарт АЗС №4",
+    "brand": "Петролстарт",
+    "address": "г. Сургут, АЗС №4",
+    "city": "Сургут",
+    "regionId": "RU-KHM",
+    "coordinates": [
+      61.2394155,
+      73.3863344
+    ],
+    "distanceKm": 0,
+    "status": "open",
+    "fuels": [
+      {
+        "type": "ai92",
+        "price": 78.01,
+        "isAvailable": true
+      },
+      {
+        "type": "ai95",
+        "price": 78.8,
+        "isAvailable": true
+      },
+      {
+        "type": "ai98",
+        "price": 85.89,
+        "isAvailable": true
+      },
+      {
+        "type": "ai100",
+        "price": 92.98,
+        "isAvailable": true
+      },
+      {
+        "type": "dt",
+        "price": 94.94,
+        "isAvailable": true
+      },
+      {
+        "type": "gas",
+        "price": 37.44,
+        "isAvailable": true
+      }
+    ]
+  },
+  {
+    "id": "osm-1326773701",
+    "name": "Сургутнефтегаз АЗС №5",
+    "brand": "Сургутнефтегаз",
+    "address": "г. Сургут, АЗС №5",
+    "city": "Сургут",
+    "regionId": "RU-KHM",
+    "coordinates": [
+      61.2385944,
+      73.3883409
+    ],
+    "distanceKm": 0,
+    "status": "open",
+    "fuels": [
+      {
+        "type": "ai92",
+        "price": 78.31,
+        "isAvailable": true
+      },
+      {
+        "type": "ai95",
+        "price": 79.1,
+        "isAvailable": true
+      },
+      {
+        "type": "ai98",
+        "price": 85.89,
+        "isAvailable": true
+      },
+      {
+        "type": "ai100",
+        "price": 93.34,
+        "isAvailable": true
+      },
+      {
+        "type": "dt",
+        "price": 95.24,
+        "isAvailable": true
+      },
+      {
+        "type": "gas",
+        "price": 37.44,
+        "isAvailable": true
+      }
+    ]
+  },
+  {
+    "id": "osm-3549466393",
+    "name": "Газпромнефть АЗС №440",
+    "brand": "Газпромнефть",
+    "address": "г. Сургут, Югорский тракт, 42",
+    "city": "Сургут",
+    "regionId": "RU-KHM",
+    "coordinates": [
+      61.2337938,
+      73.3935395
+    ],
+    "distanceKm": 0,
+    "status": "open",
+    "fuels": [
+      {
+        "type": "ai92",
+        "price": 78.31,
+        "isAvailable": true
+      },
+      {
+        "type": "ai95",
+        "price": 79.1,
+        "isAvailable": true
+      },
+      {
+        "type": "ai98",
+        "price": 85.89,
+        "isAvailable": true
+      },
+      {
+        "type": "ai100",
+        "price": 93.34,
+        "isAvailable": true
+      },
+      {
+        "type": "dt",
+        "price": 95.24,
+        "isAvailable": true
+      },
+      {
+        "type": "gas",
+        "price": 37.44,
+        "isAvailable": true
+      }
+    ]
+  },
+  {
+    "id": "osm-3549454738",
+    "name": "Югра.ру АЗС №7",
+    "brand": "Югра.ру",
+    "address": "г. Сургут, АЗС №7",
+    "city": "Сургут",
+    "regionId": "RU-KHM",
+    "coordinates": [
+      61.2319332,
+      73.4103086
+    ],
+    "distanceKm": 0,
+    "status": "open",
+    "fuels": [
+      {
+        "type": "ai92",
+        "price": 78.01,
+        "isAvailable": true
+      },
+      {
+        "type": "ai95",
+        "price": 78.8,
+        "isAvailable": true
+      },
+      {
+        "type": "ai98",
+        "price": 85.89,
+        "isAvailable": true
+      },
+      {
+        "type": "ai100",
+        "price": 92.98,
+        "isAvailable": true
+      },
+      {
+        "type": "dt",
+        "price": 94.94,
+        "isAvailable": true
+      },
+      {
+        "type": "gas",
+        "price": 37.44,
+        "isAvailable": true
+      }
+    ]
+  },
+  {
+    "id": "osm-3549447818",
+    "name": "Петролстарт АЗС №8",
+    "brand": "Петролстарт",
+    "address": "г. Сургут, АЗС №8",
+    "city": "Сургут",
+    "regionId": "RU-KHM",
+    "coordinates": [
+      61.2301165,
+      73.4154067
+    ],
+    "distanceKm": 0,
+    "status": "open",
+    "fuels": [
+      {
+        "type": "ai92",
+        "price": 78.01,
+        "isAvailable": true
+      },
+      {
+        "type": "ai95",
+        "price": 78.8,
+        "isAvailable": true
+      },
+      {
+        "type": "ai98",
+        "price": 85.89,
+        "isAvailable": true
+      },
+      {
+        "type": "ai100",
+        "price": 92.98,
+        "isAvailable": true
+      },
+      {
+        "type": "dt",
+        "price": 94.94,
+        "isAvailable": true
+      },
+      {
+        "type": "gas",
+        "price": 37.44,
+        "isAvailable": true
+      }
+    ]
+  },
+  {
+    "id": "osm-3877838088",
+    "name": "Югра.ру АЗС №9",
+    "brand": "Югра.ру",
+    "address": "г. Сургут, Югорский тракт, 39",
+    "city": "Сургут",
+    "regionId": "RU-KHM",
+    "coordinates": [
+      61.2300805,
+      73.4383717
+    ],
+    "distanceKm": 0,
+    "status": "open",
+    "fuels": [
+      {
+        "type": "ai92",
+        "price": 78.01,
+        "isAvailable": true
+      },
+      {
+        "type": "ai95",
+        "price": 78.8,
+        "isAvailable": true
+      },
+      {
+        "type": "ai98",
+        "price": 85.89,
+        "isAvailable": true
+      },
+      {
+        "type": "ai100",
+        "price": 92.98,
+        "isAvailable": true
+      },
+      {
+        "type": "dt",
+        "price": 94.94,
+        "isAvailable": true
+      },
+      {
+        "type": "gas",
+        "price": 37.44,
+        "isAvailable": true
+      }
+    ]
+  },
+  {
+    "id": "osm-9944687056",
+    "name": "-робот АЗС №10",
+    "brand": "-робот",
+    "address": "г. Сургут, АЗС №10",
+    "city": "Сургут",
+    "regionId": "RU-KHM",
+    "coordinates": [
+      61.2324186,
+      73.4497297
+    ],
+    "distanceKm": 0,
+    "status": "open",
+    "fuels": [
+      {
+        "type": "ai92",
+        "price": 78.01,
+        "isAvailable": true
+      },
+      {
+        "type": "ai95",
+        "price": 78.8,
+        "isAvailable": true
+      },
+      {
+        "type": "ai98",
+        "price": 85.89,
+        "isAvailable": true
+      },
+      {
+        "type": "ai100",
+        "price": 92.98,
+        "isAvailable": true
+      },
+      {
+        "type": "dt",
+        "price": 94.94,
+        "isAvailable": true
+      },
+      {
+        "type": "gas",
+        "price": 37.44,
+        "isAvailable": true
+      }
+    ]
+  },
+  {
+    "id": "osm-5971848153",
+    "name": "Башнефтепродукт АЗС №11",
+    "brand": "Башнефтепродукт",
+    "address": "г. Сургут, АЗС №11",
+    "city": "Сургут",
+    "regionId": "RU-KHM",
+    "coordinates": [
+      61.2362657,
+      73.444899
+    ],
+    "distanceKm": 0,
+    "status": "open",
+    "fuels": [
+      {
+        "type": "ai92",
+        "price": 78.01,
+        "isAvailable": true
+      },
+      {
+        "type": "ai95",
+        "price": 78.8,
+        "isAvailable": true
+      },
+      {
+        "type": "ai98",
+        "price": 85.89,
+        "isAvailable": true
+      },
+      {
+        "type": "ai100",
+        "price": 92.98,
+        "isAvailable": true
+      },
+      {
+        "type": "dt",
+        "price": 94.94,
+        "isAvailable": true
+      },
+      {
+        "type": "gas",
+        "price": 37.44,
+        "isAvailable": true
+      }
+    ]
+  },
+  {
+    "id": "osm-1275218815",
+    "name": "ООО \"Дзам\" АЗС №12",
+    "brand": "ООО \"Дзам\"",
+    "address": "г. Сургут, АЗС №12",
+    "city": "Сургут",
+    "regionId": "RU-KHM",
+    "coordinates": [
+      61.2453929,
+      73.4484915
+    ],
+    "distanceKm": 0,
+    "status": "open",
+    "fuels": [
+      {
+        "type": "ai92",
+        "price": 78.01,
+        "isAvailable": true
+      },
+      {
+        "type": "ai95",
+        "price": 78.8,
+        "isAvailable": true
+      },
+      {
+        "type": "ai98",
+        "price": 85.89,
+        "isAvailable": true
+      },
+      {
+        "type": "ai100",
+        "price": 92.98,
+        "isAvailable": true
+      },
+      {
+        "type": "dt",
+        "price": 94.94,
+        "isAvailable": true
+      },
+      {
+        "type": "gas",
+        "price": 37.44,
+        "isAvailable": true
+      }
+    ]
+  },
+  {
+    "id": "osm-1799269051",
+    "name": "АртСевер АЗС №13",
+    "brand": "АртСевер",
+    "address": "г. Сургут, АЗС №13",
+    "city": "Сургут",
+    "regionId": "RU-KHM",
+    "coordinates": [
+      61.2414764,
+      73.4810622
+    ],
+    "distanceKm": 0,
+    "status": "open",
+    "fuels": [
+      {
+        "type": "ai92",
+        "price": 78.01,
+        "isAvailable": true
+      },
+      {
+        "type": "ai95",
+        "price": 78.8,
+        "isAvailable": true
+      },
+      {
+        "type": "ai98",
+        "price": 85.89,
+        "isAvailable": true
+      },
+      {
+        "type": "ai100",
+        "price": 92.98,
+        "isAvailable": true
+      },
+      {
+        "type": "dt",
+        "price": 94.94,
+        "isAvailable": true
+      },
+      {
+        "type": "gas",
+        "price": 37.44,
+        "isAvailable": true
+      }
+    ]
+  },
+  {
+    "id": "osm-2071196487",
+    "name": "Газпромнефть АЗС №443",
+    "brand": "Газпромнефть",
+    "address": "г. Сургут, улица Рационализаторов, 26",
+    "city": "Сургут",
+    "regionId": "RU-KHM",
+    "coordinates": [
+      61.2465468,
+      73.4816572
+    ],
+    "distanceKm": 0,
+    "status": "open",
+    "fuels": [
+      {
+        "type": "ai92",
+        "price": 78.31,
+        "isAvailable": true
+      },
+      {
+        "type": "ai95",
+        "price": 79.1,
+        "isAvailable": true
+      },
+      {
+        "type": "ai98",
+        "price": 85.89,
+        "isAvailable": true
+      },
+      {
+        "type": "ai100",
+        "price": 93.34,
+        "isAvailable": true
+      },
+      {
+        "type": "dt",
+        "price": 95.24,
+        "isAvailable": true
+      },
+      {
+        "type": "gas",
+        "price": 37.44,
+        "isAvailable": true
+      }
+    ]
+  },
+  {
+    "id": "osm-10858047420",
+    "name": "Бензоробот АЗС №15",
+    "brand": "Бензоробот",
+    "address": "г. Сургут, АЗС №15",
+    "city": "Сургут",
+    "regionId": "RU-KHM",
+    "coordinates": [
+      61.2418467,
+      73.4807065
+    ],
+    "distanceKm": 0,
+    "status": "open",
+    "fuels": [
+      {
+        "type": "ai92",
+        "price": 78.01,
+        "isAvailable": true
+      },
+      {
+        "type": "ai95",
+        "price": 78.8,
+        "isAvailable": true
+      },
+      {
+        "type": "ai98",
+        "price": 85.89,
+        "isAvailable": true
+      },
+      {
+        "type": "ai100",
+        "price": 92.98,
+        "isAvailable": true
+      },
+      {
+        "type": "dt",
+        "price": 94.94,
+        "isAvailable": true
+      },
+      {
+        "type": "gas",
+        "price": 37.44,
+        "isAvailable": true
+      }
+    ]
+  },
+  {
+    "id": "osm-1983997448",
+    "name": "Сургутнефтегаз АЗС №16",
+    "brand": "Сургутнефтегаз",
+    "address": "г. Сургут, АЗС №16",
+    "city": "Сургут",
+    "regionId": "RU-KHM",
+    "coordinates": [
+      61.2447614,
+      73.4875794
+    ],
+    "distanceKm": 0,
+    "status": "open",
+    "fuels": [
+      {
+        "type": "ai92",
+        "price": 78.31,
+        "isAvailable": true
+      },
+      {
+        "type": "ai95",
+        "price": 79.1,
+        "isAvailable": true
+      },
+      {
+        "type": "ai98",
+        "price": 85.89,
+        "isAvailable": true
+      },
+      {
+        "type": "ai100",
+        "price": 93.34,
+        "isAvailable": true
+      },
+      {
+        "type": "dt",
+        "price": 95.24,
+        "isAvailable": true
+      },
+      {
+        "type": "gas",
+        "price": 37.44,
+        "isAvailable": true
+      }
+    ]
+  },
+  {
+    "id": "osm-1936667370",
+    "name": "Сургутнефтегаз АЗС №17",
+    "brand": "Сургутнефтегаз",
+    "address": "г. Сургут, АЗС №17",
+    "city": "Сургут",
+    "regionId": "RU-KHM",
+    "coordinates": [
+      61.2510988,
+      73.4794547
+    ],
+    "distanceKm": 0,
+    "status": "open",
+    "fuels": [
+      {
+        "type": "ai92",
+        "price": 78.31,
+        "isAvailable": true
+      },
+      {
+        "type": "ai95",
+        "price": 79.1,
+        "isAvailable": true
+      },
+      {
+        "type": "ai98",
+        "price": 85.89,
+        "isAvailable": true
+      },
+      {
+        "type": "ai100",
+        "price": 93.34,
+        "isAvailable": true
+      },
+      {
+        "type": "dt",
+        "price": 95.24,
+        "isAvailable": true
+      },
+      {
+        "type": "gas",
+        "price": 37.44,
+        "isAvailable": true
+      }
+    ]
+  },
+  {
+    "id": "osm-12926114832",
+    "name": "ЮНГС АЗС №18",
+    "brand": "ЮНГС",
+    "address": "г. Сургут, АЗС №18",
+    "city": "Сургут",
+    "regionId": "RU-KHM",
+    "coordinates": [
+      61.2495822,
+      73.4819807
+    ],
+    "distanceKm": 0,
+    "status": "open",
+    "fuels": [
+      {
+        "type": "ai92",
+        "price": 78.01,
+        "isAvailable": true
+      },
+      {
+        "type": "ai95",
+        "price": 78.8,
+        "isAvailable": true
+      },
+      {
+        "type": "ai98",
+        "price": 85.89,
+        "isAvailable": true
+      },
+      {
+        "type": "ai100",
+        "price": 92.98,
+        "isAvailable": true
+      },
+      {
+        "type": "dt",
+        "price": 94.94,
+        "isAvailable": true
+      },
+      {
+        "type": "gas",
+        "price": 37.44,
+        "isAvailable": true
+      }
+    ]
+  },
+  {
+    "id": "osm-1975342847",
+    "name": "Петролстарт АЗС №19",
+    "brand": "Петролстарт",
+    "address": "г. Сургут, АЗС №19",
+    "city": "Сургут",
+    "regionId": "RU-KHM",
+    "coordinates": [
+      61.2465498,
+      73.5137718
+    ],
+    "distanceKm": 0,
+    "status": "open",
+    "fuels": [
+      {
+        "type": "ai92",
+        "price": 78.01,
+        "isAvailable": true
+      },
+      {
+        "type": "ai95",
+        "price": 78.8,
+        "isAvailable": true
+      },
+      {
+        "type": "ai98",
+        "price": 85.89,
+        "isAvailable": true
+      },
+      {
+        "type": "ai100",
+        "price": 92.98,
+        "isAvailable": true
+      },
+      {
+        "type": "dt",
+        "price": 94.94,
+        "isAvailable": true
+      },
+      {
+        "type": "gas",
+        "price": 37.44,
+        "isAvailable": true
+      }
+    ]
+  },
+  {
+    "id": "osm-659061258",
+    "name": "Октан АЗС №20",
+    "brand": "Октан",
+    "address": "г. Сургут, АЗС №20",
+    "city": "Сургут",
+    "regionId": "RU-KHM",
+    "coordinates": [
+      61.2648394,
+      73.2729693
+    ],
+    "distanceKm": 0,
+    "status": "open",
+    "fuels": [
+      {
+        "type": "ai92",
+        "price": 78.01,
+        "isAvailable": true
+      },
+      {
+        "type": "ai95",
+        "price": 78.8,
+        "isAvailable": true
+      },
+      {
+        "type": "ai98",
+        "price": 85.89,
+        "isAvailable": true
+      },
+      {
+        "type": "ai100",
+        "price": 92.98,
+        "isAvailable": true
+      },
+      {
+        "type": "dt",
+        "price": 94.94,
+        "isAvailable": true
+      },
+      {
+        "type": "gas",
+        "price": 37.44,
+        "isAvailable": true
+      }
+    ]
+  },
+  {
+    "id": "osm-658428228",
+    "name": "ЗСК АЗС №21",
+    "brand": "ЗСК",
+    "address": "г. Сургут, АЗС №21",
+    "city": "Сургут",
+    "regionId": "RU-KHM",
+    "coordinates": [
+      61.2748053,
+      73.2815698
+    ],
+    "distanceKm": 0,
+    "status": "open",
+    "fuels": [
+      {
+        "type": "ai92",
+        "price": 78.01,
+        "isAvailable": true
+      },
+      {
+        "type": "ai95",
+        "price": 78.8,
+        "isAvailable": true
+      },
+      {
+        "type": "ai98",
+        "price": 85.89,
+        "isAvailable": true
+      },
+      {
+        "type": "ai100",
+        "price": 92.98,
+        "isAvailable": true
+      },
+      {
+        "type": "dt",
+        "price": 94.94,
+        "isAvailable": true
+      },
+      {
+        "type": "gas",
+        "price": 37.44,
+        "isAvailable": true
+      }
+    ]
+  },
+  {
+    "id": "osm-3216995858",
+    "name": "Эталон АЗС №22",
+    "brand": "Эталон",
+    "address": "г. Сургут, АЗС №22",
+    "city": "Сургут",
+    "regionId": "RU-KHM",
+    "coordinates": [
+      61.282469,
+      73.2785687
+    ],
+    "distanceKm": 0,
+    "status": "open",
+    "fuels": [
+      {
+        "type": "ai92",
+        "price": 78.01,
+        "isAvailable": true
+      },
+      {
+        "type": "ai95",
+        "price": 78.8,
+        "isAvailable": true
+      },
+      {
+        "type": "ai98",
+        "price": 85.89,
+        "isAvailable": true
+      },
+      {
+        "type": "ai100",
+        "price": 92.98,
+        "isAvailable": true
+      },
+      {
+        "type": "dt",
+        "price": 94.94,
+        "isAvailable": true
+      },
+      {
+        "type": "gas",
+        "price": 37.44,
+        "isAvailable": true
+      }
+    ]
+  },
+  {
+    "id": "osm-658428227",
+    "name": "Октан АЗС №23",
+    "brand": "Октан",
+    "address": "г. Сургут, АЗС №23",
+    "city": "Сургут",
+    "regionId": "RU-KHM",
+    "coordinates": [
+      61.2762459,
+      73.3020829
+    ],
+    "distanceKm": 0,
+    "status": "open",
+    "fuels": [
+      {
+        "type": "ai92",
+        "price": 78.01,
+        "isAvailable": true
+      },
+      {
+        "type": "ai95",
+        "price": 78.8,
+        "isAvailable": true
+      },
+      {
+        "type": "ai98",
+        "price": 85.89,
+        "isAvailable": true
+      },
+      {
+        "type": "ai100",
+        "price": 92.98,
+        "isAvailable": true
+      },
+      {
+        "type": "dt",
+        "price": 94.94,
+        "isAvailable": true
+      },
+      {
+        "type": "gas",
+        "price": 37.44,
+        "isAvailable": true
+      }
+    ]
+  },
+  {
+    "id": "osm-654896076",
+    "name": "Петролстейт АЗС №24",
+    "brand": "Петролстейт",
+    "address": "г. Сургут, АЗС №24",
+    "city": "Сургут",
+    "regionId": "RU-KHM",
+    "coordinates": [
+      61.254021,
+      73.3442811
+    ],
+    "distanceKm": 0,
+    "status": "open",
+    "fuels": [
+      {
+        "type": "ai92",
+        "price": 78.01,
+        "isAvailable": true
+      },
+      {
+        "type": "ai95",
+        "price": 78.8,
+        "isAvailable": true
+      },
+      {
+        "type": "ai98",
+        "price": 85.89,
+        "isAvailable": true
+      },
+      {
+        "type": "ai100",
+        "price": 92.98,
+        "isAvailable": true
+      },
+      {
+        "type": "dt",
+        "price": 94.94,
+        "isAvailable": true
+      },
+      {
+        "type": "gas",
+        "price": 37.44,
+        "isAvailable": true
+      }
+    ]
+  },
+  {
+    "id": "osm-11609775308",
+    "name": "Югра АЗС №25",
+    "brand": "Югра",
+    "address": "г. Сургут, АЗС №25",
+    "city": "Сургут",
+    "regionId": "RU-KHM",
+    "coordinates": [
+      61.2574579,
+      73.3441888
+    ],
+    "distanceKm": 0,
+    "status": "open",
+    "fuels": [
+      {
+        "type": "ai92",
+        "price": 78.01,
+        "isAvailable": true
+      },
+      {
+        "type": "ai95",
+        "price": 78.8,
+        "isAvailable": true
+      },
+      {
+        "type": "ai98",
+        "price": 85.89,
+        "isAvailable": true
+      },
+      {
+        "type": "ai100",
+        "price": 92.98,
+        "isAvailable": true
+      },
+      {
+        "type": "dt",
+        "price": 94.94,
+        "isAvailable": true
+      },
+      {
+        "type": "gas",
+        "price": 37.44,
+        "isAvailable": true
+      }
+    ]
+  },
+  {
+    "id": "osm-7437569739",
+    "name": "Лукойл АЗС №86624",
+    "brand": "Лукойл",
+    "address": "г. Сургут, улица Грибоедова, 36",
+    "city": "Сургут",
+    "regionId": "RU-KHM",
+    "coordinates": [
+      61.2788755,
+      73.3460315
+    ],
+    "distanceKm": 0,
+    "status": "open",
+    "fuels": [
+      {
+        "type": "ai92",
+        "price": 78.81,
+        "isAvailable": true
+      },
+      {
+        "type": "ai95",
+        "price": 79.6,
+        "isAvailable": true
+      },
+      {
+        "type": "ai98",
+        "price": 85.89,
+        "isAvailable": true
+      },
+      {
+        "type": "ai100",
+        "price": 93.94,
+        "isAvailable": true
+      },
+      {
+        "type": "dt",
+        "price": 95.74,
+        "isAvailable": true
+      },
+      {
+        "type": "gas",
+        "price": 37.44,
+        "isAvailable": true
+      }
+    ]
+  },
+  {
+    "id": "osm-3215430783",
+    "name": "Эталон АЗС №27",
+    "brand": "Эталон",
+    "address": "г. Сургут, АЗС №27",
+    "city": "Сургут",
+    "regionId": "RU-KHM",
+    "coordinates": [
+      61.2841432,
+      73.3345145
+    ],
+    "distanceKm": 0,
+    "status": "open",
+    "fuels": [
+      {
+        "type": "ai92",
+        "price": 78.01,
+        "isAvailable": true
+      },
+      {
+        "type": "ai95",
+        "price": 78.8,
+        "isAvailable": true
+      },
+      {
+        "type": "ai98",
+        "price": 85.89,
+        "isAvailable": true
+      },
+      {
+        "type": "ai100",
+        "price": 92.98,
+        "isAvailable": true
+      },
+      {
+        "type": "dt",
+        "price": 94.94,
+        "isAvailable": true
+      },
+      {
+        "type": "gas",
+        "price": 37.44,
+        "isAvailable": true
+      }
+    ]
+  },
+  {
+    "id": "osm-13449720668",
+    "name": "Сургутнефтегаз АЗС №28",
+    "brand": "Сургутнефтегаз",
+    "address": "г. Сургут, АЗС №28",
+    "city": "Сургут",
+    "regionId": "RU-KHM",
+    "coordinates": [
+      61.2948639,
+      73.3234432
+    ],
+    "distanceKm": 0,
+    "status": "open",
+    "fuels": [
+      {
+        "type": "ai92",
+        "price": 78.31,
+        "isAvailable": true
+      },
+      {
+        "type": "ai95",
+        "price": 79.1,
+        "isAvailable": true
+      },
+      {
+        "type": "ai98",
+        "price": 85.89,
+        "isAvailable": true
+      },
+      {
+        "type": "ai100",
+        "price": 93.34,
+        "isAvailable": true
+      },
+      {
+        "type": "dt",
+        "price": 95.24,
+        "isAvailable": true
+      },
+      {
+        "type": "gas",
+        "price": 37.44,
+        "isAvailable": true
+      }
+    ]
+  },
+  {
+    "id": "osm-4323228761",
+    "name": "Эталон АЗС №4",
+    "brand": "Эталон",
+    "address": "г. Сургут, АЗС №4",
+    "city": "Сургут",
+    "regionId": "RU-KHM",
+    "coordinates": [
+      61.2712665,
+      73.3641421
+    ],
+    "distanceKm": 0,
+    "status": "open",
+    "fuels": [
+      {
+        "type": "ai92",
+        "price": 78.01,
+        "isAvailable": true
+      },
+      {
+        "type": "ai95",
+        "price": 78.8,
+        "isAvailable": true
+      },
+      {
+        "type": "ai98",
+        "price": 85.89,
+        "isAvailable": true
+      },
+      {
+        "type": "ai100",
+        "price": 92.98,
+        "isAvailable": true
+      },
+      {
+        "type": "dt",
+        "price": 94.94,
+        "isAvailable": true
+      },
+      {
+        "type": "gas",
+        "price": 37.44,
+        "isAvailable": true
+      }
+    ]
+  },
+  {
+    "id": "osm-653117000",
+    "name": "Лукойл АЗС №86616",
+    "brand": "Лукойл",
+    "address": "г. Сургут, АЗС №86616",
+    "city": "Сургут",
+    "regionId": "RU-KHM",
+    "coordinates": [
+      61.2704502,
+      73.3730244
+    ],
+    "distanceKm": 0,
+    "status": "open",
+    "fuels": [
+      {
+        "type": "ai92",
+        "price": 78.81,
+        "isAvailable": true
+      },
+      {
+        "type": "ai95",
+        "price": 79.6,
+        "isAvailable": true
+      },
+      {
+        "type": "ai98",
+        "price": 85.89,
+        "isAvailable": true
+      },
+      {
+        "type": "ai100",
+        "price": 93.94,
+        "isAvailable": true
+      },
+      {
+        "type": "dt",
+        "price": 95.74,
+        "isAvailable": true
+      },
+      {
+        "type": "gas",
+        "price": 37.44,
+        "isAvailable": true
+      }
+    ]
+  },
+  {
+    "id": "osm-2956117851",
+    "name": "Сургутнефтегаз АЗС №31",
+    "brand": "Сургутнефтегаз",
+    "address": "г. Сургут, АЗС №31",
+    "city": "Сургут",
+    "regionId": "RU-KHM",
+    "coordinates": [
+      61.2744301,
+      73.3682753
+    ],
+    "distanceKm": 0,
+    "status": "open",
+    "fuels": [
+      {
+        "type": "ai92",
+        "price": 78.31,
+        "isAvailable": true
+      },
+      {
+        "type": "ai95",
+        "price": 79.1,
+        "isAvailable": true
+      },
+      {
+        "type": "ai98",
+        "price": 85.89,
+        "isAvailable": true
+      },
+      {
+        "type": "ai100",
+        "price": 93.34,
+        "isAvailable": true
+      },
+      {
+        "type": "dt",
+        "price": 95.24,
+        "isAvailable": true
+      },
+      {
+        "type": "gas",
+        "price": 37.44,
+        "isAvailable": true
+      }
+    ]
+  },
+  {
+    "id": "osm-3339409202",
+    "name": "Петролстарт АЗС №32",
+    "brand": "Петролстарт",
+    "address": "г. Сургут, АЗС №32",
+    "city": "Сургут",
+    "regionId": "RU-KHM",
+    "coordinates": [
+      61.2722059,
+      73.3916858
+    ],
+    "distanceKm": 0,
+    "status": "open",
+    "fuels": [
+      {
+        "type": "ai92",
+        "price": 78.01,
+        "isAvailable": true
+      },
+      {
+        "type": "ai95",
+        "price": 78.8,
+        "isAvailable": true
+      },
+      {
+        "type": "ai98",
+        "price": 85.89,
+        "isAvailable": true
+      },
+      {
+        "type": "ai100",
+        "price": 92.98,
+        "isAvailable": true
+      },
+      {
+        "type": "dt",
+        "price": 94.94,
+        "isAvailable": true
+      },
+      {
+        "type": "gas",
+        "price": 37.44,
+        "isAvailable": true
+      }
+    ]
+  },
+  {
+    "id": "osm-9287578423",
+    "name": "Артсевер АЗС №33",
+    "brand": "Артсевер",
+    "address": "г. Сургут, АЗС №33",
+    "city": "Сургут",
+    "regionId": "RU-KHM",
+    "coordinates": [
+      61.2727798,
+      73.3937119
+    ],
+    "distanceKm": 0,
+    "status": "open",
+    "fuels": [
+      {
+        "type": "ai92",
+        "price": 78.01,
+        "isAvailable": true
+      },
+      {
+        "type": "ai95",
+        "price": 78.8,
+        "isAvailable": true
+      },
+      {
+        "type": "ai98",
+        "price": 85.89,
+        "isAvailable": true
+      },
+      {
+        "type": "ai100",
+        "price": 92.98,
+        "isAvailable": true
+      },
+      {
+        "type": "dt",
+        "price": 94.94,
+        "isAvailable": true
+      },
+      {
+        "type": "gas",
+        "price": 37.44,
+        "isAvailable": true
+      }
+    ]
+  },
+  {
+    "id": "osm-11263883883",
+    "name": "Эталон АЗС №34",
+    "brand": "Эталон",
+    "address": "г. Сургут, АЗС №34",
+    "city": "Сургут",
+    "regionId": "RU-KHM",
+    "coordinates": [
+      61.268313,
+      73.3893344
+    ],
+    "distanceKm": 0,
+    "status": "open",
+    "fuels": [
+      {
+        "type": "ai92",
+        "price": 78.01,
+        "isAvailable": true
+      },
+      {
+        "type": "ai95",
+        "price": 78.8,
+        "isAvailable": true
+      },
+      {
+        "type": "ai98",
+        "price": 85.89,
+        "isAvailable": true
+      },
+      {
+        "type": "ai100",
+        "price": 92.98,
+        "isAvailable": true
+      },
+      {
+        "type": "dt",
+        "price": 94.94,
+        "isAvailable": true
+      },
+      {
+        "type": "gas",
+        "price": 37.44,
+        "isAvailable": true
+      }
+    ]
+  },
+  {
+    "id": "osm-1063064971",
+    "name": "Сургутнефтегаз АЗС №1",
+    "brand": "Сургутнефтегаз",
+    "address": "г. Сургут, АЗС №1",
+    "city": "Сургут",
+    "regionId": "RU-KHM",
+    "coordinates": [
+      61.2707605,
+      73.3972696
+    ],
+    "distanceKm": 0,
+    "status": "open",
+    "fuels": [
+      {
+        "type": "ai92",
+        "price": 78.31,
+        "isAvailable": true
+      },
+      {
+        "type": "ai95",
+        "price": 79.1,
+        "isAvailable": true
+      },
+      {
+        "type": "ai98",
+        "price": 85.89,
+        "isAvailable": true
+      },
+      {
+        "type": "ai100",
+        "price": 93.34,
+        "isAvailable": true
+      },
+      {
+        "type": "dt",
+        "price": 95.24,
+        "isAvailable": true
+      },
+      {
+        "type": "gas",
+        "price": 37.44,
+        "isAvailable": true
+      }
+    ]
+  },
+  {
+    "id": "osm-3339410493",
+    "name": "Эталон АЗС №36",
+    "brand": "Эталон",
+    "address": "г. Сургут, АЗС №36",
+    "city": "Сургут",
+    "regionId": "RU-KHM",
+    "coordinates": [
+      61.2727226,
+      73.3948168
+    ],
+    "distanceKm": 0,
+    "status": "open",
+    "fuels": [
+      {
+        "type": "ai92",
+        "price": 78.01,
+        "isAvailable": true
+      },
+      {
+        "type": "ai95",
+        "price": 78.8,
+        "isAvailable": true
+      },
+      {
+        "type": "ai98",
+        "price": 85.89,
+        "isAvailable": true
+      },
+      {
+        "type": "ai100",
+        "price": 92.98,
+        "isAvailable": true
+      },
+      {
+        "type": "dt",
+        "price": 94.94,
+        "isAvailable": true
+      },
+      {
+        "type": "gas",
+        "price": 37.44,
+        "isAvailable": true
+      }
+    ]
+  },
+  {
+    "id": "osm-4325047320",
+    "name": "Лукойл АЗС №86619",
+    "brand": "Лукойл",
+    "address": "г. Сургут, АЗС №86619",
+    "city": "Сургут",
+    "regionId": "RU-KHM",
+    "coordinates": [
+      61.2860697,
+      73.3706139
+    ],
+    "distanceKm": 0,
+    "status": "open",
+    "fuels": [
+      {
+        "type": "ai92",
+        "price": 78.81,
+        "isAvailable": true
+      },
+      {
+        "type": "ai95",
+        "price": 79.6,
+        "isAvailable": true
+      },
+      {
+        "type": "ai98",
+        "price": 85.89,
+        "isAvailable": true
+      },
+      {
+        "type": "ai100",
+        "price": 93.94,
+        "isAvailable": true
+      },
+      {
+        "type": "dt",
+        "price": 95.74,
+        "isAvailable": true
+      },
+      {
+        "type": "gas",
+        "price": 37.44,
+        "isAvailable": true
+      }
+    ]
+  },
+  {
+    "id": "osm-4423325046",
+    "name": "Эталон АЗС №38",
+    "brand": "Эталон",
+    "address": "г. Сургут, АЗС №38",
+    "city": "Сургут",
+    "regionId": "RU-KHM",
+    "coordinates": [
+      61.2984061,
+      73.381537
+    ],
+    "distanceKm": 0,
+    "status": "open",
+    "fuels": [
+      {
+        "type": "ai92",
+        "price": 78.01,
+        "isAvailable": true
+      },
+      {
+        "type": "ai95",
+        "price": 78.8,
+        "isAvailable": true
+      },
+      {
+        "type": "ai98",
+        "price": 85.89,
+        "isAvailable": true
+      },
+      {
+        "type": "ai100",
+        "price": 92.98,
+        "isAvailable": true
+      },
+      {
+        "type": "dt",
+        "price": 94.94,
+        "isAvailable": true
+      },
+      {
+        "type": "gas",
+        "price": 37.44,
+        "isAvailable": true
+      }
+    ]
+  },
+  {
+    "id": "osm-5971848155",
+    "name": "Башнефтепродукт АЗС №39",
+    "brand": "Башнефтепродукт",
+    "address": "г. Сургут, АЗС №39",
+    "city": "Сургут",
+    "regionId": "RU-KHM",
+    "coordinates": [
+      61.3068631,
+      73.3864577
+    ],
+    "distanceKm": 0,
+    "status": "open",
+    "fuels": [
+      {
+        "type": "ai92",
+        "price": 78.01,
+        "isAvailable": true
+      },
+      {
+        "type": "ai95",
+        "price": 78.8,
+        "isAvailable": true
+      },
+      {
+        "type": "ai98",
+        "price": 85.89,
+        "isAvailable": true
+      },
+      {
+        "type": "ai100",
+        "price": 92.98,
+        "isAvailable": true
+      },
+      {
+        "type": "dt",
+        "price": 94.94,
+        "isAvailable": true
+      },
+      {
+        "type": "gas",
+        "price": 37.44,
+        "isAvailable": true
+      }
+    ]
+  },
+  {
+    "id": "osm-655770976",
+    "name": "ЗСК АЗС №40",
+    "brand": "ЗСК",
+    "address": "г. Сургут, АЗС №40",
+    "city": "Сургут",
+    "regionId": "RU-KHM",
+    "coordinates": [
+      61.3100447,
+      73.3904959
+    ],
+    "distanceKm": 0,
+    "status": "open",
+    "fuels": [
+      {
+        "type": "ai92",
+        "price": 78.01,
+        "isAvailable": true
+      },
+      {
+        "type": "ai95",
+        "price": 78.8,
+        "isAvailable": true
+      },
+      {
+        "type": "ai98",
+        "price": 85.89,
+        "isAvailable": true
+      },
+      {
+        "type": "ai100",
+        "price": 92.98,
+        "isAvailable": true
+      },
+      {
+        "type": "dt",
+        "price": 94.94,
+        "isAvailable": true
+      },
+      {
+        "type": "gas",
+        "price": 37.44,
+        "isAvailable": true
+      }
+    ]
+  },
+  {
+    "id": "osm-2048042603",
+    "name": "Газпромнефть АЗС №442",
+    "brand": "Газпромнефть",
+    "address": "г. Сургут, АЗС №442",
+    "city": "Сургут",
+    "regionId": "RU-KHM",
+    "coordinates": [
+      61.3146807,
+      73.3901946
+    ],
+    "distanceKm": 0,
+    "status": "open",
+    "fuels": [
+      {
+        "type": "ai92",
+        "price": 78.31,
+        "isAvailable": true
+      },
+      {
+        "type": "ai95",
+        "price": 79.1,
+        "isAvailable": true
+      },
+      {
+        "type": "ai98",
+        "price": 85.89,
+        "isAvailable": true
+      },
+      {
+        "type": "ai100",
+        "price": 93.34,
+        "isAvailable": true
+      },
+      {
+        "type": "dt",
+        "price": 95.24,
+        "isAvailable": true
+      },
+      {
+        "type": "gas",
+        "price": 37.44,
+        "isAvailable": true
+      }
+    ]
+  },
+  {
+    "id": "osm-2923738750",
+    "name": "Лукойл АЗС №86622",
+    "brand": "Лукойл",
+    "address": "г. Сургут, АЗС №86622",
+    "city": "Сургут",
+    "regionId": "RU-KHM",
+    "coordinates": [
+      61.2661805,
+      73.4089979
+    ],
+    "distanceKm": 0,
+    "status": "open",
+    "fuels": [
+      {
+        "type": "ai92",
+        "price": 78.81,
+        "isAvailable": true
+      },
+      {
+        "type": "ai95",
+        "price": 79.6,
+        "isAvailable": true
+      },
+      {
+        "type": "ai98",
+        "price": 85.89,
+        "isAvailable": true
+      },
+      {
+        "type": "ai100",
+        "price": 93.94,
+        "isAvailable": true
+      },
+      {
+        "type": "dt",
+        "price": 95.74,
+        "isAvailable": true
+      },
+      {
+        "type": "gas",
+        "price": 37.44,
+        "isAvailable": true
+      }
+    ]
+  },
+  {
+    "id": "osm-3878112741",
+    "name": "Октан АЗС №43",
+    "brand": "Октан",
+    "address": "г. Сургут, АЗС №43",
+    "city": "Сургут",
+    "regionId": "RU-KHM",
+    "coordinates": [
+      61.2559786,
+      73.4256044
+    ],
+    "distanceKm": 0,
+    "status": "open",
+    "fuels": [
+      {
+        "type": "ai92",
+        "price": 78.01,
+        "isAvailable": true
+      },
+      {
+        "type": "ai95",
+        "price": 78.8,
+        "isAvailable": true
+      },
+      {
+        "type": "ai98",
+        "price": 85.89,
+        "isAvailable": true
+      },
+      {
+        "type": "ai100",
+        "price": 92.98,
+        "isAvailable": true
+      },
+      {
+        "type": "dt",
+        "price": 94.94,
+        "isAvailable": true
+      },
+      {
+        "type": "gas",
+        "price": 37.44,
+        "isAvailable": true
+      }
+    ]
+  },
+  {
+    "id": "osm-3054967958",
+    "name": "Петролстарт АЗС №44",
+    "brand": "Петролстарт",
+    "address": "г. Сургут, АЗС №44",
+    "city": "Сургут",
+    "regionId": "RU-KHM",
+    "coordinates": [
+      61.2632314,
+      73.4223702
+    ],
+    "distanceKm": 0,
+    "status": "open",
+    "fuels": [
+      {
+        "type": "ai92",
+        "price": 78.01,
+        "isAvailable": true
+      },
+      {
+        "type": "ai95",
+        "price": 78.8,
+        "isAvailable": true
+      },
+      {
+        "type": "ai98",
+        "price": 85.89,
+        "isAvailable": true
+      },
+      {
+        "type": "ai100",
+        "price": 92.98,
+        "isAvailable": true
+      },
+      {
+        "type": "dt",
+        "price": 94.94,
+        "isAvailable": true
+      },
+      {
+        "type": "gas",
+        "price": 37.44,
+        "isAvailable": true
+      }
+    ]
+  },
+  {
+    "id": "osm-5971848152",
+    "name": "Independent АЗС №45",
+    "brand": "Independent",
+    "address": "г. Сургут, АЗС №45",
+    "city": "Сургут",
+    "regionId": "RU-KHM",
+    "coordinates": [
+      61.2632634,
+      73.4251633
+    ],
+    "distanceKm": 0,
+    "status": "open",
+    "fuels": [
+      {
+        "type": "ai92",
+        "price": 78.01,
+        "isAvailable": true
+      },
+      {
+        "type": "ai95",
+        "price": 78.8,
+        "isAvailable": true
+      },
+      {
+        "type": "ai98",
+        "price": 85.89,
+        "isAvailable": true
+      },
+      {
+        "type": "ai100",
+        "price": 92.98,
+        "isAvailable": true
+      },
+      {
+        "type": "dt",
+        "price": 94.94,
+        "isAvailable": true
+      },
+      {
+        "type": "gas",
+        "price": 37.44,
+        "isAvailable": true
+      }
+    ]
+  },
+  {
+    "id": "osm-5727430825",
+    "name": "Югра.ру АЗС №46",
+    "brand": "Югра.ру",
+    "address": "г. Сургут, Нефтеюганское шоссе, 27",
+    "city": "Сургут",
+    "regionId": "RU-KHM",
+    "coordinates": [
+      61.2709961,
+      73.4076995
+    ],
+    "distanceKm": 0,
+    "status": "open",
+    "fuels": [
+      {
+        "type": "ai92",
+        "price": 78.01,
+        "isAvailable": true
+      },
+      {
+        "type": "ai95",
+        "price": 78.8,
+        "isAvailable": true
+      },
+      {
+        "type": "ai98",
+        "price": 85.89,
+        "isAvailable": true
+      },
+      {
+        "type": "ai100",
+        "price": 92.98,
+        "isAvailable": true
+      },
+      {
+        "type": "dt",
+        "price": 94.94,
+        "isAvailable": true
+      },
+      {
+        "type": "gas",
+        "price": 37.44,
+        "isAvailable": true
+      }
+    ]
+  },
+  {
+    "id": "osm-5971848150",
+    "name": "Independent АЗС №47",
+    "brand": "Independent",
+    "address": "г. Сургут, АЗС №47",
+    "city": "Сургут",
+    "regionId": "RU-KHM",
+    "coordinates": [
+      61.2742586,
+      73.4067319
+    ],
+    "distanceKm": 0,
+    "status": "open",
+    "fuels": [
+      {
+        "type": "ai92",
+        "price": 78.01,
+        "isAvailable": true
+      },
+      {
+        "type": "ai95",
+        "price": 78.8,
+        "isAvailable": true
+      },
+      {
+        "type": "ai98",
+        "price": 85.89,
+        "isAvailable": true
+      },
+      {
+        "type": "ai100",
+        "price": 92.98,
+        "isAvailable": true
+      },
+      {
+        "type": "dt",
+        "price": 94.94,
+        "isAvailable": true
+      },
+      {
+        "type": "gas",
+        "price": 37.44,
+        "isAvailable": true
+      }
+    ]
+  },
+  {
+    "id": "osm-3713353929",
+    "name": "Югра.ру АЗС №48",
+    "brand": "Югра.ру",
+    "address": "г. Сургут, АЗС №48",
+    "city": "Сургут",
+    "regionId": "RU-KHM",
+    "coordinates": [
+      61.2757799,
+      73.40916
+    ],
+    "distanceKm": 0,
+    "status": "open",
+    "fuels": [
+      {
+        "type": "ai92",
+        "price": 78.01,
+        "isAvailable": true
+      },
+      {
+        "type": "ai95",
+        "price": 78.8,
+        "isAvailable": true
+      },
+      {
+        "type": "ai98",
+        "price": 85.89,
+        "isAvailable": true
+      },
+      {
+        "type": "ai100",
+        "price": 92.98,
+        "isAvailable": true
+      },
+      {
+        "type": "dt",
+        "price": 94.94,
+        "isAvailable": true
+      },
+      {
+        "type": "gas",
+        "price": 37.44,
+        "isAvailable": true
+      }
+    ]
+  },
+  {
+    "id": "osm-5971848151",
+    "name": "Independent АЗС №49",
+    "brand": "Independent",
+    "address": "г. Сургут, АЗС №49",
+    "city": "Сургут",
+    "regionId": "RU-KHM",
+    "coordinates": [
+      61.2683227,
+      73.4179482
+    ],
+    "distanceKm": 0,
+    "status": "open",
+    "fuels": [
+      {
+        "type": "ai92",
+        "price": 78.01,
+        "isAvailable": true
+      },
+      {
+        "type": "ai95",
+        "price": 78.8,
+        "isAvailable": true
+      },
+      {
+        "type": "ai98",
+        "price": 85.89,
+        "isAvailable": true
+      },
+      {
+        "type": "ai100",
+        "price": 92.98,
+        "isAvailable": true
+      },
+      {
+        "type": "dt",
+        "price": 94.94,
+        "isAvailable": true
+      },
+      {
+        "type": "gas",
+        "price": 37.44,
+        "isAvailable": true
+      }
+    ]
+  },
+  {
+    "id": "osm-3046337475",
+    "name": "Петролстарт АЗС №50",
+    "brand": "Петролстарт",
+    "address": "г. Сургут, АЗС №50",
+    "city": "Сургут",
+    "regionId": "RU-KHM",
+    "coordinates": [
+      61.2629348,
+      73.4320985
+    ],
+    "distanceKm": 0,
+    "status": "open",
+    "fuels": [
+      {
+        "type": "ai92",
+        "price": 78.01,
+        "isAvailable": true
+      },
+      {
+        "type": "ai95",
+        "price": 78.8,
+        "isAvailable": true
+      },
+      {
+        "type": "ai98",
+        "price": 85.89,
+        "isAvailable": true
+      },
+      {
+        "type": "ai100",
+        "price": 92.98,
+        "isAvailable": true
+      },
+      {
+        "type": "dt",
+        "price": 94.94,
+        "isAvailable": true
+      },
+      {
+        "type": "gas",
+        "price": 37.44,
+        "isAvailable": true
+      }
+    ]
+  },
+  {
+    "id": "osm-10008095278",
+    "name": "-робот АЗС №51",
+    "brand": "-робот",
+    "address": "г. Сургут, АЗС №51",
+    "city": "Сургут",
+    "regionId": "RU-KHM",
+    "coordinates": [
+      61.2633585,
+      73.4281744
+    ],
+    "distanceKm": 0,
+    "status": "open",
+    "fuels": [
+      {
+        "type": "ai92",
+        "price": 78.01,
+        "isAvailable": true
+      },
+      {
+        "type": "ai95",
+        "price": 78.8,
+        "isAvailable": true
+      },
+      {
+        "type": "ai98",
+        "price": 85.89,
+        "isAvailable": true
+      },
+      {
+        "type": "ai100",
+        "price": 92.98,
+        "isAvailable": true
+      },
+      {
+        "type": "dt",
+        "price": 94.94,
+        "isAvailable": true
+      },
+      {
+        "type": "gas",
+        "price": 37.44,
+        "isAvailable": true
+      }
+    ]
+  },
+  {
+    "id": "osm-2930828518",
+    "name": "Петролстарт АЗС №52",
+    "brand": "Петролстарт",
+    "address": "г. Сургут, АЗС №52",
+    "city": "Сургут",
+    "regionId": "RU-KHM",
+    "coordinates": [
+      61.2574793,
+      73.4519905
+    ],
+    "distanceKm": 0,
+    "status": "open",
+    "fuels": [
+      {
+        "type": "ai92",
+        "price": 78.01,
+        "isAvailable": true
+      },
+      {
+        "type": "ai95",
+        "price": 78.8,
+        "isAvailable": true
+      },
+      {
+        "type": "ai98",
+        "price": 85.89,
+        "isAvailable": true
+      },
+      {
+        "type": "ai100",
+        "price": 92.98,
+        "isAvailable": true
+      },
+      {
+        "type": "dt",
+        "price": 94.94,
+        "isAvailable": true
+      },
+      {
+        "type": "gas",
+        "price": 37.44,
+        "isAvailable": true
+      }
+    ]
+  },
+  {
+    "id": "osm-3337645875",
+    "name": "Простор АЗС №53",
+    "brand": "Простор",
+    "address": "г. Сургут, АЗС №53",
+    "city": "Сургут",
+    "regionId": "RU-KHM",
+    "coordinates": [
+      61.2794553,
+      73.416435
+    ],
+    "distanceKm": 0,
+    "status": "open",
+    "fuels": [
+      {
+        "type": "ai92",
+        "price": 78.01,
+        "isAvailable": true
+      },
+      {
+        "type": "ai95",
+        "price": 78.8,
+        "isAvailable": true
+      },
+      {
+        "type": "ai98",
+        "price": 85.89,
+        "isAvailable": true
+      },
+      {
+        "type": "ai100",
+        "price": 92.98,
+        "isAvailable": true
+      },
+      {
+        "type": "dt",
+        "price": 94.94,
+        "isAvailable": true
+      },
+      {
+        "type": "gas",
+        "price": 37.44,
+        "isAvailable": true
+      }
+    ]
+  },
+  {
+    "id": "osm-1344660810",
+    "name": "Октан АЗС №54",
+    "brand": "Октан",
+    "address": "г. Сургут, АЗС №54",
+    "city": "Сургут",
+    "regionId": "RU-KHM",
+    "coordinates": [
+      61.2594543,
+      73.4588306
+    ],
+    "distanceKm": 0,
+    "status": "open",
+    "fuels": [
+      {
+        "type": "ai92",
+        "price": 78.01,
+        "isAvailable": true
+      },
+      {
+        "type": "ai95",
+        "price": 78.8,
+        "isAvailable": true
+      },
+      {
+        "type": "ai98",
+        "price": 85.89,
+        "isAvailable": true
+      },
+      {
+        "type": "ai100",
+        "price": 92.98,
+        "isAvailable": true
+      },
+      {
+        "type": "dt",
+        "price": 94.94,
+        "isAvailable": true
+      },
+      {
+        "type": "gas",
+        "price": 37.44,
+        "isAvailable": true
+      }
+    ]
+  },
+  {
+    "id": "osm-759753440",
+    "name": "Эталон АЗС №55",
+    "brand": "Эталон",
+    "address": "г. Сургут, АЗС №55",
+    "city": "Сургут",
+    "regionId": "RU-KHM",
+    "coordinates": [
+      61.258904,
+      73.4620683
+    ],
+    "distanceKm": 0,
+    "status": "open",
+    "fuels": [
+      {
+        "type": "ai92",
+        "price": 78.01,
+        "isAvailable": true
+      },
+      {
+        "type": "ai95",
+        "price": 78.8,
+        "isAvailable": true
+      },
+      {
+        "type": "ai98",
+        "price": 85.89,
+        "isAvailable": true
+      },
+      {
+        "type": "ai100",
+        "price": 92.98,
+        "isAvailable": true
+      },
+      {
+        "type": "dt",
+        "price": 94.94,
+        "isAvailable": true
+      },
+      {
+        "type": "gas",
+        "price": 37.44,
+        "isAvailable": true
+      }
+    ]
+  },
+  {
+    "id": "osm-1345567424",
+    "name": "Югра АЗС №56",
+    "brand": "Югра",
+    "address": "г. Сургут, АЗС №56",
+    "city": "Сургут",
+    "regionId": "RU-KHM",
+    "coordinates": [
+      61.2544223,
+      73.4782748
+    ],
+    "distanceKm": 0,
+    "status": "open",
+    "fuels": [
+      {
+        "type": "ai92",
+        "price": 78.01,
+        "isAvailable": true
+      },
+      {
+        "type": "ai95",
+        "price": 78.8,
+        "isAvailable": true
+      },
+      {
+        "type": "ai98",
+        "price": 85.89,
+        "isAvailable": true
+      },
+      {
+        "type": "ai100",
+        "price": 92.98,
+        "isAvailable": true
+      },
+      {
+        "type": "dt",
+        "price": 94.94,
+        "isAvailable": true
+      },
+      {
+        "type": "gas",
+        "price": 37.44,
+        "isAvailable": true
+      }
+    ]
+  },
+  {
+    "id": "osm-1891421947",
+    "name": "Эталон АЗС №57",
+    "brand": "Эталон",
+    "address": "г. Сургут, АЗС №57",
+    "city": "Сургут",
+    "regionId": "RU-KHM",
+    "coordinates": [
+      61.2600363,
+      73.4668839
+    ],
+    "distanceKm": 0,
+    "status": "open",
+    "fuels": [
+      {
+        "type": "ai92",
+        "price": 78.01,
+        "isAvailable": true
+      },
+      {
+        "type": "ai95",
+        "price": 78.8,
+        "isAvailable": true
+      },
+      {
+        "type": "ai98",
+        "price": 85.89,
+        "isAvailable": true
+      },
+      {
+        "type": "ai100",
+        "price": 92.98,
+        "isAvailable": true
+      },
+      {
+        "type": "dt",
+        "price": 94.94,
+        "isAvailable": true
+      },
+      {
+        "type": "gas",
+        "price": 37.44,
+        "isAvailable": true
+      }
+    ]
+  },
+  {
+    "id": "osm-3813797132",
+    "name": "Эталон АЗС №58",
+    "brand": "Эталон",
+    "address": "г. Сургут, АЗС №58",
+    "city": "Сургут",
+    "regionId": "RU-KHM",
+    "coordinates": [
+      61.2605042,
+      73.4702546
+    ],
+    "distanceKm": 0,
+    "status": "open",
+    "fuels": [
+      {
+        "type": "ai92",
+        "price": 78.01,
+        "isAvailable": true
+      },
+      {
+        "type": "ai95",
+        "price": 78.8,
+        "isAvailable": true
+      },
+      {
+        "type": "ai98",
+        "price": 85.89,
+        "isAvailable": true
+      },
+      {
+        "type": "ai100",
+        "price": 92.98,
+        "isAvailable": true
+      },
+      {
+        "type": "dt",
+        "price": 94.94,
+        "isAvailable": true
+      },
+      {
+        "type": "gas",
+        "price": 37.44,
+        "isAvailable": true
+      }
+    ]
+  },
+  {
+    "id": "osm-1837534414",
+    "name": "Петролстейт АЗС №59",
+    "brand": "Петролстейт",
+    "address": "г. Сургут, АЗС №59",
+    "city": "Сургут",
+    "regionId": "RU-KHM",
+    "coordinates": [
+      61.2620354,
+      73.4751607
+    ],
+    "distanceKm": 0,
+    "status": "open",
+    "fuels": [
+      {
+        "type": "ai92",
+        "price": 78.01,
+        "isAvailable": true
+      },
+      {
+        "type": "ai95",
+        "price": 78.8,
+        "isAvailable": true
+      },
+      {
+        "type": "ai98",
+        "price": 85.89,
+        "isAvailable": true
+      },
+      {
+        "type": "ai100",
+        "price": 92.98,
+        "isAvailable": true
+      },
+      {
+        "type": "dt",
+        "price": 94.94,
+        "isAvailable": true
+      },
+      {
+        "type": "gas",
+        "price": 37.44,
+        "isAvailable": true
+      }
+    ]
+  },
+  {
+    "id": "osm-1072556786",
+    "name": "Газпром АЗС №60",
+    "brand": "Газпром",
+    "address": "г. Сургут, АЗС №60",
+    "city": "Сургут",
+    "regionId": "RU-KHM",
+    "coordinates": [
+      61.2719006,
+      73.4750461
+    ],
+    "distanceKm": 0,
+    "status": "open",
+    "fuels": [
+      {
+        "type": "ai92",
+        "price": 78.01,
+        "isAvailable": true
+      },
+      {
+        "type": "ai95",
+        "price": 78.8,
+        "isAvailable": true
+      },
+      {
+        "type": "ai98",
+        "price": 85.89,
+        "isAvailable": true
+      },
+      {
+        "type": "ai100",
+        "price": 92.98,
+        "isAvailable": true
+      },
+      {
+        "type": "dt",
+        "price": 94.94,
+        "isAvailable": true
+      },
+      {
+        "type": "gas",
+        "price": 37.44,
+        "isAvailable": true
+      }
+    ]
+  },
+  {
+    "id": "osm-1072556903",
+    "name": "Сибгазавтотранс АЗС №61",
+    "brand": "Сибгазавтотранс",
+    "address": "г. Сургут, АЗС №61",
+    "city": "Сургут",
+    "regionId": "RU-KHM",
+    "coordinates": [
+      61.2724107,
+      73.4745971
+    ],
+    "distanceKm": 0,
+    "status": "open",
+    "fuels": [
+      {
+        "type": "ai92",
+        "price": 78.01,
+        "isAvailable": true
+      },
+      {
+        "type": "ai95",
+        "price": 78.8,
+        "isAvailable": true
+      },
+      {
+        "type": "ai98",
+        "price": 85.89,
+        "isAvailable": true
+      },
+      {
+        "type": "ai100",
+        "price": 92.98,
+        "isAvailable": true
+      },
+      {
+        "type": "dt",
+        "price": 94.94,
+        "isAvailable": true
+      },
+      {
+        "type": "gas",
+        "price": 37.44,
+        "isAvailable": true
+      }
+    ]
+  },
+  {
+    "id": "osm-9966363826",
+    "name": "Сургутнефтегаз АЗС №62",
+    "brand": "Сургутнефтегаз",
+    "address": "г. Сургут, АЗС №62",
+    "city": "Сургут",
+    "regionId": "RU-KHM",
+    "coordinates": [
+      61.2560294,
+      73.4790409
+    ],
+    "distanceKm": 0,
+    "status": "open",
+    "fuels": [
+      {
+        "type": "ai92",
+        "price": 78.31,
+        "isAvailable": true
+      },
+      {
+        "type": "ai95",
+        "price": 79.1,
+        "isAvailable": true
+      },
+      {
+        "type": "ai98",
+        "price": 85.89,
+        "isAvailable": true
+      },
+      {
+        "type": "ai100",
+        "price": 93.34,
+        "isAvailable": true
+      },
+      {
+        "type": "dt",
+        "price": 95.24,
+        "isAvailable": true
+      },
+      {
+        "type": "gas",
+        "price": 37.44,
+        "isAvailable": true
+      }
+    ]
+  },
+  {
+    "id": "osm-1982335321",
+    "name": "Сургутнефтегаз АЗС №63",
+    "brand": "Сургутнефтегаз",
+    "address": "г. Сургут, АЗС №63",
+    "city": "Сургут",
+    "regionId": "RU-KHM",
+    "coordinates": [
+      61.2622645,
+      73.4911172
+    ],
+    "distanceKm": 0,
+    "status": "open",
+    "fuels": [
+      {
+        "type": "ai92",
+        "price": 78.31,
+        "isAvailable": true
+      },
+      {
+        "type": "ai95",
+        "price": 79.1,
+        "isAvailable": true
+      },
+      {
+        "type": "ai98",
+        "price": 85.89,
+        "isAvailable": true
+      },
+      {
+        "type": "ai100",
+        "price": 93.34,
+        "isAvailable": true
+      },
+      {
+        "type": "dt",
+        "price": 95.24,
+        "isAvailable": true
+      },
+      {
+        "type": "gas",
+        "price": 37.44,
+        "isAvailable": true
+      }
+    ]
+  },
+  {
+    "id": "osm-5116456036",
+    "name": "NEFT АЗС №64",
+    "brand": "NEFT",
+    "address": "г. Сургут, АЗС №64",
+    "city": "Сургут",
+    "regionId": "RU-KHM",
+    "coordinates": [
+      61.3300796,
+      73.4123263
+    ],
+    "distanceKm": 0,
+    "status": "open",
+    "fuels": [
+      {
+        "type": "ai92",
+        "price": 78.01,
+        "isAvailable": true
+      },
+      {
+        "type": "ai95",
+        "price": 78.8,
+        "isAvailable": true
+      },
+      {
+        "type": "ai98",
+        "price": 85.89,
+        "isAvailable": true
+      },
+      {
+        "type": "ai100",
+        "price": 92.98,
+        "isAvailable": true
+      },
+      {
+        "type": "dt",
+        "price": 94.94,
+        "isAvailable": true
+      },
+      {
+        "type": "gas",
+        "price": 37.44,
+        "isAvailable": true
+      }
+    ]
+  },
+  {
+    "id": "osm-170064665",
+    "name": "Лукойл АЗС №86621",
+    "brand": "Лукойл",
+    "address": "г. Сургут, АЗС №86621",
+    "city": "Сургут",
+    "regionId": "RU-KHM",
+    "coordinates": [
+      61.2375943,
+      73.3927917
+    ],
+    "distanceKm": 0,
+    "status": "open",
+    "fuels": [
+      {
+        "type": "ai92",
+        "price": 78.81,
+        "isAvailable": true
+      },
+      {
+        "type": "ai95",
+        "price": 79.6,
+        "isAvailable": true
+      },
+      {
+        "type": "ai98",
+        "price": 85.89,
+        "isAvailable": true
+      },
+      {
+        "type": "ai100",
+        "price": 93.94,
+        "isAvailable": true
+      },
+      {
+        "type": "dt",
+        "price": 95.74,
+        "isAvailable": true
+      },
+      {
+        "type": "gas",
+        "price": 37.44,
+        "isAvailable": true
+      }
+    ]
+  },
+  {
+    "id": "osm-61654090",
+    "name": "Югра АЗС №66",
+    "brand": "Югра",
+    "address": "г. Сургут, улица Профсоюзов, 47",
+    "city": "Сургут",
+    "regionId": "RU-KHM",
+    "coordinates": [
+      61.2642426,
+      73.4234833
+    ],
+    "distanceKm": 0,
+    "status": "open",
+    "fuels": [
+      {
+        "type": "ai92",
+        "price": 78.01,
+        "isAvailable": true
+      },
+      {
+        "type": "ai95",
+        "price": 78.8,
+        "isAvailable": true
+      },
+      {
+        "type": "ai98",
+        "price": 85.89,
+        "isAvailable": true
+      },
+      {
+        "type": "ai100",
+        "price": 92.98,
+        "isAvailable": true
+      },
+      {
+        "type": "dt",
+        "price": 94.94,
+        "isAvailable": true
+      },
+      {
+        "type": "gas",
+        "price": 37.44,
+        "isAvailable": true
+      }
+    ]
+  },
+  {
+    "id": "osm-142872513",
+    "name": "Эталон АЗС №6",
+    "brand": "Эталон",
+    "address": "г. Сургут, АЗС №6",
+    "city": "Сургут",
+    "regionId": "RU-KHM",
+    "coordinates": [
+      61.2556128,
+      73.4291753
+    ],
+    "distanceKm": 0,
+    "status": "open",
+    "fuels": [
+      {
+        "type": "ai92",
+        "price": 78.01,
+        "isAvailable": true
+      },
+      {
+        "type": "ai95",
+        "price": 78.8,
+        "isAvailable": true
+      },
+      {
+        "type": "ai98",
+        "price": 85.89,
+        "isAvailable": true
+      },
+      {
+        "type": "ai100",
+        "price": 92.98,
+        "isAvailable": true
+      },
+      {
+        "type": "dt",
+        "price": 94.94,
+        "isAvailable": true
+      },
+      {
+        "type": "gas",
+        "price": 37.44,
+        "isAvailable": true
+      }
+    ]
+  },
+  {
+    "id": "osm-172796979",
+    "name": "Лукойл АЗС №86617",
+    "brand": "Лукойл",
+    "address": "г. Сургут, АЗС №86617",
+    "city": "Сургут",
+    "regionId": "RU-KHM",
+    "coordinates": [
+      61.2653278,
+      73.4365142
+    ],
+    "distanceKm": 0,
+    "status": "open",
+    "fuels": [
+      {
+        "type": "ai92",
+        "price": 78.81,
+        "isAvailable": true
+      },
+      {
+        "type": "ai95",
+        "price": 79.6,
+        "isAvailable": true
+      },
+      {
+        "type": "ai98",
+        "price": 85.89,
+        "isAvailable": true
+      },
+      {
+        "type": "ai100",
+        "price": 93.94,
+        "isAvailable": true
+      },
+      {
+        "type": "dt",
+        "price": 95.74,
+        "isAvailable": true
+      },
+      {
+        "type": "gas",
+        "price": 37.44,
+        "isAvailable": true
+      }
+    ]
+  },
+  {
+    "id": "osm-1264415773",
+    "name": "Сургутнефтегаз АЗС №69",
+    "brand": "Сургутнефтегаз",
+    "address": "г. Сургут, АЗС №69",
+    "city": "Сургут",
+    "regionId": "RU-KHM",
+    "coordinates": [
+      61.334576,
+      73.4059577
+    ],
+    "distanceKm": 0,
+    "status": "open",
+    "fuels": [
+      {
+        "type": "ai92",
+        "price": 78.31,
+        "isAvailable": true
+      },
+      {
+        "type": "ai95",
+        "price": 79.1,
+        "isAvailable": true
+      },
+      {
+        "type": "ai98",
+        "price": 85.89,
+        "isAvailable": true
+      },
+      {
+        "type": "ai100",
+        "price": 93.34,
+        "isAvailable": true
+      },
+      {
+        "type": "dt",
+        "price": 95.24,
+        "isAvailable": true
+      },
+      {
+        "type": "gas",
+        "price": 37.44,
+        "isAvailable": true
+      }
+    ]
+  }
+]
