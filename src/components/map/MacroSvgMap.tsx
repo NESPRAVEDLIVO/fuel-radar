@@ -22,35 +22,91 @@ interface TooltipState {
   y: number;
 }
 
-function interpolateColor(color1: number[], color2: number[], factor: number): string {
+export type FuelCategory = 'petrol' | 'diesel' | 'sug' | 'kpg';
+
+export function getFuelCategory(mode: MapFuelMode): FuelCategory {
+  if (mode === 'dt') return 'diesel';
+  if (mode === 'sug') return 'sug';
+  if (mode === 'kpg') return 'kpg';
+  return 'petrol';
+}
+
+interface PaletteStops {
+  min: [number, number, number];
+  mid: [number, number, number];
+  max: [number, number, number];
+}
+
+// Вариант 1 («Четыре стихии FuelRadar»)
+const FUEL_PALETTES: Record<FuelCategory, PaletteStops> = {
+  // Бензины (АИ-92, АИ-95, АИ-100): Огонь / Пламя
+  petrol: {
+    min: [251, 191, 36], // #fbbf24 (тёплый янтарь)
+    mid: [234, 88, 12],  // #ea580c (насыщенный коралл)
+    max: [136, 19, 55],  // #881337 (глубокий рубиновый бордо)
+  },
+  // Дизель (ДТ): Тяжёлое топливо / Нефть / Бронза
+  diesel: {
+    min: [253, 230, 138], // #fde68a (светлое шампанское / песок)
+    mid: [217, 119, 6],   // #d97706 (благородная охра / коньяк)
+    max: [69, 26, 3],     // #451a03 (жжёная тёмная умбра / маслянистая нефть)
+  },
+  // СУГ (Пропан-бутан): Голубой огонь / Криогенный лёд
+  sug: {
+    min: [103, 232, 249], // #67e8f9 (ледяной аквамарин)
+    mid: [2, 132, 199],   // #0284c7 (электрический лазурит)
+    max: [30, 58, 138],   // #1e3a8a (полуночный кобальт)
+  },
+  // КПГ (Метан): Природный эко-газ / Изумруд
+  kpg: {
+    min: [110, 231, 183], // #6ee7b7 (прохладная мята)
+    mid: [16, 185, 129],  // #10b981 (чистый изумруд)
+    max: [6, 78, 59],     // #064e3b (тёмный хвойный нефрит)
+  },
+};
+
+const LEGEND_GRADIENTS: Record<FuelCategory, string> = {
+  petrol: 'linear-gradient(to right, #fbbf24, #ea580c, #881337)',
+  diesel: 'linear-gradient(to right, #fde68a, #d97706, #451a03)',
+  sug: 'linear-gradient(to right, #67e8f9, #0284c7, #1e3a8a)',
+  kpg: 'linear-gradient(to right, #6ee7b7, #10b981, #064e3b)',
+};
+
+function interpolateColor(
+  color1: [number, number, number],
+  color2: [number, number, number],
+  factor: number
+): string {
   const r = Math.round(color1[0] + factor * (color2[0] - color1[0]));
   const g = Math.round(color1[1] + factor * (color2[1] - color1[1]));
   const b = Math.round(color1[2] + factor * (color2[2] - color1[2]));
   return `rgb(${r}, ${g}, ${b})`;
 }
 
-function getRegionColor(val: number, min: number, max: number, isLight: boolean): string {
-  if (min === max || isNaN(val) || val <= 0) {
-    return isLight ? '#e11d48' : '#be123c';
+function getRegionColor(
+  val: number,
+  min: number,
+  max: number,
+  mode: MapFuelMode,
+  isLight: boolean
+): string {
+  if (isNaN(val) || val <= 0) {
+    return isLight ? '#e2e8f0' : '#27272a';
   }
 
-  const t = Math.max(0, Math.min(1, (val - min) / (max - min)));
+  const cat = getFuelCategory(mode);
+  const palette = FUEL_PALETTES[cat];
 
-  if (isLight) {
-    const cLow = [254, 215, 170];
-    const cMid = [225, 29, 72];
-    const cHigh = [136, 19, 55];
-    return t < 0.5
-      ? interpolateColor(cLow, cMid, t * 2)
-      : interpolateColor(cMid, cHigh, (t - 0.5) * 2);
-  } else {
-    const cLow = [251, 146, 60];
-    const cMid = [190, 18, 60];
-    const cHigh = [76, 5, 25];
-    return t < 0.5
-      ? interpolateColor(cLow, cMid, t * 2)
-      : interpolateColor(cMid, cHigh, (t - 0.5) * 2);
+  if (min === max) {
+    return `rgb(${palette.mid[0]}, ${palette.mid[1]}, ${palette.mid[2]})`;
   }
+
+  const rawT = Math.max(0, Math.min(1, (val - min) / (max - min)));
+  const t = isLight ? 0.04 + 0.92 * rawT : rawT;
+
+  return t < 0.5
+    ? interpolateColor(palette.min, palette.mid, t * 2)
+    : interpolateColor(palette.mid, palette.max, (t - 0.5) * 2);
 }
 
 function formatPrice(val?: number | null): string {
@@ -85,6 +141,9 @@ export const MacroSvgMap: React.FC = () => {
   } = useFuelStore();
   const activeRegionId = selectedRegionId || selectedRegion || '';
 
+  const themeRef = useRef(theme);
+  themeRef.current = theme;
+
   // Синхронизация режима карты с выбранным в сторе топливом
   useEffect(() => {
     if (
@@ -96,6 +155,10 @@ export const MacroSvgMap: React.FC = () => {
       selectedFuel === 'kpg'
     ) {
       setMapFuel(selectedFuel);
+    } else if (selectedFuel === 'ai98') {
+      setMapFuel('ai100');
+    } else if (selectedFuel === 'gas') {
+      setMapFuel('sug');
     }
   }, [selectedFuel]);
 
@@ -155,7 +218,7 @@ export const MacroSvgMap: React.FC = () => {
   const applyMapColors = useCallback(
     (rootNode: Element | null, fuelMode: MapFuelMode, min: number, max: number, isLight: boolean) => {
       if (!rootNode) return;
-      const defaultStroke = isLight ? '#ffffff' : '#0a0a0c';
+      const defaultStroke = isLight ? '#cbd5e1' : '#0a0a0c';
       const paths = rootNode.querySelectorAll<SVGPathElement>('path');
 
       paths.forEach((path) => {
@@ -165,7 +228,7 @@ export const MacroSvgMap: React.FC = () => {
         const price = getPriceForRegion(info, fuelMode);
 
         if (price > 0) {
-          path.setAttribute('fill', getRegionColor(price, min, max, isLight));
+          path.setAttribute('fill', getRegionColor(price, min, max, fuelMode, isLight));
         } else {
           path.setAttribute('fill', isLight ? '#e2e8f0' : '#27272a');
         }
@@ -304,7 +367,7 @@ export const MacroSvgMap: React.FC = () => {
             const d = path.getAttribute('d');
             if (d) {
               hoverOverlay.setAttribute('d', d);
-              hoverOverlay.setAttribute('stroke', theme === 'light' ? '#0f172a' : '#ffffff');
+              hoverOverlay.setAttribute('stroke', themeRef.current === 'light' ? '#0f172a' : '#ffffff');
               hoverOverlay.setAttribute('stroke-width', '1.8');
               hoverOverlay.style.display = 'block';
             }
@@ -354,7 +417,7 @@ export const MacroSvgMap: React.FC = () => {
             const d = path.getAttribute('d');
             if (d) {
               selectedOverlay.setAttribute('d', d);
-              selectedOverlay.setAttribute('stroke', theme === 'light' ? '#0f172a' : '#ffffff');
+              selectedOverlay.setAttribute('stroke', themeRef.current === 'light' ? '#0f172a' : '#ffffff');
               selectedOverlay.setAttribute('stroke-width', '2.2');
               selectedOverlay.style.display = 'block';
             }
@@ -441,9 +504,8 @@ export const MacroSvgMap: React.FC = () => {
   };
 
   const isLight = theme === 'light';
-  const legendGradient = isLight
-    ? 'linear-gradient(to right, #fed7aa, #e11d48, #881337)'
-    : 'linear-gradient(to right, #fb923c, #be123c, #4c0519)';
+  const activeCategory = getFuelCategory(mapFuel);
+  const legendGradient = LEGEND_GRADIENTS[activeCategory];
 
   const handleCloseCard = () => {
     setSelectedCardRegion(null);
@@ -484,19 +546,27 @@ export const MacroSvgMap: React.FC = () => {
         </div>
 
         <div className={styles.fuelChipsGroup}>
-          {(['ai92', 'ai95', 'ai100', 'dt', 'sug', 'kpg'] as MapFuelMode[]).map((mode) => (
-            <button
-              key={mode}
-              type="button"
-              onClick={() => {
-                setMapFuel(mode);
-                setSelectedFuel(mode);
-              }}
-              className={`${styles.fuelChip} ${mapFuel === mode ? styles.fuelChipActive : ''}`}
-            >
-              {fuelLabels[mode]}
-            </button>
-          ))}
+          {(['ai92', 'ai95', 'ai100', 'dt', 'sug', 'kpg'] as MapFuelMode[]).map((mode) => {
+            const cat = getFuelCategory(mode);
+            const isActive = mapFuel === mode;
+            return (
+              <button
+                key={mode}
+                type="button"
+                onClick={() => {
+                  setMapFuel(mode);
+                  setSelectedFuel(mode);
+                }}
+                className={`${styles.fuelChip} ${
+                  isActive
+                    ? `${styles.fuelChipActive} ${styles[`fuelChipActive_${cat}`]}`
+                    : ''
+                }`}
+              >
+                {fuelLabels[mode]}
+              </button>
+            );
+          })}
         </div>
       </div>
 
@@ -529,7 +599,7 @@ export const MacroSvgMap: React.FC = () => {
             <div className={styles.legendBar} style={{ background: legendGradient }}>
               {markerPercent !== null && (
                 <div
-                  className={styles.legendMarker}
+                  className={`${styles.legendMarker} ${styles[`legendMarker_${activeCategory}`]}`}
                   style={{ left: `${markerPercent}%` }}
                 >
                   <div className={styles.legendMarkerBadge}>
@@ -559,32 +629,28 @@ export const MacroSvgMap: React.FC = () => {
             </div>
 
             <div className={styles.priceList}>
-              <div className={`${styles.priceRow} ${mapFuel === 'ai92' ? styles.priceRowActive : ''}`}>
-                <span className={styles.priceLabel}>АИ-92</span>
-                <span className={styles.priceVal}>{formatPrice(tooltip.region.prices.ai92)}</span>
-              </div>
-              <div className={`${styles.priceRow} ${mapFuel === 'ai95' ? styles.priceRowActive : ''}`}>
-                <span className={styles.priceLabel}>АИ-95</span>
-                <span className={styles.priceVal}>{formatPrice(tooltip.region.prices.ai95)}</span>
-              </div>
-              <div className={`${styles.priceRow} ${mapFuel === 'ai100' ? styles.priceRowActive : ''}`}>
-                <span className={styles.priceLabel}>АИ-100</span>
-                <span className={styles.priceVal}>
-                  {formatPrice(tooltip.region.prices.ai100 || (tooltip.region.prices.ai95 > 0 ? tooltip.region.prices.ai95 * 1.18 : 0))}
-                </span>
-              </div>
-              <div className={`${styles.priceRow} ${mapFuel === 'dt' ? styles.priceRowActive : ''}`}>
-                <span className={styles.priceLabel}>Дизель</span>
-                <span className={styles.priceVal}>{formatPrice(tooltip.region.prices.dt)}</span>
-              </div>
-              <div className={`${styles.priceRow} ${mapFuel === 'sug' ? styles.priceRowActive : ''}`}>
-                <span className={styles.priceLabel}>СУГ</span>
-                <span className={styles.priceVal}>{formatPrice(tooltip.region.prices.sug)}</span>
-              </div>
-              <div className={`${styles.priceRow} ${mapFuel === 'kpg' ? styles.priceRowActive : ''}`}>
-                <span className={styles.priceLabel}>КПГ</span>
-                <span className={styles.priceVal}>{formatPrice(tooltip.region.prices.kpg)}</span>
-              </div>
+              {([
+                { mode: 'ai92', label: 'АИ-92' },
+                { mode: 'ai95', label: 'АИ-95' },
+                { mode: 'ai100', label: 'АИ-100' },
+                { mode: 'dt', label: 'Дизель' },
+                { mode: 'sug', label: 'СУГ' },
+                { mode: 'kpg', label: 'КПГ' },
+              ] as const).map(({ mode, label }) => {
+                const cat = getFuelCategory(mode);
+                const isActive = mapFuel === mode;
+                return (
+                  <div
+                    key={mode}
+                    className={`${styles.priceRow} ${
+                      isActive ? `${styles.priceRowActive} ${styles[`priceRowActive_${cat}`]}` : ''
+                    }`}
+                  >
+                    <span className={styles.priceLabel}>{label}</span>
+                    <span className={styles.priceVal}>{formatPrice(getPriceForRegion(tooltip.region, mode))}</span>
+                  </div>
+                );
+              })}
 
               <div className={styles.trendMeta}>
                 <span>
@@ -639,86 +705,47 @@ export const MacroSvgMap: React.FC = () => {
               <div className={styles.sectionHeading}>Текущие цены:</div>
 
               <div className={styles.cardPricesGrid}>
-                <button
-                  type="button"
-                  onClick={() => {
-                    setMapFuel('ai92');
-                    setSelectedFuel('ai92');
-                  }}
-                  className={`${styles.cardPriceTile} ${mapFuel === 'ai92' ? styles.cardPriceTileActive : ''}`}
-                >
-                  <div className={styles.tileLabel}>АИ-92</div>
-                  <div className={styles.tilePrice}>{formatPrice(selectedCardRegion.prices.ai92)}</div>
-                </button>
-
-                <button
-                  type="button"
-                  onClick={() => {
-                    setMapFuel('ai95');
-                    setSelectedFuel('ai95');
-                  }}
-                  className={`${styles.cardPriceTile} ${mapFuel === 'ai95' ? styles.cardPriceTileActive : ''}`}
-                >
-                  <div className={styles.tileLabel}>АИ-95</div>
-                  <div className={styles.tilePrice}>{formatPrice(selectedCardRegion.prices.ai95)}</div>
-                </button>
-
-                <button
-                  type="button"
-                  onClick={() => {
-                    setMapFuel('ai100');
-                    setSelectedFuel('ai100');
-                  }}
-                  className={`${styles.cardPriceTile} ${mapFuel === 'ai100' ? styles.cardPriceTileActive : ''}`}
-                >
-                  <div className={styles.tileLabel}>АИ-100</div>
-                  <div className={styles.tilePrice}>
-                    {formatPrice(selectedCardRegion.prices.ai100 || (selectedCardRegion.prices.ai95 > 0 ? selectedCardRegion.prices.ai95 * 1.18 : 0))}
-                  </div>
-                </button>
-
-                <button
-                  type="button"
-                  onClick={() => {
-                    setMapFuel('dt');
-                    setSelectedFuel('dt');
-                  }}
-                  className={`${styles.cardPriceTile} ${mapFuel === 'dt' ? styles.cardPriceTileActive : ''}`}
-                >
-                  <div className={styles.tileLabel}>Дизель</div>
-                  <div className={styles.tilePrice}>{formatPrice(selectedCardRegion.prices.dt)}</div>
-                </button>
-
-                <button
-                  type="button"
-                  onClick={() => {
-                    setMapFuel('sug');
-                    setSelectedFuel('sug');
-                  }}
-                  className={`${styles.cardPriceTile} ${mapFuel === 'sug' ? styles.cardPriceTileActive : ''}`}
-                >
-                  <div className={styles.tileLabel}>СУГ</div>
-                  <div className={styles.tilePrice}>{formatPrice(selectedCardRegion.prices.sug)}</div>
-                </button>
-
-                <button
-                  type="button"
-                  onClick={() => {
-                    setMapFuel('kpg');
-                    setSelectedFuel('kpg');
-                  }}
-                  className={`${styles.cardPriceTile} ${mapFuel === 'kpg' ? styles.cardPriceTileActive : ''}`}
-                >
-                  <div className={styles.tileLabel}>КПГ</div>
-                  <div className={styles.tilePrice}>{formatPrice(selectedCardRegion.prices.kpg)}</div>
-                </button>
+                {([
+                  { mode: 'ai92', label: 'АИ-92' },
+                  { mode: 'ai95', label: 'АИ-95' },
+                  { mode: 'ai100', label: 'АИ-100' },
+                  { mode: 'dt', label: 'Дизель' },
+                  { mode: 'sug', label: 'СУГ' },
+                  { mode: 'kpg', label: 'КПГ' },
+                ] as const).map(({ mode, label }) => {
+                  const cat = getFuelCategory(mode);
+                  const isActive = mapFuel === mode;
+                  return (
+                    <button
+                      key={mode}
+                      type="button"
+                      onClick={() => {
+                        setMapFuel(mode);
+                        setSelectedFuel(mode);
+                      }}
+                      className={`${styles.cardPriceTile} ${
+                        isActive
+                          ? `${styles.cardPriceTileActive} ${styles[`cardPriceTileActive_${cat}`]}`
+                          : ''
+                      }`}
+                    >
+                      <div className={styles.tileLabel}>
+                        {isActive && <span className={`${styles.tileDot} ${styles[`tileDot_${cat}`]}`} />}
+                        {label}
+                      </div>
+                      <div className={styles.tilePrice}>
+                        {formatPrice(getPriceForRegion(selectedCardRegion, mode))}
+                      </div>
+                    </button>
+                  );
+                })}
               </div>
 
               <button
                 type="button"
                 disabled={!hasFuelData}
                 onClick={hasFuelData ? handleScrollToStations : undefined}
-                className={styles.goToStationsBtn}
+                className={`${styles.goToStationsBtn} ${styles[`goToStationsBtn_${activeCategory}`]}`}
                 style={
                   !hasFuelData
                     ? {
