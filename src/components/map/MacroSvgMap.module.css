@@ -448,7 +448,7 @@
 
 .cardPricesGrid {
   display: grid;
-  grid-template-columns: repeat(4, minmax(0, 1fr));
+  grid-template-columns: repeat(3, minmax(0, 1fr));
   gap: 0.375rem;
   margin-bottom: 1.125rem;
 }
@@ -460,8 +460,17 @@
   padding: 0.5rem 0.25rem;
   text-align: center;
   transition: all 0.2s ease;
-  cursor: default;
+  cursor: pointer;
   user-select: none;
+  font: inherit;
+  color: inherit;
+  display: block;
+  width: 100%;
+}
+
+.cardPriceTile:hover {
+  border-color: var(--border-hover, #52525b);
+  background-color: var(--bg-hover, #1f2024);
 }
 
 .cardPriceTileActive {

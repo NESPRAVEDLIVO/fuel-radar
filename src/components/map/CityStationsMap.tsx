@@ -17,6 +17,8 @@ const FUEL_LABELS: Record<FuelType, string> = {
   ai100: 'АИ-100',
   dt: 'ДТ',
   gas: 'Газ',
+  sug: 'СУГ',
+  kpg: 'КПГ',
 };
 
 export const CityStationsMap: React.FC = () => {

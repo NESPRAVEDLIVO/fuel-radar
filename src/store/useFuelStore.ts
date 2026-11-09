@@ -164,8 +164,8 @@ export const useFuelStore = create<FuelStore>()((set, get) => ({
         stations: Array.isArray(data) ? data : [],
         isLoadingStations: false,
       });
-    } catch (err: any) {
-      if (err.name !== 'AbortError') {
+    } catch (err) {
+      if ((err as Error)?.name !== 'AbortError') {
         set({ stations: [], isLoadingStations: false });
       }
     }

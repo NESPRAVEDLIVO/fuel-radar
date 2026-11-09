@@ -1,6 +1,6 @@
 // src/types/fuel.ts
 
-export type FuelType = 'ai92' | 'ai95' | 'ai98' | 'ai100' | 'dt' | 'gas';
+export type FuelType = 'ai92' | 'ai95' | 'ai98' | 'ai100' | 'dt' | 'gas' | 'sug' | 'kpg';
 
 export type RestrictionLevel = 'full' | 'partial' | 'none';
 
@@ -34,5 +34,7 @@ export interface RegionAnalytics {
     ai100?: number;
     dt: number;
     gas?: number;
+    sug?: number | null;
+    kpg?: number | null;
   };
 }

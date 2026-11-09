@@ -25,7 +25,9 @@ export const MacroRegionCard: React.FC = () => {
           ai95: rawRegion.prices.ai95 || undefined,
           ai100: rawRegion.prices.ai100 || undefined,
           dt: rawRegion.prices.dt || undefined,
-          gas: undefined as number | undefined,
+          gas: typeof rawRegion.prices.sug === 'number' && rawRegion.prices.sug > 0 ? rawRegion.prices.sug : undefined,
+          sug: typeof rawRegion.prices.sug === 'number' && rawRegion.prices.sug > 0 ? rawRegion.prices.sug : undefined,
+          kpg: typeof rawRegion.prices.kpg === 'number' && rawRegion.prices.kpg > 0 ? rawRegion.prices.kpg : undefined,
         },
       }
     : null;
@@ -97,11 +99,19 @@ export const MacroRegionCard: React.FC = () => {
               </span>
             </div>
           )}
-          {currentRegion.averagePrices.gas && (
+          {currentRegion.averagePrices.sug && (
             <div className={styles.priceCard}>
-              <span className={styles.fuelLabel}>Газ</span>
+              <span className={styles.fuelLabel}>СУГ</span>
               <span className={styles.fuelPrice}>
-                {currentRegion.averagePrices.gas.toFixed(2)} ₽
+                {currentRegion.averagePrices.sug.toFixed(2)} ₽
+              </span>
+            </div>
+          )}
+          {currentRegion.averagePrices.kpg && (
+            <div className={styles.priceCard}>
+              <span className={styles.fuelLabel}>КПГ</span>
+              <span className={styles.fuelPrice}>
+                {currentRegion.averagePrices.kpg.toFixed(2)} ₽
               </span>
             </div>
           )}

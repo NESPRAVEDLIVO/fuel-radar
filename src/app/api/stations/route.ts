@@ -99,9 +99,18 @@ function isTooClose(lat1: number, lon1: number, lat2: number, lon2: number): boo
 }
 
 // Формирование цен ОМТ
+interface OmtRegionPrices {
+  ai92?: number;
+  ai95?: number;
+  ai100?: number;
+  dt?: number;
+  sug?: number | null;
+  kpg?: number | null;
+}
+
 function generatePricesFromOmt(regionId: string, brand: string): FuelItem[] {
-  const omtRegions: any = latestOmt.regions || {};
-  const omtItem = omtRegions[regionId]?.prices || {
+  const omtRegions = (latestOmt.regions || {}) as Record<string, { prices?: OmtRegionPrices }>;
+  const omtItem: OmtRegionPrices = omtRegions[regionId]?.prices || {
     ai92: 65.0,
     ai95: 70.0,
     ai100: 85.0,
@@ -117,6 +126,8 @@ function generatePricesFromOmt(regionId: string, brand: string): FuelItem[] {
   const base95 = omtItem.ai95 && omtItem.ai95 > 0 ? omtItem.ai95 : 70.0;
   const base100 = omtItem.ai100 && omtItem.ai100 > 0 ? omtItem.ai100 : base95 * 1.18;
   const baseDt = omtItem.dt && omtItem.dt > 0 ? omtItem.dt : 75.0;
+  const baseSug = omtItem.sug && omtItem.sug > 0 ? omtItem.sug : Number((base92 * 0.48).toFixed(2));
+  const baseKpg = omtItem.kpg && omtItem.kpg > 0 ? omtItem.kpg : Number((base92 * 0.42).toFixed(2));
 
   return [
     { type: 'ai92', price: Number((base92 + delta).toFixed(2)), isAvailable: true },
@@ -124,7 +135,9 @@ function generatePricesFromOmt(regionId: string, brand: string): FuelItem[] {
     { type: 'ai98', price: Number(((base95 + base100) / 2).toFixed(2)), isAvailable: true },
     { type: 'ai100', price: Number((base100 + delta * 1.2).toFixed(2)), isAvailable: true },
     { type: 'dt', price: Number((baseDt + delta).toFixed(2)), isAvailable: true },
-    { type: 'gas', price: Number((base92 * 0.48).toFixed(2)), isAvailable: true },
+    { type: 'gas', price: Number((baseSug).toFixed(2)), isAvailable: true },
+    { type: 'sug', price: Number((baseSug).toFixed(2)), isAvailable: typeof omtItem.sug === 'number' && omtItem.sug > 0 },
+    { type: 'kpg', price: Number((baseKpg).toFixed(2)), isAvailable: typeof omtItem.kpg === 'number' && omtItem.kpg > 0 },
   ];
 }
 

@@ -17,6 +17,8 @@ interface LatestOmtData {
         ai95: number;
         ai100: number;
         dt: number;
+        sug: number | null;
+        kpg: number | null;
       };
     }
   >;
@@ -33,6 +35,18 @@ function cleanPrice(raw: string): number {
     .replace(',', '.');
   const val = parseFloat(str);
   return isNaN(val) ? 0 : Number(val.toFixed(2));
+}
+
+function cleanNullablePrice(raw: string): number | null {
+  if (!raw) return null;
+  const str = raw
+    .replace(/\u00a0/g, '')
+    .replace(/&nbsp;/g, '')
+    .replace(/\s+/g, '')
+    .replace(',', '.');
+  if (!str || str === '-' || str === '—') return null;
+  const val = parseFloat(str);
+  return isNaN(val) || val <= 0 ? null : Number(val.toFixed(2));
 }
 
 async function run() {
@@ -74,13 +88,15 @@ async function run() {
     const cells = $(row).find('td');
     if (cells.length < 5) return;
 
-    // Структура ячеек: [0] ID, [1] Регион, [2] АИ-92, [3] АИ-95, [4] ДТ
+    // Структура ячеек: [0] ID, [1] Регион, [2] АИ-92, [3] АИ-95, [4] ДТ, [5] СУГ, [6] КПГ
     const rawName = $(cells[1]).text().trim();
     if (!rawName || rawName.toLowerCase() === 'регион') return;
 
     const p92 = cleanPrice($(cells[2]).text());
     const p95 = cleanPrice($(cells[3]).text());
     const pDt = cleanPrice($(cells[4]).text());
+    const pSug = cells.length > 5 ? cleanNullablePrice($(cells[5]).text()) : null;
+    const pKpg = cells.length > 6 ? cleanNullablePrice($(cells[6]).text()) : null;
     const p100 = p95 > 0 ? Number((p95 * 1.18).toFixed(2)) : 0;
 
     const svgCode = getRegionCodeByName(rawName);
@@ -93,6 +109,8 @@ async function run() {
           ai95: p95,
           ai100: p100,
           dt: pDt,
+          sug: pSug,
+          kpg: pKpg,
         },
       };
       matchedCount++;

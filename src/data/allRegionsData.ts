@@ -9,6 +9,8 @@ export interface RegionPriceInfo {
     ai95: number;
     ai100?: number;
     dt: number;
+    sug?: number | null;
+    kpg?: number | null;
   };
 }
 
@@ -181,9 +183,21 @@ export const SVG_CODE_MAP: Record<string, string> = {
 };
 
 // 3. Формируем справочник цен на основе выгрузки ОМТ
+interface OmtRegionEntry {
+  name: string;
+  prices: {
+    ai92: number;
+    ai95: number;
+    ai100: number;
+    dt: number;
+    sug: number | null;
+    kpg: number | null;
+  };
+}
+
 export const ALL_RUSSIA_REGIONS: Record<string, RegionPriceInfo> = Object.entries(BASE_REGIONS).reduce(
   (acc, [id, defaultName]) => {
-    const omtItem = (latestOmt.regions as Record<string, any>)?.[id];
+    const omtItem = (latestOmt.regions as Record<string, OmtRegionEntry>)?.[id];
     acc[id] = {
       id,
       name: omtItem?.name || defaultName,
@@ -192,6 +206,8 @@ export const ALL_RUSSIA_REGIONS: Record<string, RegionPriceInfo> = Object.entrie
         ai95: omtItem?.prices?.ai95 || 0,
         ai100: omtItem?.prices?.ai100 || 0,
         dt: omtItem?.prices?.dt || 0,
+        sug: omtItem?.prices?.sug !== undefined ? omtItem.prices.sug : null,
+        kpg: omtItem?.prices?.kpg !== undefined ? omtItem.prices.kpg : null,
       },
     };
     return acc;
@@ -329,6 +345,8 @@ export function getRegionInfoFromSvgPath(path: SVGPathElement): RegionPriceInfo 
       ai95: dataItem?.prices?.ai95 || 0,
       ai100: dataItem?.prices?.ai100 || 0,
       dt: dataItem?.prices?.dt || 0,
+      sug: dataItem?.prices?.sug ?? null,
+      kpg: dataItem?.prices?.kpg ?? null,
     },
   };
 }

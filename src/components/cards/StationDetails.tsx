@@ -4,6 +4,7 @@
 import React, { useEffect, useState } from 'react';
 import { motion, AnimatePresence, PanInfo } from 'framer-motion';
 import { useFuelStore } from '@/store/useFuelStore';
+import { FuelType } from '@/types/fuel';
 import { ALL_RUSSIA_REGIONS } from '@/data/allRegionsData';
 import { X, Navigation } from 'lucide-react';
 import styles from './StationDetails.module.css';
@@ -44,13 +45,15 @@ export const StationDetails: React.FC = () => {
     return () => window.removeEventListener('keydown', handleKeyDown);
   }, [setSelectedStation]);
 
-  const fuelLabels: Record<string, string> = {
+  const fuelLabels: Record<FuelType, string> = {
     ai92: 'АИ-92',
     ai95: 'АИ-95',
     ai98: 'АИ-98',
     ai100: 'АИ-100',
     dt: 'Дизель (ДТ)',
-    gas: 'Газ (LPG)',
+    gas: 'Газ',
+    sug: 'СУГ',
+    kpg: 'КПГ',
   };
 
   // Форматирование заголовка: бренд впереди, без кавычек (например: "Лукойл АЗС №202")

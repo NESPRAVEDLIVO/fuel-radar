@@ -14,7 +14,7 @@ import { REGION_CITIES_MAP } from '@/data/citiesData';
 import { X } from 'lucide-react';
 import styles from './MacroSvgMap.module.css';
 
-type MapFuelMode = 'ai92' | 'ai95' | 'ai100' | 'dt';
+type MapFuelMode = 'ai92' | 'ai95' | 'ai100' | 'dt' | 'sug' | 'kpg';
 
 interface TooltipState {
   region: RegionPriceInfo;
@@ -53,8 +53,8 @@ function getRegionColor(val: number, min: number, max: number, isLight: boolean)
   }
 }
 
-function formatPrice(val?: number): string {
-  if (!val || val <= 0) return '—';
+function formatPrice(val?: number | null): string {
+  if (val === null || val === undefined || val <= 0 || isNaN(val)) return '—';
   return `${val.toFixed(2)} ₽`;
 }
 
@@ -73,14 +73,43 @@ export const MacroSvgMap: React.FC = () => {
   const [isLoading, setIsLoading] = useState<boolean>(true);
   const [loadError, setLoadError] = useState<string | null>(null);
 
-  // Подключаем регион и город из стора для двусторонней синхронизации
-  const { theme, selectedRegionId, selectedRegion, selectedCity, setSelectedRegion } = useFuelStore();
+  // Подключаем регион, город и топливо из стора для двусторонней синхронизации
+  const {
+    theme,
+    selectedRegionId,
+    selectedRegion,
+    selectedCity,
+    selectedFuel,
+    setSelectedRegion,
+    setSelectedFuel,
+  } = useFuelStore();
   const activeRegionId = selectedRegionId || selectedRegion || '';
+
+  // Синхронизация режима карты с выбранным в сторе топливом
+  useEffect(() => {
+    if (
+      selectedFuel === 'ai92' ||
+      selectedFuel === 'ai95' ||
+      selectedFuel === 'ai100' ||
+      selectedFuel === 'dt' ||
+      selectedFuel === 'sug' ||
+      selectedFuel === 'kpg'
+    ) {
+      setMapFuel(selectedFuel);
+    }
+  }, [selectedFuel]);
 
   const hasFuelData = useMemo(() => {
     if (!selectedCardRegion) return false;
-    const { ai92 = 0, ai95 = 0, ai100 = 0, dt = 0 } = selectedCardRegion.prices || {};
-    return ai92 > 0 || ai95 > 0 || ai100 > 0 || dt > 0;
+    const { ai92 = 0, ai95 = 0, ai100 = 0, dt = 0, sug = 0, kpg = 0 } = selectedCardRegion.prices || {};
+    return (
+      ai92 > 0 ||
+      ai95 > 0 ||
+      ai100 > 0 ||
+      dt > 0 ||
+      (typeof sug === 'number' && sug > 0) ||
+      (typeof kpg === 'number' && kpg > 0)
+    );
   }, [selectedCardRegion]);
 
   const getPriceForRegion = useCallback((info: RegionPriceInfo, mode: MapFuelMode): number => {
@@ -88,6 +117,8 @@ export const MacroSvgMap: React.FC = () => {
     if (mode === 'ai95') return info.prices.ai95;
     if (mode === 'ai100') return info.prices.ai100 || (info.prices.ai95 > 0 ? Number((info.prices.ai95 * 1.18).toFixed(2)) : 0);
     if (mode === 'dt') return info.prices.dt;
+    if (mode === 'sug') return typeof info.prices.sug === 'number' && info.prices.sug > 0 ? info.prices.sug : 0;
+    if (mode === 'kpg') return typeof info.prices.kpg === 'number' && info.prices.kpg > 0 ? info.prices.kpg : 0;
     return info.prices.ai95;
   }, []);
 
@@ -98,7 +129,12 @@ export const MacroSvgMap: React.FC = () => {
       if (p > 0) values.push(p);
     });
 
-    if (values.length === 0) return { minPrice: 60, maxPrice: 90 };
+    if (values.length === 0) {
+      if (mapFuel === 'sug' || mapFuel === 'kpg') {
+        return { minPrice: 20, maxPrice: 50 };
+      }
+      return { minPrice: 60, maxPrice: 90 };
+    }
     return {
       minPrice: Math.min(...values),
       maxPrice: Math.max(...values),
@@ -385,8 +421,8 @@ export const MacroSvgMap: React.FC = () => {
     let posX = isRightEdge ? tooltip.x - 275 : tooltip.x + 16;
     if (posX < 12) posX = 12;
 
-    const isBottomEdge = tooltip.y > containerHeight - 250;
-    let posY = isBottomEdge ? tooltip.y - 235 : tooltip.y + 12;
+    const isBottomEdge = tooltip.y > containerHeight - 300;
+    let posY = isBottomEdge ? tooltip.y - 285 : tooltip.y + 12;
     if (posY < 12) posY = 12;
 
     return {
@@ -400,6 +436,8 @@ export const MacroSvgMap: React.FC = () => {
     ai95: 'АИ-95',
     ai100: 'АИ-100',
     dt: 'Дизель (ДТ)',
+    sug: 'СУГ',
+    kpg: 'КПГ',
   };
 
   const isLight = theme === 'light';
@@ -414,6 +452,7 @@ export const MacroSvgMap: React.FC = () => {
   };
 
   const handleScrollToStations = () => {
+    setSelectedFuel(mapFuel);
     const target =
       document.getElementById('region-city-bar') ||
       document.getElementById('stations-section') ||
@@ -445,11 +484,14 @@ export const MacroSvgMap: React.FC = () => {
         </div>
 
         <div className={styles.fuelChipsGroup}>
-          {(['ai92', 'ai95', 'ai100', 'dt'] as MapFuelMode[]).map((mode) => (
+          {(['ai92', 'ai95', 'ai100', 'dt', 'sug', 'kpg'] as MapFuelMode[]).map((mode) => (
             <button
               key={mode}
               type="button"
-              onClick={() => setMapFuel(mode)}
+              onClick={() => {
+                setMapFuel(mode);
+                setSelectedFuel(mode);
+              }}
               className={`${styles.fuelChip} ${mapFuel === mode ? styles.fuelChipActive : ''}`}
             >
               {fuelLabels[mode]}
@@ -535,10 +577,22 @@ export const MacroSvgMap: React.FC = () => {
                 <span className={styles.priceLabel}>Дизель</span>
                 <span className={styles.priceVal}>{formatPrice(tooltip.region.prices.dt)}</span>
               </div>
+              <div className={`${styles.priceRow} ${mapFuel === 'sug' ? styles.priceRowActive : ''}`}>
+                <span className={styles.priceLabel}>СУГ</span>
+                <span className={styles.priceVal}>{formatPrice(tooltip.region.prices.sug)}</span>
+              </div>
+              <div className={`${styles.priceRow} ${mapFuel === 'kpg' ? styles.priceRowActive : ''}`}>
+                <span className={styles.priceLabel}>КПГ</span>
+                <span className={styles.priceVal}>{formatPrice(tooltip.region.prices.kpg)}</span>
+              </div>
 
               <div className={styles.trendMeta}>
                 <span>
-                  {tooltip.region.prices.ai92 > 0 || tooltip.region.prices.ai95 > 0 || tooltip.region.prices.dt > 0
+                  {tooltip.region.prices.ai92 > 0 ||
+                  tooltip.region.prices.ai95 > 0 ||
+                  tooltip.region.prices.dt > 0 ||
+                  (typeof tooltip.region.prices.sug === 'number' && tooltip.region.prices.sug > 0) ||
+                  (typeof tooltip.region.prices.kpg === 'number' && tooltip.region.prices.kpg > 0)
                     ? `Индексы ОМТ на ${OMT_DATE}`
                     : 'Данные отсутствуют'}
                 </span>
@@ -585,27 +639,79 @@ export const MacroSvgMap: React.FC = () => {
               <div className={styles.sectionHeading}>Текущие цены:</div>
 
               <div className={styles.cardPricesGrid}>
-                <div className={`${styles.cardPriceTile} ${mapFuel === 'ai92' ? styles.cardPriceTileActive : ''}`}>
+                <button
+                  type="button"
+                  onClick={() => {
+                    setMapFuel('ai92');
+                    setSelectedFuel('ai92');
+                  }}
+                  className={`${styles.cardPriceTile} ${mapFuel === 'ai92' ? styles.cardPriceTileActive : ''}`}
+                >
                   <div className={styles.tileLabel}>АИ-92</div>
                   <div className={styles.tilePrice}>{formatPrice(selectedCardRegion.prices.ai92)}</div>
-                </div>
+                </button>
 
-                <div className={`${styles.cardPriceTile} ${mapFuel === 'ai95' ? styles.cardPriceTileActive : ''}`}>
+                <button
+                  type="button"
+                  onClick={() => {
+                    setMapFuel('ai95');
+                    setSelectedFuel('ai95');
+                  }}
+                  className={`${styles.cardPriceTile} ${mapFuel === 'ai95' ? styles.cardPriceTileActive : ''}`}
+                >
                   <div className={styles.tileLabel}>АИ-95</div>
                   <div className={styles.tilePrice}>{formatPrice(selectedCardRegion.prices.ai95)}</div>
-                </div>
+                </button>
 
-                <div className={`${styles.cardPriceTile} ${mapFuel === 'ai100' ? styles.cardPriceTileActive : ''}`}>
+                <button
+                  type="button"
+                  onClick={() => {
+                    setMapFuel('ai100');
+                    setSelectedFuel('ai100');
+                  }}
+                  className={`${styles.cardPriceTile} ${mapFuel === 'ai100' ? styles.cardPriceTileActive : ''}`}
+                >
                   <div className={styles.tileLabel}>АИ-100</div>
                   <div className={styles.tilePrice}>
                     {formatPrice(selectedCardRegion.prices.ai100 || (selectedCardRegion.prices.ai95 > 0 ? selectedCardRegion.prices.ai95 * 1.18 : 0))}
                   </div>
-                </div>
+                </button>
 
-                <div className={`${styles.cardPriceTile} ${mapFuel === 'dt' ? styles.cardPriceTileActive : ''}`}>
+                <button
+                  type="button"
+                  onClick={() => {
+                    setMapFuel('dt');
+                    setSelectedFuel('dt');
+                  }}
+                  className={`${styles.cardPriceTile} ${mapFuel === 'dt' ? styles.cardPriceTileActive : ''}`}
+                >
                   <div className={styles.tileLabel}>Дизель</div>
                   <div className={styles.tilePrice}>{formatPrice(selectedCardRegion.prices.dt)}</div>
-                </div>
+                </button>
+
+                <button
+                  type="button"
+                  onClick={() => {
+                    setMapFuel('sug');
+                    setSelectedFuel('sug');
+                  }}
+                  className={`${styles.cardPriceTile} ${mapFuel === 'sug' ? styles.cardPriceTileActive : ''}`}
+                >
+                  <div className={styles.tileLabel}>СУГ</div>
+                  <div className={styles.tilePrice}>{formatPrice(selectedCardRegion.prices.sug)}</div>
+                </button>
+
+                <button
+                  type="button"
+                  onClick={() => {
+                    setMapFuel('kpg');
+                    setSelectedFuel('kpg');
+                  }}
+                  className={`${styles.cardPriceTile} ${mapFuel === 'kpg' ? styles.cardPriceTileActive : ''}`}
+                >
+                  <div className={styles.tileLabel}>КПГ</div>
+                  <div className={styles.tilePrice}>{formatPrice(selectedCardRegion.prices.kpg)}</div>
+                </button>
               </div>
 
               <button
@@ -624,7 +730,15 @@ export const MacroSvgMap: React.FC = () => {
                 }
                 title={!hasFuelData ? 'Цены на топливо в данном регионе отсутствуют' : undefined}
               >
-                <span>Найти АЗС с бензином</span>
+                <span>
+                  {mapFuel === 'sug'
+                    ? 'Найти АГЗС с СУГ'
+                    : mapFuel === 'kpg'
+                    ? 'Найти АГНКС с КПГ'
+                    : mapFuel === 'dt'
+                    ? 'Найти АЗС с ДТ'
+                    : 'Найти АЗС с бензином'}
+                </span>
               </button>
             </motion.div>
           )}
