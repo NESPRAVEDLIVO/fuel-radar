@@ -1,0 +1,642 @@
+[
+  {
+    "id": "osm-391390023",
+    "name": "Лукойл АЗС №01026",
+    "brand": "Лукойл",
+    "address": "г. Майкоп, улица Хакурате, 194",
+    "city": "Майкоп",
+    "regionId": "RU-AD",
+    "coordinates": [
+      44.6168557,
+      40.1157822
+    ],
+    "distanceKm": 0.8,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-245785732",
+    "name": "Лукойл АЗС №01025",
+    "brand": "Лукойл",
+    "address": "г. Майкоп, Келермесское шоссе, 5",
+    "city": "Майкоп",
+    "regionId": "RU-AD",
+    "coordinates": [
+      44.6285426,
+      40.1119116
+    ],
+    "distanceKm": 2,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-157858599",
+    "name": "АЗС АЗС №21",
+    "brand": "АЗС",
+    "address": "г. Майкоп, Келермесское шоссе, 16",
+    "city": "Майкоп",
+    "regionId": "RU-AD",
+    "coordinates": [
+      44.6302355,
+      40.1134665
+    ],
+    "distanceKm": 2.1,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-888956370",
+    "name": "АЗС АЗС №18",
+    "brand": "АЗС",
+    "address": "г. Майкоп, Пионерская улица",
+    "city": "Майкоп",
+    "regionId": "RU-AD",
+    "coordinates": [
+      44.609637,
+      40.0834572
+    ],
+    "distanceKm": 2.2,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-241269724",
+    "name": "АЗС АЗС №24",
+    "brand": "АЗС",
+    "address": "г. Майкоп, Индустриальная улица, 11Б",
+    "city": "Майкоп",
+    "regionId": "RU-AD",
+    "coordinates": [
+      44.6290489,
+      40.1244129
+    ],
+    "distanceKm": 2.3,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-4255650890",
+    "name": "АЗС АЗС №7",
+    "brand": "АЗС",
+    "address": "г. Майкоп, улица Строителей",
+    "city": "Майкоп",
+    "regionId": "RU-AD",
+    "coordinates": [
+      44.6335848,
+      40.114073
+    ],
+    "distanceKm": 2.5,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-241174796",
+    "name": "Роснефть АЗС №23",
+    "brand": "Роснефть",
+    "address": "г. Майкоп, улица Шовгенова, 309Б",
+    "city": "Майкоп",
+    "regionId": "RU-AD",
+    "coordinates": [
+      44.6316042,
+      40.1236911
+    ],
+    "distanceKm": 2.5,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-216868934",
+    "name": "Лукойл АЗС №01183",
+    "brand": "Лукойл",
+    "address": "г. Майкоп, Подлесная улица",
+    "city": "Майкоп",
+    "regionId": "RU-AD",
+    "coordinates": [
+      44.5894787,
+      40.0986178
+    ],
+    "distanceKm": 2.6,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-1498736987",
+    "name": "АЗС АЗС №14",
+    "brand": "АЗС",
+    "address": "г. Майкоп, Подлесная улица",
+    "city": "Майкоп",
+    "regionId": "RU-AD",
+    "coordinates": [
+      44.5895958,
+      40.0983506
+    ],
+    "distanceKm": 2.6,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-1361569262",
+    "name": "Газпромнефть АЗС №25",
+    "brand": "Газпромнефть",
+    "address": "г. Майкоп, улица Строителей, 2В",
+    "city": "Майкоп",
+    "regionId": "RU-AD",
+    "coordinates": [
+      44.6341052,
+      40.1234767
+    ],
+    "distanceKm": 2.8,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-10587252033",
+    "name": "АЗС АЗС №6",
+    "brand": "АЗС",
+    "address": "г. Майкоп, 2-я улица Хакурате",
+    "city": "Майкоп",
+    "regionId": "RU-AD",
+    "coordinates": [
+      44.6157134,
+      40.1491874
+    ],
+    "distanceKm": 3.1,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-672328442",
+    "name": "Роснефть АЗС №17",
+    "brand": "Роснефть",
+    "address": "г. Майкоп, Привокзальная улица, 290",
+    "city": "Майкоп",
+    "regionId": "RU-AD",
+    "coordinates": [
+      44.6250776,
+      40.0727121
+    ],
+    "distanceKm": 3.4,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-1341193150",
+    "name": "АЗС АЗС №5",
+    "brand": "АЗС",
+    "address": "г. Майкоп, Красногвардейская улица",
+    "city": "Майкоп",
+    "regionId": "RU-AD",
+    "coordinates": [
+      44.6202829,
+      40.06919
+    ],
+    "distanceKm": 3.5,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-1080838671",
+    "name": "АЗС АЗС №16",
+    "brand": "АЗС",
+    "address": "г. Майкоп, улица Хакурате",
+    "city": "Майкоп",
+    "regionId": "RU-AD",
+    "coordinates": [
+      44.6214143,
+      40.0689306
+    ],
+    "distanceKm": 3.5,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-949487015",
+    "name": "АЗС АЗС №19",
+    "brand": "АЗС",
+    "address": "г. Майкоп, Батарейная улица, 4Б",
+    "city": "Майкоп",
+    "regionId": "RU-AD",
+    "coordinates": [
+      44.5817353,
+      40.135547
+    ],
+    "distanceKm": 3.8,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-234469371",
+    "name": "Лукойл АЗС №01024",
+    "brand": "Лукойл",
+    "address": "г. Майкоп, Батарейная улица, 385А",
+    "city": "Майкоп",
+    "regionId": "RU-AD",
+    "coordinates": [
+      44.5790433,
+      40.1366046
+    ],
+    "distanceKm": 4.1,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-234469367",
+    "name": "АЗС АЗС №15",
+    "brand": "АЗС",
+    "address": "г. Майкоп, улица Хакурате, 553А",
+    "city": "Майкоп",
+    "regionId": "RU-AD",
+    "coordinates": [
+      44.6221769,
+      40.0619514
+    ],
+    "distanceKm": 4.1,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-672328441",
+    "name": "АЗС АЗС №9",
+    "brand": "АЗС",
+    "address": "г. Майкоп, улица Юннатов",
+    "city": "Майкоп",
+    "regionId": "RU-AD",
+    "coordinates": [
+      44.6139632,
+      40.0553988
+    ],
+    "distanceKm": 4.4,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-4231854596",
+    "name": "АЗС АЗС №1",
+    "brand": "АЗС",
+    "address": "г. Майкоп, улица Шевченко, 136А",
+    "city": "Майкоп",
+    "regionId": "RU-AD",
+    "coordinates": [
+      44.6082024,
+      40.053861
+    ],
+    "distanceKm": 4.5,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-4231853610",
+    "name": "АЗС АЗС №4",
+    "brand": "АЗС",
+    "address": "г. Майкоп, улица Хакурате",
+    "city": "Майкоп",
+    "regionId": "RU-AD",
+    "coordinates": [
+      44.6234415,
+      40.0566415
+    ],
+    "distanceKm": 4.5,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-248637319",
+    "name": "Газпромнефть АЗС №8",
+    "brand": "Газпромнефть",
+    "address": "г. Майкоп, улица 12 Марта, 181",
+    "city": "Майкоп",
+    "regionId": "RU-AD",
+    "coordinates": [
+      44.6089425,
+      40.0545657
+    ],
+    "distanceKm": 4.5,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-4701140989",
+    "name": "АЗС АЗС №3",
+    "brand": "АЗС",
+    "address": "г. Майкоп, Шоссейная улица",
+    "city": "Майкоп",
+    "regionId": "RU-AD",
+    "coordinates": [
+      44.573474,
+      40.1346401
+    ],
+    "distanceKm": 4.6,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-672328437",
+    "name": "Лукойл АЗС №01023",
+    "brand": "Лукойл",
+    "address": "г. Майкоп, улица Хакурате",
+    "city": "Майкоп",
+    "regionId": "RU-AD",
+    "coordinates": [
+      44.6243738,
+      40.0554392
+    ],
+    "distanceKm": 4.6,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-1500783335",
+    "name": "АЗС АЗС №11",
+    "brand": "АЗС",
+    "address": "г. Майкоп, улица Хакурате",
+    "city": "Майкоп",
+    "regionId": "RU-AD",
+    "coordinates": [
+      44.6241815,
+      40.0553164
+    ],
+    "distanceKm": 4.6,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-3411067233",
+    "name": "АЗС АЗС №2",
+    "brand": "АЗС",
+    "address": "г. Майкоп, А-160",
+    "city": "Майкоп",
+    "regionId": "RU-AD",
+    "coordinates": [
+      44.6241413,
+      40.0521216
+    ],
+    "distanceKm": 4.9,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-1772375025",
+    "name": "АЗС АЗС №3",
+    "brand": "АЗС",
+    "address": "г. Адыгейск, Коммунистическая улица",
+    "city": "Адыгейск",
+    "regionId": "RU-AD",
+    "coordinates": [
+      44.8750908,
+      39.1848807
+    ],
+    "distanceKm": 1.2,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-452239376",
+    "name": "АЗС АЗС №4",
+    "brand": "АЗС",
+    "address": "г. Адыгейск, «Дон»",
+    "city": "Адыгейск",
+    "regionId": "RU-AD",
+    "coordinates": [
+      44.8845097,
+      39.1759388
+    ],
+    "distanceKm": 1.3,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-8795161119",
+    "name": "АЗС АЗС №10",
+    "brand": "АЗС",
+    "address": "г. Адыгейск, А-160",
+    "city": "Адыгейск",
+    "regionId": "RU-AD",
+    "coordinates": [
+      44.8966244,
+      39.1855478
+    ],
+    "distanceKm": 1.4,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-171257419",
+    "name": "Газпром АЗС №14",
+    "brand": "Газпром",
+    "address": "г. Адыгейск, А-160",
+    "city": "Адыгейск",
+    "regionId": "RU-AD",
+    "coordinates": [
+      44.8948296,
+      39.179267
+    ],
+    "distanceKm": 1.5,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-4999840013",
+    "name": "АЗС АЗС №5",
+    "brand": "АЗС",
+    "address": "г. Адыгейск, «Дон»",
+    "city": "Адыгейск",
+    "regionId": "RU-AD",
+    "coordinates": [
+      44.8914188,
+      39.171701
+    ],
+    "distanceKm": 1.8,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-5142158522",
+    "name": "АЗС АЗС №11",
+    "brand": "АЗС",
+    "address": "г. Адыгейск, А-160",
+    "city": "Адыгейск",
+    "regionId": "RU-AD",
+    "coordinates": [
+      44.9004041,
+      39.1983963
+    ],
+    "distanceKm": 1.8,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-452239373",
+    "name": "АЗС АЗС №2",
+    "brand": "АЗС",
+    "address": "г. Адыгейск, «Дон»",
+    "city": "Адыгейск",
+    "regionId": "RU-AD",
+    "coordinates": [
+      44.8671951,
+      39.1906545
+    ],
+    "distanceKm": 1.9,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-460377195",
+    "name": "Газпромнефть АЗС №12",
+    "brand": "Газпромнефть",
+    "address": "г. Адыгейск, АЗС №12",
+    "city": "Адыгейск",
+    "regionId": "RU-AD",
+    "coordinates": [
+      44.8673811,
+      39.1884034
+    ],
+    "distanceKm": 1.9,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-172071265",
+    "name": "АЗС АЗС №15",
+    "brand": "АЗС",
+    "address": "г. Адыгейск, АЗС №15",
+    "city": "Адыгейск",
+    "regionId": "RU-AD",
+    "coordinates": [
+      44.9000489,
+      39.2020958
+    ],
+    "distanceKm": 1.9,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-219946169",
+    "name": "Лукойл АЗС №01034",
+    "brand": "Лукойл",
+    "address": "г. Адыгейск, Федеральная трасса М4 Дон, 1353км",
+    "city": "Адыгейск",
+    "regionId": "RU-AD",
+    "coordinates": [
+      44.8954523,
+      39.1658398
+    ],
+    "distanceKm": 2.4,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-452239379",
+    "name": "АЗС АЗС №9",
+    "brand": "АЗС",
+    "address": "г. Адыгейск, АЗС №9",
+    "city": "Адыгейск",
+    "regionId": "RU-AD",
+    "coordinates": [
+      44.8976496,
+      39.1654318
+    ],
+    "distanceKm": 2.6,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-804679025",
+    "name": "АЗС АЗС №6",
+    "brand": "АЗС",
+    "address": "г. Адыгейск, АЗС №6",
+    "city": "Адыгейск",
+    "regionId": "RU-AD",
+    "coordinates": [
+      44.8997137,
+      39.1632986
+    ],
+    "distanceKm": 2.8,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-452239372",
+    "name": "АЗС АЗС №1",
+    "brand": "АЗС",
+    "address": "г. Адыгейск, АЗС №1",
+    "city": "Адыгейск",
+    "regionId": "RU-AD",
+    "coordinates": [
+      44.8581095,
+      39.1978211
+    ],
+    "distanceKm": 3,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-9353794730",
+    "name": "ОПТИ АЗС №7",
+    "brand": "ОПТИ",
+    "address": "г. Адыгейск, АЗС №7",
+    "city": "Адыгейск",
+    "regionId": "RU-AD",
+    "coordinates": [
+      44.9001713,
+      39.1615373
+    ],
+    "distanceKm": 3,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-9353794647",
+    "name": "Газпромнефть АЗС №48",
+    "brand": "Газпромнефть",
+    "address": "г. Адыгейск, АЗС №48",
+    "city": "Адыгейск",
+    "regionId": "RU-AD",
+    "coordinates": [
+      44.9050373,
+      39.1581074
+    ],
+    "distanceKm": 3.5,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  }
+]

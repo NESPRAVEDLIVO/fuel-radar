@@ -500,7 +500,39 @@ export async function GET(request: NextRequest) {
     return NextResponse.json({ error: 'Параметр city обязателен' }, { status: 400, headers });
   }
 
-  // 1. Проверяем локальный кэш
+  // 1. Приоритетный поиск в собственной локальной базе данных региона (src/data/stations-database/RU-*.json)
+  const normCity = city.toLowerCase().trim().replace(/ё/g, 'е');
+  let targetRegion = regionId;
+  if (!targetRegion) {
+    const foundMeta = findCityByName(city);
+    if (foundMeta) targetRegion = (foundMeta as any).regionId || '';
+  }
+
+  if (targetRegion) {
+    const dbDir = path.resolve(process.cwd(), 'src/data/stations-database');
+    const regionDbFile = path.join(dbDir, `${targetRegion}.json`);
+    if (fs.existsSync(regionDbFile)) {
+      try {
+        const allRegionStations = JSON.parse(fs.readFileSync(regionDbFile, 'utf-8'));
+        if (Array.isArray(allRegionStations)) {
+          const cityStations = allRegionStations.filter(
+            (s: GasStation) => (s.city || '').toLowerCase().trim().replace(/ё/g, 'е') === normCity
+          );
+          if (cityStations.length > 0) {
+            const refreshed = cityStations.map((s: GasStation) => ({
+              ...s,
+              fuels: generatePricesFromOmt(targetRegion, s.brand),
+            }));
+            return NextResponse.json(refreshed, { headers });
+          }
+        }
+      } catch (err) {
+        console.error('Ошибка чтения stations-database:', err);
+      }
+    }
+  }
+
+  // 2. Проверяем локальный кэш
   const cacheDir = path.resolve(process.cwd(), 'src/data/stations-cache');
   const safeCityName = city.toLowerCase().replace(/[^a-zа-я0-9]/gi, '_');
   const cacheFile = path.join(cacheDir, safeCityName + '.json');

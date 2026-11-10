@@ -1,0 +1,2034 @@
+[
+  {
+    "id": "osm-543257185",
+    "name": "Лукойл АЗС №11",
+    "brand": "Лукойл",
+    "address": "г. Тюмень, Товарное шоссе, 4",
+    "city": "Тюмень",
+    "regionId": "RU-TYU",
+    "coordinates": [
+      57.1493746,
+      65.5159606
+    ],
+    "distanceKm": 1,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-8001413583",
+    "name": "Газпромнефть АЗС №20",
+    "brand": "Газпромнефть",
+    "address": "г. Тюмень, АЗС №20",
+    "city": "Тюмень",
+    "regionId": "RU-TYU",
+    "coordinates": [
+      57.1405196,
+      65.533796
+    ],
+    "distanceKm": 1.1,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-641798127",
+    "name": "Газпромнефть АЗС №19",
+    "brand": "Газпромнефть",
+    "address": "г. Тюмень, АЗС №19",
+    "city": "Тюмень",
+    "regionId": "RU-TYU",
+    "coordinates": [
+      57.1502314,
+      65.512064
+    ],
+    "distanceKm": 1.3,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-1282821665",
+    "name": "Лукойл АЗС №1",
+    "brand": "Лукойл",
+    "address": "г. Тюмень, АЗС №1",
+    "city": "Тюмень",
+    "regionId": "RU-TYU",
+    "coordinates": [
+      57.1399688,
+      65.5435599
+    ],
+    "distanceKm": 1.3,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-244255994",
+    "name": "Газпромнефть АЗС №18",
+    "brand": "Газпромнефть",
+    "address": "г. Тюмень, АЗС №18",
+    "city": "Тюмень",
+    "regionId": "RU-TYU",
+    "coordinates": [
+      57.1507162,
+      65.5078828
+    ],
+    "distanceKm": 1.5,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-2593482764",
+    "name": "Газпромнефть АЗС №21",
+    "brand": "Газпромнефть",
+    "address": "г. Тюмень, АЗС №21",
+    "city": "Тюмень",
+    "regionId": "RU-TYU",
+    "coordinates": [
+      57.156284,
+      65.5116373
+    ],
+    "distanceKm": 1.5,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-105755233",
+    "name": "Газпромнефть АЗС №81",
+    "brand": "Газпромнефть",
+    "address": "г. Тюмень, АЗС №81",
+    "city": "Тюмень",
+    "regionId": "RU-TYU",
+    "coordinates": [
+      57.1539851,
+      65.5629693
+    ],
+    "distanceKm": 1.8,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-244255975",
+    "name": "Лукойл АЗС №2",
+    "brand": "Лукойл",
+    "address": "г. Тюмень, АЗС №2",
+    "city": "Тюмень",
+    "regionId": "RU-TYU",
+    "coordinates": [
+      57.13574,
+      65.5529188
+    ],
+    "distanceKm": 2,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-1950248012",
+    "name": "Лукойл АЗС №9",
+    "brand": "Лукойл",
+    "address": "г. Тюмень, АЗС №9",
+    "city": "Тюмень",
+    "regionId": "RU-TYU",
+    "coordinates": [
+      57.1319757,
+      65.5520568
+    ],
+    "distanceKm": 2.3,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-105300658",
+    "name": "Газпромнефть АЗС №310",
+    "brand": "Газпромнефть",
+    "address": "г. Тюмень, АЗС №310",
+    "city": "Тюмень",
+    "regionId": "RU-TYU",
+    "coordinates": [
+      57.159157,
+      65.5681041
+    ],
+    "distanceKm": 2.3,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-244255973",
+    "name": "Газпромнефть АЗС №36",
+    "brand": "Газпромнефть",
+    "address": "г. Тюмень, АЗС №36",
+    "city": "Тюмень",
+    "regionId": "RU-TYU",
+    "coordinates": [
+      57.1342361,
+      65.5594924
+    ],
+    "distanceKm": 2.4,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-613340204",
+    "name": "Газпромнефть АЗС №17",
+    "brand": "Газпромнефть",
+    "address": "г. Тюмень, АЗС №17",
+    "city": "Тюмень",
+    "regionId": "RU-TYU",
+    "coordinates": [
+      57.1730411,
+      65.540005
+    ],
+    "distanceKm": 2.6,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-244255992",
+    "name": "Лукойл АЗС №6",
+    "brand": "Лукойл",
+    "address": "г. Тюмень, АЗС №6",
+    "city": "Тюмень",
+    "regionId": "RU-TYU",
+    "coordinates": [
+      57.1750771,
+      65.5405054
+    ],
+    "distanceKm": 2.8,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-244255993",
+    "name": "Лукойл АЗС №7",
+    "brand": "Лукойл",
+    "address": "г. Тюмень, АЗС №7",
+    "city": "Тюмень",
+    "regionId": "RU-TYU",
+    "coordinates": [
+      57.1698394,
+      65.4950753
+    ],
+    "distanceKm": 3.2,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-715293767",
+    "name": "Лукойл АЗС №72311",
+    "brand": "Лукойл",
+    "address": "г. Тюмень, АЗС №72311",
+    "city": "Тюмень",
+    "regionId": "RU-TYU",
+    "coordinates": [
+      57.1265188,
+      65.5653251
+    ],
+    "distanceKm": 3.2,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-2406018222",
+    "name": "Газпромнефть АЗС №13",
+    "brand": "Газпромнефть",
+    "address": "г. Тюмень, АЗС №13",
+    "city": "Тюмень",
+    "regionId": "RU-TYU",
+    "coordinates": [
+      57.1502202,
+      65.4785024
+    ],
+    "distanceKm": 3.3,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-1032779192",
+    "name": "Газпромнефть АЗС №56",
+    "brand": "Газпромнефть",
+    "address": "г. Тюмень, АЗС №56",
+    "city": "Тюмень",
+    "regionId": "RU-TYU",
+    "coordinates": [
+      57.1728293,
+      65.5690177
+    ],
+    "distanceKm": 3.3,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-244255980",
+    "name": "Лукойл АЗС №3",
+    "brand": "Лукойл",
+    "address": "г. Тюмень, АЗС №3",
+    "city": "Тюмень",
+    "regionId": "RU-TYU",
+    "coordinates": [
+      57.1268598,
+      65.4963839
+    ],
+    "distanceKm": 3.4,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-5269713824",
+    "name": "Газпромнефть АЗС №39",
+    "brand": "Газпромнефть",
+    "address": "г. Тюмень, АЗС №39",
+    "city": "Тюмень",
+    "regionId": "RU-TYU",
+    "coordinates": [
+      57.1261099,
+      65.5691865
+    ],
+    "distanceKm": 3.4,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-244255981",
+    "name": "Лукойл АЗС №72303",
+    "brand": "Лукойл",
+    "address": "г. Тюмень, АЗС №72303",
+    "city": "Тюмень",
+    "regionId": "RU-TYU",
+    "coordinates": [
+      57.1322296,
+      65.486142
+    ],
+    "distanceKm": 3.5,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-6353773774",
+    "name": "Газпромнефть АЗС №32",
+    "brand": "Газпромнефть",
+    "address": "г. Тюмень, АЗС №32",
+    "city": "Тюмень",
+    "regionId": "RU-TYU",
+    "coordinates": [
+      57.1194405,
+      65.5469798
+    ],
+    "distanceKm": 3.5,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-244255991",
+    "name": "Газпромнефть АЗС №55",
+    "brand": "Газпромнефть",
+    "address": "г. Тюмень, АЗС №55",
+    "city": "Тюмень",
+    "regionId": "RU-TYU",
+    "coordinates": [
+      57.1738291,
+      65.5703453
+    ],
+    "distanceKm": 3.5,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-10865190098",
+    "name": "Газпромнефть АЗС №14",
+    "brand": "Газпромнефть",
+    "address": "г. Тюмень, АЗС №14",
+    "city": "Тюмень",
+    "regionId": "RU-TYU",
+    "coordinates": [
+      57.1591098,
+      65.47662
+    ],
+    "distanceKm": 3.6,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-244255978",
+    "name": "Газпромнефть АЗС №350",
+    "brand": "Газпромнефть",
+    "address": "г. Тюмень, АЗС №350",
+    "city": "Тюмень",
+    "regionId": "RU-TYU",
+    "coordinates": [
+      57.1194153,
+      65.5504374
+    ],
+    "distanceKm": 3.6,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-9156968805",
+    "name": "Лукойл АЗС №72300",
+    "brand": "Лукойл",
+    "address": "г. Тюмень, АЗС №72300",
+    "city": "Тюмень",
+    "regionId": "RU-TYU",
+    "coordinates": [
+      57.1169668,
+      65.5452052
+    ],
+    "distanceKm": 3.7,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-3277878377",
+    "name": "Газпромнефть АЗС №17",
+    "brand": "Газпромнефть",
+    "address": "г. Тюмень, Червишевский тракт, 41/1",
+    "city": "Тюмень",
+    "regionId": "RU-TYU",
+    "coordinates": [
+      57.1160293,
+      65.5235057
+    ],
+    "distanceKm": 3.8,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-106093574",
+    "name": "Лукойл АЗС №8",
+    "brand": "Лукойл",
+    "address": "г. Тюмень, Авторемонтная улица, 10",
+    "city": "Тюмень",
+    "regionId": "RU-TYU",
+    "coordinates": [
+      57.1550748,
+      65.4710329
+    ],
+    "distanceKm": 3.8,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-2845551401",
+    "name": "Газпромнефть АЗС №50",
+    "brand": "Газпромнефть",
+    "address": "г. Тюмень, АЗС №50",
+    "city": "Тюмень",
+    "regionId": "RU-TYU",
+    "coordinates": [
+      57.1742082,
+      65.4859793
+    ],
+    "distanceKm": 3.9,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-56257133",
+    "name": "Газпромнефть АЗС №304",
+    "brand": "Газпромнефть",
+    "address": "г. Тюмень, АЗС №304",
+    "city": "Тюмень",
+    "regionId": "RU-TYU",
+    "coordinates": [
+      57.154866,
+      65.4685865
+    ],
+    "distanceKm": 3.9,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-244255982",
+    "name": "Газпромнефть АЗС №7",
+    "brand": "Газпромнефть",
+    "address": "г. Тюмень, АЗС №7",
+    "city": "Тюмень",
+    "regionId": "RU-TYU",
+    "coordinates": [
+      57.1326786,
+      65.4719463
+    ],
+    "distanceKm": 4.2,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-154825549",
+    "name": "Газпромнефть АЗС №79",
+    "brand": "Газпромнефть",
+    "address": "г. Тюмень, улица 30 лет Победы, 37",
+    "city": "Тюмень",
+    "regionId": "RU-TYU",
+    "coordinates": [
+      57.1221659,
+      65.5793381
+    ],
+    "distanceKm": 4.2,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-93904311",
+    "name": "Лукойл АЗС №4",
+    "brand": "Лукойл",
+    "address": "г. Тюмень, улица Дружбы, 118",
+    "city": "Тюмень",
+    "regionId": "RU-TYU",
+    "coordinates": [
+      57.1800102,
+      65.5746315
+    ],
+    "distanceKm": 4.2,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-9320130317",
+    "name": "Газпромнефть АЗС №45",
+    "brand": "Газпромнефть",
+    "address": "г. Тюмень, Дамбовская улица, 7 к1",
+    "city": "Тюмень",
+    "regionId": "RU-TYU",
+    "coordinates": [
+      57.1538573,
+      65.604838
+    ],
+    "distanceKm": 4.3,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-244255999",
+    "name": "Газпромнефть АЗС №314",
+    "brand": "Газпромнефть",
+    "address": "г. Тюмень, АЗС №314",
+    "city": "Тюмень",
+    "regionId": "RU-TYU",
+    "coordinates": [
+      57.164401,
+      65.5991137
+    ],
+    "distanceKm": 4.3,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-5269721480",
+    "name": "Газпромнефть АЗС №38",
+    "brand": "Газпромнефть",
+    "address": "г. Тюмень, улица 50 лет ВЛКСМ, 104",
+    "city": "Тюмень",
+    "regionId": "RU-TYU",
+    "coordinates": [
+      57.1231689,
+      65.5859861
+    ],
+    "distanceKm": 4.4,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-244256057",
+    "name": "Лукойл АЗС №72307",
+    "brand": "Лукойл",
+    "address": "г. Тюмень, АЗС №72307",
+    "city": "Тюмень",
+    "regionId": "RU-TYU",
+    "coordinates": [
+      57.1294102,
+      65.5950701
+    ],
+    "distanceKm": 4.4,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-90124168",
+    "name": "Газпромнефть АЗС №88",
+    "brand": "Газпромнефть",
+    "address": "г. Тюмень, АЗС №88",
+    "city": "Тюмень",
+    "regionId": "RU-TYU",
+    "coordinates": [
+      57.154103,
+      65.6065156
+    ],
+    "distanceKm": 4.4,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-3318237274",
+    "name": "Газпромнефть АЗС №12",
+    "brand": "Газпромнефть",
+    "address": "г. Тюмень, АЗС №12",
+    "city": "Тюмень",
+    "regionId": "RU-TYU",
+    "coordinates": [
+      57.1498851,
+      65.4587197
+    ],
+    "distanceKm": 4.5,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-1411938553",
+    "name": "Лукойл АЗС №15",
+    "brand": "Лукойл",
+    "address": "г. Тюмень, АЗС №15",
+    "city": "Тюмень",
+    "regionId": "RU-TYU",
+    "coordinates": [
+      57.1225074,
+      65.588998
+    ],
+    "distanceKm": 4.5,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-5269313317",
+    "name": "Газпромнефть АЗС №302",
+    "brand": "Газпромнефть",
+    "address": "г. Тюмень, АЗС №302",
+    "city": "Тюмень",
+    "regionId": "RU-TYU",
+    "coordinates": [
+      57.1869763,
+      65.5619837
+    ],
+    "distanceKm": 4.5,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-5269713825",
+    "name": "Газпромнефть АЗС №330",
+    "brand": "Газпромнефть",
+    "address": "г. Тюмень, АЗС №330",
+    "city": "Тюмень",
+    "regionId": "RU-TYU",
+    "coordinates": [
+      57.13352,
+      65.4635637
+    ],
+    "distanceKm": 4.6,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-4617038496",
+    "name": "Газпромнефть АЗС №37",
+    "brand": "Газпромнефть",
+    "address": "г. Тюмень, АЗС №37",
+    "city": "Тюмень",
+    "regionId": "RU-TYU",
+    "coordinates": [
+      57.1208279,
+      65.5877524
+    ],
+    "distanceKm": 4.6,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-2274131860",
+    "name": "Газпромнефть АЗС №63",
+    "brand": "Газпромнефть",
+    "address": "г. Тюмень, АЗС №63",
+    "city": "Тюмень",
+    "regionId": "RU-TYU",
+    "coordinates": [
+      57.1687939,
+      65.6005017
+    ],
+    "distanceKm": 4.6,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-86599145",
+    "name": "Газпромнефть АЗС №347",
+    "brand": "Газпромнефть",
+    "address": "г. Тюмень, улица Пермякова, 2А/1",
+    "city": "Тюмень",
+    "regionId": "RU-TYU",
+    "coordinates": [
+      57.1355701,
+      65.6044542
+    ],
+    "distanceKm": 4.6,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-112016777",
+    "name": "Лукойл АЗС №73",
+    "brand": "Лукойл",
+    "address": "г. Тюмень, АЗС №73",
+    "city": "Тюмень",
+    "regionId": "RU-TYU",
+    "coordinates": [
+      57.1351251,
+      65.4600751
+    ],
+    "distanceKm": 4.7,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-1502807240",
+    "name": "Газпромнефть АЗС №8",
+    "brand": "Газпромнефть",
+    "address": "г. Тюмень, АЗС №8",
+    "city": "Тюмень",
+    "regionId": "RU-TYU",
+    "coordinates": [
+      57.1454642,
+      65.4530021
+    ],
+    "distanceKm": 4.9,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-114228389",
+    "name": "Газпромнефть АЗС №358",
+    "brand": "Газпромнефть",
+    "address": "г. Тюмень, Дамбовская улица, 49",
+    "city": "Тюмень",
+    "regionId": "RU-TYU",
+    "coordinates": [
+      57.1524701,
+      65.614198
+    ],
+    "distanceKm": 4.9,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-244255986",
+    "name": "Газпромнефть АЗС №404",
+    "brand": "Газпромнефть",
+    "address": "г. Тюмень, АЗС №404",
+    "city": "Тюмень",
+    "regionId": "RU-TYU",
+    "coordinates": [
+      57.1607471,
+      65.4532734
+    ],
+    "distanceKm": 5,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-2677118733",
+    "name": "Газпромнефть АЗС №57",
+    "brand": "Газпромнефть",
+    "address": "г. Тюмень, АЗС №57",
+    "city": "Тюмень",
+    "regionId": "RU-TYU",
+    "coordinates": [
+      57.1938876,
+      65.5478392
+    ],
+    "distanceKm": 5,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-10126124813",
+    "name": "Лукойл АЗС №72325",
+    "brand": "Лукойл",
+    "address": "г. Тюмень, АЗС №72325",
+    "city": "Тюмень",
+    "regionId": "RU-TYU",
+    "coordinates": [
+      57.1530733,
+      65.6196397
+    ],
+    "distanceKm": 5.2,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-12886682615",
+    "name": "Газпромнефть АЗС №60",
+    "brand": "Газпромнефть",
+    "address": "г. Тюмень, АЗС №60",
+    "city": "Тюмень",
+    "regionId": "RU-TYU",
+    "coordinates": [
+      57.1905139,
+      65.575428
+    ],
+    "distanceKm": 5.2,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-86721878",
+    "name": "Газпромнефть АЗС №85",
+    "brand": "Газпромнефть",
+    "address": "г. Тюмень, улица 50 лет Октября, 77",
+    "city": "Тюмень",
+    "regionId": "RU-TYU",
+    "coordinates": [
+      57.1301555,
+      65.6118801
+    ],
+    "distanceKm": 5.2,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-93236622",
+    "name": "Газпромнефть АЗС №93",
+    "brand": "Газпромнефть",
+    "address": "г. Тюмень, улица Ветеранов Труда, 6",
+    "city": "Тюмень",
+    "regionId": "RU-TYU",
+    "coordinates": [
+      57.1835223,
+      65.5930621
+    ],
+    "distanceKm": 5.2,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-7049334578",
+    "name": "Газпромнефть АЗС №22",
+    "brand": "Газпромнефть",
+    "address": "г. Тюмень, АЗС №22",
+    "city": "Тюмень",
+    "regionId": "RU-TYU",
+    "coordinates": [
+      57.1045049,
+      65.5647299
+    ],
+    "distanceKm": 5.4,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-5269713826",
+    "name": "Газпромнефть АЗС №23",
+    "brand": "Газпромнефть",
+    "address": "г. Тюмень, АЗС №23",
+    "city": "Тюмень",
+    "regionId": "RU-TYU",
+    "coordinates": [
+      57.109436,
+      65.5836801
+    ],
+    "distanceKm": 5.4,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-2801822368",
+    "name": "Газпромнефть АЗС №42",
+    "brand": "Газпромнефть",
+    "address": "г. Тюмень, АЗС №42",
+    "city": "Тюмень",
+    "regionId": "RU-TYU",
+    "coordinates": [
+      57.1221128,
+      65.6058857
+    ],
+    "distanceKm": 5.4,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-86721822",
+    "name": "Лукойл АЗС №12",
+    "brand": "Лукойл",
+    "address": "г. Тюмень, АЗС №12",
+    "city": "Тюмень",
+    "regionId": "RU-TYU",
+    "coordinates": [
+      57.1263551,
+      65.6137093
+    ],
+    "distanceKm": 5.5,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-1445373487",
+    "name": "Лукойл АЗС №72318",
+    "brand": "Лукойл",
+    "address": "г. Тюмень, АЗС №72318",
+    "city": "Тюмень",
+    "regionId": "RU-TYU",
+    "coordinates": [
+      57.1575746,
+      65.4409004
+    ],
+    "distanceKm": 5.6,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-412078478",
+    "name": "Газпромнефть АЗС №9",
+    "brand": "Газпромнефть",
+    "address": "г. Тюмень, Институтская улица, 11",
+    "city": "Тюмень",
+    "regionId": "RU-TYU",
+    "coordinates": [
+      57.1636031,
+      65.4405458
+    ],
+    "distanceKm": 5.8,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-91557825",
+    "name": "Газпромнефть АЗС №83",
+    "brand": "Газпромнефть",
+    "address": "г. Тюмень, АЗС №83",
+    "city": "Тюмень",
+    "regionId": "RU-TYU",
+    "coordinates": [
+      57.1203338,
+      65.6115862
+    ],
+    "distanceKm": 5.8,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-244255985",
+    "name": "Газпромнефть АЗС №355",
+    "brand": "Газпромнефть",
+    "address": "г. Тюмень, Барнаульская улица, 83",
+    "city": "Тюмень",
+    "regionId": "RU-TYU",
+    "coordinates": [
+      57.1714852,
+      65.4419051
+    ],
+    "distanceKm": 6,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-3248019540",
+    "name": "Газпромнефть АЗС №61",
+    "brand": "Газпромнефть",
+    "address": "г. Тюмень, улица Щербакова, 207",
+    "city": "Тюмень",
+    "regionId": "RU-TYU",
+    "coordinates": [
+      57.1959906,
+      65.5865147
+    ],
+    "distanceKm": 6,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-1403262878",
+    "name": "Газпромнефть АЗС №59",
+    "brand": "Газпромнефть",
+    "address": "г. Тюмень, АЗС №59",
+    "city": "Тюмень",
+    "regionId": "RU-TYU",
+    "coordinates": [
+      57.20393,
+      65.5497498
+    ],
+    "distanceKm": 6.1,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-760178775",
+    "name": "Лукойл АЗС №72305",
+    "brand": "Лукойл",
+    "address": "г. Тюмень, АЗС №72305",
+    "city": "Тюмень",
+    "regionId": "RU-TYU",
+    "coordinates": [
+      57.2051004,
+      65.5495348
+    ],
+    "distanceKm": 6.2,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-3248027052",
+    "name": "Газпромнефть АЗС №64",
+    "brand": "Газпромнефть",
+    "address": "г. Тюмень, улица Щербакова",
+    "city": "Тюмень",
+    "regionId": "RU-TYU",
+    "coordinates": [
+      57.1968032,
+      65.5889929
+    ],
+    "distanceKm": 6.2,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-244256059",
+    "name": "Татнефть АЗС №27",
+    "brand": "Татнефть",
+    "address": "г. Тюмень, Широтная улица, 182",
+    "city": "Тюмень",
+    "regionId": "RU-TYU",
+    "coordinates": [
+      57.1047866,
+      65.5975822
+    ],
+    "distanceKm": 6.3,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-529602220",
+    "name": "Газпромнефть АЗС №90",
+    "brand": "Газпромнефть",
+    "address": "г. Тюмень, улица Домостроителей, 5",
+    "city": "Тюмень",
+    "regionId": "RU-TYU",
+    "coordinates": [
+      57.1544841,
+      65.6373148
+    ],
+    "distanceKm": 6.3,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-2231969006",
+    "name": "Газпромнефть АЗС №4",
+    "brand": "Газпромнефть",
+    "address": "г. Тюмень, АЗС №4",
+    "city": "Тюмень",
+    "regionId": "RU-TYU",
+    "coordinates": [
+      57.0931261,
+      65.5230026
+    ],
+    "distanceKm": 6.4,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-317470845",
+    "name": "Газпромнефть АЗС №АЗС-2",
+    "brand": "Газпромнефть",
+    "address": "г. Тюмень, АЗС №АЗС-2",
+    "city": "Тюмень",
+    "regionId": "RU-TYU",
+    "coordinates": [
+      57.1091541,
+      65.6119314
+    ],
+    "distanceKm": 6.6,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-559405200",
+    "name": "Газпромнефть АЗС №94",
+    "brand": "Газпромнефть",
+    "address": "г. Тюмень, улица Щербакова, 168",
+    "city": "Тюмень",
+    "regionId": "RU-TYU",
+    "coordinates": [
+      57.1990383,
+      65.598595
+    ],
+    "distanceKm": 6.7,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-244255989",
+    "name": "Газпромнефть АЗС №325",
+    "brand": "Газпромнефть",
+    "address": "г. Тюмень, АЗС №325",
+    "city": "Тюмень",
+    "regionId": "RU-TYU",
+    "coordinates": [
+      57.2009974,
+      65.599748
+    ],
+    "distanceKm": 6.9,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-379343346",
+    "name": "Газпромнефть АЗС №96",
+    "brand": "Газпромнефть",
+    "address": "г. Тюмень, улица Домостроителей, 17",
+    "city": "Тюмень",
+    "regionId": "RU-TYU",
+    "coordinates": [
+      57.155214,
+      65.6470434
+    ],
+    "distanceKm": 6.9,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-244255983",
+    "name": "Газпромнефть АЗС №308",
+    "brand": "Газпромнефть",
+    "address": "г. Тюмень, АЗС №308",
+    "city": "Тюмень",
+    "regionId": "RU-TYU",
+    "coordinates": [
+      57.0871817,
+      65.5210387
+    ],
+    "distanceKm": 7,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-6353773778",
+    "name": "Газпромнефть АЗС №5",
+    "brand": "Газпромнефть",
+    "address": "г. Тюмень, Екатеринбург — Тюмень, 1 с1",
+    "city": "Тюмень",
+    "regionId": "RU-TYU",
+    "coordinates": [
+      57.1174102,
+      65.4339822
+    ],
+    "distanceKm": 7,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-1313794919",
+    "name": "Газпромнефть АЗС №48",
+    "brand": "Газпромнефть",
+    "address": "г. Тюмень, АЗС №48",
+    "city": "Тюмень",
+    "regionId": "RU-TYU",
+    "coordinates": [
+      57.1948424,
+      65.4522874
+    ],
+    "distanceKm": 7,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-13715602564",
+    "name": "Газпромнефть АЗС №28",
+    "brand": "Газпромнефть",
+    "address": "г. Тюмень, Народная улица, 11",
+    "city": "Тюмень",
+    "regionId": "RU-TYU",
+    "coordinates": [
+      57.1013383,
+      65.6091494
+    ],
+    "distanceKm": 7.1,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-5269713823",
+    "name": "Газпромнефть АЗС №400",
+    "brand": "Газпромнефть",
+    "address": "г. Тюмень, Таллинская улица, 73",
+    "city": "Тюмень",
+    "regionId": "RU-TYU",
+    "coordinates": [
+      57.1059295,
+      65.6203357
+    ],
+    "distanceKm": 7.2,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-5269702649",
+    "name": "Газпромнефть АЗС №303",
+    "brand": "Газпромнефть",
+    "address": "г. Тюмень, АЗС №303",
+    "city": "Тюмень",
+    "regionId": "RU-TYU",
+    "coordinates": [
+      57.1136464,
+      65.6326936
+    ],
+    "distanceKm": 7.2,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-1420001539",
+    "name": "Газпромнефть АЗС №91",
+    "brand": "Газпромнефть",
+    "address": "г. Тюмень, Березняковская улица, 4",
+    "city": "Тюмень",
+    "regionId": "RU-TYU",
+    "coordinates": [
+      57.2144801,
+      65.5305017
+    ],
+    "distanceKm": 7.2,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-379343356",
+    "name": "Газпромнефть АЗС №97",
+    "brand": "Газпромнефть",
+    "address": "г. Тюмень, улица Домостроителей, 25",
+    "city": "Тюмень",
+    "regionId": "RU-TYU",
+    "coordinates": [
+      57.1564187,
+      65.6527728
+    ],
+    "distanceKm": 7.2,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-2519911085",
+    "name": "Лукойл АЗС №72326",
+    "brand": "Лукойл",
+    "address": "г. Тюмень, АЗС №72326",
+    "city": "Тюмень",
+    "regionId": "RU-TYU",
+    "coordinates": [
+      57.1627538,
+      65.4105124
+    ],
+    "distanceKm": 7.5,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-5269702648",
+    "name": "Газпромнефть АЗС №311",
+    "brand": "Газпромнефть",
+    "address": "г. Тюмень, АЗС №311",
+    "city": "Тюмень",
+    "regionId": "RU-TYU",
+    "coordinates": [
+      57.0990013,
+      65.6150993
+    ],
+    "distanceKm": 7.5,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-1026309491",
+    "name": "Газпромнефть АЗС №78",
+    "brand": "Газпромнефть",
+    "address": "г. Тюмень, АЗС №78",
+    "city": "Тюмень",
+    "regionId": "RU-TYU",
+    "coordinates": [
+      57.1030555,
+      65.6241849
+    ],
+    "distanceKm": 7.6,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-101691381",
+    "name": "Лукойл АЗС №72308",
+    "brand": "Лукойл",
+    "address": "г. Тюмень, АЗС №72308",
+    "city": "Тюмень",
+    "regionId": "RU-TYU",
+    "coordinates": [
+      57.1116357,
+      65.6383107
+    ],
+    "distanceKm": 7.6,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-7051512051",
+    "name": "Газпромнефть АЗС №4",
+    "brand": "Газпромнефть",
+    "address": "г. Тюмень, АЗС №4",
+    "city": "Тюмень",
+    "regionId": "RU-TYU",
+    "coordinates": [
+      57.0912711,
+      65.6004381
+    ],
+    "distanceKm": 7.7,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-7040121213",
+    "name": "Газпром АЗС №66",
+    "brand": "Газпром",
+    "address": "г. Тюмень, АЗС №66",
+    "city": "Тюмень",
+    "regionId": "RU-TYU",
+    "coordinates": [
+      57.2033998,
+      65.613648
+    ],
+    "distanceKm": 7.7,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-2842100090",
+    "name": "Газпромнефть АЗС №385",
+    "brand": "Газпромнефть",
+    "address": "г. Тюмень, Западносибирская улица, 37",
+    "city": "Тюмень",
+    "regionId": "RU-TYU",
+    "coordinates": [
+      57.139927,
+      65.6599835
+    ],
+    "distanceKm": 7.7,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-2172836963",
+    "name": "Газпромнефть АЗС №70",
+    "brand": "Газпромнефть",
+    "address": "г. Тюмень, АЗС №70",
+    "city": "Тюмень",
+    "regionId": "RU-TYU",
+    "coordinates": [
+      57.1742806,
+      65.6526857
+    ],
+    "distanceKm": 7.7,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-2842111954",
+    "name": "Лукойл АЗС №72312",
+    "brand": "Лукойл",
+    "address": "г. Тюмень, АЗС №72312",
+    "city": "Тюмень",
+    "regionId": "RU-TYU",
+    "coordinates": [
+      57.1173718,
+      65.6492377
+    ],
+    "distanceKm": 7.9,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-238393235",
+    "name": "Газпромнефть АЗС №98",
+    "brand": "Газпромнефть",
+    "address": "г. Тюмень, улица Беляева, 45",
+    "city": "Тюмень",
+    "regionId": "RU-TYU",
+    "coordinates": [
+      57.1741959,
+      65.6561827
+    ],
+    "distanceKm": 7.9,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-5269313316",
+    "name": "Газпромнефть АЗС №307",
+    "brand": "Газпромнефть",
+    "address": "г. Тюмень, АЗС №307",
+    "city": "Тюмень",
+    "regionId": "RU-TYU",
+    "coordinates": [
+      57.2177156,
+      65.4842435
+    ],
+    "distanceKm": 8.1,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-5189141293",
+    "name": "Простор АЗС №26",
+    "brand": "Простор",
+    "address": "г. Тюмень, АЗС №26",
+    "city": "Тюмень",
+    "regionId": "RU-TYU",
+    "coordinates": [
+      57.0884966,
+      65.6090314
+    ],
+    "distanceKm": 8.2,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-641797037",
+    "name": "Газпромнефть АЗС №67",
+    "brand": "Газпромнефть",
+    "address": "г. Тюмень, АЗС №67",
+    "city": "Тюмень",
+    "regionId": "RU-TYU",
+    "coordinates": [
+      57.1083921,
+      65.6457488
+    ],
+    "distanceKm": 8.2,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-533345743",
+    "name": "Газпромнефть АЗС №95",
+    "brand": "Газпромнефть",
+    "address": "г. Тюмень, АЗС №95",
+    "city": "Тюмень",
+    "regionId": "RU-TYU",
+    "coordinates": [
+      57.2082007,
+      65.6196292
+    ],
+    "distanceKm": 8.3,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-635095279",
+    "name": "Газпромнефть АЗС №356",
+    "brand": "Газпромнефть",
+    "address": "г. Тюмень, АЗС №356",
+    "city": "Тюмень",
+    "regionId": "RU-TYU",
+    "coordinates": [
+      57.1712669,
+      65.675605
+    ],
+    "distanceKm": 8.9,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-244255984",
+    "name": "Лукойл АЗС №72310",
+    "brand": "Лукойл",
+    "address": "г. Тюмень, АЗС №72310",
+    "city": "Тюмень",
+    "regionId": "RU-TYU",
+    "coordinates": [
+      57.1116967,
+      65.4013693
+    ],
+    "distanceKm": 9,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-635095284",
+    "name": "Лукойл АЗС №72315",
+    "brand": "Лукойл",
+    "address": "г. Тюмень, АЗС №72315",
+    "city": "Тюмень",
+    "regionId": "RU-TYU",
+    "coordinates": [
+      57.1716817,
+      65.6776029
+    ],
+    "distanceKm": 9,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-244256063",
+    "name": "Лукойл АЗС №72314",
+    "brand": "Лукойл",
+    "address": "г. Тюмень, АЗС №72314",
+    "city": "Тюмень",
+    "regionId": "RU-TYU",
+    "coordinates": [
+      57.0833469,
+      65.6222302
+    ],
+    "distanceKm": 9.2,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-1643221749",
+    "name": "Газпромнефть АЗС №316",
+    "brand": "Газпромнефть",
+    "address": "г. Тобольск, АЗС №316",
+    "city": "Тобольск",
+    "regionId": "RU-TYU",
+    "coordinates": [
+      58.2182506,
+      68.2735667
+    ],
+    "distanceKm": 2.7,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-5212720446",
+    "name": "Газпромнефть АЗС №2",
+    "brand": "Газпромнефть",
+    "address": "г. Тобольск, улица Семёна Ремезова",
+    "city": "Тобольск",
+    "regionId": "RU-TYU",
+    "coordinates": [
+      58.2208456,
+      68.2696534
+    ],
+    "distanceKm": 2.9,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-2109211941",
+    "name": "Газпромнефть АЗС №319",
+    "brand": "Газпромнефть",
+    "address": "г. Тобольск, улица Семёна Ремезова, 151",
+    "city": "Тобольск",
+    "regionId": "RU-TYU",
+    "coordinates": [
+      58.2296155,
+      68.2637009
+    ],
+    "distanceKm": 3.8,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-2440776876",
+    "name": "Газпромнефть АЗС №7",
+    "brand": "Газпромнефть",
+    "address": "г. Тобольск, АЗС №7",
+    "city": "Тобольск",
+    "regionId": "RU-TYU",
+    "coordinates": [
+      58.2214469,
+      68.3052377
+    ],
+    "distanceKm": 4,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-1643221720",
+    "name": "Лукойл АЗС №6",
+    "brand": "Лукойл",
+    "address": "г. Тобольск, АЗС №6",
+    "city": "Тобольск",
+    "regionId": "RU-TYU",
+    "coordinates": [
+      58.2217186,
+      68.3073367
+    ],
+    "distanceKm": 4.1,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-2572509777",
+    "name": "Газпромнефть АЗС №8",
+    "brand": "Газпромнефть",
+    "address": "г. Тобольск, АЗС №8",
+    "city": "Тобольск",
+    "regionId": "RU-TYU",
+    "coordinates": [
+      58.2286149,
+      68.2914966
+    ],
+    "distanceKm": 4.2,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-1700801142",
+    "name": "Лукойл АЗС №72324",
+    "brand": "Лукойл",
+    "address": "г. Тобольск, АЗС №72324",
+    "city": "Тобольск",
+    "regionId": "RU-TYU",
+    "coordinates": [
+      58.2359088,
+      68.2632918
+    ],
+    "distanceKm": 4.5,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-1708913496",
+    "name": "Газпромнефть АЗС №5",
+    "brand": "Газпромнефть",
+    "address": "г. Тобольск, АЗС №5",
+    "city": "Тобольск",
+    "regionId": "RU-TYU",
+    "coordinates": [
+      58.2378855,
+      68.2780448
+    ],
+    "distanceKm": 4.9,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-1877028830",
+    "name": "Газпромнефть АЗС №9",
+    "brand": "Газпромнефть",
+    "address": "г. Тобольск, АЗС №9",
+    "city": "Тобольск",
+    "regionId": "RU-TYU",
+    "coordinates": [
+      58.239637,
+      68.2627045
+    ],
+    "distanceKm": 4.9,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-326956296",
+    "name": "Газпромнефть АЗС №5",
+    "brand": "Газпромнефть",
+    "address": "г. Ишим, АЗС №5",
+    "city": "Ишим",
+    "regionId": "RU-TYU",
+    "coordinates": [
+      56.1135874,
+      69.4983642
+    ],
+    "distanceKm": 0.4,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-846629351",
+    "name": "Газпромнефть АЗС №388",
+    "brand": "Газпромнефть",
+    "address": "г. Ишим, АЗС №388",
+    "city": "Ишим",
+    "regionId": "RU-TYU",
+    "coordinates": [
+      56.1117368,
+      69.5030767
+    ],
+    "distanceKm": 0.6,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-279960265",
+    "name": "Газпромнефть АЗС №6",
+    "brand": "Газпромнефть",
+    "address": "г. Ишим, АЗС №6",
+    "city": "Ишим",
+    "regionId": "RU-TYU",
+    "coordinates": [
+      56.1211805,
+      69.4910539
+    ],
+    "distanceKm": 0.7,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-5269734758",
+    "name": "Газпромнефть АЗС №389",
+    "brand": "Газпромнефть",
+    "address": "г. Ишим, улица Республики, 25Б",
+    "city": "Ишим",
+    "regionId": "RU-TYU",
+    "coordinates": [
+      56.123511,
+      69.5016183
+    ],
+    "distanceKm": 0.8,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-247574536",
+    "name": "Газпромнефть АЗС №8",
+    "brand": "Газпромнефть",
+    "address": "г. Ишим, АЗС №8",
+    "city": "Ишим",
+    "regionId": "RU-TYU",
+    "coordinates": [
+      56.125168,
+      69.5025807
+    ],
+    "distanceKm": 1,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-247574089",
+    "name": "Газпромнефть АЗС №7",
+    "brand": "Газпромнефть",
+    "address": "г. Ишим, АЗС №7",
+    "city": "Ишим",
+    "regionId": "RU-TYU",
+    "coordinates": [
+      56.1261643,
+      69.5017032
+    ],
+    "distanceKm": 1.1,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-13310859523",
+    "name": "Газпромнефть АЗС №3",
+    "brand": "Газпромнефть",
+    "address": "г. Ишим, АЗС №3",
+    "city": "Ишим",
+    "regionId": "RU-TYU",
+    "coordinates": [
+      56.1288876,
+      69.5171969
+    ],
+    "distanceKm": 1.7,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-219487765",
+    "name": "Газпромнефть АЗС №326",
+    "brand": "Газпромнефть",
+    "address": "г. Ишим, улица Калинина, 105",
+    "city": "Ишим",
+    "regionId": "RU-TYU",
+    "coordinates": [
+      56.1274124,
+      69.5332076
+    ],
+    "distanceKm": 2.4,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-655389536",
+    "name": "Газпромнефть АЗС №4",
+    "brand": "Газпромнефть",
+    "address": "г. Ишим, улица Ленина, 100А",
+    "city": "Ишим",
+    "regionId": "RU-TYU",
+    "coordinates": [
+      56.115143,
+      69.4598746
+    ],
+    "distanceKm": 2.5,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-1148135240",
+    "name": "Газпромнефть АЗС №9",
+    "brand": "Газпромнефть",
+    "address": "г. Ишим, АЗС №9",
+    "city": "Ишим",
+    "regionId": "RU-TYU",
+    "coordinates": [
+      56.1488096,
+      69.4798509
+    ],
+    "distanceKm": 3.8,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-5269283390",
+    "name": "Газпромнефть АЗС №334",
+    "brand": "Газпромнефть",
+    "address": "г. Ялуторовск, АЗС №334",
+    "city": "Ялуторовск",
+    "regionId": "RU-TYU",
+    "coordinates": [
+      56.66212,
+      66.31263
+    ],
+    "distanceKm": 1.6,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-217925704",
+    "name": "Лукойл АЗС №302",
+    "brand": "Лукойл",
+    "address": "г. Ялуторовск, улица Ворошилова, 41А",
+    "city": "Ялуторовск",
+    "regionId": "RU-TYU",
+    "coordinates": [
+      56.6342918,
+      66.2879805
+    ],
+    "distanceKm": 1.9,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-219508844",
+    "name": "Газпромнефть АЗС №4",
+    "brand": "Газпромнефть",
+    "address": "г. Ялуторовск, улица Бахтиярова, 54А",
+    "city": "Ялуторовск",
+    "regionId": "RU-TYU",
+    "coordinates": [
+      56.6378483,
+      66.2753694
+    ],
+    "distanceKm": 2,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-4919945074",
+    "name": "Газпромнефть АЗС №102",
+    "brand": "Газпромнефть",
+    "address": "г. Ялуторовск, улица Щорса",
+    "city": "Ялуторовск",
+    "regionId": "RU-TYU",
+    "coordinates": [
+      56.6578482,
+      66.2691342
+    ],
+    "distanceKm": 2.1,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-221368632",
+    "name": "Газпромнефть АЗС №6",
+    "brand": "Газпромнефть",
+    "address": "г. Ялуторовск, улица Лизы Чайкиной, 36",
+    "city": "Ялуторовск",
+    "regionId": "RU-TYU",
+    "coordinates": [
+      56.6685134,
+      66.2873326
+    ],
+    "distanceKm": 2.2,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-219842820",
+    "name": "Газпромнефть АЗС №3",
+    "brand": "Газпромнефть",
+    "address": "г. Ялуторовск, Р-402",
+    "city": "Ялуторовск",
+    "regionId": "RU-TYU",
+    "coordinates": [
+      56.6273732,
+      66.2610427
+    ],
+    "distanceKm": 3.5,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-612793237",
+    "name": "Газпромнефть АЗС №336",
+    "brand": "Газпромнефть",
+    "address": "г. Заводоуковск, 71Н-815",
+    "city": "Заводоуковск",
+    "regionId": "RU-TYU",
+    "coordinates": [
+      56.4921371,
+      66.539698
+    ],
+    "distanceKm": 1.1,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-2168667274",
+    "name": "Газпромнефть АЗС №2",
+    "brand": "Газпромнефть",
+    "address": "г. Заводоуковск, улица Энергетиков",
+    "city": "Заводоуковск",
+    "regionId": "RU-TYU",
+    "coordinates": [
+      56.4916812,
+      66.541325
+    ],
+    "distanceKm": 1.1,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-5062228173",
+    "name": "Газпромнефть АЗС №3",
+    "brand": "Газпромнефть",
+    "address": "г. Заводоуковск, улица Энергетиков, 43В",
+    "city": "Заводоуковск",
+    "regionId": "RU-TYU",
+    "coordinates": [
+      56.4906786,
+      66.5411478
+    ],
+    "distanceKm": 1.2,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-327287845",
+    "name": "Газпромнефть АЗС №4",
+    "brand": "Газпромнефть",
+    "address": "г. Заводоуковск, Шоссейная улица, 154А",
+    "city": "Заводоуковск",
+    "regionId": "RU-TYU",
+    "coordinates": [
+      56.5157001,
+      66.5166535
+    ],
+    "distanceKm": 2.7,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  }
+]

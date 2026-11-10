@@ -1,0 +1,3026 @@
+[
+  {
+    "id": "osm-142872513",
+    "name": "Сургутнефтегаз АЗС №6",
+    "brand": "Сургутнефтегаз",
+    "address": "г. Сургут, проспект Мира",
+    "city": "Сургут",
+    "regionId": "RU-KHM",
+    "coordinates": [
+      61.2556128,
+      73.4291753
+    ],
+    "distanceKm": 0.7,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-3878112741",
+    "name": "Октан АЗС №20",
+    "brand": "Октан",
+    "address": "г. Сургут, проспект Мира",
+    "city": "Сургут",
+    "regionId": "RU-KHM",
+    "coordinates": [
+      61.2559786,
+      73.4256044
+    ],
+    "distanceKm": 0.8,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-1275218815",
+    "name": "Сургутнефтегаз АЗС №9",
+    "brand": "Сургутнефтегаз",
+    "address": "г. Сургут, улица Иосифа Каролинского",
+    "city": "Сургут",
+    "regionId": "RU-KHM",
+    "coordinates": [
+      61.2453929,
+      73.4484915
+    ],
+    "distanceKm": 1,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-2930828518",
+    "name": "Сургутнефтегаз АЗС №29",
+    "brand": "Сургутнефтегаз",
+    "address": "г. Сургут, улица 30 лет Победы",
+    "city": "Сургут",
+    "regionId": "RU-KHM",
+    "coordinates": [
+      61.2574793,
+      73.4519905
+    ],
+    "distanceKm": 1.3,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-3046337475",
+    "name": "Сургутнефтегаз АЗС №27",
+    "brand": "Сургутнефтегаз",
+    "address": "г. Сургут, улица Профсоюзов",
+    "city": "Сургут",
+    "regionId": "RU-KHM",
+    "coordinates": [
+      61.2629348,
+      73.4320985
+    ],
+    "distanceKm": 1.4,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-5971848152",
+    "name": "Сургутнефтегаз АЗС №22",
+    "brand": "Сургутнефтегаз",
+    "address": "г. Сургут, улица Профсоюзов",
+    "city": "Сургут",
+    "regionId": "RU-KHM",
+    "coordinates": [
+      61.2632634,
+      73.4251633
+    ],
+    "distanceKm": 1.5,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-10008095278",
+    "name": "Сургутнефтегаз АЗС №28",
+    "brand": "Сургутнефтегаз",
+    "address": "г. Сургут, улица Профсоюзов",
+    "city": "Сургут",
+    "regionId": "RU-KHM",
+    "coordinates": [
+      61.2633585,
+      73.4281744
+    ],
+    "distanceKm": 1.5,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-5971848153",
+    "name": "Сургутнефтегаз АЗС №8",
+    "brand": "Сургутнефтегаз",
+    "address": "г. Сургут, Геологическая улица",
+    "city": "Сургут",
+    "regionId": "RU-KHM",
+    "coordinates": [
+      61.2362657,
+      73.444899
+    ],
+    "distanceKm": 1.6,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-3054967958",
+    "name": "Сургутнефтегаз АЗС №21",
+    "brand": "Сургутнефтегаз",
+    "address": "г. Сургут, улица Профсоюзов",
+    "city": "Сургут",
+    "regionId": "RU-KHM",
+    "coordinates": [
+      61.2632314,
+      73.4223702
+    ],
+    "distanceKm": 1.6,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-1344660810",
+    "name": "Октан АЗС №31",
+    "brand": "Октан",
+    "address": "г. Сургут, улица 30 лет Победы",
+    "city": "Сургут",
+    "regionId": "RU-KHM",
+    "coordinates": [
+      61.2594543,
+      73.4588306
+    ],
+    "distanceKm": 1.7,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-61654090",
+    "name": "Сургутнефтегаз АЗС №42",
+    "brand": "Сургутнефтегаз",
+    "address": "г. Сургут, улица Профсоюзов, 47",
+    "city": "Сургут",
+    "regionId": "RU-KHM",
+    "coordinates": [
+      61.2642426,
+      73.4234833
+    ],
+    "distanceKm": 1.7,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-172796979",
+    "name": "Лукойл АЗС №86617",
+    "brand": "Лукойл",
+    "address": "г. Сургут, Нефтеюганское шоссе",
+    "city": "Сургут",
+    "regionId": "RU-KHM",
+    "coordinates": [
+      61.2653278,
+      73.4365142
+    ],
+    "distanceKm": 1.7,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-759753440",
+    "name": "Сургутнефтегаз АЗС №32",
+    "brand": "Сургутнефтегаз",
+    "address": "г. Сургут, улица 30 лет Победы",
+    "city": "Сургут",
+    "regionId": "RU-KHM",
+    "coordinates": [
+      61.258904,
+      73.4620683
+    ],
+    "distanceKm": 1.8,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-9944687056",
+    "name": "Сургутнефтегаз АЗС №7",
+    "brand": "Сургутнефтегаз",
+    "address": "г. Сургут, Юганский переулок",
+    "city": "Сургут",
+    "regionId": "RU-KHM",
+    "coordinates": [
+      61.2324186,
+      73.4497297
+    ],
+    "distanceKm": 2.1,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-1891421947",
+    "name": "Сургутнефтегаз АЗС №34",
+    "brand": "Сургутнефтегаз",
+    "address": "г. Сургут, улица 30 лет Победы",
+    "city": "Сургут",
+    "regionId": "RU-KHM",
+    "coordinates": [
+      61.2600363,
+      73.4668839
+    ],
+    "distanceKm": 2.1,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-3877838088",
+    "name": "Сургутнефтегаз АЗС №6",
+    "brand": "Сургутнефтегаз",
+    "address": "г. Сургут, Югорский тракт, 39",
+    "city": "Сургут",
+    "regionId": "RU-KHM",
+    "coordinates": [
+      61.2300805,
+      73.4383717
+    ],
+    "distanceKm": 2.2,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-2923738750",
+    "name": "Лукойл АЗС №86622",
+    "brand": "Лукойл",
+    "address": "г. Сургут, улица Профсоюзов",
+    "city": "Сургут",
+    "regionId": "RU-KHM",
+    "coordinates": [
+      61.2661805,
+      73.4089979
+    ],
+    "distanceKm": 2.2,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-5971848151",
+    "name": "Сургутнефтегаз АЗС №26",
+    "brand": "Сургутнефтегаз",
+    "address": "г. Сургут, АЗС №26",
+    "city": "Сургут",
+    "regionId": "RU-KHM",
+    "coordinates": [
+      61.2683227,
+      73.4179482
+    ],
+    "distanceKm": 2.2,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-3813797132",
+    "name": "Сургутнефтегаз АЗС №35",
+    "brand": "Сургутнефтегаз",
+    "address": "г. Сургут, АЗС №35",
+    "city": "Сургут",
+    "regionId": "RU-KHM",
+    "coordinates": [
+      61.2605042,
+      73.4702546
+    ],
+    "distanceKm": 2.3,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-3549454738",
+    "name": "Сургутнефтегаз АЗС №4",
+    "brand": "Сургутнефтегаз",
+    "address": "г. Сургут, АЗС №4",
+    "city": "Сургут",
+    "regionId": "RU-KHM",
+    "coordinates": [
+      61.2319332,
+      73.4103086
+    ],
+    "distanceKm": 2.4,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-3549447818",
+    "name": "Сургутнефтегаз АЗС №5",
+    "brand": "Сургутнефтегаз",
+    "address": "г. Сургут, АЗС №5",
+    "city": "Сургут",
+    "regionId": "RU-KHM",
+    "coordinates": [
+      61.2301165,
+      73.4154067
+    ],
+    "distanceKm": 2.4,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-1936667370",
+    "name": "Сургутнефтегаз АЗС №13",
+    "brand": "Сургутнефтегаз",
+    "address": "г. Сургут, АЗС №13",
+    "city": "Сургут",
+    "regionId": "RU-KHM",
+    "coordinates": [
+      61.2510988,
+      73.4794547
+    ],
+    "distanceKm": 2.5,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-1345567424",
+    "name": "Сургутнефтегаз АЗС №33",
+    "brand": "Сургутнефтегаз",
+    "address": "г. Сургут, АЗС №33",
+    "city": "Сургут",
+    "regionId": "RU-KHM",
+    "coordinates": [
+      61.2544223,
+      73.4782748
+    ],
+    "distanceKm": 2.5,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-9966363826",
+    "name": "Сургутнефтегаз АЗС №39",
+    "brand": "Сургутнефтегаз",
+    "address": "г. Сургут, АЗС №39",
+    "city": "Сургут",
+    "regionId": "RU-KHM",
+    "coordinates": [
+      61.2560294,
+      73.4790409
+    ],
+    "distanceKm": 2.5,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-2071196487",
+    "name": "Газпромнефть АЗС №443",
+    "brand": "Газпромнефть",
+    "address": "г. Сургут, улица Рационализаторов, 26",
+    "city": "Сургут",
+    "regionId": "RU-KHM",
+    "coordinates": [
+      61.2465468,
+      73.4816572
+    ],
+    "distanceKm": 2.6,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-12926114832",
+    "name": "ЮганскНефтеПродукт АЗС №14",
+    "brand": "ЮганскНефтеПродукт",
+    "address": "г. Сургут, АЗС №14",
+    "city": "Сургут",
+    "regionId": "RU-KHM",
+    "coordinates": [
+      61.2495822,
+      73.4819807
+    ],
+    "distanceKm": 2.6,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-1837534414",
+    "name": "Сургутнефтегаз АЗС №36",
+    "brand": "Сургутнефтегаз",
+    "address": "г. Сургут, АЗС №36",
+    "city": "Сургут",
+    "regionId": "RU-KHM",
+    "coordinates": [
+      61.2620354,
+      73.4751607
+    ],
+    "distanceKm": 2.6,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-170064665",
+    "name": "Лукойл АЗС №86621",
+    "brand": "Лукойл",
+    "address": "г. Сургут, АЗС №86621",
+    "city": "Сургут",
+    "regionId": "RU-KHM",
+    "coordinates": [
+      61.2375943,
+      73.3927917
+    ],
+    "distanceKm": 2.6,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-1326773701",
+    "name": "Сургутнефтегаз АЗС №2",
+    "brand": "Сургутнефтегаз",
+    "address": "г. Сургут, АЗС №2",
+    "city": "Сургут",
+    "regionId": "RU-KHM",
+    "coordinates": [
+      61.2385944,
+      73.3883409
+    ],
+    "distanceKm": 2.7,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-1799269051",
+    "name": "Сургутнефтегаз АЗС №10",
+    "brand": "Сургутнефтегаз",
+    "address": "г. Сургут, АЗС №10",
+    "city": "Сургут",
+    "regionId": "RU-KHM",
+    "coordinates": [
+      61.2414764,
+      73.4810622
+    ],
+    "distanceKm": 2.7,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-5727430825",
+    "name": "Сургутнефтегаз АЗС №23",
+    "brand": "Сургутнефтегаз",
+    "address": "г. Сургут, Нефтеюганское шоссе, 27",
+    "city": "Сургут",
+    "regionId": "RU-KHM",
+    "coordinates": [
+      61.2709961,
+      73.4076995
+    ],
+    "distanceKm": 2.7,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-4056405126",
+    "name": "Сургутнефтегаз АЗС №1",
+    "brand": "Сургутнефтегаз",
+    "address": "г. Сургут, АЗС №1",
+    "city": "Сургут",
+    "regionId": "RU-KHM",
+    "coordinates": [
+      61.2394155,
+      73.3863344
+    ],
+    "distanceKm": 2.8,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-3549466393",
+    "name": "Газпромнефть АЗС №440",
+    "brand": "Газпромнефть",
+    "address": "г. Сургут, Югорский тракт, 42",
+    "city": "Сургут",
+    "regionId": "RU-KHM",
+    "coordinates": [
+      61.2337938,
+      73.3935395
+    ],
+    "distanceKm": 2.8,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-1983997448",
+    "name": "Сургутнефтегаз АЗС №12",
+    "brand": "Сургутнефтегаз",
+    "address": "г. Сургут, АЗС №12",
+    "city": "Сургут",
+    "regionId": "RU-KHM",
+    "coordinates": [
+      61.2447614,
+      73.4875794
+    ],
+    "distanceKm": 3,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-1063064971",
+    "name": "Сургутнефтегаз АЗС №1",
+    "brand": "Сургутнефтегаз",
+    "address": "г. Сургут, АЗС №1",
+    "city": "Сургут",
+    "regionId": "RU-KHM",
+    "coordinates": [
+      61.2707605,
+      73.3972696
+    ],
+    "distanceKm": 3,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-5971848150",
+    "name": "Сургутнефтегаз АЗС №24",
+    "brand": "Сургутнефтегаз",
+    "address": "г. Сургут, АЗС №24",
+    "city": "Сургут",
+    "regionId": "RU-KHM",
+    "coordinates": [
+      61.2742586,
+      73.4067319
+    ],
+    "distanceKm": 3,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-11263883883",
+    "name": "Сургутнефтегаз АЗС №17",
+    "brand": "Сургутнефтегаз",
+    "address": "г. Сургут, АЗС №17",
+    "city": "Сургут",
+    "regionId": "RU-KHM",
+    "coordinates": [
+      61.268313,
+      73.3893344
+    ],
+    "distanceKm": 3.1,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-3713353929",
+    "name": "Сургутнефтегаз АЗС №25",
+    "brand": "Сургутнефтегаз",
+    "address": "г. Сургут, АЗС №25",
+    "city": "Сургут",
+    "regionId": "RU-KHM",
+    "coordinates": [
+      61.2757799,
+      73.40916
+    ],
+    "distanceKm": 3.1,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-3339409202",
+    "name": "Сургутнефтегаз АЗС №15",
+    "brand": "Сургутнефтегаз",
+    "address": "г. Сургут, АЗС №15",
+    "city": "Сургут",
+    "regionId": "RU-KHM",
+    "coordinates": [
+      61.2722059,
+      73.3916858
+    ],
+    "distanceKm": 3.3,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-9287578423",
+    "name": "Сургутнефтегаз АЗС №16",
+    "brand": "Сургутнефтегаз",
+    "address": "г. Сургут, АЗС №16",
+    "city": "Сургут",
+    "regionId": "RU-KHM",
+    "coordinates": [
+      61.2727798,
+      73.3937119
+    ],
+    "distanceKm": 3.3,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-1072556786",
+    "name": "Газпром АЗС №37",
+    "brand": "Газпром",
+    "address": "г. Сургут, АЗС №37",
+    "city": "Сургут",
+    "regionId": "RU-KHM",
+    "coordinates": [
+      61.2719006,
+      73.4750461
+    ],
+    "distanceKm": 3.3,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-1072556903",
+    "name": "Сургутнефтегаз АЗС №38",
+    "brand": "Сургутнефтегаз",
+    "address": "г. Сургут, АЗС №38",
+    "city": "Сургут",
+    "regionId": "RU-KHM",
+    "coordinates": [
+      61.2724107,
+      73.4745971
+    ],
+    "distanceKm": 3.3,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-3337645875",
+    "name": "Простор АЗС №30",
+    "brand": "Простор",
+    "address": "г. Сургут, АЗС №30",
+    "city": "Сургут",
+    "regionId": "RU-KHM",
+    "coordinates": [
+      61.2794553,
+      73.416435
+    ],
+    "distanceKm": 3.4,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-1982335321",
+    "name": "Сургутнефтегаз АЗС №40",
+    "brand": "Сургутнефтегаз",
+    "address": "г. Сургут, АЗС №40",
+    "city": "Сургут",
+    "regionId": "RU-KHM",
+    "coordinates": [
+      61.2622645,
+      73.4911172
+    ],
+    "distanceKm": 3.4,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-1895753010",
+    "name": "Лукойл АЗС №86641",
+    "brand": "Лукойл",
+    "address": "г. Нижневартовск, Ханты-Мансийская улица, 20",
+    "city": "Нижневартовск",
+    "regionId": "RU-KHM",
+    "coordinates": [
+      60.928804,
+      76.6077193
+    ],
+    "distanceKm": 1.5,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-1952739405",
+    "name": "Сургутнефтегаз АЗС №24",
+    "brand": "Сургутнефтегаз",
+    "address": "г. Нижневартовск, Пермская улица",
+    "city": "Нижневартовск",
+    "regionId": "RU-KHM",
+    "coordinates": [
+      60.9388177,
+      76.6079498
+    ],
+    "distanceKm": 1.5,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-12905772787",
+    "name": "Сургутнефтегаз АЗС №15",
+    "brand": "Сургутнефтегаз",
+    "address": "г. Нижневартовск, Лесная улица",
+    "city": "Нижневартовск",
+    "regionId": "RU-KHM",
+    "coordinates": [
+      60.9256029,
+      76.60459
+    ],
+    "distanceKm": 1.6,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-5973031401",
+    "name": "Сургутнефтегаз АЗС №17",
+    "brand": "Сургутнефтегаз",
+    "address": "г. Нижневартовск, Ханты-Мансийская улица",
+    "city": "Нижневартовск",
+    "regionId": "RU-KHM",
+    "coordinates": [
+      60.933752,
+      76.6126187
+    ],
+    "distanceKm": 1.7,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-5973043915",
+    "name": "Сургутнефтегаз АЗС №13",
+    "brand": "Сургутнефтегаз",
+    "address": "г. Нижневартовск, улица 60 лет Октября",
+    "city": "Нижневартовск",
+    "regionId": "RU-KHM",
+    "coordinates": [
+      60.9286784,
+      76.5486051
+    ],
+    "distanceKm": 1.8,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-5904793169",
+    "name": "Сургутнефтегаз АЗС №26",
+    "brand": "Сургутнефтегаз",
+    "address": "г. Нижневартовск, Ханты-Мансийская улица",
+    "city": "Нижневартовск",
+    "regionId": "RU-KHM",
+    "coordinates": [
+      60.9393866,
+      76.6188857
+    ],
+    "distanceKm": 2.1,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-1447036852",
+    "name": "Лукойл АЗС №86642",
+    "brand": "Лукойл",
+    "address": "г. Нижневартовск, АЗС №86642",
+    "city": "Нижневартовск",
+    "regionId": "RU-KHM",
+    "coordinates": [
+      60.9517295,
+      76.5621721
+    ],
+    "distanceKm": 2.2,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-1855165387",
+    "name": "Сургутнефтегаз АЗС №4",
+    "brand": "Сургутнефтегаз",
+    "address": "г. Нижневартовск, АЗС №4",
+    "city": "Нижневартовск",
+    "regionId": "RU-KHM",
+    "coordinates": [
+      60.9297652,
+      76.5369931
+    ],
+    "distanceKm": 2.4,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-5973031402",
+    "name": "Сургутнефтегаз АЗС №14",
+    "brand": "Сургутнефтегаз",
+    "address": "г. Нижневартовск, АЗС №14",
+    "city": "Нижневартовск",
+    "regionId": "RU-KHM",
+    "coordinates": [
+      60.9180552,
+      76.6120689
+    ],
+    "distanceKm": 2.4,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-5966255733",
+    "name": "Сургутнефтегаз АЗС №27",
+    "brand": "Сургутнефтегаз",
+    "address": "г. Нижневартовск, АЗС №27",
+    "city": "Нижневартовск",
+    "regionId": "RU-KHM",
+    "coordinates": [
+      60.9535427,
+      76.6000083
+    ],
+    "distanceKm": 2.4,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-5911081985",
+    "name": "Сургутнефтегаз АЗС №22",
+    "brand": "Сургутнефтегаз",
+    "address": "г. Нижневартовск, АЗС №22",
+    "city": "Нижневартовск",
+    "regionId": "RU-KHM",
+    "coordinates": [
+      60.9564336,
+      76.5856719
+    ],
+    "distanceKm": 2.5,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-2423849816",
+    "name": "Сургутнефтегаз АЗС №25",
+    "brand": "Сургутнефтегаз",
+    "address": "г. Нижневартовск, АЗС №25",
+    "city": "Нижневартовск",
+    "regionId": "RU-KHM",
+    "coordinates": [
+      60.9513622,
+      76.6093359
+    ],
+    "distanceKm": 2.5,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-174930497",
+    "name": "Сургутнефтегаз АЗС №36",
+    "brand": "Сургутнефтегаз",
+    "address": "г. Нижневартовск, АЗС №36",
+    "city": "Нижневартовск",
+    "regionId": "RU-KHM",
+    "coordinates": [
+      60.9397403,
+      76.5361017
+    ],
+    "distanceKm": 2.5,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-1855165386",
+    "name": "Роснефть АЗС №43",
+    "brand": "Роснефть",
+    "address": "г. Нижневартовск, АЗС №43",
+    "city": "Нижневартовск",
+    "regionId": "RU-KHM",
+    "coordinates": [
+      60.9284594,
+      76.5327886
+    ],
+    "distanceKm": 2.7,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-174866470",
+    "name": "Сургутнефтегаз АЗС №35",
+    "brand": "Сургутнефтегаз",
+    "address": "г. Нижневартовск, Индустриальная улица, 2А",
+    "city": "Нижневартовск",
+    "regionId": "RU-KHM",
+    "coordinates": [
+      60.9288806,
+      76.5327919
+    ],
+    "distanceKm": 2.7,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-236702708",
+    "name": "Сургутнефтегаз АЗС №38",
+    "brand": "Сургутнефтегаз",
+    "address": "г. Нижневартовск, улица Кузоваткина, 41",
+    "city": "Нижневартовск",
+    "regionId": "RU-KHM",
+    "coordinates": [
+      60.9530977,
+      76.5508385
+    ],
+    "distanceKm": 2.7,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-313450071",
+    "name": "Лукойл АЗС №86640",
+    "brand": "Лукойл",
+    "address": "г. Нижневартовск, АЗС №86640",
+    "city": "Нижневартовск",
+    "regionId": "RU-KHM",
+    "coordinates": [
+      60.9241583,
+      76.5243855
+    ],
+    "distanceKm": 3.3,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-2293235323",
+    "name": "Сургутнефтегаз АЗС №6",
+    "brand": "Сургутнефтегаз",
+    "address": "г. Нижневартовск, АЗС №6",
+    "city": "Нижневартовск",
+    "regionId": "RU-KHM",
+    "coordinates": [
+      60.9399607,
+      76.5210442
+    ],
+    "distanceKm": 3.3,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-5985170203",
+    "name": "Сургутнефтегаз АЗС №21",
+    "brand": "Сургутнефтегаз",
+    "address": "г. Нижневартовск, АЗС №21",
+    "city": "Нижневартовск",
+    "regionId": "RU-KHM",
+    "coordinates": [
+      60.9611908,
+      76.5579658
+    ],
+    "distanceKm": 3.3,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-5971637037",
+    "name": "Сургутнефтегаз АЗС №30",
+    "brand": "Сургутнефтегаз",
+    "address": "г. Нижневартовск, АЗС №30",
+    "city": "Нижневартовск",
+    "regionId": "RU-KHM",
+    "coordinates": [
+      60.94441,
+      76.6391739
+    ],
+    "distanceKm": 3.3,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-2417636535",
+    "name": "Сургутнефтегаз АЗС №19",
+    "brand": "Сургутнефтегаз",
+    "address": "г. Нижневартовск, АЗС №19",
+    "city": "Нижневартовск",
+    "regionId": "RU-KHM",
+    "coordinates": [
+      60.962195,
+      76.5575309
+    ],
+    "distanceKm": 3.4,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-5973031400",
+    "name": "Сургутнефтегаз АЗС №20",
+    "brand": "Сургутнефтегаз",
+    "address": "г. Нижневартовск, АЗС №20",
+    "city": "Нижневартовск",
+    "regionId": "RU-KHM",
+    "coordinates": [
+      60.9625635,
+      76.5528417
+    ],
+    "distanceKm": 3.5,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-173791389",
+    "name": "Сургутнефтегаз АЗС №37",
+    "brand": "Сургутнефтегаз",
+    "address": "г. Нижневартовск, АЗС №37",
+    "city": "Нижневартовск",
+    "regionId": "RU-KHM",
+    "coordinates": [
+      60.952064,
+      76.5286936
+    ],
+    "distanceKm": 3.5,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-12905498913",
+    "name": "Сургутнефтегаз АЗС №7",
+    "brand": "Сургутнефтегаз",
+    "address": "г. Нижневартовск, улица Авиаторов, 18А",
+    "city": "Нижневартовск",
+    "regionId": "RU-KHM",
+    "coordinates": [
+      60.9486762,
+      76.5228182
+    ],
+    "distanceKm": 3.6,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-5064850940",
+    "name": "Газпромнефть АЗС №446",
+    "brand": "Газпромнефть",
+    "address": "г. Нижневартовск, АЗС №446",
+    "city": "Нижневартовск",
+    "regionId": "RU-KHM",
+    "coordinates": [
+      60.94509,
+      76.6440368
+    ],
+    "distanceKm": 3.6,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-2293220349",
+    "name": "Сургутнефтегаз АЗС №1",
+    "brand": "Сургутнефтегаз",
+    "address": "г. Нижневартовск, АЗС №1",
+    "city": "Нижневартовск",
+    "regionId": "RU-KHM",
+    "coordinates": [
+      60.9322694,
+      76.5134105
+    ],
+    "distanceKm": 3.7,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-5064807652",
+    "name": "Газпромнефть АЗС №445",
+    "brand": "Газпромнефть",
+    "address": "г. Нижневартовск, АЗС №445",
+    "city": "Нижневартовск",
+    "regionId": "RU-KHM",
+    "coordinates": [
+      60.944337,
+      76.6471092
+    ],
+    "distanceKm": 3.7,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-2293228421",
+    "name": "Сургутнефтегаз АЗС №8",
+    "brand": "Сургутнефтегаз",
+    "address": "г. Нижневартовск, АЗС №8",
+    "city": "Нижневартовск",
+    "regionId": "RU-KHM",
+    "coordinates": [
+      60.9574212,
+      76.5293426
+    ],
+    "distanceKm": 3.8,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-12905498916",
+    "name": "Роснефть АЗС №42",
+    "brand": "Роснефть",
+    "address": "г. Нижневартовск, АЗС №42",
+    "city": "Нижневартовск",
+    "regionId": "RU-KHM",
+    "coordinates": [
+      60.94981,
+      76.5159
+    ],
+    "distanceKm": 3.9,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-1380707856",
+    "name": "Роснефть АЗС №15",
+    "brand": "Роснефть",
+    "address": "г. Нижневартовск, АЗС №15",
+    "city": "Нижневартовск",
+    "regionId": "RU-KHM",
+    "coordinates": [
+      60.9641821,
+      76.6170854
+    ],
+    "distanceKm": 3.9,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-4621836988",
+    "name": "Сургутнефтегаз АЗС №31",
+    "brand": "Сургутнефтегаз",
+    "address": "г. Нижневартовск, АЗС №31",
+    "city": "Нижневартовск",
+    "regionId": "RU-KHM",
+    "coordinates": [
+      60.9445713,
+      76.6489286
+    ],
+    "distanceKm": 3.9,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-1974058390",
+    "name": "Сургутнефтегаз АЗС №33",
+    "brand": "Сургутнефтегаз",
+    "address": "г. Нижневартовск, Интернациональная улица, 93",
+    "city": "Нижневартовск",
+    "regionId": "RU-KHM",
+    "coordinates": [
+      60.9459112,
+      76.6491843
+    ],
+    "distanceKm": 3.9,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-5971609083",
+    "name": "Сургутнефтегаз АЗС №34",
+    "brand": "Сургутнефтегаз",
+    "address": "г. Нижневартовск, АЗС №34",
+    "city": "Нижневартовск",
+    "regionId": "RU-KHM",
+    "coordinates": [
+      60.9462935,
+      76.6510507
+    ],
+    "distanceKm": 4,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-5969977531",
+    "name": "Сургутнефтегаз АЗС №12",
+    "brand": "Сургутнефтегаз",
+    "address": "г. Нижневартовск, АЗС №12",
+    "city": "Нижневартовск",
+    "regionId": "RU-KHM",
+    "coordinates": [
+      60.9657582,
+      76.5438965
+    ],
+    "distanceKm": 4.1,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-5969772075",
+    "name": "Сургутнефтегаз АЗС №11",
+    "brand": "Сургутнефтегаз",
+    "address": "г. Нижневартовск, АЗС №11",
+    "city": "Нижневартовск",
+    "regionId": "RU-KHM",
+    "coordinates": [
+      60.9667443,
+      76.5439475
+    ],
+    "distanceKm": 4.2,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-12905498917",
+    "name": "Газпромнефть АЗС №444",
+    "brand": "Газпромнефть",
+    "address": "г. Нижневартовск, АЗС №444",
+    "city": "Нижневартовск",
+    "regionId": "RU-KHM",
+    "coordinates": [
+      60.9628381,
+      76.5292853
+    ],
+    "distanceKm": 4.3,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-3797201527",
+    "name": "Сургутнефтегаз АЗС №10",
+    "brand": "Сургутнефтегаз",
+    "address": "г. Нижневартовск, АЗС №10",
+    "city": "Нижневартовск",
+    "regionId": "RU-KHM",
+    "coordinates": [
+      60.9649354,
+      76.5295318
+    ],
+    "distanceKm": 4.4,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-2293220350",
+    "name": "Сургутнефтегаз АЗС №23",
+    "brand": "Сургутнефтегаз",
+    "address": "г. Нижневартовск, АЗС №23",
+    "city": "Нижневартовск",
+    "regionId": "RU-KHM",
+    "coordinates": [
+      60.9729098,
+      76.5658393
+    ],
+    "distanceKm": 4.4,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-12345695445",
+    "name": "Сургутнефтегаз АЗС №6",
+    "brand": "Сургутнефтегаз",
+    "address": "г. Нефтеюганск, АЗС №6",
+    "city": "Нефтеюганск",
+    "regionId": "RU-KHM",
+    "coordinates": [
+      61.1016434,
+      72.6000215
+    ],
+    "distanceKm": 0.2,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-13673531080",
+    "name": "Сургутнефтегаз АЗС №7",
+    "brand": "Сургутнефтегаз",
+    "address": "г. Нефтеюганск, АЗС №7",
+    "city": "Нефтеюганск",
+    "regionId": "RU-KHM",
+    "coordinates": [
+      61.1043699,
+      72.6036915
+    ],
+    "distanceKm": 0.5,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-1896384427",
+    "name": "Сургутнефтегаз АЗС №5",
+    "brand": "Сургутнефтегаз",
+    "address": "г. Нефтеюганск, АЗС №5",
+    "city": "Нефтеюганск",
+    "regionId": "RU-KHM",
+    "coordinates": [
+      61.0962988,
+      72.5911086
+    ],
+    "distanceKm": 0.6,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-179290719",
+    "name": "ЮганскНефтеПродукт АЗС №13",
+    "brand": "ЮганскНефтеПродукт",
+    "address": "г. Нефтеюганск, АЗС №13",
+    "city": "Нефтеюганск",
+    "regionId": "RU-KHM",
+    "coordinates": [
+      61.108006,
+      72.6184178
+    ],
+    "distanceKm": 1.3,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-2747849985",
+    "name": "Сургутнефтегаз АЗС №4",
+    "brand": "Сургутнефтегаз",
+    "address": "г. Нефтеюганск, АЗС №4",
+    "city": "Нефтеюганск",
+    "regionId": "RU-KHM",
+    "coordinates": [
+      61.1105007,
+      72.5734819
+    ],
+    "distanceKm": 1.8,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-385402583",
+    "name": "ЮганскНефтеПродукт АЗС №14",
+    "brand": "ЮганскНефтеПродукт",
+    "address": "г. Нефтеюганск, АЗС №14",
+    "city": "Нефтеюганск",
+    "regionId": "RU-KHM",
+    "coordinates": [
+      61.0991209,
+      72.6329285
+    ],
+    "distanceKm": 1.8,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-3123619277",
+    "name": "Газпромнефть АЗС №439",
+    "brand": "Газпромнефть",
+    "address": "г. Нефтеюганск, АЗС №439",
+    "city": "Нефтеюганск",
+    "regionId": "RU-KHM",
+    "coordinates": [
+      61.1170092,
+      72.600522
+    ],
+    "distanceKm": 1.9,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-180350239",
+    "name": "Сургутнефтегаз АЗС №15",
+    "brand": "Сургутнефтегаз",
+    "address": "г. Нефтеюганск, АЗС №15",
+    "city": "Нефтеюганск",
+    "regionId": "RU-KHM",
+    "coordinates": [
+      61.0980476,
+      72.6376757
+    ],
+    "distanceKm": 2,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-4453246407",
+    "name": "Сургутнефтегаз АЗС №8",
+    "brand": "Сургутнефтегаз",
+    "address": "г. Нефтеюганск, АЗС №8",
+    "city": "Нефтеюганск",
+    "regionId": "RU-KHM",
+    "coordinates": [
+      61.1199393,
+      72.5903228
+    ],
+    "distanceKm": 2.3,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-179560948",
+    "name": "ЮганскНефтеПродукт АЗС №12",
+    "brand": "ЮганскНефтеПродукт",
+    "address": "г. Нефтеюганск, АЗС №12",
+    "city": "Нефтеюганск",
+    "regionId": "RU-KHM",
+    "coordinates": [
+      61.0869036,
+      72.5657171
+    ],
+    "distanceKm": 2.3,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-3997019036",
+    "name": "ЮганскНефтеПродукт АЗС №3",
+    "brand": "ЮганскНефтеПродукт",
+    "address": "г. Нефтеюганск, АЗС №3",
+    "city": "Нефтеюганск",
+    "regionId": "RU-KHM",
+    "coordinates": [
+      61.0839962,
+      72.6338092
+    ],
+    "distanceKm": 2.5,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-7701885468",
+    "name": "Сургутнефтегаз АЗС №1",
+    "brand": "Сургутнефтегаз",
+    "address": "г. Нефтеюганск, АЗС №1",
+    "city": "Нефтеюганск",
+    "regionId": "RU-KHM",
+    "coordinates": [
+      61.0838676,
+      72.5597074
+    ],
+    "distanceKm": 2.8,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-13237594859",
+    "name": "Сургутнефтегаз АЗС №11",
+    "brand": "Сургутнефтегаз",
+    "address": "г. Нефтеюганск, АЗС №11",
+    "city": "Нефтеюганск",
+    "regionId": "RU-KHM",
+    "coordinates": [
+      61.1254096,
+      72.6093766
+    ],
+    "distanceKm": 2.9,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-13237594852",
+    "name": "Сургутнефтегаз АЗС №10",
+    "brand": "Сургутнефтегаз",
+    "address": "г. Нефтеюганск, АЗС №10",
+    "city": "Нефтеюганск",
+    "regionId": "RU-KHM",
+    "coordinates": [
+      61.1248355,
+      72.5734103
+    ],
+    "distanceKm": 3.1,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-1859715874",
+    "name": "Сургутнефтегаз АЗС №2",
+    "brand": "Сургутнефтегаз",
+    "address": "г. Нефтеюганск, АЗС №2",
+    "city": "Нефтеюганск",
+    "regionId": "RU-KHM",
+    "coordinates": [
+      61.0730184,
+      72.628447
+    ],
+    "distanceKm": 3.4,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-6010017866",
+    "name": "Сургутнефтегаз АЗС №1",
+    "brand": "Сургутнефтегаз",
+    "address": "г. Ханты-Мансийск, АЗС №1",
+    "city": "Ханты-Мансийск",
+    "regionId": "RU-KHM",
+    "coordinates": [
+      61.0116122,
+      68.9860886
+    ],
+    "distanceKm": 1.5,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-1154036623",
+    "name": "Сургутнефтегаз АЗС №3",
+    "brand": "Сургутнефтегаз",
+    "address": "г. Ханты-Мансийск, АЗС №3",
+    "city": "Ханты-Мансийск",
+    "regionId": "RU-KHM",
+    "coordinates": [
+      61.0201702,
+      69.0102623
+    ],
+    "distanceKm": 2.3,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-1989254419",
+    "name": "Сургутнефтегаз АЗС №8",
+    "brand": "Сургутнефтегаз",
+    "address": "г. Ханты-Мансийск, АЗС №8",
+    "city": "Ханты-Мансийск",
+    "regionId": "RU-KHM",
+    "coordinates": [
+      61.0132968,
+      69.0510349
+    ],
+    "distanceKm": 3.1,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-1143944054",
+    "name": "Лукойл АЗС №86661",
+    "brand": "Лукойл",
+    "address": "г. Ханты-Мансийск, улица Мира, 106",
+    "city": "Ханты-Мансийск",
+    "regionId": "RU-KHM",
+    "coordinates": [
+      61.0103616,
+      69.0551438
+    ],
+    "distanceKm": 3.2,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-1143943671",
+    "name": "Сургутнефтегаз АЗС №7",
+    "brand": "Сургутнефтегаз",
+    "address": "г. Ханты-Мансийск, улица Мира, 106А",
+    "city": "Ханты-Мансийск",
+    "regionId": "RU-KHM",
+    "coordinates": [
+      61.0107072,
+      69.0567151
+    ],
+    "distanceKm": 3.3,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-14177562651",
+    "name": "Сургутнефтегаз АЗС №11",
+    "brand": "Сургутнефтегаз",
+    "address": "г. Ханты-Мансийск, АЗС №11",
+    "city": "Ханты-Мансийск",
+    "regionId": "RU-KHM",
+    "coordinates": [
+      61.0177655,
+      69.0516102
+    ],
+    "distanceKm": 3.4,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-1140688168",
+    "name": "Сургутнефтегаз АЗС №4",
+    "brand": "Сургутнефтегаз",
+    "address": "г. Ханты-Мансийск, АЗС №4",
+    "city": "Ханты-Мансийск",
+    "regionId": "RU-KHM",
+    "coordinates": [
+      60.9950061,
+      69.0645535
+    ],
+    "distanceKm": 3.5,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-2535173373",
+    "name": "Газпромнефть АЗС №448",
+    "brand": "Газпромнефть",
+    "address": "г. Ханты-Мансийск, улица Мира, 115",
+    "city": "Ханты-Мансийск",
+    "regionId": "RU-KHM",
+    "coordinates": [
+      61.0087348,
+      69.0644113
+    ],
+    "distanceKm": 3.6,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-1545550338",
+    "name": "Сургутнефтегаз АЗС №2",
+    "brand": "Сургутнефтегаз",
+    "address": "г. Ханты-Мансийск, АЗС №2",
+    "city": "Ханты-Мансийск",
+    "regionId": "RU-KHM",
+    "coordinates": [
+      60.9693068,
+      69.0290041
+    ],
+    "distanceKm": 3.8,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-7832351457",
+    "name": "Сургутнефтегаз АЗС №5",
+    "brand": "Сургутнефтегаз",
+    "address": "г. Ханты-Мансийск, АЗС №5",
+    "city": "Ханты-Мансийск",
+    "regionId": "RU-KHM",
+    "coordinates": [
+      60.9934568,
+      69.0745988
+    ],
+    "distanceKm": 4.1,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-1228891057",
+    "name": "Сургутнефтегаз АЗС №10",
+    "brand": "Сургутнефтегаз",
+    "address": "г. Ханты-Мансийск, АЗС №10",
+    "city": "Ханты-Мансийск",
+    "regionId": "RU-KHM",
+    "coordinates": [
+      61.0155488,
+      69.0727377
+    ],
+    "distanceKm": 4.3,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-1704717662",
+    "name": "Сургутнефтегаз АЗС №1",
+    "brand": "Сургутнефтегаз",
+    "address": "г. Нягань, АЗС №1",
+    "city": "Нягань",
+    "regionId": "RU-KHM",
+    "coordinates": [
+      62.128174,
+      65.3695638
+    ],
+    "distanceKm": 0.9,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-1410000386",
+    "name": "ОПТИ АЗС №2",
+    "brand": "ОПТИ",
+    "address": "г. Нягань, АЗС №2",
+    "city": "Нягань",
+    "regionId": "RU-KHM",
+    "coordinates": [
+      62.1358944,
+      65.4014437
+    ],
+    "distanceKm": 1,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-1410000432",
+    "name": "Сургутнефтегаз АЗС №8",
+    "brand": "Сургутнефтегаз",
+    "address": "г. Нягань, АЗС №8",
+    "city": "Нягань",
+    "regionId": "RU-KHM",
+    "coordinates": [
+      62.1328987,
+      65.411049
+    ],
+    "distanceKm": 1.4,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-1410000414",
+    "name": "Сургутнефтегаз АЗС №7",
+    "brand": "Сургутнефтегаз",
+    "address": "г. Нягань, АЗС №7",
+    "city": "Нягань",
+    "regionId": "RU-KHM",
+    "coordinates": [
+      62.1371837,
+      65.410606
+    ],
+    "distanceKm": 1.5,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-10171745341",
+    "name": "Лукойл АЗС №86801",
+    "brand": "Лукойл",
+    "address": "г. Нягань, АЗС №86801",
+    "city": "Нягань",
+    "regionId": "RU-KHM",
+    "coordinates": [
+      62.1412537,
+      65.4143893
+    ],
+    "distanceKm": 1.8,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-6965526002",
+    "name": "Сургутнефтегаз АЗС №10",
+    "brand": "Сургутнефтегаз",
+    "address": "г. Нягань, АЗС №10",
+    "city": "Нягань",
+    "regionId": "RU-KHM",
+    "coordinates": [
+      62.1448687,
+      65.4090435
+    ],
+    "distanceKm": 1.9,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-742259314",
+    "name": "Сургутнефтегаз АЗС №14",
+    "brand": "Сургутнефтегаз",
+    "address": "г. Нягань, АЗС №14",
+    "city": "Нягань",
+    "regionId": "RU-KHM",
+    "coordinates": [
+      62.1342094,
+      65.4225966
+    ],
+    "distanceKm": 2,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-1275416834",
+    "name": "Сургутнефтегаз АЗС №3",
+    "brand": "Сургутнефтегаз",
+    "address": "г. Нягань, Сибирская улица, 17А",
+    "city": "Нягань",
+    "regionId": "RU-KHM",
+    "coordinates": [
+      62.1233511,
+      65.4181699
+    ],
+    "distanceKm": 2.1,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-1409985591",
+    "name": "Сургутнефтегаз АЗС №6",
+    "brand": "Сургутнефтегаз",
+    "address": "г. Нягань, АЗС №6",
+    "city": "Нягань",
+    "regionId": "RU-KHM",
+    "coordinates": [
+      62.1249425,
+      65.4214184
+    ],
+    "distanceKm": 2.2,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-6967175852",
+    "name": "Сургутнефтегаз АЗС №5",
+    "brand": "Сургутнефтегаз",
+    "address": "г. Нягань, АЗС №5",
+    "city": "Нягань",
+    "regionId": "RU-KHM",
+    "coordinates": [
+      62.1191729,
+      65.4181366
+    ],
+    "distanceKm": 2.4,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-1275453769",
+    "name": "Сургутнефтегаз АЗС №4",
+    "brand": "Сургутнефтегаз",
+    "address": "г. Нягань, АЗС №4",
+    "city": "Нягань",
+    "regionId": "RU-KHM",
+    "coordinates": [
+      62.119959,
+      65.4244537
+    ],
+    "distanceKm": 2.6,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-458997420",
+    "name": "Сургутнефтегаз АЗС №13",
+    "brand": "Сургутнефтегаз",
+    "address": "г. Нягань, Сибирская улица, 19Б к6",
+    "city": "Нягань",
+    "regionId": "RU-KHM",
+    "coordinates": [
+      62.1183542,
+      65.4264936
+    ],
+    "distanceKm": 2.8,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-1223712852",
+    "name": "Сургутнефтегаз АЗС №11",
+    "brand": "Сургутнефтегаз",
+    "address": "г. Нягань, АЗС №11",
+    "city": "Нягань",
+    "regionId": "RU-KHM",
+    "coordinates": [
+      62.1530515,
+      65.4207698
+    ],
+    "distanceKm": 2.9,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-1410048270",
+    "name": "Сургутнефтегаз АЗС №12",
+    "brand": "Сургутнефтегаз",
+    "address": "г. Нягань, АЗС №12",
+    "city": "Нягань",
+    "regionId": "RU-KHM",
+    "coordinates": [
+      62.1084047,
+      65.4525775
+    ],
+    "distanceKm": 4.5,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-6980928626",
+    "name": "Лукойл АЗС №86602",
+    "brand": "Лукойл",
+    "address": "г. Когалым, АЗС №86602",
+    "city": "Когалым",
+    "regionId": "RU-KHM",
+    "coordinates": [
+      62.2725266,
+      74.4842926
+    ],
+    "distanceKm": 0.7,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-6983094468",
+    "name": "Лукойл АЗС №86601",
+    "brand": "Лукойл",
+    "address": "г. Когалым, АЗС №86601",
+    "city": "Когалым",
+    "regionId": "RU-KHM",
+    "coordinates": [
+      62.2618767,
+      74.4518392
+    ],
+    "distanceKm": 1.7,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-119017397",
+    "name": "Сургутнефтегаз АЗС №7",
+    "brand": "Сургутнефтегаз",
+    "address": "г. Когалым, АЗС №7",
+    "city": "Когалым",
+    "regionId": "RU-KHM",
+    "coordinates": [
+      62.2865397,
+      74.5120856
+    ],
+    "distanceKm": 2.7,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-6972762418",
+    "name": "Лукойл АЗС №86030",
+    "brand": "Лукойл",
+    "address": "г. Когалым, АЗС №86030",
+    "city": "Когалым",
+    "regionId": "RU-KHM",
+    "coordinates": [
+      62.2546105,
+      74.5338629
+    ],
+    "distanceKm": 2.9,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-6981957511",
+    "name": "Лукойл АЗС №86610",
+    "brand": "Лукойл",
+    "address": "г. Когалым, АЗС №86610",
+    "city": "Когалым",
+    "regionId": "RU-KHM",
+    "coordinates": [
+      62.2741215,
+      74.5474854
+    ],
+    "distanceKm": 3.4,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-11280817791",
+    "name": "Сургутнефтегаз АЗС №5",
+    "brand": "Сургутнефтегаз",
+    "address": "г. Когалым, АЗС №5",
+    "city": "Когалым",
+    "regionId": "RU-KHM",
+    "coordinates": [
+      62.2687811,
+      74.5563268
+    ],
+    "distanceKm": 3.8,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-6982999202",
+    "name": "Лукойл АЗС №86603",
+    "brand": "Лукойл",
+    "address": "г. Когалым, АЗС №86603",
+    "city": "Когалым",
+    "regionId": "RU-KHM",
+    "coordinates": [
+      62.2723232,
+      74.5597941
+    ],
+    "distanceKm": 4,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-1734340318",
+    "name": "Сургутнефтегаз АЗС №2",
+    "brand": "Сургутнефтегаз",
+    "address": "г. Мегион, АЗС №2",
+    "city": "Мегион",
+    "regionId": "RU-KHM",
+    "coordinates": [
+      61.0259229,
+      76.1072263
+    ],
+    "distanceKm": 0.8,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-1734340324",
+    "name": "Сургутнефтегаз АЗС №1",
+    "brand": "Сургутнефтегаз",
+    "address": "г. Мегион, АЗС №1",
+    "city": "Мегион",
+    "regionId": "RU-KHM",
+    "coordinates": [
+      61.034921,
+      76.0877013
+    ],
+    "distanceKm": 1.2,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-4615097894",
+    "name": "Сургутнефтегаз АЗС №4",
+    "brand": "Сургутнефтегаз",
+    "address": "г. Мегион, АЗС №4",
+    "city": "Мегион",
+    "regionId": "RU-KHM",
+    "coordinates": [
+      61.0480797,
+      76.1201352
+    ],
+    "distanceKm": 1.8,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-1734340312",
+    "name": "Сургутнефтегаз АЗС №3",
+    "brand": "Сургутнефтегаз",
+    "address": "г. Мегион, АЗС №3",
+    "city": "Мегион",
+    "regionId": "RU-KHM",
+    "coordinates": [
+      61.0504744,
+      76.1107123
+    ],
+    "distanceKm": 1.9,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-1734340322",
+    "name": "Сургутнефтегаз АЗС №5",
+    "brand": "Сургутнефтегаз",
+    "address": "г. Мегион, АЗС №5",
+    "city": "Мегион",
+    "regionId": "RU-KHM",
+    "coordinates": [
+      61.0505346,
+      76.1162646
+    ],
+    "distanceKm": 2,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-11377205606",
+    "name": "Сургутнефтегаз АЗС №6",
+    "brand": "Сургутнефтегаз",
+    "address": "г. Мегион, АЗС №6",
+    "city": "Мегион",
+    "regionId": "RU-KHM",
+    "coordinates": [
+      61.0535849,
+      76.1135381
+    ],
+    "distanceKm": 2.3,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-2298192816",
+    "name": "Сургутнефтегаз АЗС №7",
+    "brand": "Сургутнефтегаз",
+    "address": "г. Мегион, АЗС №7",
+    "city": "Мегион",
+    "regionId": "RU-KHM",
+    "coordinates": [
+      61.0580501,
+      76.1128591
+    ],
+    "distanceKm": 2.8,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-6547162892",
+    "name": "Сургутнефтегаз АЗС №8",
+    "brand": "Сургутнефтегаз",
+    "address": "г. Радужный, АЗС №8",
+    "city": "Радужный",
+    "regionId": "RU-KHM",
+    "coordinates": [
+      62.1343149,
+      77.4689837
+    ],
+    "distanceKm": 0.2,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-152929522",
+    "name": "Сургутнефтегаз АЗС №9",
+    "brand": "Сургутнефтегаз",
+    "address": "г. Радужный, АЗС №9",
+    "city": "Радужный",
+    "regionId": "RU-KHM",
+    "coordinates": [
+      62.1280723,
+      77.4676714
+    ],
+    "distanceKm": 0.6,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-1773220050",
+    "name": "Сургутнефтегаз АЗС №6",
+    "brand": "Сургутнефтегаз",
+    "address": "г. Радужный, АЗС №6",
+    "city": "Радужный",
+    "regionId": "RU-KHM",
+    "coordinates": [
+      62.1282076,
+      77.473776
+    ],
+    "distanceKm": 0.7,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-4701242049",
+    "name": "Сургутнефтегаз АЗС №5",
+    "brand": "Сургутнефтегаз",
+    "address": "г. Радужный, АЗС №5",
+    "city": "Радужный",
+    "regionId": "RU-KHM",
+    "coordinates": [
+      62.1264372,
+      77.4642004
+    ],
+    "distanceKm": 0.8,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-1773220051",
+    "name": "Газпромнефть АЗС №433",
+    "brand": "Газпромнефть",
+    "address": "г. Радужный, АЗС №433",
+    "city": "Радужный",
+    "regionId": "RU-KHM",
+    "coordinates": [
+      62.128114,
+      77.4778733
+    ],
+    "distanceKm": 0.8,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-1773221870",
+    "name": "Сургутнефтегаз АЗС №4",
+    "brand": "Сургутнефтегаз",
+    "address": "г. Радужный, АЗС №4",
+    "city": "Радужный",
+    "regionId": "RU-KHM",
+    "coordinates": [
+      62.1347233,
+      77.4450268
+    ],
+    "distanceKm": 1.1,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-4191939993",
+    "name": "Роснефть АЗС №56",
+    "brand": "Роснефть",
+    "address": "г. Радужный, АЗС №56",
+    "city": "Радужный",
+    "regionId": "RU-KHM",
+    "coordinates": [
+      62.1050725,
+      77.4674215
+    ],
+    "distanceKm": 3.1,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-4191981889",
+    "name": "Газпромнефть АЗС №432",
+    "brand": "Газпромнефть",
+    "address": "г. Радужный, АЗС №432",
+    "city": "Радужный",
+    "regionId": "RU-KHM",
+    "coordinates": [
+      62.1035617,
+      77.4695084
+    ],
+    "distanceKm": 3.3,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-6587040224",
+    "name": "Сургутнефтегаз АЗС №3",
+    "brand": "Сургутнефтегаз",
+    "address": "г. Радужный, АЗС №3",
+    "city": "Радужный",
+    "regionId": "RU-KHM",
+    "coordinates": [
+      62.102915,
+      77.4697575
+    ],
+    "distanceKm": 3.4,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-1652590432",
+    "name": "Сургутнефтегаз АЗС №2",
+    "brand": "Сургутнефтегаз",
+    "address": "г. Лангепас, АЗС №2",
+    "city": "Лангепас",
+    "regionId": "RU-KHM",
+    "coordinates": [
+      61.2602428,
+      75.1748654
+    ],
+    "distanceKm": 1.2,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-1415652533",
+    "name": "Сургутнефтегаз АЗС №1",
+    "brand": "Сургутнефтегаз",
+    "address": "г. Лангепас, АЗС №1",
+    "city": "Лангепас",
+    "regionId": "RU-KHM",
+    "coordinates": [
+      61.2626507,
+      75.1528769
+    ],
+    "distanceKm": 1.6,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-1069495609",
+    "name": "Лукойл АЗС №86673",
+    "brand": "Лукойл",
+    "address": "г. Лангепас, АЗС №86673",
+    "city": "Лангепас",
+    "regionId": "RU-KHM",
+    "coordinates": [
+      61.2639704,
+      75.1981527
+    ],
+    "distanceKm": 2.3,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-1069495607",
+    "name": "Лукойл АЗС №86671",
+    "brand": "Лукойл",
+    "address": "г. Лангепас, улица Дружбы Народов, 71/1",
+    "city": "Лангепас",
+    "regionId": "RU-KHM",
+    "coordinates": [
+      61.2579689,
+      75.2083564
+    ],
+    "distanceKm": 2.4,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-2126663705",
+    "name": "Лукойл АЗС №86659",
+    "brand": "Лукойл",
+    "address": "г. Урай, Южная улица, 1",
+    "city": "Урай",
+    "regionId": "RU-KHM",
+    "coordinates": [
+      60.1201927,
+      64.8068655
+    ],
+    "distanceKm": 2,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-1507073854",
+    "name": "Лукойл АЗС №86653",
+    "brand": "Лукойл",
+    "address": "г. Урай, АЗС №86653",
+    "city": "Урай",
+    "regionId": "RU-KHM",
+    "coordinates": [
+      60.142393,
+      64.7398814
+    ],
+    "distanceKm": 2.6,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-2126663704",
+    "name": "ОПТИ АЗС №8",
+    "brand": "ОПТИ",
+    "address": "г. Урай, АЗС №8",
+    "city": "Урай",
+    "regionId": "RU-KHM",
+    "coordinates": [
+      60.118173,
+      64.8193456
+    ],
+    "distanceKm": 2.6,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-1507073846",
+    "name": "ОПТИ АЗС №3",
+    "brand": "ОПТИ",
+    "address": "г. Урай, АЗС №3",
+    "city": "Урай",
+    "regionId": "RU-KHM",
+    "coordinates": [
+      60.1429215,
+      64.7347398
+    ],
+    "distanceKm": 2.9,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-1512357458",
+    "name": "Сургутнефтегаз АЗС №4",
+    "brand": "Сургутнефтегаз",
+    "address": "г. Урай, АЗС №4",
+    "city": "Урай",
+    "regionId": "RU-KHM",
+    "coordinates": [
+      60.144243,
+      64.7352354
+    ],
+    "distanceKm": 2.9,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-2123878703",
+    "name": "Сургутнефтегаз АЗС №2",
+    "brand": "Сургутнефтегаз",
+    "address": "г. Урай, АЗС №2",
+    "city": "Урай",
+    "regionId": "RU-KHM",
+    "coordinates": [
+      60.1414625,
+      64.7296109
+    ],
+    "distanceKm": 3.1,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-1507079356",
+    "name": "Сургутнефтегаз АЗС №5",
+    "brand": "Сургутнефтегаз",
+    "address": "г. Урай, АЗС №5",
+    "city": "Урай",
+    "regionId": "RU-KHM",
+    "coordinates": [
+      60.1469719,
+      64.733794
+    ],
+    "distanceKm": 3.1,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-1507079357",
+    "name": "Сургутнефтегаз АЗС №1",
+    "brand": "Сургутнефтегаз",
+    "address": "г. Урай, 7-й проезд",
+    "city": "Урай",
+    "regionId": "RU-KHM",
+    "coordinates": [
+      60.1385617,
+      64.7269691
+    ],
+    "distanceKm": 3.2,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-1221740826",
+    "name": "Сургутнефтегаз АЗС №1",
+    "brand": "Сургутнефтегаз",
+    "address": "г. Лянтор, Таёжная улица",
+    "city": "Лянтор",
+    "regionId": "RU-KHM",
+    "coordinates": [
+      61.6176601,
+      72.1777093
+    ],
+    "distanceKm": 0.6,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-4810311243",
+    "name": "Сургутнефтегаз АЗС №3",
+    "brand": "Сургутнефтегаз",
+    "address": "г. Лянтор, улица Дружбы Народов",
+    "city": "Лянтор",
+    "regionId": "RU-KHM",
+    "coordinates": [
+      61.6315677,
+      72.1565631
+    ],
+    "distanceKm": 1.7,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-7334814317",
+    "name": "Сургутнефтегаз АЗС №2",
+    "brand": "Сургутнефтегаз",
+    "address": "г. Лянтор, Лесная улица",
+    "city": "Лянтор",
+    "regionId": "RU-KHM",
+    "coordinates": [
+      61.6291919,
+      72.1442503
+    ],
+    "distanceKm": 1.8,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-98731938",
+    "name": "Сургутнефтегаз АЗС №6",
+    "brand": "Сургутнефтегаз",
+    "address": "г. Лянтор, Кольцевая улица",
+    "city": "Лянтор",
+    "regionId": "RU-KHM",
+    "coordinates": [
+      61.6331687,
+      72.1730916
+    ],
+    "distanceKm": 1.9,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-6512689989",
+    "name": "Сургутнефтегаз АЗС №4",
+    "brand": "Сургутнефтегаз",
+    "address": "г. Лянтор, Магистральная улица",
+    "city": "Лянтор",
+    "regionId": "RU-KHM",
+    "coordinates": [
+      61.6260227,
+      72.2169694
+    ],
+    "distanceKm": 2.9,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-9757372905",
+    "name": "Сургутнефтегаз АЗС №5",
+    "brand": "Сургутнефтегаз",
+    "address": "г. Лянтор, Северная улица",
+    "city": "Лянтор",
+    "regionId": "RU-KHM",
+    "coordinates": [
+      61.639389,
+      72.203055
+    ],
+    "distanceKm": 3.2,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-1614182600",
+    "name": "Сургутнефтегаз АЗС №2",
+    "brand": "Сургутнефтегаз",
+    "address": "г. Пыть-Ях, Магистральная улица",
+    "city": "Пыть-Ях",
+    "regionId": "RU-KHM",
+    "coordinates": [
+      60.7492072,
+      72.8054361
+    ],
+    "distanceKm": 1.2,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-1621673663",
+    "name": "Сургутнефтегаз АЗС №1",
+    "brand": "Сургутнефтегаз",
+    "address": "г. Пыть-Ях, Мамонтовская улица",
+    "city": "Пыть-Ях",
+    "regionId": "RU-KHM",
+    "coordinates": [
+      60.7588918,
+      72.7670807
+    ],
+    "distanceKm": 1.3,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-1631421645",
+    "name": "Газпромнефть АЗС №410",
+    "brand": "Газпромнефть",
+    "address": "г. Пыть-Ях, Магистральная улица, 82",
+    "city": "Пыть-Ях",
+    "regionId": "RU-KHM",
+    "coordinates": [
+      60.7482099,
+      72.8137896
+    ],
+    "distanceKm": 1.7,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-1652682116",
+    "name": "Сургутнефтегаз АЗС №4",
+    "brand": "Сургутнефтегаз",
+    "address": "г. Пыть-Ях, Магистральная улица",
+    "city": "Пыть-Ях",
+    "regionId": "RU-KHM",
+    "coordinates": [
+      60.7484859,
+      72.8177016
+    ],
+    "distanceKm": 1.9,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-13598250147",
+    "name": "Сургутнефтегаз АЗС №5",
+    "brand": "Сургутнефтегаз",
+    "address": "г. Пыть-Ях, улица Нефтяников",
+    "city": "Пыть-Ях",
+    "regionId": "RU-KHM",
+    "coordinates": [
+      60.7478019,
+      72.8268483
+    ],
+    "distanceKm": 2.4,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-4910696988",
+    "name": "Сургутнефтегаз АЗС №6",
+    "brand": "Сургутнефтегаз",
+    "address": "г. Пыть-Ях, Промышленная улица",
+    "city": "Пыть-Ях",
+    "regionId": "RU-KHM",
+    "coordinates": [
+      60.7486984,
+      72.8470185
+    ],
+    "distanceKm": 3.5,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-1035097794",
+    "name": "ОПТИ АЗС №7",
+    "brand": "ОПТИ",
+    "address": "г. Югорск, Новослободская улица",
+    "city": "Югорск",
+    "regionId": "RU-KHM",
+    "coordinates": [
+      61.3186006,
+      63.3488966
+    ],
+    "distanceKm": 0.2,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-209756307",
+    "name": "Сургутнефтегаз АЗС №10",
+    "brand": "Сургутнефтегаз",
+    "address": "г. Югорск, Славянская улица",
+    "city": "Югорск",
+    "regionId": "RU-KHM",
+    "coordinates": [
+      61.3256621,
+      63.3507514
+    ],
+    "distanceKm": 1,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-6079624386",
+    "name": "Сургутнефтегаз АЗС №9",
+    "brand": "Сургутнефтегаз",
+    "address": "г. Югорск, Югорская улица, 48",
+    "city": "Югорск",
+    "regionId": "RU-KHM",
+    "coordinates": [
+      61.3212848,
+      63.3674221
+    ],
+    "distanceKm": 1.1,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-2198022703",
+    "name": "Лукойл АЗС №86636",
+    "brand": "Лукойл",
+    "address": "г. Югорск, Няганьская улица",
+    "city": "Югорск",
+    "regionId": "RU-KHM",
+    "coordinates": [
+      61.327712,
+      63.3555963
+    ],
+    "distanceKm": 1.3,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-1360051377",
+    "name": "Сургутнефтегаз АЗС №5",
+    "brand": "Сургутнефтегаз",
+    "address": "г. Югорск, Промышленная улица",
+    "city": "Югорск",
+    "regionId": "RU-KHM",
+    "coordinates": [
+      61.3022544,
+      63.3340503
+    ],
+    "distanceKm": 1.8,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-1360051390",
+    "name": "Сургутнефтегаз АЗС №6",
+    "brand": "Сургутнефтегаз",
+    "address": "г. Югорск, Южная улица",
+    "city": "Югорск",
+    "regionId": "RU-KHM",
+    "coordinates": [
+      61.298187,
+      63.3616056
+    ],
+    "distanceKm": 2.1,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-425396300",
+    "name": "Сургутнефтегаз АЗС №1",
+    "brand": "Сургутнефтегаз",
+    "address": "г. Югорск, Промышленная улица",
+    "city": "Югорск",
+    "regionId": "RU-KHM",
+    "coordinates": [
+      61.2970815,
+      63.333493
+    ],
+    "distanceKm": 2.3,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-881256326",
+    "name": "Сургутнефтегаз АЗС №4",
+    "brand": "Сургутнефтегаз",
+    "address": "г. Югорск, Промышленная улица",
+    "city": "Югорск",
+    "regionId": "RU-KHM",
+    "coordinates": [
+      61.2967995,
+      63.3362229
+    ],
+    "distanceKm": 2.3,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-425400527",
+    "name": "Газпромнефть АЗС №494",
+    "brand": "Газпромнефть",
+    "address": "г. Югорск, Кольцевая улица, 1",
+    "city": "Югорск",
+    "regionId": "RU-KHM",
+    "coordinates": [
+      61.3262381,
+      63.30446
+    ],
+    "distanceKm": 2.7,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-425391665",
+    "name": "Сургутнефтегаз АЗС №2",
+    "brand": "Сургутнефтегаз",
+    "address": "г. Югорск, улица Попова",
+    "city": "Югорск",
+    "regionId": "RU-KHM",
+    "coordinates": [
+      61.3099194,
+      63.2991234
+    ],
+    "distanceKm": 2.8,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-3223355477",
+    "name": "Сургутнефтегаз АЗС №5",
+    "brand": "Сургутнефтегаз",
+    "address": "г. Советский, АЗС №5",
+    "city": "Советский",
+    "regionId": "RU-KHM",
+    "coordinates": [
+      61.3761431,
+      63.5744692
+    ],
+    "distanceKm": 1.1,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-1634834612",
+    "name": "Сургутнефтегаз АЗС №4",
+    "brand": "Сургутнефтегаз",
+    "address": "г. Советский, АЗС №4",
+    "city": "Советский",
+    "regionId": "RU-KHM",
+    "coordinates": [
+      61.3625432,
+      63.5873567
+    ],
+    "distanceKm": 1.2,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-3469830599",
+    "name": "Сургутнефтегаз АЗС №6",
+    "brand": "Сургутнефтегаз",
+    "address": "г. Советский, АЗС №6",
+    "city": "Советский",
+    "regionId": "RU-KHM",
+    "coordinates": [
+      61.3771797,
+      63.5705637
+    ],
+    "distanceKm": 1.2,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-7731926210",
+    "name": "Лукойл АЗС №86631",
+    "brand": "Лукойл",
+    "address": "г. Советский, АЗС №86631",
+    "city": "Советский",
+    "regionId": "RU-KHM",
+    "coordinates": [
+      61.3775848,
+      63.5815683
+    ],
+    "distanceKm": 1.5,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-423835550",
+    "name": "Лукойл АЗС №86625",
+    "brand": "Лукойл",
+    "address": "г. Советский, АЗС №86625",
+    "city": "Советский",
+    "regionId": "RU-KHM",
+    "coordinates": [
+      61.3521901,
+      63.5930931
+    ],
+    "distanceKm": 2.1,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-6484258385",
+    "name": "Сургутнефтегаз АЗС №1",
+    "brand": "Сургутнефтегаз",
+    "address": "г. Советский, АЗС №1",
+    "city": "Советский",
+    "regionId": "RU-KHM",
+    "coordinates": [
+      61.3478876,
+      63.5850162
+    ],
+    "distanceKm": 2.3,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-6484248186",
+    "name": "Сургутнефтегаз АЗС №2",
+    "brand": "Сургутнефтегаз",
+    "address": "г. Советский, АЗС №2",
+    "city": "Советский",
+    "regionId": "RU-KHM",
+    "coordinates": [
+      61.3505724,
+      63.593922
+    ],
+    "distanceKm": 2.3,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-576660453",
+    "name": "Лукойл АЗС №86626",
+    "brand": "Лукойл",
+    "address": "г. Советский, АЗС №86626",
+    "city": "Советский",
+    "regionId": "RU-KHM",
+    "coordinates": [
+      61.3594195,
+      63.516941
+    ],
+    "distanceKm": 2.8,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-2125475537",
+    "name": "Сургутнефтегаз АЗС №1",
+    "brand": "Сургутнефтегаз",
+    "address": "г. Белоярский, АЗС №1",
+    "city": "Белоярский",
+    "regionId": "RU-KHM",
+    "coordinates": [
+      63.6882359,
+      66.6447257
+    ],
+    "distanceKm": 3.3,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-3238045914",
+    "name": "Лукойл АЗС №86611",
+    "brand": "Лукойл",
+    "address": "г. Покачи, Пионерная улица, 4",
+    "city": "Покачи",
+    "regionId": "RU-KHM",
+    "coordinates": [
+      61.7415196,
+      75.5823172
+    ],
+    "distanceKm": 0.9,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  }
+]

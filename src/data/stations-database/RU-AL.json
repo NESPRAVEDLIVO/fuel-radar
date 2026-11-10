@@ -1,0 +1,66 @@
+[
+  {
+    "id": "osm-13884212236",
+    "name": "Роснефть АЗС №2",
+    "brand": "Роснефть",
+    "address": "г. Горно-Алтайск, Бийская улица",
+    "city": "Горно-Алтайск",
+    "regionId": "RU-AL",
+    "coordinates": [
+      51.9571093,
+      85.9315739
+    ],
+    "distanceKm": 2,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-87502068",
+    "name": "ОПТИ АЗС №4",
+    "brand": "ОПТИ",
+    "address": "г. Горно-Алтайск, Бийская улица",
+    "city": "Горно-Алтайск",
+    "regionId": "RU-AL",
+    "coordinates": [
+      51.9582201,
+      85.9285697
+    ],
+    "distanceKm": 2.2,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-1246572974",
+    "name": "Татнефть АЗС №2073",
+    "brand": "Татнефть",
+    "address": "г. Горно-Алтайск, Коммунистический проспект",
+    "city": "Горно-Алтайск",
+    "regionId": "RU-AL",
+    "coordinates": [
+      51.9532484,
+      85.9261919
+    ],
+    "distanceKm": 2.4,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-1525468845",
+    "name": "Роснефть АЗС №3",
+    "brand": "Роснефть",
+    "address": "г. Горно-Алтайск, Коммунистический проспект, 83",
+    "city": "Горно-Алтайск",
+    "regionId": "RU-AL",
+    "coordinates": [
+      51.9532651,
+      85.9262497
+    ],
+    "distanceKm": 2.4,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  }
+]

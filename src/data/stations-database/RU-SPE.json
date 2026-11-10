@@ -1,0 +1,7810 @@
+[
+  {
+    "id": "osm-71508212",
+    "name": "Лукойл АЗС №100",
+    "brand": "Лукойл",
+    "address": "г. Санкт-Петербург, проспект Добролюбова, 20 к6",
+    "city": "Санкт-Петербург",
+    "regionId": "RU-SPE",
+    "coordinates": [
+      59.9497466,
+      30.288538
+    ],
+    "distanceKm": 1.6,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-82509568",
+    "name": "Роснефть АЗС №404",
+    "brand": "Роснефть",
+    "address": "г. Санкт-Петербург, Левашовский проспект, 19",
+    "city": "Санкт-Петербург",
+    "regionId": "RU-SPE",
+    "coordinates": [
+      59.9669988,
+      30.2838823
+    ],
+    "distanceKm": 2.6,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-158544003",
+    "name": "Татнефть АЗС №433",
+    "brand": "Татнефть",
+    "address": "г. Санкт-Петербург, Нейшлотский переулок, 12",
+    "city": "Санкт-Петербург",
+    "regionId": "RU-SPE",
+    "coordinates": [
+      59.9679576,
+      30.3504204
+    ],
+    "distanceKm": 2.7,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-643164217",
+    "name": "Роснефть АЗС №304",
+    "brand": "Роснефть",
+    "address": "г. Санкт-Петербург, АЗС №304",
+    "city": "Санкт-Петербург",
+    "regionId": "RU-SPE",
+    "coordinates": [
+      59.9268069,
+      30.2982211
+    ],
+    "distanceKm": 2.8,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-1245401765",
+    "name": "Сургутнефтегаз АЗС №АЗК-2",
+    "brand": "Сургутнефтегаз",
+    "address": "г. Санкт-Петербург, АЗС №АЗК-2",
+    "city": "Санкт-Петербург",
+    "regionId": "RU-SPE",
+    "coordinates": [
+      59.970461,
+      30.2851762
+    ],
+    "distanceKm": 2.9,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-8395261061",
+    "name": "АЗС АЗС №28",
+    "brand": "АЗС",
+    "address": "г. Санкт-Петербург, Уральская улица, 8Б",
+    "city": "Санкт-Петербург",
+    "regionId": "RU-SPE",
+    "coordinates": [
+      59.9523947,
+      30.2624625
+    ],
+    "distanceKm": 3,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-136930878",
+    "name": "Лукойл АЗС №154",
+    "brand": "Лукойл",
+    "address": "г. Санкт-Петербург, Железноводская улица, 1А",
+    "city": "Санкт-Петербург",
+    "regionId": "RU-SPE",
+    "coordinates": [
+      59.9528811,
+      30.2619051
+    ],
+    "distanceKm": 3.1,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-94582820",
+    "name": "Роснефть АЗС №468",
+    "brand": "Роснефть",
+    "address": "г. Санкт-Петербург, Аптекарская набережная, 16",
+    "city": "Санкт-Петербург",
+    "regionId": "RU-SPE",
+    "coordinates": [
+      59.9773566,
+      30.3210462
+    ],
+    "distanceKm": 3.1,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-184987655",
+    "name": "Лукойл АЗС №231",
+    "brand": "Лукойл",
+    "address": "г. Санкт-Петербург, АЗС №231",
+    "city": "Санкт-Петербург",
+    "regionId": "RU-SPE",
+    "coordinates": [
+      59.9771495,
+      30.3276822
+    ],
+    "distanceKm": 3.1,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-14209399907",
+    "name": "АЗС АЗС №33",
+    "brand": "АЗС",
+    "address": "г. Санкт-Петербург, Выборгская набережная, 57 к1",
+    "city": "Санкт-Петербург",
+    "regionId": "RU-SPE",
+    "coordinates": [
+      59.9781737,
+      30.3272666
+    ],
+    "distanceKm": 3.2,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-109742250",
+    "name": "Лукойл АЗС №196",
+    "brand": "Лукойл",
+    "address": "г. Санкт-Петербург, 19-я линия В.О., 24",
+    "city": "Санкт-Петербург",
+    "regionId": "RU-SPE",
+    "coordinates": [
+      59.9388493,
+      30.262529
+    ],
+    "distanceKm": 3.3,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-204145396",
+    "name": "Лукойл АЗС №78179",
+    "brand": "Лукойл",
+    "address": "г. Санкт-Петербург, Арсенальная улица, 68",
+    "city": "Санкт-Петербург",
+    "regionId": "RU-SPE",
+    "coordinates": [
+      59.9649134,
+      30.3671657
+    ],
+    "distanceKm": 3.3,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-137045678",
+    "name": "Роснефть АЗС №305",
+    "brand": "Роснефть",
+    "address": "г. Санкт-Петербург, набережная реки Смоленки, 27А",
+    "city": "Санкт-Петербург",
+    "regionId": "RU-SPE",
+    "coordinates": [
+      59.9479159,
+      30.2566303
+    ],
+    "distanceKm": 3.4,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-5110970283",
+    "name": "АЗС АЗС №27",
+    "brand": "АЗС",
+    "address": "г. Санкт-Петербург, АЗС №27",
+    "city": "Санкт-Петербург",
+    "regionId": "RU-SPE",
+    "coordinates": [
+      59.955052,
+      30.2542072
+    ],
+    "distanceKm": 3.5,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-51205766",
+    "name": "Лукойл АЗС №235",
+    "brand": "Лукойл",
+    "address": "г. Санкт-Петербург, Литовская улица, 5 к2",
+    "city": "Санкт-Петербург",
+    "regionId": "RU-SPE",
+    "coordinates": [
+      59.9774705,
+      30.3469854
+    ],
+    "distanceKm": 3.5,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-123338815",
+    "name": "Роснефть АЗС №367",
+    "brand": "Роснефть",
+    "address": "г. Санкт-Петербург, Минеральная улица, 16",
+    "city": "Санкт-Петербург",
+    "regionId": "RU-SPE",
+    "coordinates": [
+      59.9652128,
+      30.3722586
+    ],
+    "distanceKm": 3.5,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-203672089",
+    "name": "Лукойл АЗС №195",
+    "brand": "Лукойл",
+    "address": "г. Санкт-Петербург, Средний проспект В.О., 82 к2",
+    "city": "Санкт-Петербург",
+    "regionId": "RU-SPE",
+    "coordinates": [
+      59.9364539,
+      30.2567928
+    ],
+    "distanceKm": 3.7,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-30196953",
+    "name": "Роснефть АЗС №318",
+    "brand": "Роснефть",
+    "address": "г. Санкт-Петербург, Таврический переулок, 13",
+    "city": "Санкт-Петербург",
+    "regionId": "RU-SPE",
+    "coordinates": [
+      59.9502137,
+      30.3844141
+    ],
+    "distanceKm": 3.8,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-118861731",
+    "name": "Лукойл АЗС №73",
+    "brand": "Лукойл",
+    "address": "г. Санкт-Петербург, переулок Декабристов, 9",
+    "city": "Санкт-Петербург",
+    "regionId": "RU-SPE",
+    "coordinates": [
+      59.9556537,
+      30.2481827
+    ],
+    "distanceKm": 3.9,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-96432674",
+    "name": "Teboil АЗС №232",
+    "brand": "Teboil",
+    "address": "г. Санкт-Петербург, Белоостровская улица, 8",
+    "city": "Санкт-Петербург",
+    "regionId": "RU-SPE",
+    "coordinates": [
+      59.9854147,
+      30.3267531
+    ],
+    "distanceKm": 4,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-180019568",
+    "name": "Лукойл АЗС №245",
+    "brand": "Лукойл",
+    "address": "г. Санкт-Петербург, Свердловская набережная, 9",
+    "city": "Санкт-Петербург",
+    "regionId": "RU-SPE",
+    "coordinates": [
+      59.9595435,
+      30.385903
+    ],
+    "distanceKm": 4,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-12941595058",
+    "name": "Татнефть АЗС №29",
+    "brand": "Татнефть",
+    "address": "г. Санкт-Петербург, АЗС №29",
+    "city": "Санкт-Петербург",
+    "regionId": "RU-SPE",
+    "coordinates": [
+      59.9387669,
+      30.2463847
+    ],
+    "distanceKm": 4.1,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-473543503",
+    "name": "Татнефть АЗС №534",
+    "brand": "Татнефть",
+    "address": "г. Санкт-Петербург, Средний проспект В.О., 91 к2",
+    "city": "Санкт-Петербург",
+    "regionId": "RU-SPE",
+    "coordinates": [
+      59.9351877,
+      30.2501944
+    ],
+    "distanceKm": 4.1,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-1095387230",
+    "name": "Роснефть АЗС №104",
+    "brand": "Роснефть",
+    "address": "г. Санкт-Петербург, АЗС №104",
+    "city": "Санкт-Петербург",
+    "regionId": "RU-SPE",
+    "coordinates": [
+      59.939068,
+      30.2455716
+    ],
+    "distanceKm": 4.1,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-85426981",
+    "name": "Роснефть АЗС №380",
+    "brand": "Роснефть",
+    "address": "г. Санкт-Петербург, проспект КИМа, 32",
+    "city": "Санкт-Петербург",
+    "regionId": "RU-SPE",
+    "coordinates": [
+      59.955537,
+      30.2415169
+    ],
+    "distanceKm": 4.2,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-60227860",
+    "name": "Роснефть АЗС №465",
+    "brand": "Роснефть",
+    "address": "г. Санкт-Петербург, Миргородская улица, 1а литА",
+    "city": "Санкт-Петербург",
+    "regionId": "RU-SPE",
+    "coordinates": [
+      59.9248702,
+      30.3719461
+    ],
+    "distanceKm": 4.2,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-100755440",
+    "name": "Роснефть АЗС №310",
+    "brand": "Роснефть",
+    "address": "г. Санкт-Петербург, набережная реки Фонтанки, 156А литЗ",
+    "city": "Санкт-Петербург",
+    "regionId": "RU-SPE",
+    "coordinates": [
+      59.9157645,
+      30.2808167
+    ],
+    "distanceKm": 4.3,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-59853670",
+    "name": "Роснефть АЗС №352",
+    "brand": "Роснефть",
+    "address": "г. Санкт-Петербург, Полюстровский проспект, 73",
+    "city": "Санкт-Петербург",
+    "regionId": "RU-SPE",
+    "coordinates": [
+      59.9798912,
+      30.3673443
+    ],
+    "distanceKm": 4.4,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-10605980726",
+    "name": "Газпромнефть АЗС №124",
+    "brand": "Газпромнефть",
+    "address": "г. Санкт-Петербург, Земледельческая улица, 5А",
+    "city": "Санкт-Петербург",
+    "regionId": "RU-SPE",
+    "coordinates": [
+      59.9898447,
+      30.325743
+    ],
+    "distanceKm": 4.5,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-72030372",
+    "name": "Лукойл АЗС №78092",
+    "brand": "Лукойл",
+    "address": "г. Санкт-Петербург, Херсонский проезд, 4",
+    "city": "Санкт-Петербург",
+    "regionId": "RU-SPE",
+    "coordinates": [
+      59.9288699,
+      30.3860508
+    ],
+    "distanceKm": 4.5,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-93663067",
+    "name": "Teboil АЗС №233",
+    "brand": "Teboil",
+    "address": "г. Санкт-Петербург, Торжковская улица, 19",
+    "city": "Санкт-Петербург",
+    "regionId": "RU-SPE",
+    "coordinates": [
+      59.9916023,
+      30.3199901
+    ],
+    "distanceKm": 4.6,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-13266922076",
+    "name": "Татнефть АЗС №437",
+    "brand": "Татнефть",
+    "address": "г. Санкт-Петербург, АЗС №437",
+    "city": "Санкт-Петербург",
+    "regionId": "RU-SPE",
+    "coordinates": [
+      59.9081065,
+      30.3039813
+    ],
+    "distanceKm": 4.7,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-98052262",
+    "name": "Газпромнефть АЗС №123",
+    "brand": "Газпромнефть",
+    "address": "г. Санкт-Петербург, улица Циолковского, 18 литЯ",
+    "city": "Санкт-Петербург",
+    "regionId": "RU-SPE",
+    "coordinates": [
+      59.9098422,
+      30.2893688
+    ],
+    "distanceKm": 4.7,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-32901670",
+    "name": "Лукойл АЗС №218",
+    "brand": "Лукойл",
+    "address": "г. Санкт-Петербург, набережная Обводного канала, 34",
+    "city": "Санкт-Петербург",
+    "regionId": "RU-SPE",
+    "coordinates": [
+      59.9133622,
+      30.3586528
+    ],
+    "distanceKm": 4.7,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-71089303",
+    "name": "Лукойл АЗС №165",
+    "brand": "Лукойл",
+    "address": "г. Санкт-Петербург, Большой Сампсониевский проспект, 89",
+    "city": "Санкт-Петербург",
+    "regionId": "RU-SPE",
+    "coordinates": [
+      59.9913196,
+      30.3331579
+    ],
+    "distanceKm": 4.7,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-102268914",
+    "name": "Лукойл АЗС №78071",
+    "brand": "Лукойл",
+    "address": "г. Санкт-Петербург, Замшина улица, 2",
+    "city": "Санкт-Петербург",
+    "regionId": "RU-SPE",
+    "coordinates": [
+      59.96782,
+      30.3928481
+    ],
+    "distanceKm": 4.7,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-60767825",
+    "name": "Teboil АЗС №250",
+    "brand": "Teboil",
+    "address": "г. Санкт-Петербург, проспект Маршала Блюхера, 2 к1",
+    "city": "Санкт-Петербург",
+    "regionId": "RU-SPE",
+    "coordinates": [
+      59.986952,
+      30.3587252
+    ],
+    "distanceKm": 4.7,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-12941595057",
+    "name": "Татнефть АЗС №352",
+    "brand": "Татнефть",
+    "address": "г. Санкт-Петербург, АЗС №352",
+    "city": "Санкт-Петербург",
+    "regionId": "RU-SPE",
+    "coordinates": [
+      59.9865509,
+      30.3623371
+    ],
+    "distanceKm": 4.8,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-154385899",
+    "name": "Лукойл АЗС №78115",
+    "brand": "Лукойл",
+    "address": "г. Санкт-Петербург, Синопская набережная, 12",
+    "city": "Санкт-Петербург",
+    "regionId": "RU-SPE",
+    "coordinates": [
+      59.9270239,
+      30.3888322
+    ],
+    "distanceKm": 4.8,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-151815007",
+    "name": "Лукойл АЗС №187",
+    "brand": "Лукойл",
+    "address": "г. Санкт-Петербург, Полюстровский проспект, 93",
+    "city": "Санкт-Петербург",
+    "regionId": "RU-SPE",
+    "coordinates": [
+      59.9890307,
+      30.3540757
+    ],
+    "distanceKm": 4.8,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-13763567901",
+    "name": "Газпромнефть АЗС №22",
+    "brand": "Газпромнефть",
+    "address": "г. Санкт-Петербург, АЗС №22",
+    "city": "Санкт-Петербург",
+    "regionId": "RU-SPE",
+    "coordinates": [
+      59.9386035,
+      30.2318566
+    ],
+    "distanceKm": 4.9,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-1212223423",
+    "name": "АЗС АЗС №184",
+    "brand": "АЗС",
+    "address": "г. Санкт-Петербург, Малый проспект В.О., 79",
+    "city": "Санкт-Петербург",
+    "regionId": "RU-SPE",
+    "coordinates": [
+      59.938447,
+      30.23183
+    ],
+    "distanceKm": 4.9,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-95947984",
+    "name": "АЗС АЗС №234",
+    "brand": "АЗС",
+    "address": "г. Санкт-Петербург, АЗС №234",
+    "city": "Санкт-Петербург",
+    "regionId": "RU-SPE",
+    "coordinates": [
+      59.993485,
+      30.3274375
+    ],
+    "distanceKm": 4.9,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-154228710",
+    "name": "Роснефть АЗС №106",
+    "brand": "Роснефть",
+    "address": "г. Санкт-Петербург, улица Карбышева, 5",
+    "city": "Санкт-Петербург",
+    "regionId": "RU-SPE",
+    "coordinates": [
+      59.9912463,
+      30.349146
+    ],
+    "distanceKm": 4.9,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-60136752",
+    "name": "Татнефть АЗС №440",
+    "brand": "Татнефть",
+    "address": "г. Санкт-Петербург, Лабораторная улица, 19",
+    "city": "Санкт-Петербург",
+    "regionId": "RU-SPE",
+    "coordinates": [
+      59.978666,
+      30.3825668
+    ],
+    "distanceKm": 4.9,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-11753667113",
+    "name": "АЗС АЗС №31",
+    "brand": "АЗС",
+    "address": "г. Санкт-Петербург, АЗС №31",
+    "city": "Санкт-Петербург",
+    "regionId": "RU-SPE",
+    "coordinates": [
+      59.9109787,
+      30.3600968
+    ],
+    "distanceKm": 5,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-128448735",
+    "name": "Лукойл АЗС №98",
+    "brand": "Лукойл",
+    "address": "г. Санкт-Петербург, Кожевенная линия, 43",
+    "city": "Санкт-Петербург",
+    "regionId": "RU-SPE",
+    "coordinates": [
+      59.9265182,
+      30.2408442
+    ],
+    "distanceKm": 5,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-197366392",
+    "name": "Татнефть АЗС №344",
+    "brand": "Татнефть",
+    "address": "г. Санкт-Петербург, Малоохтинский проспект, 59",
+    "city": "Санкт-Петербург",
+    "regionId": "RU-SPE",
+    "coordinates": [
+      59.9306306,
+      30.4001834
+    ],
+    "distanceKm": 5.1,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-94059237",
+    "name": "Роснефть АЗС №108",
+    "brand": "Роснефть",
+    "address": "г. Санкт-Петербург, Малоохтинская набережная, 16",
+    "city": "Санкт-Петербург",
+    "regionId": "RU-SPE",
+    "coordinates": [
+      59.9346711,
+      30.4023504
+    ],
+    "distanceKm": 5.1,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-118523906",
+    "name": "Лукойл АЗС №96",
+    "brand": "Лукойл",
+    "address": "г. Санкт-Петербург, Свердловская набережная, 58 к4",
+    "city": "Санкт-Петербург",
+    "regionId": "RU-SPE",
+    "coordinates": [
+      59.9548994,
+      30.4077256
+    ],
+    "distanceKm": 5.1,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-61227079",
+    "name": "Газпромнефть АЗС №144",
+    "brand": "Газпромнефть",
+    "address": "г. Санкт-Петербург, Пискарёвский проспект, 4 литЦ",
+    "city": "Санкт-Петербург",
+    "regionId": "RU-SPE",
+    "coordinates": [
+      59.9605664,
+      30.4066002
+    ],
+    "distanceKm": 5.1,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-60136737",
+    "name": "Татнефть АЗС №535",
+    "brand": "Татнефть",
+    "address": "г. Санкт-Петербург, Лабораторный проспект, 21",
+    "city": "Санкт-Петербург",
+    "regionId": "RU-SPE",
+    "coordinates": [
+      59.9801706,
+      30.3845745
+    ],
+    "distanceKm": 5.1,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-13364384637",
+    "name": "Роснефть АЗС №ПЗС 907 \"Морская - 2\"",
+    "brand": "Роснефть",
+    "address": "г. Санкт-Петербург, АЗС №ПЗС 907 \"Морская - 2\"",
+    "city": "Санкт-Петербург",
+    "regionId": "RU-SPE",
+    "coordinates": [
+      59.9276853,
+      30.2341992
+    ],
+    "distanceKm": 5.2,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-123722959",
+    "name": "Роснефть АЗС №312",
+    "brand": "Роснефть",
+    "address": "г. Санкт-Петербург, Днепропетровская улица, 20",
+    "city": "Санкт-Петербург",
+    "regionId": "RU-SPE",
+    "coordinates": [
+      59.9074289,
+      30.3559943
+    ],
+    "distanceKm": 5.2,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-154241961",
+    "name": "АЗС АЗС №395",
+    "brand": "АЗС",
+    "address": "г. Санкт-Петербург, АЗС №395",
+    "city": "Санкт-Петербург",
+    "regionId": "RU-SPE",
+    "coordinates": [
+      59.9922562,
+      30.3545741
+    ],
+    "distanceKm": 5.2,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-154259279",
+    "name": "Газпромнефть АЗС №2",
+    "brand": "Газпромнефть",
+    "address": "г. Санкт-Петербург, Кушелевская дорога, 8",
+    "city": "Санкт-Петербург",
+    "regionId": "RU-SPE",
+    "coordinates": [
+      59.9886402,
+      30.3680292
+    ],
+    "distanceKm": 5.2,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-82293329",
+    "name": "Лукойл АЗС №78075",
+    "brand": "Лукойл",
+    "address": "г. Санкт-Петербург, улица Генерала Хрулёва, 2",
+    "city": "Санкт-Петербург",
+    "regionId": "RU-SPE",
+    "coordinates": [
+      59.9957117,
+      30.2985925
+    ],
+    "distanceKm": 5.2,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-8905542547",
+    "name": "АЗС АЗС №32",
+    "brand": "АЗС",
+    "address": "г. Санкт-Петербург, Глухоозёрское шоссе",
+    "city": "Санкт-Петербург",
+    "regionId": "RU-SPE",
+    "coordinates": [
+      59.9131422,
+      30.376178
+    ],
+    "distanceKm": 5.3,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-104140108",
+    "name": "Лукойл АЗС №53",
+    "brand": "Лукойл",
+    "address": "г. Санкт-Петербург, улица Розенштейна, 37",
+    "city": "Санкт-Петербург",
+    "regionId": "RU-SPE",
+    "coordinates": [
+      59.9043987,
+      30.2866409
+    ],
+    "distanceKm": 5.3,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-82293336",
+    "name": "Роснефть АЗС №408",
+    "brand": "Роснефть",
+    "address": "г. Санкт-Петербург, улица Генерала Хрулёва, 14",
+    "city": "Санкт-Петербург",
+    "regionId": "RU-SPE",
+    "coordinates": [
+      59.9941625,
+      30.2831709
+    ],
+    "distanceKm": 5.3,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-72607959",
+    "name": "Лукойл АЗС №69",
+    "brand": "Лукойл",
+    "address": "г. Санкт-Петербург, Черниговская улица, 25",
+    "city": "Санкт-Петербург",
+    "regionId": "RU-SPE",
+    "coordinates": [
+      59.9033818,
+      30.3370503
+    ],
+    "distanceKm": 5.3,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-180120782",
+    "name": "Teboil АЗС №219",
+    "brand": "Teboil",
+    "address": "г. Санкт-Петербург, Глухоозёрское шоссе",
+    "city": "Санкт-Петербург",
+    "regionId": "RU-SPE",
+    "coordinates": [
+      59.9127766,
+      30.3756602
+    ],
+    "distanceKm": 5.3,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-797418265",
+    "name": "Teboil АЗС №240",
+    "brand": "Teboil",
+    "address": "г. Санкт-Петербург, Новороссийская улица, 15",
+    "city": "Санкт-Петербург",
+    "regionId": "RU-SPE",
+    "coordinates": [
+      59.9939941,
+      30.3546574
+    ],
+    "distanceKm": 5.3,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-490545062",
+    "name": "Teboil АЗС №204",
+    "brand": "Teboil",
+    "address": "г. Санкт-Петербург, Стародеревенская улица, 1",
+    "city": "Санкт-Петербург",
+    "regionId": "RU-SPE",
+    "coordinates": [
+      59.9842316,
+      30.2443471
+    ],
+    "distanceKm": 5.5,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-77722621",
+    "name": "Татнефть АЗС №66",
+    "brand": "Татнефть",
+    "address": "г. Санкт-Петербург, улица Савушкина, 87",
+    "city": "Санкт-Петербург",
+    "regionId": "RU-SPE",
+    "coordinates": [
+      59.9847661,
+      30.247445
+    ],
+    "distanceKm": 5.5,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-82111043",
+    "name": "Лукойл АЗС №189",
+    "brand": "Лукойл",
+    "address": "г. Санкт-Петербург, Полевая Сабировская улица, 48 к2",
+    "city": "Санкт-Петербург",
+    "regionId": "RU-SPE",
+    "coordinates": [
+      59.9943969,
+      30.2727679
+    ],
+    "distanceKm": 5.5,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-203026870",
+    "name": "Лукойл АЗС №124",
+    "brand": "Лукойл",
+    "address": "г. Санкт-Петербург, Кушелевская дорога, 18",
+    "city": "Санкт-Петербург",
+    "regionId": "RU-SPE",
+    "coordinates": [
+      59.9905768,
+      30.3727743
+    ],
+    "distanceKm": 5.5,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-86163444",
+    "name": "Роснефть АЗС №120",
+    "brand": "Роснефть",
+    "address": "г. Санкт-Петербург, Коломяжский проспект, 13 к7",
+    "city": "Санкт-Петербург",
+    "regionId": "RU-SPE",
+    "coordinates": [
+      59.9989798,
+      30.3002834
+    ],
+    "distanceKm": 5.5,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-203503963",
+    "name": "Лукойл АЗС №78072",
+    "brand": "Лукойл",
+    "address": "г. Санкт-Петербург, Бумажная улица, 13",
+    "city": "Санкт-Петербург",
+    "regionId": "RU-SPE",
+    "coordinates": [
+      59.9059104,
+      30.2680645
+    ],
+    "distanceKm": 5.6,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-59455547",
+    "name": "Лукойл АЗС №78008",
+    "brand": "Лукойл",
+    "address": "г. Санкт-Петербург, Кушелевская дорога, 9",
+    "city": "Санкт-Петербург",
+    "regionId": "RU-SPE",
+    "coordinates": [
+      59.9906282,
+      30.3767095
+    ],
+    "distanceKm": 5.6,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-86019568",
+    "name": "Лукойл АЗС №126",
+    "brand": "Лукойл",
+    "address": "г. Санкт-Петербург, проспект Шаумяна, 15",
+    "city": "Санкт-Петербург",
+    "regionId": "RU-SPE",
+    "coordinates": [
+      59.9377423,
+      30.4148913
+    ],
+    "distanceKm": 5.6,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-12941595070",
+    "name": "Татнефть АЗС №442",
+    "brand": "Татнефть",
+    "address": "г. Санкт-Петербург, АЗС №442",
+    "city": "Санкт-Петербург",
+    "regionId": "RU-SPE",
+    "coordinates": [
+      60.0015162,
+      30.3140095
+    ],
+    "distanceKm": 5.7,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-72607963",
+    "name": "Лукойл АЗС №94",
+    "brand": "Лукойл",
+    "address": "г. Санкт-Петербург, Лиговский проспект, 246 литТ",
+    "city": "Санкт-Петербург",
+    "regionId": "RU-SPE",
+    "coordinates": [
+      59.8996115,
+      30.3390821
+    ],
+    "distanceKm": 5.7,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-1198994142",
+    "name": "Сургутнефтегаз АЗС №26",
+    "brand": "Сургутнефтегаз",
+    "address": "г. Санкт-Петербург, Балтийская улица, 43 литА",
+    "city": "Санкт-Петербург",
+    "regionId": "RU-SPE",
+    "coordinates": [
+      59.8994684,
+      30.2885312
+    ],
+    "distanceKm": 5.8,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-94233704",
+    "name": "АЗС АЗС №№8",
+    "brand": "АЗС",
+    "address": "г. Санкт-Петербург, АЗС №№8",
+    "city": "Санкт-Петербург",
+    "regionId": "RU-SPE",
+    "coordinates": [
+      59.992143,
+      30.2547625
+    ],
+    "distanceKm": 5.8,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-127409583",
+    "name": "Teboil АЗС №255",
+    "brand": "Teboil",
+    "address": "г. Санкт-Петербург, проспект Маршала Блюхера, 39",
+    "city": "Санкт-Петербург",
+    "regionId": "RU-SPE",
+    "coordinates": [
+      59.9756594,
+      30.4063724
+    ],
+    "distanceKm": 5.8,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-82111052",
+    "name": "Teboil АЗС №361",
+    "brand": "Teboil",
+    "address": "г. Санкт-Петербург, Богатырский проспект, 12 к2",
+    "city": "Санкт-Петербург",
+    "regionId": "RU-SPE",
+    "coordinates": [
+      59.9977262,
+      30.2744862
+    ],
+    "distanceKm": 5.8,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-12941595063",
+    "name": "Татнефть АЗС №3",
+    "brand": "Татнефть",
+    "address": "г. Санкт-Петербург, АЗС №3",
+    "city": "Санкт-Петербург",
+    "regionId": "RU-SPE",
+    "coordinates": [
+      59.8971057,
+      30.3196333
+    ],
+    "distanceKm": 5.9,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-151731090",
+    "name": "Роснефть АЗС №121",
+    "brand": "Роснефть",
+    "address": "г. Санкт-Петербург, Пискарёвский проспект, 27 к1",
+    "city": "Санкт-Петербург",
+    "regionId": "RU-SPE",
+    "coordinates": [
+      59.9717066,
+      30.4140809
+    ],
+    "distanceKm": 5.9,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-372849248",
+    "name": "Газпромнефть АЗС №22",
+    "brand": "Газпромнефть",
+    "address": "г. Санкт-Петербург, АЗС №22",
+    "city": "Санкт-Петербург",
+    "regionId": "RU-SPE",
+    "coordinates": [
+      59.9978993,
+      30.2690811
+    ],
+    "distanceKm": 5.9,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-77722626",
+    "name": "Роснефть АЗС №330",
+    "brand": "Роснефть",
+    "address": "г. Санкт-Петербург, Приморский проспект, 56",
+    "city": "Санкт-Петербург",
+    "regionId": "RU-SPE",
+    "coordinates": [
+      59.9831883,
+      30.2312386
+    ],
+    "distanceKm": 6,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-44888711",
+    "name": "Лукойл АЗС №41",
+    "brand": "Лукойл",
+    "address": "г. Санкт-Петербург, Пискарёвский проспект, 30",
+    "city": "Санкт-Петербург",
+    "regionId": "RU-SPE",
+    "coordinates": [
+      59.9744868,
+      30.4136918
+    ],
+    "distanceKm": 6,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-186778656",
+    "name": "Лукойл АЗС №191",
+    "brand": "Лукойл",
+    "address": "г. Санкт-Петербург, улица Швецова, 31",
+    "city": "Санкт-Петербург",
+    "regionId": "RU-SPE",
+    "coordinates": [
+      59.8970281,
+      30.2888522
+    ],
+    "distanceKm": 6.1,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-70418445",
+    "name": "Роснефть АЗС №355",
+    "brand": "Роснефть",
+    "address": "г. Санкт-Петербург, АЗС №355",
+    "city": "Санкт-Петербург",
+    "regionId": "RU-SPE",
+    "coordinates": [
+      59.9694148,
+      30.4182137
+    ],
+    "distanceKm": 6.1,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-209242696",
+    "name": "Газпромнефть АЗС №30",
+    "brand": "Газпромнефть",
+    "address": "г. Санкт-Петербург, улица Маршала Говорова, 41",
+    "city": "Санкт-Петербург",
+    "regionId": "RU-SPE",
+    "coordinates": [
+      59.8963576,
+      30.2882243
+    ],
+    "distanceKm": 6.2,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-123338845",
+    "name": "Роснефть АЗС №332",
+    "brand": "Роснефть",
+    "address": "г. Санкт-Петербург, проспект Непокорённых, 15",
+    "city": "Санкт-Петербург",
+    "regionId": "RU-SPE",
+    "coordinates": [
+      59.9953224,
+      30.3805779
+    ],
+    "distanceKm": 6.2,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-257557236",
+    "name": "АЗС АЗС №36",
+    "brand": "АЗС",
+    "address": "г. Санкт-Петербург, проспект Непокорённых, 51",
+    "city": "Санкт-Петербург",
+    "regionId": "RU-SPE",
+    "coordinates": [
+      59.9932193,
+      30.3909554
+    ],
+    "distanceKm": 6.3,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-14209399908",
+    "name": "АЗС АЗС №67",
+    "brand": "АЗС",
+    "address": "г. Санкт-Петербург, улица Оптиков, 1 к2",
+    "city": "Санкт-Петербург",
+    "regionId": "RU-SPE",
+    "coordinates": [
+      59.9964674,
+      30.2509202
+    ],
+    "distanceKm": 6.3,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-56150483",
+    "name": "Лукойл АЗС №178",
+    "brand": "Лукойл",
+    "address": "г. Санкт-Петербург, Шотландская улица, 14",
+    "city": "Санкт-Петербург",
+    "regionId": "RU-SPE",
+    "coordinates": [
+      59.9089928,
+      30.2395324
+    ],
+    "distanceKm": 6.3,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-77722647",
+    "name": "Газпромнефть АЗС №133",
+    "brand": "Газпромнефть",
+    "address": "г. Санкт-Петербург, улица Савушкина, 110",
+    "city": "Санкт-Петербург",
+    "regionId": "RU-SPE",
+    "coordinates": [
+      59.9848942,
+      30.2286062
+    ],
+    "distanceKm": 6.3,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-14209399909",
+    "name": "АЗС АЗС №69",
+    "brand": "АЗС",
+    "address": "г. Санкт-Петербург, Коломяжский проспект, 19",
+    "city": "Санкт-Петербург",
+    "regionId": "RU-SPE",
+    "coordinates": [
+      60.0068986,
+      30.2978408
+    ],
+    "distanceKm": 6.4,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-362291201",
+    "name": "Роснефть АЗС №368",
+    "brand": "Роснефть",
+    "address": "г. Санкт-Петербург, Смоляная улица, 11",
+    "city": "Санкт-Петербург",
+    "regionId": "RU-SPE",
+    "coordinates": [
+      59.9076016,
+      30.3940239
+    ],
+    "distanceKm": 6.4,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-339979996",
+    "name": "Роснефть АЗС №101",
+    "brand": "Роснефть",
+    "address": "г. Санкт-Петербург, проспект Непокорённых, 53",
+    "city": "Санкт-Петербург",
+    "regionId": "RU-SPE",
+    "coordinates": [
+      59.9938176,
+      30.3916121
+    ],
+    "distanceKm": 6.4,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-31368536",
+    "name": "Татнефть АЗС №647",
+    "brand": "Татнефть",
+    "address": "г. Санкт-Петербург, АЗС №647",
+    "city": "Санкт-Петербург",
+    "regionId": "RU-SPE",
+    "coordinates": [
+      59.9968997,
+      30.2505458
+    ],
+    "distanceKm": 6.4,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-86055413",
+    "name": "Лукойл АЗС №301",
+    "brand": "Лукойл",
+    "address": "г. Санкт-Петербург, Магнитогорская улица, 34",
+    "city": "Санкт-Петербург",
+    "regionId": "RU-SPE",
+    "coordinates": [
+      59.9406584,
+      30.4327303
+    ],
+    "distanceKm": 6.5,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-53279126",
+    "name": "АЗС АЗС №315",
+    "brand": "АЗС",
+    "address": "г. Санкт-Петербург, Партизанская улица, 11",
+    "city": "Санкт-Петербург",
+    "regionId": "RU-SPE",
+    "coordinates": [
+      59.9471511,
+      30.4337159
+    ],
+    "distanceKm": 6.5,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-12941595060",
+    "name": "Татнефть АЗС №432",
+    "brand": "Татнефть",
+    "address": "г. Санкт-Петербург, АЗС №432",
+    "city": "Санкт-Петербург",
+    "regionId": "RU-SPE",
+    "coordinates": [
+      59.9527552,
+      30.43558
+    ],
+    "distanceKm": 6.6,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-53279128",
+    "name": "Роснефть АЗС №302",
+    "brand": "Роснефть",
+    "address": "г. Санкт-Петербург, Партизанская улица, 17А",
+    "city": "Санкт-Петербург",
+    "regionId": "RU-SPE",
+    "coordinates": [
+      59.9473427,
+      30.434963
+    ],
+    "distanceKm": 6.6,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-188452416",
+    "name": "Роснефть АЗС №354",
+    "brand": "Роснефть",
+    "address": "г. Санкт-Петербург, АЗС №354",
+    "city": "Санкт-Петербург",
+    "regionId": "RU-SPE",
+    "coordinates": [
+      59.9165489,
+      30.4171101
+    ],
+    "distanceKm": 6.7,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-180373446",
+    "name": "Роснефть АЗС №353",
+    "brand": "Роснефть",
+    "address": "г. Санкт-Петербург, Хрустальная улица, 22А",
+    "city": "Санкт-Петербург",
+    "regionId": "RU-SPE",
+    "coordinates": [
+      59.9074139,
+      30.404859
+    ],
+    "distanceKm": 6.8,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-1533676503",
+    "name": "Газпромнефть АЗС №151",
+    "brand": "Газпромнефть",
+    "address": "г. Санкт-Петербург, АЗС №151",
+    "city": "Санкт-Петербург",
+    "regionId": "RU-SPE",
+    "coordinates": [
+      59.891015,
+      30.2806018
+    ],
+    "distanceKm": 6.9,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-102163219",
+    "name": "Роснефть АЗС №473",
+    "brand": "Роснефть",
+    "address": "г. Санкт-Петербург, АЗС №473",
+    "city": "Санкт-Петербург",
+    "regionId": "RU-SPE",
+    "coordinates": [
+      59.8906931,
+      30.2800342
+    ],
+    "distanceKm": 6.9,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-132828322",
+    "name": "Роснефть АЗС №301",
+    "brand": "Роснефть",
+    "address": "г. Санкт-Петербург, Волковский проспект, 61",
+    "city": "Санкт-Петербург",
+    "regionId": "RU-SPE",
+    "coordinates": [
+      59.8907619,
+      30.3545822
+    ],
+    "distanceKm": 6.9,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-52461150",
+    "name": "Роснефть АЗС №425",
+    "brand": "Роснефть",
+    "address": "г. Санкт-Петербург, Дальневосточный проспект, 1А",
+    "city": "Санкт-Петербург",
+    "regionId": "RU-SPE",
+    "coordinates": [
+      59.9182072,
+      30.4222777
+    ],
+    "distanceKm": 6.9,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-77778027",
+    "name": "Газпромнефть АЗС №129",
+    "brand": "Газпромнефть",
+    "address": "г. Санкт-Петербург, Школьная улица, 100",
+    "city": "Санкт-Петербург",
+    "regionId": "RU-SPE",
+    "coordinates": [
+      59.9908003,
+      30.2213814
+    ],
+    "distanceKm": 7,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-108818641",
+    "name": "Лукойл АЗС №135",
+    "brand": "Лукойл",
+    "address": "г. Санкт-Петербург, улица Седова, 12 к2",
+    "city": "Санкт-Петербург",
+    "regionId": "RU-SPE",
+    "coordinates": [
+      59.9023974,
+      30.3988134
+    ],
+    "distanceKm": 7,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-60767810",
+    "name": "Роснефть АЗС №383",
+    "brand": "Роснефть",
+    "address": "г. Санкт-Петербург, улица Стасовой, 13",
+    "city": "Санкт-Петербург",
+    "regionId": "RU-SPE",
+    "coordinates": [
+      59.9681817,
+      30.4397679
+    ],
+    "distanceKm": 7.1,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-111826742",
+    "name": "Лукойл АЗС №44",
+    "brand": "Лукойл",
+    "address": "г. Санкт-Петербург, Пискарёвский проспект, 43 к2",
+    "city": "Санкт-Петербург",
+    "regionId": "RU-SPE",
+    "coordinates": [
+      59.9828241,
+      30.4255141
+    ],
+    "distanceKm": 7.1,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-132064646",
+    "name": "Татнефть АЗС №415",
+    "brand": "Татнефть",
+    "address": "г. Санкт-Петербург, проспект Непокорённых, 62",
+    "city": "Санкт-Петербург",
+    "regionId": "RU-SPE",
+    "coordinates": [
+      59.9953593,
+      30.4067119
+    ],
+    "distanceKm": 7.1,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-12941595056",
+    "name": "Татнефть АЗС №386",
+    "brand": "Татнефть",
+    "address": "г. Санкт-Петербург, АЗС №386",
+    "city": "Санкт-Петербург",
+    "regionId": "RU-SPE",
+    "coordinates": [
+      60.011167,
+      30.276441
+    ],
+    "distanceKm": 7.2,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-138156535",
+    "name": "Лукойл АЗС №Бухарестская",
+    "brand": "Лукойл",
+    "address": "г. Санкт-Петербург, Бухарестская улица, 12",
+    "city": "Санкт-Петербург",
+    "regionId": "RU-SPE",
+    "coordinates": [
+      59.8898068,
+      30.3621974
+    ],
+    "distanceKm": 7.2,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-181602601",
+    "name": "Лукойл АЗС №187",
+    "brand": "Лукойл",
+    "address": "г. Санкт-Петербург, Оборонная улица, 30",
+    "city": "Санкт-Петербург",
+    "regionId": "RU-SPE",
+    "coordinates": [
+      59.8926634,
+      30.2554607
+    ],
+    "distanceKm": 7.2,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-79797295",
+    "name": "Лукойл АЗС №59",
+    "brand": "Лукойл",
+    "address": "г. Санкт-Петербург, Заневский проспект, 75",
+    "city": "Санкт-Петербург",
+    "regionId": "RU-SPE",
+    "coordinates": [
+      59.9343891,
+      30.4421305
+    ],
+    "distanceKm": 7.2,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-122197088",
+    "name": "Лукойл АЗС №177",
+    "brand": "Лукойл",
+    "address": "г. Санкт-Петербург, Бестужевская улица, 52 к2",
+    "city": "Санкт-Петербург",
+    "regionId": "RU-SPE",
+    "coordinates": [
+      59.9775151,
+      30.4331869
+    ],
+    "distanceKm": 7.2,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-142719572",
+    "name": "Газпромнефть АЗС №141",
+    "brand": "Газпромнефть",
+    "address": "г. Санкт-Петербург, АЗС №141",
+    "city": "Санкт-Петербург",
+    "regionId": "RU-SPE",
+    "coordinates": [
+      60.0141015,
+      30.2949534
+    ],
+    "distanceKm": 7.2,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-1172365844",
+    "name": "Роснефть АЗС №428",
+    "brand": "Роснефть",
+    "address": "г. Санкт-Петербург, АЗС №428",
+    "city": "Санкт-Петербург",
+    "regionId": "RU-SPE",
+    "coordinates": [
+      59.8915635,
+      30.2588967
+    ],
+    "distanceKm": 7.3,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-72592052",
+    "name": "Роснефть АЗС №363",
+    "brand": "Роснефть",
+    "address": "г. Санкт-Петербург, улица Кондратенко, 6",
+    "city": "Санкт-Петербург",
+    "regionId": "RU-SPE",
+    "coordinates": [
+      59.8858147,
+      30.3429229
+    ],
+    "distanceKm": 7.3,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-305027312",
+    "name": "Teboil АЗС №221",
+    "brand": "Teboil",
+    "address": "г. Санкт-Петербург, улица Седова, 11А",
+    "city": "Санкт-Петербург",
+    "regionId": "RU-SPE",
+    "coordinates": [
+      59.9001442,
+      30.4019316
+    ],
+    "distanceKm": 7.3,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-69055278",
+    "name": "Татнефть АЗС №303",
+    "brand": "Татнефть",
+    "address": "г. Санкт-Петербург, Октябрьская набережная, 12А",
+    "city": "Санкт-Петербург",
+    "regionId": "RU-SPE",
+    "coordinates": [
+      59.9115628,
+      30.4231951
+    ],
+    "distanceKm": 7.3,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-132750317",
+    "name": "Лукойл АЗС №167",
+    "brand": "Лукойл",
+    "address": "г. Санкт-Петербург, шоссе Революции, 70",
+    "city": "Санкт-Петербург",
+    "regionId": "RU-SPE",
+    "coordinates": [
+      59.9608797,
+      30.4452913
+    ],
+    "distanceKm": 7.3,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-414552806",
+    "name": "АЗС АЗС №57",
+    "brand": "АЗС",
+    "address": "г. Санкт-Петербург, АЗС №57",
+    "city": "Санкт-Петербург",
+    "regionId": "RU-SPE",
+    "coordinates": [
+      59.974071,
+      30.4397157
+    ],
+    "distanceKm": 7.4,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-71094608",
+    "name": "Роснефть АЗС №342",
+    "brand": "Роснефть",
+    "address": "г. Санкт-Петербург, Пискарёвский проспект, 42",
+    "city": "Санкт-Петербург",
+    "regionId": "RU-SPE",
+    "coordinates": [
+      59.9867666,
+      30.4264519
+    ],
+    "distanceKm": 7.4,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-172430018",
+    "name": "АЗС АЗС №12",
+    "brand": "АЗС",
+    "address": "г. Санкт-Петербург, АЗС №12",
+    "city": "Санкт-Петербург",
+    "regionId": "RU-SPE",
+    "coordinates": [
+      60.016479,
+      30.3126685
+    ],
+    "distanceKm": 7.4,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-1367978989",
+    "name": "Газпром АЗС №АГНКС-24",
+    "brand": "Газпром",
+    "address": "г. Санкт-Петербург, АЗС №АГНКС-24",
+    "city": "Санкт-Петербург",
+    "regionId": "RU-SPE",
+    "coordinates": [
+      59.9279978,
+      30.4446308
+    ],
+    "distanceKm": 7.5,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-205110841",
+    "name": "Лукойл АЗС №161",
+    "brand": "Лукойл",
+    "address": "г. Санкт-Петербург, проспект Косыгина, 2",
+    "city": "Санкт-Петербург",
+    "regionId": "RU-SPE",
+    "coordinates": [
+      59.9400364,
+      30.4501765
+    ],
+    "distanceKm": 7.5,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-12941595054",
+    "name": "Татнефть АЗС №343",
+    "brand": "Татнефть",
+    "address": "г. Санкт-Петербург, АЗС №343",
+    "city": "Санкт-Петербург",
+    "regionId": "RU-SPE",
+    "coordinates": [
+      59.8814826,
+      30.3211593
+    ],
+    "distanceKm": 7.6,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-12941595059",
+    "name": "Татнефть АЗС №434",
+    "brand": "Татнефть",
+    "address": "г. Санкт-Петербург, АЗС №434",
+    "city": "Санкт-Петербург",
+    "regionId": "RU-SPE",
+    "coordinates": [
+      59.9052341,
+      30.4187227
+    ],
+    "distanceKm": 7.6,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-1464361204",
+    "name": "Роснефть АЗС №347",
+    "brand": "Роснефть",
+    "address": "г. Санкт-Петербург, АЗС №347",
+    "city": "Санкт-Петербург",
+    "regionId": "RU-SPE",
+    "coordinates": [
+      59.8882721,
+      30.3767449
+    ],
+    "distanceKm": 7.6,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-176384388",
+    "name": "Роснефть АЗС №422",
+    "brand": "Роснефть",
+    "address": "г. Санкт-Петербург, Уманский переулок, 70 к2",
+    "city": "Санкт-Петербург",
+    "regionId": "RU-SPE",
+    "coordinates": [
+      59.9662453,
+      30.4487156
+    ],
+    "distanceKm": 7.6,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-183867167",
+    "name": "Лукойл АЗС №328",
+    "brand": "Лукойл",
+    "address": "г. Санкт-Петербург, Пискарёвский проспект, 46 к1",
+    "city": "Санкт-Петербург",
+    "regionId": "RU-SPE",
+    "coordinates": [
+      59.9885132,
+      30.4289774
+    ],
+    "distanceKm": 7.6,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-191415026",
+    "name": "АЗС АЗС №353",
+    "brand": "АЗС",
+    "address": "г. Санкт-Петербург, Планерная улица, 22",
+    "city": "Санкт-Петербург",
+    "regionId": "RU-SPE",
+    "coordinates": [
+      60.0043607,
+      30.2348893
+    ],
+    "distanceKm": 7.6,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-387558411",
+    "name": "Газпромнефть АЗС №23",
+    "brand": "Газпромнефть",
+    "address": "г. Санкт-Петербург, АЗС №23",
+    "city": "Санкт-Петербург",
+    "regionId": "RU-SPE",
+    "coordinates": [
+      60.0074954,
+      30.2424192
+    ],
+    "distanceKm": 7.6,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-8938886343",
+    "name": "АЗС АЗС №70",
+    "brand": "АЗС",
+    "address": "г. Санкт-Петербург, АЗС №70",
+    "city": "Санкт-Петербург",
+    "regionId": "RU-SPE",
+    "coordinates": [
+      60.0172475,
+      30.2841783
+    ],
+    "distanceKm": 7.7,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-32895992",
+    "name": "Лукойл АЗС №138",
+    "brand": "Лукойл",
+    "address": "г. Санкт-Петербург, Софийская улица, 1",
+    "city": "Санкт-Петербург",
+    "regionId": "RU-SPE",
+    "coordinates": [
+      59.8881851,
+      30.3808783
+    ],
+    "distanceKm": 7.7,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-464709585",
+    "name": "Татнефть АЗС №301",
+    "brand": "Татнефть",
+    "address": "г. Санкт-Петербург, Школьная улица, 77",
+    "city": "Санкт-Петербург",
+    "regionId": "RU-SPE",
+    "coordinates": [
+      59.9930325,
+      30.2080182
+    ],
+    "distanceKm": 7.7,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-60205611",
+    "name": "Лукойл АЗС №79",
+    "brand": "Лукойл",
+    "address": "г. Санкт-Петербург, улица Ворошилова, 10",
+    "city": "Санкт-Петербург",
+    "regionId": "RU-SPE",
+    "coordinates": [
+      59.9247906,
+      30.4455669
+    ],
+    "distanceKm": 7.7,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-50438282",
+    "name": "АЗС АЗС №317",
+    "brand": "АЗС",
+    "address": "г. Санкт-Петербург, Объездное шоссе, 15",
+    "city": "Санкт-Петербург",
+    "regionId": "RU-SPE",
+    "coordinates": [
+      59.9543347,
+      30.4541815
+    ],
+    "distanceKm": 7.7,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-104707670",
+    "name": "Роснефть АЗС №339",
+    "brand": "Роснефть",
+    "address": "г. Санкт-Петербург, Рощинская улица, 46А",
+    "city": "Санкт-Петербург",
+    "regionId": "RU-SPE",
+    "coordinates": [
+      59.8810364,
+      30.3434398
+    ],
+    "distanceKm": 7.8,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-1214396626",
+    "name": "АЗС АЗС №332",
+    "brand": "АЗС",
+    "address": "г. Санкт-Петербург, АЗС №332",
+    "city": "Санкт-Петербург",
+    "regionId": "RU-SPE",
+    "coordinates": [
+      59.9826487,
+      30.4419132
+    ],
+    "distanceKm": 7.9,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-90508680",
+    "name": "Газпромнефть АЗС №19",
+    "brand": "Газпромнефть",
+    "address": "г. Санкт-Петербург, Планерная улица, 30",
+    "city": "Санкт-Петербург",
+    "regionId": "RU-SPE",
+    "coordinates": [
+      60.0083245,
+      30.2352931
+    ],
+    "distanceKm": 7.9,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-6995776889",
+    "name": "Роснефть АЗС №102",
+    "brand": "Роснефть",
+    "address": "г. Санкт-Петербург, АЗС №102",
+    "city": "Санкт-Петербург",
+    "regionId": "RU-SPE",
+    "coordinates": [
+      59.9621534,
+      30.4586657
+    ],
+    "distanceKm": 8,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-32045488",
+    "name": "Лукойл АЗС №78024",
+    "brand": "Лукойл",
+    "address": "г. Санкт-Петербург, улица Салова, 74 к1",
+    "city": "Санкт-Петербург",
+    "regionId": "RU-SPE",
+    "coordinates": [
+      59.8827008,
+      30.3667447
+    ],
+    "distanceKm": 8,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-175710962",
+    "name": "Лукойл АЗС №164",
+    "brand": "Лукойл",
+    "address": "г. Санкт-Петербург, Анисимовская дорога, 17",
+    "city": "Санкт-Петербург",
+    "regionId": "RU-SPE",
+    "coordinates": [
+      59.9741663,
+      30.4518446
+    ],
+    "distanceKm": 8,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-10651650544",
+    "name": "Газпромнефть АЗС №142",
+    "brand": "Газпромнефть",
+    "address": "г. Санкт-Петербург, АЗС №142",
+    "city": "Санкт-Петербург",
+    "regionId": "RU-SPE",
+    "coordinates": [
+      59.879644,
+      30.2793395
+    ],
+    "distanceKm": 8.1,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-81620818",
+    "name": "Лукойл АЗС №183",
+    "brand": "Лукойл",
+    "address": "г. Санкт-Петербург, Школьная улица, 91",
+    "city": "Санкт-Петербург",
+    "regionId": "RU-SPE",
+    "coordinates": [
+      59.9914632,
+      30.1963594
+    ],
+    "distanceKm": 8.1,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-72565702",
+    "name": "Лукойл АЗС №78054",
+    "brand": "Лукойл",
+    "address": "г. Санкт-Петербург, Витебский проспект, 10",
+    "city": "Санкт-Петербург",
+    "regionId": "RU-SPE",
+    "coordinates": [
+      59.8792695,
+      30.3486335
+    ],
+    "distanceKm": 8.1,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-151591433",
+    "name": "Лукойл АЗС №93",
+    "brand": "Лукойл",
+    "address": "г. Санкт-Петербург, Индустриальный проспект, 46",
+    "city": "Санкт-Петербург",
+    "regionId": "RU-SPE",
+    "coordinates": [
+      59.960051,
+      30.4610134
+    ],
+    "distanceKm": 8.1,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-530089668",
+    "name": "АЗС АЗС №114",
+    "brand": "АЗС",
+    "address": "г. Санкт-Петербург, АЗС №114",
+    "city": "Санкт-Петербург",
+    "regionId": "RU-SPE",
+    "coordinates": [
+      59.9696704,
+      30.4561797
+    ],
+    "distanceKm": 8.1,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-1185697172",
+    "name": "Лукойл АЗС №78160",
+    "brand": "Лукойл",
+    "address": "г. Санкт-Петербург, Благодатная улица, 10А",
+    "city": "Санкт-Петербург",
+    "regionId": "RU-SPE",
+    "coordinates": [
+      59.8763486,
+      30.3067461
+    ],
+    "distanceKm": 8.2,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-76790081",
+    "name": "Роснефть АЗС №323",
+    "brand": "Роснефть",
+    "address": "г. Санкт-Петербург, Благодатная улица, 48",
+    "city": "Санкт-Петербург",
+    "regionId": "RU-SPE",
+    "coordinates": [
+      59.8766222,
+      30.3368749
+    ],
+    "distanceKm": 8.2,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-790510315",
+    "name": "Газпромнефть АЗС №172",
+    "brand": "Газпромнефть",
+    "address": "г. Санкт-Петербург, улица Салова, 82",
+    "city": "Санкт-Петербург",
+    "regionId": "RU-SPE",
+    "coordinates": [
+      59.8796677,
+      30.3586678
+    ],
+    "distanceKm": 8.2,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-556598233",
+    "name": "Татнефть АЗС №331",
+    "brand": "Татнефть",
+    "address": "г. Санкт-Петербург, АЗС №331",
+    "city": "Санкт-Петербург",
+    "regionId": "RU-SPE",
+    "coordinates": [
+      60.0232982,
+      30.2944521
+    ],
+    "distanceKm": 8.2,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-315325390",
+    "name": "АЗС АЗС №49",
+    "brand": "АЗС",
+    "address": "г. Санкт-Петербург, улица Академика Константинова, 1 к2",
+    "city": "Санкт-Петербург",
+    "regionId": "RU-SPE",
+    "coordinates": [
+      60.0169693,
+      30.3798695
+    ],
+    "distanceKm": 8.2,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-1888160724",
+    "name": "Газпромнефть АЗС №59",
+    "brand": "Газпромнефть",
+    "address": "г. Санкт-Петербург, Ириновский проспект, 16",
+    "city": "Санкт-Петербург",
+    "regionId": "RU-SPE",
+    "coordinates": [
+      59.9562205,
+      30.4659654
+    ],
+    "distanceKm": 8.3,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-14209399906",
+    "name": "АЗС АЗС №60",
+    "brand": "АЗС",
+    "address": "г. Санкт-Петербург, Ириновский проспект, 16",
+    "city": "Санкт-Петербург",
+    "regionId": "RU-SPE",
+    "coordinates": [
+      59.9562477,
+      30.4656565
+    ],
+    "distanceKm": 8.3,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-793254505",
+    "name": "Газпромнефть АЗС №4",
+    "brand": "Газпромнефть",
+    "address": "г. Санкт-Петербург, АЗС №4",
+    "city": "Санкт-Петербург",
+    "regionId": "RU-SPE",
+    "coordinates": [
+      59.8783554,
+      30.3604361
+    ],
+    "distanceKm": 8.3,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-513377684",
+    "name": "Роснефть АЗС №13",
+    "brand": "Роснефть",
+    "address": "г. Санкт-Петербург, АЗС №13",
+    "city": "Санкт-Петербург",
+    "regionId": "RU-SPE",
+    "coordinates": [
+      59.8834345,
+      30.3855401
+    ],
+    "distanceKm": 8.3,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-178464581",
+    "name": "Teboil АЗС №335",
+    "brand": "Teboil",
+    "address": "г. Санкт-Петербург, Индустриальный проспект, 47 к1 соор1",
+    "city": "Санкт-Петербург",
+    "regionId": "RU-SPE",
+    "coordinates": [
+      59.959817,
+      30.4643221
+    ],
+    "distanceKm": 8.3,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-80399815",
+    "name": "Роснефть АЗС №1",
+    "brand": "Роснефть",
+    "address": "г. Санкт-Петербург, проспект Королёва, 40",
+    "city": "Санкт-Петербург",
+    "regionId": "RU-SPE",
+    "coordinates": [
+      60.0180173,
+      30.2567374
+    ],
+    "distanceKm": 8.3,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-13717975849",
+    "name": "Газпромнефть АЗС №49",
+    "brand": "Газпромнефть",
+    "address": "г. Санкт-Петербург, улица Коллонтай, 8",
+    "city": "Санкт-Петербург",
+    "regionId": "RU-SPE",
+    "coordinates": [
+      59.9159607,
+      30.4517702
+    ],
+    "distanceKm": 8.4,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-14209399905",
+    "name": "АЗС АЗС №50",
+    "brand": "АЗС",
+    "address": "г. Санкт-Петербург, улица Коллонтай, 0",
+    "city": "Санкт-Петербург",
+    "regionId": "RU-SPE",
+    "coordinates": [
+      59.9161399,
+      30.4520631
+    ],
+    "distanceKm": 8.4,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-37295679",
+    "name": "Газпромнефть АЗС №13",
+    "brand": "Газпромнефть",
+    "address": "г. Санкт-Петербург, улица Фучика",
+    "city": "Санкт-Петербург",
+    "regionId": "RU-SPE",
+    "coordinates": [
+      59.8809792,
+      30.3760284
+    ],
+    "distanceKm": 8.4,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-825260379",
+    "name": "Газпромнефть АЗС №34",
+    "brand": "Газпромнефть",
+    "address": "г. Санкт-Петербург, Дальневосточный проспект, 11 к2",
+    "city": "Санкт-Петербург",
+    "regionId": "RU-SPE",
+    "coordinates": [
+      59.9094851,
+      30.4446194
+    ],
+    "distanceKm": 8.4,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-53344709",
+    "name": "Газпромнефть АЗС №160",
+    "brand": "Газпромнефть",
+    "address": "г. Санкт-Петербург, Витебский проспект, 9 к2",
+    "city": "Санкт-Петербург",
+    "regionId": "RU-SPE",
+    "coordinates": [
+      59.8751949,
+      30.3510521
+    ],
+    "distanceKm": 8.5,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-37304574",
+    "name": "Teboil АЗС №176",
+    "brand": "Teboil",
+    "address": "г. Санкт-Петербург, улица Фучика, 6 к3",
+    "city": "Санкт-Петербург",
+    "regionId": "RU-SPE",
+    "coordinates": [
+      59.8786645,
+      30.370362
+    ],
+    "distanceKm": 8.5,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-60665353",
+    "name": "АЗС АЗС №181",
+    "brand": "АЗС",
+    "address": "г. Санкт-Петербург, Софийская улица, 17 к2",
+    "city": "Санкт-Петербург",
+    "regionId": "RU-SPE",
+    "coordinates": [
+      59.8825467,
+      30.3891485
+    ],
+    "distanceKm": 8.5,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-199742293",
+    "name": "Лукойл АЗС №56",
+    "brand": "Лукойл",
+    "address": "г. Санкт-Петербург, Долгоозёрная улица, 30",
+    "city": "Санкт-Петербург",
+    "regionId": "RU-SPE",
+    "coordinates": [
+      60.0226272,
+      30.2665018
+    ],
+    "distanceKm": 8.5,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-103079703",
+    "name": "Роснефть АЗС №350",
+    "brand": "Роснефть",
+    "address": "г. Санкт-Петербург, Лиственная улица, 6",
+    "city": "Санкт-Петербург",
+    "regionId": "RU-SPE",
+    "coordinates": [
+      60.0262175,
+      30.3277641
+    ],
+    "distanceKm": 8.5,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-438282628",
+    "name": "Teboil АЗС №157",
+    "brand": "Teboil",
+    "address": "г. Санкт-Петербург, проспект Юрия Гагарина, 2 к2",
+    "city": "Санкт-Петербург",
+    "regionId": "RU-SPE",
+    "coordinates": [
+      59.8732147,
+      30.3368558
+    ],
+    "distanceKm": 8.6,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-1314246419",
+    "name": "АЗС АЗС №162",
+    "brand": "АЗС",
+    "address": "г. Санкт-Петербург, АЗС №162",
+    "city": "Санкт-Петербург",
+    "regionId": "RU-SPE",
+    "coordinates": [
+      59.8750171,
+      30.3509723
+    ],
+    "distanceKm": 8.6,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-80241115",
+    "name": "Газпромнефть АЗС №150",
+    "brand": "Газпромнефть",
+    "address": "г. Санкт-Петербург, Зотовский проспект, 9",
+    "city": "Санкт-Петербург",
+    "regionId": "RU-SPE",
+    "coordinates": [
+      59.983213,
+      30.4565374
+    ],
+    "distanceKm": 8.6,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-37918824",
+    "name": "АЗС АЗС №290",
+    "brand": "АЗС",
+    "address": "г. Санкт-Петербург, Октябрьская набережная, 38 к3 литА",
+    "city": "Санкт-Петербург",
+    "regionId": "RU-SPE",
+    "coordinates": [
+      59.9020192,
+      30.4404015
+    ],
+    "distanceKm": 8.7,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-270597520",
+    "name": "АЗС АЗС №331",
+    "brand": "АЗС",
+    "address": "г. Санкт-Петербург, Лапинский проспект, 10",
+    "city": "Санкт-Петербург",
+    "regionId": "RU-SPE",
+    "coordinates": [
+      59.9803706,
+      30.4598724
+    ],
+    "distanceKm": 8.7,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-175704403",
+    "name": "Газпромнефть АЗС №38",
+    "brand": "Газпромнефть",
+    "address": "г. Санкт-Петербург, улица Потапова, 7",
+    "city": "Санкт-Петербург",
+    "regionId": "RU-SPE",
+    "coordinates": [
+      59.9615242,
+      30.4709496
+    ],
+    "distanceKm": 8.7,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-72564991",
+    "name": "Татнефть АЗС №283",
+    "brand": "Татнефть",
+    "address": "г. Санкт-Петербург, Кузнецовская улица, 35",
+    "city": "Санкт-Петербург",
+    "regionId": "RU-SPE",
+    "coordinates": [
+      59.871764,
+      30.3456881
+    ],
+    "distanceKm": 8.8,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-118116795",
+    "name": "Лукойл АЗС №142",
+    "brand": "Лукойл",
+    "address": "г. Санкт-Петербург, Шафировский проспект, 10 к4",
+    "city": "Санкт-Петербург",
+    "regionId": "RU-SPE",
+    "coordinates": [
+      59.9902376,
+      30.4520635
+    ],
+    "distanceKm": 8.8,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-112390924",
+    "name": "Роснефть АЗС №20",
+    "brand": "Роснефть",
+    "address": "г. Санкт-Петербург, Ириновский проспект, 22 к1",
+    "city": "Санкт-Петербург",
+    "regionId": "RU-SPE",
+    "coordinates": [
+      59.9578945,
+      30.4731477
+    ],
+    "distanceKm": 8.8,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-37826629",
+    "name": "Лукойл АЗС №Витебская-2",
+    "brand": "Лукойл",
+    "address": "г. Санкт-Петербург, Витебский проспект, 17 к2",
+    "city": "Санкт-Петербург",
+    "regionId": "RU-SPE",
+    "coordinates": [
+      59.8716694,
+      30.3523645
+    ],
+    "distanceKm": 8.9,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-123105838",
+    "name": "Татнефть АЗС №430",
+    "brand": "Татнефть",
+    "address": "г. Санкт-Петербург, Ириновский проспект, 26",
+    "city": "Санкт-Петербург",
+    "regionId": "RU-SPE",
+    "coordinates": [
+      59.9589122,
+      30.4757987
+    ],
+    "distanceKm": 8.9,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-56065740",
+    "name": "Лукойл АЗС №157",
+    "brand": "Лукойл",
+    "address": "г. Санкт-Петербург, проспект Науки, 52",
+    "city": "Санкт-Петербург",
+    "regionId": "RU-SPE",
+    "coordinates": [
+      60.0041227,
+      30.434741
+    ],
+    "distanceKm": 8.9,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-12941595068",
+    "name": "Татнефть АЗС №436",
+    "brand": "Татнефть",
+    "address": "г. Санкт-Петербург, АЗС №436",
+    "city": "Санкт-Петербург",
+    "regionId": "RU-SPE",
+    "coordinates": [
+      59.8887718,
+      30.4214675
+    ],
+    "distanceKm": 9,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-92352296",
+    "name": "Газпромнефть АЗС №134",
+    "brand": "Газпромнефть",
+    "address": "г. Санкт-Петербург, Лахтинский проспект, 2 к2",
+    "city": "Санкт-Петербург",
+    "regionId": "RU-SPE",
+    "coordinates": [
+      59.9887792,
+      30.1756315
+    ],
+    "distanceKm": 9,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-104045975",
+    "name": "Роснефть АЗС №9",
+    "brand": "Роснефть",
+    "address": "г. Санкт-Петербург, Лахтинский проспект, 2 к5",
+    "city": "Санкт-Петербург",
+    "regionId": "RU-SPE",
+    "coordinates": [
+      59.9887027,
+      30.1745972
+    ],
+    "distanceKm": 9,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-773553025",
+    "name": "Газпром АЗС №121",
+    "brand": "Газпром",
+    "address": "г. Санкт-Петербург, Корабельная улица, 9 с1",
+    "city": "Санкт-Петербург",
+    "regionId": "RU-SPE",
+    "coordinates": [
+      59.877255,
+      30.2460381
+    ],
+    "distanceKm": 9,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-187166357",
+    "name": "Роснефть АЗС №14",
+    "brand": "Роснефть",
+    "address": "г. Санкт-Петербург, АЗС №14",
+    "city": "Санкт-Петербург",
+    "regionId": "RU-SPE",
+    "coordinates": [
+      59.9056657,
+      30.4520294
+    ],
+    "distanceKm": 9,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-1376552304",
+    "name": "Газпромнефть АЗС №296",
+    "brand": "Газпромнефть",
+    "address": "г. Санкт-Петербург, АЗС №296",
+    "city": "Санкт-Петербург",
+    "regionId": "RU-SPE",
+    "coordinates": [
+      59.9065734,
+      30.4522262
+    ],
+    "distanceKm": 9,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-12941595066",
+    "name": "Татнефть АЗС №308",
+    "brand": "Татнефть",
+    "address": "г. Санкт-Петербург, АЗС №308",
+    "city": "Санкт-Петербург",
+    "regionId": "RU-SPE",
+    "coordinates": [
+      59.8788573,
+      30.3976839
+    ],
+    "distanceKm": 9.1,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-12692552889",
+    "name": "Татнефть АЗС №510",
+    "brand": "Татнефть",
+    "address": "г. Санкт-Петербург, АЗС №510",
+    "city": "Санкт-Петербург",
+    "regionId": "RU-SPE",
+    "coordinates": [
+      59.945409,
+      30.4800237
+    ],
+    "distanceKm": 9.1,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-13090506205",
+    "name": "Роснефть АЗС №384",
+    "brand": "Роснефть",
+    "address": "г. Санкт-Петербург, АЗС №384",
+    "city": "Санкт-Петербург",
+    "regionId": "RU-SPE",
+    "coordinates": [
+      60.0054419,
+      30.4367451
+    ],
+    "distanceKm": 9.1,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-72616661",
+    "name": "АЗС АЗС №161",
+    "brand": "АЗС",
+    "address": "г. Санкт-Петербург, Витебский проспект, 17 к4",
+    "city": "Санкт-Петербург",
+    "regionId": "RU-SPE",
+    "coordinates": [
+      59.8706095,
+      30.3529145
+    ],
+    "distanceKm": 9.1,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-36770921",
+    "name": "Татнефть АЗС №307",
+    "brand": "Татнефть",
+    "address": "г. Санкт-Петербург, Российский проспект, 2",
+    "city": "Санкт-Петербург",
+    "regionId": "RU-SPE",
+    "coordinates": [
+      59.920661,
+      30.4696469
+    ],
+    "distanceKm": 9.1,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-114076917",
+    "name": "Teboil АЗС №312",
+    "brand": "Teboil",
+    "address": "г. Санкт-Петербург, Хасанская улица, 1 к1",
+    "city": "Санкт-Петербург",
+    "regionId": "RU-SPE",
+    "coordinates": [
+      59.9365189,
+      30.4779118
+    ],
+    "distanceKm": 9.1,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-473018725",
+    "name": "Газпромнефть АЗС №35",
+    "brand": "Газпромнефть",
+    "address": "г. Санкт-Петербург, АЗС №35",
+    "city": "Санкт-Петербург",
+    "regionId": "RU-SPE",
+    "coordinates": [
+      60.0253318,
+      30.2504912
+    ],
+    "distanceKm": 9.1,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-106982887",
+    "name": "Лукойл АЗС №78045",
+    "brand": "Лукойл",
+    "address": "г. Санкт-Петербург, Северный проспект, 13",
+    "city": "Санкт-Петербург",
+    "regionId": "RU-SPE",
+    "coordinates": [
+      60.0308737,
+      30.3419233
+    ],
+    "distanceKm": 9.1,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-687452205",
+    "name": "Газпромнефть АЗС №8",
+    "brand": "Газпромнефть",
+    "address": "г. Санкт-Петербург, АЗС №8",
+    "city": "Санкт-Петербург",
+    "regionId": "RU-SPE",
+    "coordinates": [
+      59.8980741,
+      30.4455096
+    ],
+    "distanceKm": 9.2,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-143844870",
+    "name": "Газпромнефть АЗС №70",
+    "brand": "Газпромнефть",
+    "address": "г. Санкт-Петербург, улица Седова, 43 к2",
+    "city": "Санкт-Петербург",
+    "regionId": "RU-SPE",
+    "coordinates": [
+      59.8861052,
+      30.4217421
+    ],
+    "distanceKm": 9.2,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-79519945",
+    "name": "Роснефть АЗС №107",
+    "brand": "Роснефть",
+    "address": "г. Санкт-Петербург, Дальневосточный проспект, 22 к1 литА",
+    "city": "Санкт-Петербург",
+    "regionId": "RU-SPE",
+    "coordinates": [
+      59.9048335,
+      30.4549967
+    ],
+    "distanceKm": 9.2,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-196111928",
+    "name": "Газпромнефть АЗС №82",
+    "brand": "Газпромнефть",
+    "address": "г. Санкт-Петербург, улица Кржижановского, 10 к3",
+    "city": "Санкт-Петербург",
+    "regionId": "RU-SPE",
+    "coordinates": [
+      59.9316973,
+      30.4774661
+    ],
+    "distanceKm": 9.2,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-132186861",
+    "name": "Лукойл АЗС №381",
+    "brand": "Лукойл",
+    "address": "г. Санкт-Петербург, Северный проспект, 20 к2",
+    "city": "Санкт-Петербург",
+    "regionId": "RU-SPE",
+    "coordinates": [
+      60.0316346,
+      30.3456334
+    ],
+    "distanceKm": 9.2,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-447924626",
+    "name": "АЗС АЗС №413",
+    "brand": "АЗС",
+    "address": "г. Санкт-Петербург, Пискарёвский проспект, 135",
+    "city": "Санкт-Петербург",
+    "regionId": "RU-SPE",
+    "coordinates": [
+      60.0016028,
+      30.4466312
+    ],
+    "distanceKm": 9.2,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-314741073",
+    "name": "Роснефть АЗС №125",
+    "brand": "Роснефть",
+    "address": "г. Санкт-Петербург, Шафировский проспект, 18",
+    "city": "Санкт-Петербург",
+    "regionId": "RU-SPE",
+    "coordinates": [
+      59.9888356,
+      30.4649209
+    ],
+    "distanceKm": 9.3,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-1436571841",
+    "name": "Роснефть АЗС №390",
+    "brand": "Роснефть",
+    "address": "г. Санкт-Петербург, Автобусная улица, 12",
+    "city": "Санкт-Петербург",
+    "regionId": "RU-SPE",
+    "coordinates": [
+      60.0290459,
+      30.2594554
+    ],
+    "distanceKm": 9.3,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-12199670660",
+    "name": "Лукойл АЗС №114",
+    "brand": "Лукойл",
+    "address": "г. Санкт-Петербург, улица Коммуны, 76",
+    "city": "Санкт-Петербург",
+    "regionId": "RU-SPE",
+    "coordinates": [
+      59.9662381,
+      30.4828484
+    ],
+    "distanceKm": 9.4,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-14209399913",
+    "name": "АЗС АЗС №63",
+    "brand": "АЗС",
+    "address": "г. Санкт-Петербург, Шафировский проспект, 20",
+    "city": "Санкт-Петербург",
+    "regionId": "RU-SPE",
+    "coordinates": [
+      59.9890903,
+      30.4668353
+    ],
+    "distanceKm": 9.4,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-314741476",
+    "name": "Татнефть АЗС №651",
+    "brand": "Татнефть",
+    "address": "г. Санкт-Петербург, Шафировский проспект, 20",
+    "city": "Санкт-Петербург",
+    "regionId": "RU-SPE",
+    "coordinates": [
+      59.9888289,
+      30.4665299
+    ],
+    "distanceKm": 9.4,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-498864807",
+    "name": "Татнефть АЗС №517",
+    "brand": "Татнефть",
+    "address": "г. Санкт-Петербург, АЗС №517",
+    "city": "Санкт-Петербург",
+    "regionId": "RU-SPE",
+    "coordinates": [
+      60.0214063,
+      30.224747
+    ],
+    "distanceKm": 9.4,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-79597083",
+    "name": "Роснефть АЗС №322",
+    "brand": "Роснефть",
+    "address": "г. Санкт-Петербург, Выборгское шоссе, 4",
+    "city": "Санкт-Петербург",
+    "regionId": "RU-SPE",
+    "coordinates": [
+      60.0340826,
+      30.3197167
+    ],
+    "distanceKm": 9.4,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-79597086",
+    "name": "Сургутнефтегаз АЗС №378",
+    "brand": "Сургутнефтегаз",
+    "address": "г. Санкт-Петербург, Выборгское шоссе, 6Б",
+    "city": "Санкт-Петербург",
+    "regionId": "RU-SPE",
+    "coordinates": [
+      60.0345166,
+      30.3194753
+    ],
+    "distanceKm": 9.4,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-166981095",
+    "name": "АЗС АЗС №379",
+    "brand": "АЗС",
+    "address": "г. Санкт-Петербург, Выборгское шоссе, 6А",
+    "city": "Санкт-Петербург",
+    "regionId": "RU-SPE",
+    "coordinates": [
+      60.034573,
+      30.3189962
+    ],
+    "distanceKm": 9.4,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-314742170",
+    "name": "АЗС АЗС №342",
+    "brand": "АЗС",
+    "address": "г. Санкт-Петербург, Шафировский проспект, 24",
+    "city": "Санкт-Петербург",
+    "regionId": "RU-SPE",
+    "coordinates": [
+      59.9886308,
+      30.4695148
+    ],
+    "distanceKm": 9.5,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-79884863",
+    "name": "Teboil АЗС №358",
+    "brand": "Teboil",
+    "address": "г. Санкт-Петербург, Комендантский проспект, 41",
+    "city": "Санкт-Петербург",
+    "regionId": "RU-SPE",
+    "coordinates": [
+      60.0262004,
+      30.2390287
+    ],
+    "distanceKm": 9.5,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-12941595064",
+    "name": "Татнефть АЗС №306",
+    "brand": "Татнефть",
+    "address": "г. Санкт-Петербург, АЗС №306",
+    "city": "Санкт-Петербург",
+    "regionId": "RU-SPE",
+    "coordinates": [
+      60.0327096,
+      30.3630023
+    ],
+    "distanceKm": 9.6,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-37651553",
+    "name": "Лукойл АЗС №43",
+    "brand": "Лукойл",
+    "address": "г. Санкт-Петербург, улица Кржижановского, 19",
+    "city": "Санкт-Петербург",
+    "regionId": "RU-SPE",
+    "coordinates": [
+      59.9296554,
+      30.4850401
+    ],
+    "distanceKm": 9.6,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-339997996",
+    "name": "Роснефть АЗС №113",
+    "brand": "Роснефть",
+    "address": "г. Санкт-Петербург, АЗС №113",
+    "city": "Санкт-Петербург",
+    "regionId": "RU-SPE",
+    "coordinates": [
+      59.934754,
+      30.4868263
+    ],
+    "distanceKm": 9.6,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-339993893",
+    "name": "Роснефть АЗС №110",
+    "brand": "Роснефть",
+    "address": "г. Санкт-Петербург, АЗС №110",
+    "city": "Санкт-Петербург",
+    "regionId": "RU-SPE",
+    "coordinates": [
+      59.9621521,
+      30.4876014
+    ],
+    "distanceKm": 9.6,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-79884864",
+    "name": "Лукойл АЗС №78117",
+    "brand": "Лукойл",
+    "address": "г. Санкт-Петербург, Комендантский проспект, 44 к1",
+    "city": "Санкт-Петербург",
+    "regionId": "RU-SPE",
+    "coordinates": [
+      60.0263513,
+      30.2361831
+    ],
+    "distanceKm": 9.6,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-100306471",
+    "name": "Роснефть АЗС №109",
+    "brand": "Роснефть",
+    "address": "г. Санкт-Петербург, Северная площадь, 2",
+    "city": "Санкт-Петербург",
+    "regionId": "RU-SPE",
+    "coordinates": [
+      60.0234715,
+      30.4070432
+    ],
+    "distanceKm": 9.6,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-36588771",
+    "name": "Лукойл АЗС №91",
+    "brand": "Лукойл",
+    "address": "г. Санкт-Петербург, проспект Наставников, 1",
+    "city": "Санкт-Петербург",
+    "regionId": "RU-SPE",
+    "coordinates": [
+      59.9347365,
+      30.4887127
+    ],
+    "distanceKm": 9.7,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-94435684",
+    "name": "Татнефть АЗС №403",
+    "brand": "Татнефть",
+    "address": "г. Санкт-Петербург, Северный проспект, 97",
+    "city": "Санкт-Петербург",
+    "regionId": "RU-SPE",
+    "coordinates": [
+      60.0147417,
+      30.4328092
+    ],
+    "distanceKm": 9.7,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-1947395383",
+    "name": "Газпромнефть АЗС №118",
+    "brand": "Газпромнефть",
+    "address": "г. Санкт-Петербург, АЗС №118",
+    "city": "Санкт-Петербург",
+    "regionId": "RU-SPE",
+    "coordinates": [
+      59.8684359,
+      30.2486105
+    ],
+    "distanceKm": 9.8,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-84869187",
+    "name": "Teboil АЗС №291",
+    "brand": "Teboil",
+    "address": "г. Санкт-Петербург, Октябрьская набережная, 46",
+    "city": "Санкт-Петербург",
+    "regionId": "RU-SPE",
+    "coordinates": [
+      59.8922285,
+      30.4482825
+    ],
+    "distanceKm": 9.8,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-84869198",
+    "name": "Лукойл АЗС №121",
+    "brand": "Лукойл",
+    "address": "г. Санкт-Петербург, Октябрьская набережная, 46 к2",
+    "city": "Санкт-Петербург",
+    "regionId": "RU-SPE",
+    "coordinates": [
+      59.8914961,
+      30.4484742
+    ],
+    "distanceKm": 9.8,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-548981103",
+    "name": "Газпромнефть АЗС №121",
+    "brand": "Газпромнефть",
+    "address": "г. Санкт-Петербург, проспект Культуры, 3А",
+    "city": "Санкт-Петербург",
+    "regionId": "RU-SPE",
+    "coordinates": [
+      60.0349423,
+      30.3658856
+    ],
+    "distanceKm": 9.8,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-497236705",
+    "name": "Teboil АЗС №415",
+    "brand": "Teboil",
+    "address": "г. Санкт-Петербург, Пискарёвский проспект, 146",
+    "city": "Санкт-Петербург",
+    "regionId": "RU-SPE",
+    "coordinates": [
+      60.0083347,
+      30.4492262
+    ],
+    "distanceKm": 9.8,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-60210145",
+    "name": "Роснефть АЗС №394",
+    "brand": "Роснефть",
+    "address": "г. Санкт-Петербург, улица Руставели, 40",
+    "city": "Санкт-Петербург",
+    "regionId": "RU-SPE",
+    "coordinates": [
+      60.0187366,
+      30.4303237
+    ],
+    "distanceKm": 9.9,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-79565700",
+    "name": "АЗС АЗС №79",
+    "brand": "АЗС",
+    "address": "г. Санкт-Петербург, Краснопутиловская улица, 46 к3",
+    "city": "Санкт-Петербург",
+    "regionId": "RU-SPE",
+    "coordinates": [
+      59.8615184,
+      30.2885902
+    ],
+    "distanceKm": 10,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-497236704",
+    "name": "Teboil АЗС №414",
+    "brand": "Teboil",
+    "address": "г. Санкт-Петербург, Пискарёвский проспект, 167",
+    "city": "Санкт-Петербург",
+    "regionId": "RU-SPE",
+    "coordinates": [
+      60.0089902,
+      30.4529495
+    ],
+    "distanceKm": 10,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-13110120966",
+    "name": "АЗС АЗС №71",
+    "brand": "АЗС",
+    "address": "г. Санкт-Петербург, АЗС №71",
+    "city": "Санкт-Петербург",
+    "regionId": "RU-SPE",
+    "coordinates": [
+      60.0378913,
+      30.2731195
+    ],
+    "distanceKm": 10.1,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-103055860",
+    "name": "АЗС АЗС №120",
+    "brand": "АЗС",
+    "address": "г. Санкт-Петербург, дорога на Турухтанные острова, 18А литА",
+    "city": "Санкт-Петербург",
+    "regionId": "RU-SPE",
+    "coordinates": [
+      59.8694963,
+      30.2331318
+    ],
+    "distanceKm": 10.1,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-103092356",
+    "name": "Teboil АЗС №411",
+    "brand": "Teboil",
+    "address": "г. Санкт-Петербург, улица Руставели, 42А",
+    "city": "Санкт-Петербург",
+    "regionId": "RU-SPE",
+    "coordinates": [
+      60.0201434,
+      30.4320915
+    ],
+    "distanceKm": 10.1,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-226521317",
+    "name": "Газпромнефть АЗС №41",
+    "brand": "Газпромнефть",
+    "address": "г. Санкт-Петербург, улица Руставели, 45 к2",
+    "city": "Санкт-Петербург",
+    "regionId": "RU-SPE",
+    "coordinates": [
+      60.0198399,
+      30.4337213
+    ],
+    "distanceKm": 10.1,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-698980342",
+    "name": "Роснефть АЗС №418",
+    "brand": "Роснефть",
+    "address": "г. Санкт-Петербург, АЗС №418",
+    "city": "Санкт-Петербург",
+    "regionId": "RU-SPE",
+    "coordinates": [
+      59.8660948,
+      30.2440353
+    ],
+    "distanceKm": 10.2,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-189509729",
+    "name": "Лукойл АЗС №84",
+    "brand": "Лукойл",
+    "address": "г. Санкт-Петербург, проспект Стачек, 81",
+    "city": "Санкт-Петербург",
+    "regionId": "RU-SPE",
+    "coordinates": [
+      59.8626057,
+      30.2586387
+    ],
+    "distanceKm": 10.2,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-84722958",
+    "name": "Лукойл АЗС №78042",
+    "brand": "Лукойл",
+    "address": "г. Санкт-Петербург, Дальневосточный проспект, 43",
+    "city": "Санкт-Петербург",
+    "regionId": "RU-SPE",
+    "coordinates": [
+      59.8935702,
+      30.4606795
+    ],
+    "distanceKm": 10.2,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-84722963",
+    "name": "Лукойл АЗС №80",
+    "brand": "Лукойл",
+    "address": "г. Санкт-Петербург, Дальневосточный проспект, 40",
+    "city": "Санкт-Петербург",
+    "regionId": "RU-SPE",
+    "coordinates": [
+      59.8947873,
+      30.4624656
+    ],
+    "distanceKm": 10.2,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-60757147",
+    "name": "АЗС АЗС №314",
+    "brand": "АЗС",
+    "address": "г. Санкт-Петербург, улица Коммуны, 14",
+    "city": "Санкт-Петербург",
+    "regionId": "RU-SPE",
+    "coordinates": [
+      59.9409369,
+      30.503298
+    ],
+    "distanceKm": 10.4,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-909367651",
+    "name": "Роснефть АЗС №365",
+    "brand": "Роснефть",
+    "address": "г. Санкт-Петербург, АЗС №365",
+    "city": "Санкт-Петербург",
+    "regionId": "RU-SPE",
+    "coordinates": [
+      59.8599046,
+      30.2584783
+    ],
+    "distanceKm": 10.5,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-94060575",
+    "name": "Татнефть АЗС №737",
+    "brand": "Татнефть",
+    "address": "г. Санкт-Петербург, АЗС №737",
+    "city": "Санкт-Петербург",
+    "regionId": "RU-SPE",
+    "coordinates": [
+      59.8835482,
+      30.4514121
+    ],
+    "distanceKm": 10.5,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-126231631",
+    "name": "АЗС АЗС №417",
+    "brand": "АЗС",
+    "address": "г. Санкт-Петербург, улица Руставели, 48А",
+    "city": "Санкт-Петербург",
+    "regionId": "RU-SPE",
+    "coordinates": [
+      60.0265321,
+      30.4315945
+    ],
+    "distanceKm": 10.6,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-103837246",
+    "name": "Газпромнефть АЗС №71",
+    "brand": "Газпромнефть",
+    "address": "г. Санкт-Петербург, переулок Матюшенко, 3А",
+    "city": "Санкт-Петербург",
+    "regionId": "RU-SPE",
+    "coordinates": [
+      59.8785771,
+      30.4461984
+    ],
+    "distanceKm": 10.7,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-84722962",
+    "name": "Татнефть АЗС №645",
+    "brand": "Татнефть",
+    "address": "г. Санкт-Петербург, Дальневосточный проспект, 48",
+    "city": "Санкт-Петербург",
+    "regionId": "RU-SPE",
+    "coordinates": [
+      59.8892599,
+      30.4646026
+    ],
+    "distanceKm": 10.7,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-55759284",
+    "name": "АЗС АЗС №118",
+    "brand": "АЗС",
+    "address": "г. Санкт-Петербург, проспект Маршала Жукова, 23 литА",
+    "city": "Санкт-Петербург",
+    "regionId": "RU-SPE",
+    "coordinates": [
+      59.8619433,
+      30.2333156
+    ],
+    "distanceKm": 10.8,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-379721365",
+    "name": "Teboil АЗС №386",
+    "brand": "Teboil",
+    "address": "г. Санкт-Петербург, проспект Культуры, 19А",
+    "city": "Санкт-Петербург",
+    "regionId": "RU-SPE",
+    "coordinates": [
+      60.0429932,
+      30.3729626
+    ],
+    "distanceKm": 10.8,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-60665354",
+    "name": "Лукойл АЗС №78007",
+    "brand": "Лукойл",
+    "address": "г. Санкт-Петербург, Витебский проспект, 22",
+    "city": "Санкт-Петербург",
+    "regionId": "RU-SPE",
+    "coordinates": [
+      59.8548745,
+      30.3626677
+    ],
+    "distanceKm": 10.9,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-12941595061",
+    "name": "Татнефть АЗС №304",
+    "brand": "Татнефть",
+    "address": "г. Санкт-Петербург, АЗС №304",
+    "city": "Санкт-Петербург",
+    "regionId": "RU-SPE",
+    "coordinates": [
+      59.8513543,
+      30.3046116
+    ],
+    "distanceKm": 11,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-6860174690",
+    "name": "АЗС АЗС №62",
+    "brand": "АЗС",
+    "address": "г. Санкт-Петербург, АЗС №62",
+    "city": "Санкт-Петербург",
+    "regionId": "RU-SPE",
+    "coordinates": [
+      59.9445715,
+      30.5134735
+    ],
+    "distanceKm": 11,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-14209399912",
+    "name": "АЗС АЗС №76",
+    "brand": "АЗС",
+    "address": "г. Санкт-Петербург, улица Демьяна Бедного, 15",
+    "city": "Санкт-Петербург",
+    "regionId": "RU-SPE",
+    "coordinates": [
+      60.042473,
+      30.3876539
+    ],
+    "distanceKm": 11,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-848498642",
+    "name": "Роснефть АЗС №387",
+    "brand": "Роснефть",
+    "address": "г. Санкт-Петербург, АЗС №387",
+    "city": "Санкт-Петербург",
+    "regionId": "RU-SPE",
+    "coordinates": [
+      59.8516542,
+      30.3390727
+    ],
+    "distanceKm": 11,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-55700900",
+    "name": "Роснефть АЗС №351",
+    "brand": "Роснефть",
+    "address": "г. Санкт-Петербург, бульвар Красных Зорь, 15 литА",
+    "city": "Санкт-Петербург",
+    "regionId": "RU-SPE",
+    "coordinates": [
+      59.8698547,
+      30.433332
+    ],
+    "distanceKm": 11,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-318408506",
+    "name": "Газпромнефть АЗС №388",
+    "brand": "Газпромнефть",
+    "address": "г. Санкт-Петербург, улица Демьяна Бедного, 15",
+    "city": "Санкт-Петербург",
+    "regionId": "RU-SPE",
+    "coordinates": [
+      60.0426904,
+      30.3873011
+    ],
+    "distanceKm": 11,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-25025293",
+    "name": "Лукойл АЗС №392",
+    "brand": "Лукойл",
+    "address": "г. Санкт-Петербург, улица Есенина, 21",
+    "city": "Санкт-Петербург",
+    "regionId": "RU-SPE",
+    "coordinates": [
+      60.0484059,
+      30.3403246
+    ],
+    "distanceKm": 11,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-943634538",
+    "name": "Teboil АЗС №416",
+    "brand": "Teboil",
+    "address": "г. Санкт-Петербург, АЗС №416",
+    "city": "Санкт-Петербург",
+    "regionId": "RU-SPE",
+    "coordinates": [
+      60.020472,
+      30.4542186
+    ],
+    "distanceKm": 11,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-12219356001",
+    "name": "АЗС АЗС №54",
+    "brand": "АЗС",
+    "address": "г. Санкт-Петербург, Областная улица",
+    "city": "Санкт-Петербург",
+    "regionId": "RU-SPE",
+    "coordinates": [
+      59.9190218,
+      30.5056825
+    ],
+    "distanceKm": 11.1,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-84711923",
+    "name": "Газпромнефть АЗС №85",
+    "brand": "Газпромнефть",
+    "address": "г. Санкт-Петербург, улица Руставели, 54А",
+    "city": "Санкт-Петербург",
+    "regionId": "RU-SPE",
+    "coordinates": [
+      60.0318975,
+      30.4317729
+    ],
+    "distanceKm": 11.1,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-85417550",
+    "name": "Лукойл АЗС №126",
+    "brand": "Лукойл",
+    "address": "г. Санкт-Петербург, Ленинский проспект, 139 к2",
+    "city": "Санкт-Петербург",
+    "regionId": "RU-SPE",
+    "coordinates": [
+      59.8510351,
+      30.2868555
+    ],
+    "distanceKm": 11.1,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-79519912",
+    "name": "Teboil АЗС №273",
+    "brand": "Teboil",
+    "address": "г. Санкт-Петербург, Октябрьская набережная, 66",
+    "city": "Санкт-Петербург",
+    "regionId": "RU-SPE",
+    "coordinates": [
+      59.8791739,
+      30.4574429
+    ],
+    "distanceKm": 11.1,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-51817075",
+    "name": "АЗС АЗС №279",
+    "brand": "АЗС",
+    "address": "г. Санкт-Петербург, переулок Челиева, 14А",
+    "city": "Санкт-Петербург",
+    "regionId": "RU-SPE",
+    "coordinates": [
+      59.8899653,
+      30.4753611
+    ],
+    "distanceKm": 11.1,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-14209399914",
+    "name": "АЗС АЗС №86",
+    "brand": "АЗС",
+    "address": "г. Санкт-Петербург, улица Руставели, 54А",
+    "city": "Санкт-Петербург",
+    "regionId": "RU-SPE",
+    "coordinates": [
+      60.0324663,
+      30.4317051
+    ],
+    "distanceKm": 11.2,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-223177144",
+    "name": "Teboil АЗС №168",
+    "brand": "Teboil",
+    "address": "г. Санкт-Петербург, Витебский проспект, 47А",
+    "city": "Санкт-Петербург",
+    "regionId": "RU-SPE",
+    "coordinates": [
+      59.8522655,
+      30.3641028
+    ],
+    "distanceKm": 11.2,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-43625164",
+    "name": "Роснефть АЗС №348",
+    "brand": "Роснефть",
+    "address": "г. Санкт-Петербург, Южное шоссе, 45",
+    "city": "Санкт-Петербург",
+    "regionId": "RU-SPE",
+    "coordinates": [
+      59.8621487,
+      30.4141688
+    ],
+    "distanceKm": 11.2,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-79519952",
+    "name": "Роснефть АЗС №103",
+    "brand": "Роснефть",
+    "address": "г. Санкт-Петербург, Октябрьская набережная, 68 к2",
+    "city": "Санкт-Петербург",
+    "regionId": "RU-SPE",
+    "coordinates": [
+      59.8784452,
+      30.457752
+    ],
+    "distanceKm": 11.2,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-14091795701",
+    "name": "АЗС АЗС №51",
+    "brand": "АЗС",
+    "address": "г. Санкт-Петербург, улица Тельмана, 39, к.2",
+    "city": "Санкт-Петербург",
+    "regionId": "RU-SPE",
+    "coordinates": [
+      59.8907685,
+      30.4819938
+    ],
+    "distanceKm": 11.3,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-13061632315",
+    "name": "АЗС АЗС №88",
+    "brand": "АЗС",
+    "address": "г. Санкт-Петербург, АЗС №88",
+    "city": "Санкт-Петербург",
+    "regionId": "RU-SPE",
+    "coordinates": [
+      60.0077599,
+      30.4855772
+    ],
+    "distanceKm": 11.4,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-86415902",
+    "name": "Роснефть АЗС №2",
+    "brand": "Роснефть",
+    "address": "г. Санкт-Петербург, улица Маршала Казакова, 25",
+    "city": "Санкт-Петербург",
+    "regionId": "RU-SPE",
+    "coordinates": [
+      59.8603372,
+      30.2173916
+    ],
+    "distanceKm": 11.4,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-126612798",
+    "name": "Роснефть АЗС №21",
+    "brand": "Роснефть",
+    "address": "г. Санкт-Петербург, Южное шоссе, 61",
+    "city": "Санкт-Петербург",
+    "regionId": "RU-SPE",
+    "coordinates": [
+      59.856595,
+      30.4011187
+    ],
+    "distanceKm": 11.4,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-215253463",
+    "name": "Teboil АЗС №343",
+    "brand": "Teboil",
+    "address": "г. Санкт-Петербург, АЗС №343",
+    "city": "Санкт-Петербург",
+    "regionId": "RU-SPE",
+    "coordinates": [
+      59.9454674,
+      30.5204671
+    ],
+    "distanceKm": 11.4,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-92192994",
+    "name": "Роснефть АЗС №369",
+    "brand": "Роснефть",
+    "address": "г. Санкт-Петербург, проспект Народного Ополчения, 16",
+    "city": "Санкт-Петербург",
+    "regionId": "RU-SPE",
+    "coordinates": [
+      59.8479396,
+      30.2816795
+    ],
+    "distanceKm": 11.5,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-619751263",
+    "name": "Татнефть АЗС №549",
+    "brand": "Татнефть",
+    "address": "г. Санкт-Петербург, АЗС №549",
+    "city": "Санкт-Петербург",
+    "regionId": "RU-SPE",
+    "coordinates": [
+      59.8476598,
+      30.2925375
+    ],
+    "distanceKm": 11.5,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-10170973632",
+    "name": "АЗС АЗС №5",
+    "brand": "АЗС",
+    "address": "г. Санкт-Петербург, АЗС №5",
+    "city": "Санкт-Петербург",
+    "regionId": "RU-SPE",
+    "coordinates": [
+      59.8613493,
+      30.2056824
+    ],
+    "distanceKm": 11.6,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-11012307361",
+    "name": "АЗС АЗС №19",
+    "brand": "АЗС",
+    "address": "г. Санкт-Петербург, АЗС №19",
+    "city": "Санкт-Петербург",
+    "regionId": "RU-SPE",
+    "coordinates": [
+      59.8487063,
+      30.3651071
+    ],
+    "distanceKm": 11.6,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-167703351",
+    "name": "АЗС АЗС №344",
+    "brand": "АЗС",
+    "address": "г. Санкт-Петербург, Рябовское шоссе, 115 к3",
+    "city": "Санкт-Петербург",
+    "regionId": "RU-SPE",
+    "coordinates": [
+      59.9834613,
+      30.5149203
+    ],
+    "distanceKm": 11.6,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-126230901",
+    "name": "Лукойл АЗС №78057",
+    "brand": "Лукойл",
+    "address": "г. Санкт-Петербург, Токсовская улица, 2",
+    "city": "Санкт-Петербург",
+    "regionId": "RU-SPE",
+    "coordinates": [
+      60.0391941,
+      30.4254174
+    ],
+    "distanceKm": 11.6,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-14242363777",
+    "name": "АЗС АЗС №53",
+    "brand": "АЗС",
+    "address": "г. Санкт-Петербург, АЗС №53",
+    "city": "Санкт-Петербург",
+    "regionId": "RU-SPE",
+    "coordinates": [
+      59.9039673,
+      30.505596
+    ],
+    "distanceKm": 11.7,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-59997990",
+    "name": "Татнефть АЗС №350",
+    "brand": "Татнефть",
+    "address": "г. Санкт-Петербург, проспект Большевиков, 36",
+    "city": "Санкт-Петербург",
+    "regionId": "RU-SPE",
+    "coordinates": [
+      59.8927542,
+      30.4923978
+    ],
+    "distanceKm": 11.7,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-53273969",
+    "name": "Teboil АЗС №119",
+    "brand": "Teboil",
+    "address": "г. Санкт-Петербург, Кронштадтская площадь, 4",
+    "city": "Санкт-Петербург",
+    "regionId": "RU-SPE",
+    "coordinates": [
+      59.8512378,
+      30.2393867
+    ],
+    "distanceKm": 11.8,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-103264313",
+    "name": "Газпромнефть АЗС №4",
+    "brand": "Газпромнефть",
+    "address": "г. Санкт-Петербург, Лахтинский проспект, 149",
+    "city": "Санкт-Петербург",
+    "regionId": "RU-SPE",
+    "coordinates": [
+      59.995301,
+      30.1239866
+    ],
+    "distanceKm": 11.8,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-11275542532",
+    "name": "АЗС АЗС №52",
+    "brand": "АЗС",
+    "address": "г. Санкт-Петербург, АЗС №52",
+    "city": "Санкт-Петербург",
+    "regionId": "RU-SPE",
+    "coordinates": [
+      59.8960183,
+      30.5017136
+    ],
+    "distanceKm": 11.9,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-339999473",
+    "name": "Роснефть АЗС №112",
+    "brand": "Роснефть",
+    "address": "г. Санкт-Петербург, АЗС №112",
+    "city": "Санкт-Петербург",
+    "regionId": "RU-SPE",
+    "coordinates": [
+      59.8875166,
+      30.4890141
+    ],
+    "distanceKm": 11.9,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-705051295",
+    "name": "Роснефть АЗС №472",
+    "brand": "Роснефть",
+    "address": "г. Санкт-Петербург, АЗС №472",
+    "city": "Санкт-Петербург",
+    "regionId": "RU-SPE",
+    "coordinates": [
+      59.8877741,
+      30.490853
+    ],
+    "distanceKm": 11.9,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-189835732",
+    "name": "Газпромнефть АЗС №55",
+    "brand": "Газпромнефть",
+    "address": "г. Санкт-Петербург, Придорожная аллея, 28",
+    "city": "Санкт-Петербург",
+    "regionId": "RU-SPE",
+    "coordinates": [
+      60.0534393,
+      30.3737596
+    ],
+    "distanceKm": 11.9,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-76842219",
+    "name": "Лукойл АЗС №38",
+    "brand": "Лукойл",
+    "address": "г. Санкт-Петербург, Суздальский проспект, 49",
+    "city": "Санкт-Петербург",
+    "regionId": "RU-SPE",
+    "coordinates": [
+      60.0530019,
+      30.3770968
+    ],
+    "distanceKm": 11.9,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-60911521",
+    "name": "Газпромнефть АЗС №125",
+    "brand": "Газпромнефть",
+    "address": "г. Санкт-Петербург, проспект Культуры, 33",
+    "city": "Санкт-Петербург",
+    "regionId": "RU-SPE",
+    "coordinates": [
+      60.0516616,
+      30.3825635
+    ],
+    "distanceKm": 11.9,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-123338818",
+    "name": "Роснефть АЗС №402",
+    "brand": "Роснефть",
+    "address": "г. Санкт-Петербург, АЗС №402",
+    "city": "Санкт-Петербург",
+    "regionId": "RU-SPE",
+    "coordinates": [
+      60.0538649,
+      30.3712223
+    ],
+    "distanceKm": 11.9,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-77469214",
+    "name": "Роснефть АЗС №381",
+    "brand": "Роснефть",
+    "address": "г. Санкт-Петербург, Суздальский проспект, 99",
+    "city": "Санкт-Петербург",
+    "regionId": "RU-SPE",
+    "coordinates": [
+      60.0444598,
+      30.4179312
+    ],
+    "distanceKm": 11.9,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-45777599",
+    "name": "Teboil АЗС №115",
+    "brand": "Teboil",
+    "address": "г. Санкт-Петербург, Ленинский проспект, 102",
+    "city": "Санкт-Петербург",
+    "regionId": "RU-SPE",
+    "coordinates": [
+      59.8525562,
+      30.2238909
+    ],
+    "distanceKm": 12,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-51012474",
+    "name": "Лукойл АЗС №159",
+    "brand": "Лукойл",
+    "address": "г. Санкт-Петербург, улица Орджоникидзе, 50",
+    "city": "Санкт-Петербург",
+    "regionId": "RU-SPE",
+    "coordinates": [
+      59.8433331,
+      30.3545243
+    ],
+    "distanceKm": 12,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-43625190",
+    "name": "АЗС АЗС №266",
+    "brand": "АЗС",
+    "address": "г. Санкт-Петербург, Софийская улица, 60 к4 литА",
+    "city": "Санкт-Петербург",
+    "regionId": "RU-SPE",
+    "coordinates": [
+      59.8568389,
+      30.424231
+    ],
+    "distanceKm": 12,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-79519962",
+    "name": "Татнефть АЗС №324",
+    "brand": "Татнефть",
+    "address": "г. Санкт-Петербург, проспект Большевиков, 100",
+    "city": "Санкт-Петербург",
+    "regionId": "RU-SPE",
+    "coordinates": [
+      59.8854923,
+      30.4901876
+    ],
+    "distanceKm": 12,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-69908770",
+    "name": "Татнефть АЗС №302",
+    "brand": "Татнефть",
+    "address": "г. Санкт-Петербург, Выборгское шоссе, 21",
+    "city": "Санкт-Петербург",
+    "regionId": "RU-SPE",
+    "coordinates": [
+      60.0578776,
+      30.3080483
+    ],
+    "distanceKm": 12,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-144145203",
+    "name": "Лукойл АЗС №78070",
+    "brand": "Лукойл",
+    "address": "г. Санкт-Петербург, проспект Художников, 47",
+    "city": "Санкт-Петербург",
+    "regionId": "RU-SPE",
+    "coordinates": [
+      60.0558416,
+      30.3608749
+    ],
+    "distanceKm": 12,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-12941595065",
+    "name": "Татнефть АЗС №416",
+    "brand": "Татнефть",
+    "address": "г. Санкт-Петербург, АЗС №416",
+    "city": "Санкт-Петербург",
+    "regionId": "RU-SPE",
+    "coordinates": [
+      59.8656771,
+      30.4538709
+    ],
+    "distanceKm": 12.1,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-86415898",
+    "name": "Газпромнефть АЗС №114",
+    "brand": "Газпромнефть",
+    "address": "г. Санкт-Петербург, АЗС №114",
+    "city": "Санкт-Петербург",
+    "regionId": "RU-SPE",
+    "coordinates": [
+      59.8571389,
+      30.2026532
+    ],
+    "distanceKm": 12.1,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-69908773",
+    "name": "Лукойл АЗС №14",
+    "brand": "Лукойл",
+    "address": "г. Санкт-Петербург, проспект Просвещения, 10",
+    "city": "Санкт-Петербург",
+    "regionId": "RU-SPE",
+    "coordinates": [
+      60.0591141,
+      30.3071966
+    ],
+    "distanceKm": 12.1,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-79730097",
+    "name": "Лукойл АЗС №176",
+    "brand": "Лукойл",
+    "address": "г. Санкт-Петербург, улица Руставели, 81А",
+    "city": "Санкт-Петербург",
+    "regionId": "RU-SPE",
+    "coordinates": [
+      60.0421241,
+      30.4328105
+    ],
+    "distanceKm": 12.1,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-123001657",
+    "name": "Teboil АЗС №166",
+    "brand": "Teboil",
+    "address": "г. Санкт-Петербург, Белградская улица, 9А",
+    "city": "Санкт-Петербург",
+    "regionId": "RU-SPE",
+    "coordinates": [
+      59.8439712,
+      30.371169
+    ],
+    "distanceKm": 12.2,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-1183394834",
+    "name": "Газпромнефть АЗС №283",
+    "brand": "Газпромнефть",
+    "address": "г. Санкт-Петербург, Народная улица, 102 к2 с1",
+    "city": "Санкт-Петербург",
+    "regionId": "RU-SPE",
+    "coordinates": [
+      59.8866598,
+      30.4959285
+    ],
+    "distanceKm": 12.2,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-10995673194",
+    "name": "Газпромнефть АЗС №127",
+    "brand": "Газпромнефть",
+    "address": "г. Санкт-Петербург, АЗС №127",
+    "city": "Санкт-Петербург",
+    "regionId": "RU-SPE",
+    "coordinates": [
+      60.0577413,
+      30.3650499
+    ],
+    "distanceKm": 12.3,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-77469861",
+    "name": "Татнефть АЗС №218",
+    "brand": "Татнефть",
+    "address": "г. Санкт-Петербург, проспект Стачек, 115",
+    "city": "Санкт-Петербург",
+    "regionId": "RU-SPE",
+    "coordinates": [
+      59.8487435,
+      30.2259243
+    ],
+    "distanceKm": 12.3,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-170262011",
+    "name": "Газпромнефть АЗС №47",
+    "brand": "Газпромнефть",
+    "address": "г. Санкт-Петербург, Кубинская улица, 75 к3",
+    "city": "Санкт-Петербург",
+    "regionId": "RU-SPE",
+    "coordinates": [
+      59.8401148,
+      30.2982984
+    ],
+    "distanceKm": 12.3,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-267178639",
+    "name": "Роснефть АЗС №116",
+    "brand": "Роснефть",
+    "address": "г. Санкт-Петербург, АЗС №116",
+    "city": "Санкт-Петербург",
+    "regionId": "RU-SPE",
+    "coordinates": [
+      59.8524076,
+      30.4249061
+    ],
+    "distanceKm": 12.4,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-340004142",
+    "name": "Роснефть АЗС №117",
+    "brand": "Роснефть",
+    "address": "г. Санкт-Петербург, АЗС №117",
+    "city": "Санкт-Петербург",
+    "regionId": "RU-SPE",
+    "coordinates": [
+      59.8603429,
+      30.4498689
+    ],
+    "distanceKm": 12.4,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-225143198",
+    "name": "Teboil АЗС №369",
+    "brand": "Teboil",
+    "address": "г. Санкт-Петербург, Парашютная улица, 88",
+    "city": "Санкт-Петербург",
+    "regionId": "RU-SPE",
+    "coordinates": [
+      60.0519697,
+      30.2266242
+    ],
+    "distanceKm": 12.4,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-185961081",
+    "name": "Роснефть АЗС №11",
+    "brand": "Роснефть",
+    "address": "г. Санкт-Петербург, проспект Культуры, 30",
+    "city": "Санкт-Петербург",
+    "regionId": "RU-SPE",
+    "coordinates": [
+      60.0560002,
+      30.3830908
+    ],
+    "distanceKm": 12.4,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-5656295724",
+    "name": "Газпромнефть АЗС №148",
+    "brand": "Газпромнефть",
+    "address": "г. Санкт-Петербург, АЗС №148",
+    "city": "Санкт-Петербург",
+    "regionId": "RU-SPE",
+    "coordinates": [
+      59.8376701,
+      30.3038358
+    ],
+    "distanceKm": 12.5,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-9059198278",
+    "name": "АЗС АЗС №89",
+    "brand": "АЗС",
+    "address": "г. Санкт-Петербург, АЗС №89",
+    "city": "Санкт-Петербург",
+    "regionId": "RU-SPE",
+    "coordinates": [
+      60.050986,
+      30.4147308
+    ],
+    "distanceKm": 12.5,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-35222217",
+    "name": "АЗС АЗС №400",
+    "brand": "АЗС",
+    "address": "г. Санкт-Петербург, 1-й Верхний переулок, 3 литА",
+    "city": "Санкт-Петербург",
+    "regionId": "RU-SPE",
+    "coordinates": [
+      60.0570714,
+      30.3844267
+    ],
+    "distanceKm": 12.5,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-86158779",
+    "name": "Лукойл АЗС №186",
+    "brand": "Лукойл",
+    "address": "г. Санкт-Петербург, проспект Культуры, 49",
+    "city": "Санкт-Петербург",
+    "regionId": "RU-SPE",
+    "coordinates": [
+      60.0567267,
+      30.3877558
+    ],
+    "distanceKm": 12.5,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-37881084",
+    "name": "Газпромнефть АЗС №102",
+    "brand": "Газпромнефть",
+    "address": "г. Санкт-Петербург, Ленинский проспект, 61",
+    "city": "Санкт-Петербург",
+    "regionId": "RU-SPE",
+    "coordinates": [
+      59.8607589,
+      30.1780579
+    ],
+    "distanceKm": 12.6,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-791556470",
+    "name": "Газпромнефть АЗС №20",
+    "brand": "Газпромнефть",
+    "address": "г. Санкт-Петербург, улица Десантников, 21",
+    "city": "Санкт-Петербург",
+    "regionId": "RU-SPE",
+    "coordinates": [
+      59.853173,
+      30.1990617
+    ],
+    "distanceKm": 12.6,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-64827241",
+    "name": "АЗС АЗС №264",
+    "brand": "АЗС",
+    "address": "г. Санкт-Петербург, Софийская улица, 77",
+    "city": "Санкт-Петербург",
+    "regionId": "RU-SPE",
+    "coordinates": [
+      59.8507063,
+      30.4259398
+    ],
+    "distanceKm": 12.6,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-58074079",
+    "name": "Teboil АЗС №284",
+    "brand": "Teboil",
+    "address": "г. Санкт-Петербург, АЗС №284",
+    "city": "Санкт-Петербург",
+    "regionId": "RU-SPE",
+    "coordinates": [
+      59.8884298,
+      30.5061381
+    ],
+    "distanceKm": 12.6,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-1447262003",
+    "name": "АЗС АЗС №421",
+    "brand": "АЗС",
+    "address": "г. Санкт-Петербург, АЗС №421",
+    "city": "Санкт-Петербург",
+    "regionId": "RU-SPE",
+    "coordinates": [
+      60.0512511,
+      30.4170705
+    ],
+    "distanceKm": 12.6,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-13975250775",
+    "name": "АЗС АЗС №79",
+    "brand": "АЗС",
+    "address": "г. Санкт-Петербург, АЗС №79",
+    "city": "Санкт-Петербург",
+    "regionId": "RU-SPE",
+    "coordinates": [
+      60.0573292,
+      30.3973384
+    ],
+    "distanceKm": 12.7,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-13729711596",
+    "name": "АЗС АЗС №87",
+    "brand": "АЗС",
+    "address": "г. Санкт-Петербург, АЗС №87",
+    "city": "Санкт-Петербург",
+    "regionId": "RU-SPE",
+    "coordinates": [
+      60.0442587,
+      30.4463562
+    ],
+    "distanceKm": 12.7,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-79276685",
+    "name": "Лукойл АЗС №112",
+    "brand": "Лукойл",
+    "address": "г. Санкт-Петербург, проспект Стачек, 119",
+    "city": "Санкт-Петербург",
+    "regionId": "RU-SPE",
+    "coordinates": [
+      59.8466484,
+      30.2184359
+    ],
+    "distanceKm": 12.7,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-86371401",
+    "name": "Лукойл АЗС №173",
+    "brand": "Лукойл",
+    "address": "г. Санкт-Петербург, проспект Маршала Жукова, 46",
+    "city": "Санкт-Петербург",
+    "regionId": "RU-SPE",
+    "coordinates": [
+      59.8474977,
+      30.2154991
+    ],
+    "distanceKm": 12.7,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-53224612",
+    "name": "Татнефть АЗС №431",
+    "brand": "Татнефть",
+    "address": "г. Санкт-Петербург, Будапештская улица, 84",
+    "city": "Санкт-Петербург",
+    "regionId": "RU-SPE",
+    "coordinates": [
+      59.8427892,
+      30.3932678
+    ],
+    "distanceKm": 12.7,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-102331871",
+    "name": "АЗС АЗС №268",
+    "brand": "АЗС",
+    "address": "г. Санкт-Петербург, АЗС №268",
+    "city": "Санкт-Петербург",
+    "regionId": "RU-SPE",
+    "coordinates": [
+      59.8563122,
+      30.4468435
+    ],
+    "distanceKm": 12.7,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-79549715",
+    "name": "Лукойл АЗС №50",
+    "brand": "Лукойл",
+    "address": "г. Санкт-Петербург, улица Композиторов, 30",
+    "city": "Санкт-Петербург",
+    "regionId": "RU-SPE",
+    "coordinates": [
+      60.0642444,
+      30.3193206
+    ],
+    "distanceKm": 12.7,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-13119304347",
+    "name": "АЗС АЗС №64",
+    "brand": "АЗС",
+    "address": "г. Санкт-Петербург, АЗС №64",
+    "city": "Санкт-Петербург",
+    "regionId": "RU-SPE",
+    "coordinates": [
+      59.9008689,
+      30.5249736
+    ],
+    "distanceKm": 12.8,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-177203304",
+    "name": "Роснефть АЗС №123",
+    "brand": "Роснефть",
+    "address": "г. Санкт-Петербург, проспект Народного Ополчения, 26 к3",
+    "city": "Санкт-Петербург",
+    "regionId": "RU-SPE",
+    "coordinates": [
+      59.836936,
+      30.2700696
+    ],
+    "distanceKm": 12.8,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-45580261",
+    "name": "Лукойл АЗС №97",
+    "brand": "Лукойл",
+    "address": "г. Санкт-Петербург, проспект Маршала Жукова, 49",
+    "city": "Санкт-Петербург",
+    "regionId": "RU-SPE",
+    "coordinates": [
+      59.8475502,
+      30.2139662
+    ],
+    "distanceKm": 12.8,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-79275081",
+    "name": "АЗС АЗС №111",
+    "brand": "АЗС",
+    "address": "г. Санкт-Петербург, АЗС №111",
+    "city": "Санкт-Петербург",
+    "regionId": "RU-SPE",
+    "coordinates": [
+      59.8464639,
+      30.215403
+    ],
+    "distanceKm": 12.8,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-53027117",
+    "name": "Роснефть АЗС №335",
+    "brand": "Роснефть",
+    "address": "г. Санкт-Петербург, Малая Балканская улица, 13",
+    "city": "Санкт-Петербург",
+    "regionId": "RU-SPE",
+    "coordinates": [
+      59.8384052,
+      30.3764805
+    ],
+    "distanceKm": 12.8,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-8837117526",
+    "name": "Газпром АЗС №13",
+    "brand": "Газпром",
+    "address": "г. Санкт-Петербург, АЗС №13",
+    "city": "Санкт-Петербург",
+    "regionId": "RU-SPE",
+    "coordinates": [
+      59.8341592,
+      30.3094356
+    ],
+    "distanceKm": 12.9,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-183255946",
+    "name": "Роснефть АЗС №119",
+    "brand": "Роснефть",
+    "address": "г. Санкт-Петербург, улица Доблести, 19",
+    "city": "Санкт-Петербург",
+    "regionId": "RU-SPE",
+    "coordinates": [
+      59.8580991,
+      30.1755677
+    ],
+    "distanceKm": 12.9,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-78363474",
+    "name": "Лукойл АЗС №78052",
+    "brand": "Лукойл",
+    "address": "г. Санкт-Петербург, Кубинская улица, 90",
+    "city": "Санкт-Петербург",
+    "regionId": "RU-SPE",
+    "coordinates": [
+      59.8341218,
+      30.3103149
+    ],
+    "distanceKm": 12.9,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-64153532",
+    "name": "АЗС АЗС №286",
+    "brand": "АЗС",
+    "address": "г. Санкт-Петербург, АЗС №286",
+    "city": "Санкт-Петербург",
+    "regionId": "RU-SPE",
+    "coordinates": [
+      59.8889646,
+      30.513885
+    ],
+    "distanceKm": 12.9,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-95532445",
+    "name": "Роснефть АЗС №114",
+    "brand": "Роснефть",
+    "address": "г. Санкт-Петербург, Кубинская улица, 92",
+    "city": "Санкт-Петербург",
+    "regionId": "RU-SPE",
+    "coordinates": [
+      59.8332408,
+      30.3095799
+    ],
+    "distanceKm": 13,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-128931250",
+    "name": "Лукойл АЗС №393",
+    "brand": "Лукойл",
+    "address": "г. Санкт-Петербург, проспект Энгельса, 164",
+    "city": "Санкт-Петербург",
+    "regionId": "RU-SPE",
+    "coordinates": [
+      60.0664313,
+      30.3439242
+    ],
+    "distanceKm": 13,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-223180664",
+    "name": "Роснефть АЗС №3",
+    "brand": "Роснефть",
+    "address": "г. Санкт-Петербург, Витебский проспект, 91",
+    "city": "Санкт-Петербург",
+    "regionId": "RU-SPE",
+    "coordinates": [
+      59.8352546,
+      30.3712096
+    ],
+    "distanceKm": 13.1,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-340006522",
+    "name": "Роснефть АЗС №105",
+    "brand": "Роснефть",
+    "address": "г. Санкт-Петербург, АЗС №105",
+    "city": "Санкт-Петербург",
+    "regionId": "RU-SPE",
+    "coordinates": [
+      59.8443732,
+      30.4223564
+    ],
+    "distanceKm": 13.1,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-857833448",
+    "name": "Лукойл АЗС №46",
+    "brand": "Лукойл",
+    "address": "г. Санкт-Петербург, АЗС №46",
+    "city": "Санкт-Петербург",
+    "regionId": "RU-SPE",
+    "coordinates": [
+      59.8606157,
+      30.468448
+    ],
+    "distanceKm": 13.1,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-426550518",
+    "name": "Газпромнефть АЗС №62",
+    "brand": "Газпромнефть",
+    "address": "г. Санкт-Петербург, Витебский проспект, 90",
+    "city": "Санкт-Петербург",
+    "regionId": "RU-SPE",
+    "coordinates": [
+      59.8345659,
+      30.3729735
+    ],
+    "distanceKm": 13.2,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-4350428000",
+    "name": "АЗС АЗС №77",
+    "brand": "АЗС",
+    "address": "г. Санкт-Петербург, АЗС №77",
+    "city": "Санкт-Петербург",
+    "regionId": "RU-SPE",
+    "coordinates": [
+      60.0683316,
+      30.3487252
+    ],
+    "distanceKm": 13.3,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-152190345",
+    "name": "Лукойл АЗС №39",
+    "brand": "Лукойл",
+    "address": "г. Санкт-Петербург, Приморское шоссе, 45",
+    "city": "Санкт-Петербург",
+    "regionId": "RU-SPE",
+    "coordinates": [
+      59.998459,
+      30.0987398
+    ],
+    "distanceKm": 13.3,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-5656295723",
+    "name": "Татнефть АЗС №644",
+    "brand": "Татнефть",
+    "address": "г. Санкт-Петербург, АЗС №644",
+    "city": "Санкт-Петербург",
+    "regionId": "RU-SPE",
+    "coordinates": [
+      59.8440178,
+      30.4310208
+    ],
+    "distanceKm": 13.4,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-65624740",
+    "name": "Роснефть АЗС №308",
+    "brand": "Роснефть",
+    "address": "г. Санкт-Петербург, Дунайский проспект, 25А",
+    "city": "Санкт-Петербург",
+    "regionId": "RU-SPE",
+    "coordinates": [
+      59.8315243,
+      30.3582497
+    ],
+    "distanceKm": 13.4,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-303190355",
+    "name": "Газпромнефть АЗС №1",
+    "brand": "Газпромнефть",
+    "address": "г. Санкт-Петербург, Дунайский проспект, 29 к2",
+    "city": "Санкт-Петербург",
+    "regionId": "RU-SPE",
+    "coordinates": [
+      59.8325527,
+      30.3698776
+    ],
+    "distanceKm": 13.4,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-2101348756",
+    "name": "АЗС АЗС №65",
+    "brand": "АЗС",
+    "address": "г. Санкт-Петербург, АЗС №65",
+    "city": "Санкт-Петербург",
+    "regionId": "RU-SPE",
+    "coordinates": [
+      59.9935123,
+      30.542654
+    ],
+    "distanceKm": 13.5,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-152190344",
+    "name": "Teboil АЗС №348",
+    "brand": "Teboil",
+    "address": "г. Санкт-Петербург, Приморское шоссе, 47",
+    "city": "Санкт-Петербург",
+    "regionId": "RU-SPE",
+    "coordinates": [
+      59.998498,
+      30.0947884
+    ],
+    "distanceKm": 13.5,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-322665153",
+    "name": "Роснефть АЗС №382",
+    "brand": "Роснефть",
+    "address": "г. Санкт-Петербург, АЗС №382",
+    "city": "Санкт-Петербург",
+    "regionId": "RU-SPE",
+    "coordinates": [
+      59.8647781,
+      30.491876
+    ],
+    "distanceKm": 13.6,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-55448949",
+    "name": "Teboil АЗС №108",
+    "brand": "Teboil",
+    "address": "г. Санкт-Петербург, проспект Народного Ополчения, 147",
+    "city": "Санкт-Петербург",
+    "regionId": "RU-SPE",
+    "coordinates": [
+      59.8320904,
+      30.2506696
+    ],
+    "distanceKm": 13.6,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-1456370467",
+    "name": "Лукойл АЗС №11",
+    "brand": "Лукойл",
+    "address": "г. Санкт-Петербург, Малая Балканская улица, 21",
+    "city": "Санкт-Петербург",
+    "regionId": "RU-SPE",
+    "coordinates": [
+      59.831017,
+      30.3815543
+    ],
+    "distanceKm": 13.7,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-123338844",
+    "name": "Роснефть АЗС №475",
+    "brand": "Роснефть",
+    "address": "г. Санкт-Петербург, 5-й Верхний переулок, 3",
+    "city": "Санкт-Петербург",
+    "regionId": "RU-SPE",
+    "coordinates": [
+      60.0699752,
+      30.3734445
+    ],
+    "distanceKm": 13.7,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-1561179781",
+    "name": "Роснефть АЗС №389",
+    "brand": "Роснефть",
+    "address": "г. Санкт-Петербург, АЗС №389",
+    "city": "Санкт-Петербург",
+    "regionId": "RU-SPE",
+    "coordinates": [
+      59.8494562,
+      30.4630382
+    ],
+    "distanceKm": 13.8,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-253283769",
+    "name": "Газпромнефть АЗС №201",
+    "brand": "Газпромнефть",
+    "address": "г. Санкт-Петербург, АЗС №201",
+    "city": "Санкт-Петербург",
+    "regionId": "RU-SPE",
+    "coordinates": [
+      59.8236932,
+      30.319641
+    ],
+    "distanceKm": 14,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-515436374",
+    "name": "Teboil АЗС №373",
+    "brand": "Teboil",
+    "address": "г. Санкт-Петербург, Выборгское шоссе, 369Г",
+    "city": "Санкт-Петербург",
+    "regionId": "RU-SPE",
+    "coordinates": [
+      60.0742518,
+      30.2810224
+    ],
+    "distanceKm": 14,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-12941595071",
+    "name": "Татнефть АЗС №511",
+    "brand": "Татнефть",
+    "address": "г. Санкт-Петербург, АЗС №511",
+    "city": "Санкт-Петербург",
+    "regionId": "RU-SPE",
+    "coordinates": [
+      59.8428653,
+      30.1766413
+    ],
+    "distanceKm": 14.2,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-852221428",
+    "name": "Лукойл АЗС №33",
+    "brand": "Лукойл",
+    "address": "г. Санкт-Петербург, Московское шоссе, 13 к4",
+    "city": "Санкт-Петербург",
+    "regionId": "RU-SPE",
+    "coordinates": [
+      59.8241603,
+      30.3553452
+    ],
+    "distanceKm": 14.2,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-130533593",
+    "name": "Газпромнефть АЗС №46",
+    "brand": "Газпромнефть",
+    "address": "г. Санкт-Петербург, Карпатская улица, 15",
+    "city": "Санкт-Петербург",
+    "regionId": "RU-SPE",
+    "coordinates": [
+      59.8353891,
+      30.4304711
+    ],
+    "distanceKm": 14.2,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-548418111",
+    "name": "Газпромнефть АЗС №108",
+    "brand": "Газпромнефть",
+    "address": "г. Санкт-Петербург, Выборгское шоссе, 220",
+    "city": "Санкт-Петербург",
+    "regionId": "RU-SPE",
+    "coordinates": [
+      60.0768562,
+      30.2710879
+    ],
+    "distanceKm": 14.3,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-1266474061",
+    "name": "АЗС АЗС №83",
+    "brand": "АЗС",
+    "address": "г. Санкт-Петербург, АЗС №83",
+    "city": "Санкт-Петербург",
+    "regionId": "RU-SPE",
+    "coordinates": [
+      60.0739002,
+      30.3962191
+    ],
+    "distanceKm": 14.5,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-53522422",
+    "name": "Татнефть АЗС №300",
+    "brand": "Татнефть",
+    "address": "г. Санкт-Петербург, Пулковское шоссе, 38",
+    "city": "Санкт-Петербург",
+    "regionId": "RU-SPE",
+    "coordinates": [
+      59.8199087,
+      30.3251434
+    ],
+    "distanceKm": 14.5,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-199920823",
+    "name": "Газпромнефть АЗС №5",
+    "brand": "Газпромнефть",
+    "address": "г. Санкт-Петербург, Пулковское шоссе, 42",
+    "city": "Санкт-Петербург",
+    "regionId": "RU-SPE",
+    "coordinates": [
+      59.8166253,
+      30.3245775
+    ],
+    "distanceKm": 14.8,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-60356401",
+    "name": "Газпромнефть АЗС №17",
+    "brand": "Газпромнефть",
+    "address": "г. Санкт-Петербург, Московское шоссе, 46 к3",
+    "city": "Санкт-Петербург",
+    "regionId": "RU-SPE",
+    "coordinates": [
+      59.8191869,
+      30.3678567
+    ],
+    "distanceKm": 14.8,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-165915109",
+    "name": "Газпромнефть АЗС №61",
+    "brand": "Газпромнефть",
+    "address": "г. Санкт-Петербург, Малая Балканская улица, 51 к6 лит А",
+    "city": "Санкт-Петербург",
+    "regionId": "RU-SPE",
+    "coordinates": [
+      59.827191,
+      30.4184361
+    ],
+    "distanceKm": 14.8,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-100063599",
+    "name": "Лукойл АЗС №258",
+    "brand": "Лукойл",
+    "address": "г. Санкт-Петербург, Малая Балканская улица, 55 к1",
+    "city": "Санкт-Петербург",
+    "regionId": "RU-SPE",
+    "coordinates": [
+      59.8280974,
+      30.4245277
+    ],
+    "distanceKm": 14.8,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-51245016",
+    "name": "Роснефть АЗС №385",
+    "brand": "Роснефть",
+    "address": "г. Санкт-Петербург, Московское шоссе, 35",
+    "city": "Санкт-Петербург",
+    "regionId": "RU-SPE",
+    "coordinates": [
+      59.8181048,
+      30.3662367
+    ],
+    "distanceKm": 14.9,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-618601962",
+    "name": "Роснефть АЗС №392",
+    "brand": "Роснефть",
+    "address": "г. Санкт-Петербург, АЗС №392",
+    "city": "Санкт-Петербург",
+    "regionId": "RU-SPE",
+    "coordinates": [
+      59.815021,
+      30.3220263
+    ],
+    "distanceKm": 15,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-51525962",
+    "name": "Лукойл АЗС №1",
+    "brand": "Лукойл",
+    "address": "г. Санкт-Петербург, Пулковское шоссе, 42 к5",
+    "city": "Санкт-Петербург",
+    "regionId": "RU-SPE",
+    "coordinates": [
+      59.8150124,
+      30.3250772
+    ],
+    "distanceKm": 15,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-155978952",
+    "name": "Teboil АЗС №170",
+    "brand": "Teboil",
+    "address": "г. Санкт-Петербург, Московское шоссе, 37",
+    "city": "Санкт-Петербург",
+    "regionId": "RU-SPE",
+    "coordinates": [
+      59.8176467,
+      30.3673078
+    ],
+    "distanceKm": 15,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-629375231",
+    "name": "Teboil АЗС №285",
+    "brand": "Teboil",
+    "address": "г. Санкт-Петербург, АЗС №285",
+    "city": "Санкт-Петербург",
+    "regionId": "RU-SPE",
+    "coordinates": [
+      59.8706033,
+      30.5338426
+    ],
+    "distanceKm": 15,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-128931236",
+    "name": "Газпромнефть АЗС №43",
+    "brand": "Газпромнефть",
+    "address": "г. Санкт-Петербург, проспект Энгельса, 173",
+    "city": "Санкт-Петербург",
+    "regionId": "RU-SPE",
+    "coordinates": [
+      60.0827939,
+      30.3600255
+    ],
+    "distanceKm": 15,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-1133824973",
+    "name": "Teboil АЗС №136",
+    "brand": "Teboil",
+    "address": "г. Санкт-Петербург, АЗС №136",
+    "city": "Санкт-Петербург",
+    "regionId": "RU-SPE",
+    "coordinates": [
+      59.8159079,
+      30.3543139
+    ],
+    "distanceKm": 15.1,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-93207467",
+    "name": "Роснефть АЗС №424",
+    "brand": "Роснефть",
+    "address": "г. Санкт-Петербург, Шоссейная улица, 56",
+    "city": "Санкт-Петербург",
+    "regionId": "RU-SPE",
+    "coordinates": [
+      60.0806811,
+      30.394932
+    ],
+    "distanceKm": 15.2,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-205799764",
+    "name": "Лукойл АЗС №Штурманская",
+    "brand": "Лукойл",
+    "address": "г. Санкт-Петербург, Штурманская улица, 7 к1",
+    "city": "Санкт-Петербург",
+    "regionId": "RU-SPE",
+    "coordinates": [
+      59.8128017,
+      30.3101646
+    ],
+    "distanceKm": 15.3,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-894275917",
+    "name": "Teboil АЗС №137",
+    "brand": "Teboil",
+    "address": "г. Санкт-Петербург, АЗС №137",
+    "city": "Санкт-Петербург",
+    "regionId": "RU-SPE",
+    "coordinates": [
+      59.8133734,
+      30.3497772
+    ],
+    "distanceKm": 15.3,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-157073221",
+    "name": "АЗС АЗС №22",
+    "brand": "АЗС",
+    "address": "г. Санкт-Петербург, АЗС №22",
+    "city": "Санкт-Петербург",
+    "regionId": "RU-SPE",
+    "coordinates": [
+      59.9442576,
+      30.5917831
+    ],
+    "distanceKm": 15.3,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-11343969755",
+    "name": "Газпромнефть АЗС №1",
+    "brand": "Газпромнефть",
+    "address": "г. Санкт-Петербург, 25-й км., стр. 14А",
+    "city": "Санкт-Петербург",
+    "regionId": "RU-SPE",
+    "coordinates": [
+      60.085269,
+      30.3733103
+    ],
+    "distanceKm": 15.4,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-11343969756",
+    "name": "Лукойл АЗС №47270",
+    "brand": "Лукойл",
+    "address": "г. Санкт-Петербург, АЗС №47270",
+    "city": "Санкт-Петербург",
+    "regionId": "RU-SPE",
+    "coordinates": [
+      60.085258,
+      30.374693
+    ],
+    "distanceKm": 15.4,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-13824241462",
+    "name": "АЗС АЗС №3",
+    "brand": "АЗС",
+    "address": "г. Санкт-Петербург, АЗС №3",
+    "city": "Санкт-Петербург",
+    "regionId": "RU-SPE",
+    "coordinates": [
+      59.825579,
+      30.1910993
+    ],
+    "distanceKm": 15.5,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-14209399910",
+    "name": "АЗС АЗС №82",
+    "brand": "АЗС",
+    "address": "г. Санкт-Петербург, проспект Энгельса, 179",
+    "city": "Санкт-Петербург",
+    "regionId": "RU-SPE",
+    "coordinates": [
+      60.0869634,
+      30.3635462
+    ],
+    "distanceKm": 15.5,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-9445794284",
+    "name": "Teboil АЗС №90",
+    "brand": "Teboil",
+    "address": "г. Санкт-Петербург, АЗС №90",
+    "city": "Санкт-Петербург",
+    "regionId": "RU-SPE",
+    "coordinates": [
+      60.059873,
+      30.488112
+    ],
+    "distanceKm": 15.5,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-100063647",
+    "name": "Лукойл АЗС №166",
+    "brand": "Лукойл",
+    "address": "г. Санкт-Петербург, Караваевская улица, 3 к2",
+    "city": "Санкт-Петербург",
+    "regionId": "RU-SPE",
+    "coordinates": [
+      59.8390373,
+      30.4840094
+    ],
+    "distanceKm": 15.5,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-83707837",
+    "name": "Лукойл АЗС №47104",
+    "brand": "Лукойл",
+    "address": "г. Санкт-Петербург, АЗС №47104",
+    "city": "Санкт-Петербург",
+    "regionId": "RU-SPE",
+    "coordinates": [
+      59.943918,
+      30.5954113
+    ],
+    "distanceKm": 15.5,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-127679195",
+    "name": "АЗС АЗС №26",
+    "brand": "АЗС",
+    "address": "г. Санкт-Петербург, проспект Энгельса, 190",
+    "city": "Санкт-Петербург",
+    "regionId": "RU-SPE",
+    "coordinates": [
+      60.0872172,
+      30.3607965
+    ],
+    "distanceKm": 15.5,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-88107922",
+    "name": "Татнефть АЗС №45",
+    "brand": "Татнефть",
+    "address": "г. Санкт-Петербург, Авангардная улица, 36",
+    "city": "Санкт-Петербург",
+    "regionId": "RU-SPE",
+    "coordinates": [
+      59.8262055,
+      30.1856256
+    ],
+    "distanceKm": 15.6,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-180388914",
+    "name": "Татнефть АЗС №237",
+    "brand": "Татнефть",
+    "address": "г. Санкт-Петербург, проспект Народного Ополчения, 201А",
+    "city": "Санкт-Петербург",
+    "regionId": "RU-SPE",
+    "coordinates": [
+      59.8245427,
+      30.189184
+    ],
+    "distanceKm": 15.7,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-78409520",
+    "name": "АЗС АЗС №4",
+    "brand": "АЗС",
+    "address": "г. Санкт-Петербург, Московское шоссе, 11",
+    "city": "Санкт-Петербург",
+    "regionId": "RU-SPE",
+    "coordinates": [
+      59.8116255,
+      30.3829492
+    ],
+    "distanceKm": 15.8,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-1642977363",
+    "name": "Роснефть АЗС №10",
+    "brand": "Роснефть",
+    "address": "г. Санкт-Петербург, АЗС №10",
+    "city": "Санкт-Петербург",
+    "regionId": "RU-SPE",
+    "coordinates": [
+      59.8119937,
+      30.394456
+    ],
+    "distanceKm": 15.9,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-360861966",
+    "name": "АЗС АЗС №91",
+    "brand": "АЗС",
+    "address": "г. Санкт-Петербург, АЗС №91",
+    "city": "Санкт-Петербург",
+    "regionId": "RU-SPE",
+    "coordinates": [
+      60.0626918,
+      30.4934852
+    ],
+    "distanceKm": 15.9,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-93405061",
+    "name": "Роснефть АЗС №421",
+    "brand": "Роснефть",
+    "address": "г. Санкт-Петербург, АЗС №421",
+    "city": "Санкт-Петербург",
+    "regionId": "RU-SPE",
+    "coordinates": [
+      60.0099025,
+      30.5754459
+    ],
+    "distanceKm": 15.9,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-10210291017",
+    "name": "АЗС АЗС №66",
+    "brand": "АЗС",
+    "address": "г. Санкт-Петербург, АЗС №66",
+    "city": "Санкт-Петербург",
+    "regionId": "RU-SPE",
+    "coordinates": [
+      60.067744,
+      30.1502085
+    ],
+    "distanceKm": 16,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-12776691501",
+    "name": "Teboil АЗС №72",
+    "brand": "Teboil",
+    "address": "г. Санкт-Петербург, АЗС №72",
+    "city": "Санкт-Петербург",
+    "regionId": "RU-SPE",
+    "coordinates": [
+      60.0851455,
+      30.2197689
+    ],
+    "distanceKm": 16,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-88675041",
+    "name": "Татнефть АЗС №59",
+    "brand": "Татнефть",
+    "address": "г. Санкт-Петербург, АЗС №59",
+    "city": "Санкт-Петербург",
+    "regionId": "RU-SPE",
+    "coordinates": [
+      59.9440283,
+      30.6041713
+    ],
+    "distanceKm": 16,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-1536511175",
+    "name": "АЗС АЗС №370",
+    "brand": "АЗС",
+    "address": "г. Санкт-Петербург, АЗС №370",
+    "city": "Санкт-Петербург",
+    "regionId": "RU-SPE",
+    "coordinates": [
+      60.0851253,
+      30.2198378
+    ],
+    "distanceKm": 16,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-3099628293",
+    "name": "АЗС АЗС №92",
+    "brand": "АЗС",
+    "address": "г. Санкт-Петербург, АЗС №92",
+    "city": "Санкт-Петербург",
+    "regionId": "RU-SPE",
+    "coordinates": [
+      60.063851,
+      30.4947574
+    ],
+    "distanceKm": 16.1,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-124655785",
+    "name": "Teboil АЗС №129",
+    "brand": "Teboil",
+    "address": "г. Санкт-Петербург, Пулковское шоссе, 46 к3",
+    "city": "Санкт-Петербург",
+    "regionId": "RU-SPE",
+    "coordinates": [
+      59.804577,
+      30.3249692
+    ],
+    "distanceKm": 16.2,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-99359843",
+    "name": "Татнефть АЗС №435",
+    "brand": "Татнефть",
+    "address": "г. Санкт-Петербург, Караваевская улица, 15",
+    "city": "Санкт-Петербург",
+    "regionId": "RU-SPE",
+    "coordinates": [
+      59.8354949,
+      30.4961747
+    ],
+    "distanceKm": 16.2,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-403768840",
+    "name": "АЗС АЗС №73",
+    "brand": "АЗС",
+    "address": "г. Санкт-Петербург, АЗС №73",
+    "city": "Санкт-Петербург",
+    "regionId": "RU-SPE",
+    "coordinates": [
+      60.0929758,
+      30.2560792
+    ],
+    "distanceKm": 16.3,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-1161288909",
+    "name": "АЗС АЗС №374",
+    "brand": "АЗС",
+    "address": "г. Санкт-Петербург, АЗС №374",
+    "city": "Санкт-Петербург",
+    "regionId": "RU-SPE",
+    "coordinates": [
+      60.0966178,
+      30.3037126
+    ],
+    "distanceKm": 16.3,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-211708131",
+    "name": "Роснефть АЗС №118",
+    "brand": "Роснефть",
+    "address": "г. Санкт-Петербург, Пулковское шоссе, 35 к6",
+    "city": "Санкт-Петербург",
+    "regionId": "RU-SPE",
+    "coordinates": [
+      59.8021872,
+      30.322519
+    ],
+    "distanceKm": 16.4,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-193291084",
+    "name": "Роснефть АЗС №124",
+    "brand": "Роснефть",
+    "address": "г. Санкт-Петербург, проспект Будённого, 33",
+    "city": "Санкт-Петербург",
+    "regionId": "RU-SPE",
+    "coordinates": [
+      59.8529123,
+      30.0924467
+    ],
+    "distanceKm": 16.5,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-96028648",
+    "name": "Роснефть АЗС №331",
+    "brand": "Роснефть",
+    "address": "г. Санкт-Петербург, Выборгское шоссе, 354",
+    "city": "Санкт-Петербург",
+    "regionId": "RU-SPE",
+    "coordinates": [
+      60.0946593,
+      30.2546727
+    ],
+    "distanceKm": 16.5,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-2693883551",
+    "name": "Газпромнефть АЗС №107",
+    "brand": "Газпромнефть",
+    "address": "г. Санкт-Петербург, АЗС №107",
+    "city": "Санкт-Петербург",
+    "regionId": "RU-SPE",
+    "coordinates": [
+      59.8358693,
+      30.1255806
+    ],
+    "distanceKm": 16.6,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-86429122",
+    "name": "Роснефть АЗС №287",
+    "brand": "Роснефть",
+    "address": "г. Санкт-Петербург, АЗС №287",
+    "city": "Санкт-Петербург",
+    "regionId": "RU-SPE",
+    "coordinates": [
+      59.8892636,
+      30.5888795
+    ],
+    "distanceKm": 16.6,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-86429129",
+    "name": "Роснефть АЗС №455",
+    "brand": "Роснефть",
+    "address": "г. Санкт-Петербург, АЗС №455",
+    "city": "Санкт-Петербург",
+    "regionId": "RU-SPE",
+    "coordinates": [
+      59.8880339,
+      30.5878224
+    ],
+    "distanceKm": 16.6,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-13043742090",
+    "name": "АЗС АЗС №2",
+    "brand": "АЗС",
+    "address": "г. Санкт-Петербург, АЗС №2",
+    "city": "Санкт-Петербург",
+    "regionId": "RU-SPE",
+    "coordinates": [
+      59.8357606,
+      30.1221348
+    ],
+    "distanceKm": 16.7,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-62064367",
+    "name": "Роснефть АЗС №359",
+    "brand": "Роснефть",
+    "address": "г. Санкт-Петербург, Санкт-Петербургское шоссе, 2",
+    "city": "Санкт-Петербург",
+    "regionId": "RU-SPE",
+    "coordinates": [
+      59.8518412,
+      30.0889222
+    ],
+    "distanceKm": 16.7,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-253456302",
+    "name": "Татнефть АЗС №529",
+    "brand": "Татнефть",
+    "address": "г. Санкт-Петербург, проспект Будённого, 29",
+    "city": "Санкт-Петербург",
+    "regionId": "RU-SPE",
+    "coordinates": [
+      59.8513957,
+      30.0915991
+    ],
+    "distanceKm": 16.7,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-856208850",
+    "name": "АЗС АЗС №98",
+    "brand": "АЗС",
+    "address": "г. Санкт-Петербург, АЗС №98",
+    "city": "Санкт-Петербург",
+    "regionId": "RU-SPE",
+    "coordinates": [
+      59.8229307,
+      30.1562711
+    ],
+    "distanceKm": 16.7,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-92192992",
+    "name": "Лукойл АЗС №99",
+    "brand": "Лукойл",
+    "address": "г. Санкт-Петербург, проспект Народного Ополчения, 80",
+    "city": "Санкт-Петербург",
+    "regionId": "RU-SPE",
+    "coordinates": [
+      59.8251038,
+      30.1491555
+    ],
+    "distanceKm": 16.7,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-308096320",
+    "name": "Teboil АЗС №423",
+    "brand": "Teboil",
+    "address": "г. Санкт-Петербург, Приютинская улица, 36",
+    "city": "Санкт-Петербург",
+    "regionId": "RU-SPE",
+    "coordinates": [
+      60.0136886,
+      30.5877182
+    ],
+    "distanceKm": 16.7,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-1323027478",
+    "name": "Teboil АЗС №1197 Ветеранов",
+    "brand": "Teboil",
+    "address": "г. Санкт-Петербург, АЗС №1197 Ветеранов",
+    "city": "Санкт-Петербург",
+    "regionId": "RU-SPE",
+    "coordinates": [
+      59.8348604,
+      30.1209754
+    ],
+    "distanceKm": 16.8,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-7120469473",
+    "name": "АЗС АЗС №38",
+    "brand": "АЗС",
+    "address": "г. Санкт-Петербург, АЗС №38",
+    "city": "Санкт-Петербург",
+    "regionId": "RU-SPE",
+    "coordinates": [
+      59.8152022,
+      30.4597717
+    ],
+    "distanceKm": 17,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-1241480905",
+    "name": "Газпромнефть АЗС №63",
+    "brand": "Газпромнефть",
+    "address": "г. Санкт-Петербург, АЗС №63",
+    "city": "Санкт-Петербург",
+    "regionId": "RU-SPE",
+    "coordinates": [
+      60.0158278,
+      30.5917193
+    ],
+    "distanceKm": 17,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-9040167812",
+    "name": "АЗС АЗС №15",
+    "brand": "АЗС",
+    "address": "г. Санкт-Петербург, АЗС №15",
+    "city": "Санкт-Петербург",
+    "regionId": "RU-SPE",
+    "coordinates": [
+      59.8022068,
+      30.4000901
+    ],
+    "distanceKm": 17.1,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-10171551210",
+    "name": "АЗС АЗС №39",
+    "brand": "АЗС",
+    "address": "г. Санкт-Петербург, Софийская улица, 108 к1",
+    "city": "Санкт-Петербург",
+    "regionId": "RU-SPE",
+    "coordinates": [
+      59.8137653,
+      30.4586627
+    ],
+    "distanceKm": 17.1,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-78401327",
+    "name": "Лукойл АЗС №78078",
+    "brand": "Лукойл",
+    "address": "г. Санкт-Петербург, Московское шоссе, 9 литБ",
+    "city": "Санкт-Петербург",
+    "regionId": "RU-SPE",
+    "coordinates": [
+      59.8022513,
+      30.3988222
+    ],
+    "distanceKm": 17.1,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-180235911",
+    "name": "Роснефть АЗС №135",
+    "brand": "Роснефть",
+    "address": "г. Санкт-Петербург, Софийская улица, 108 к1 с1",
+    "city": "Санкт-Петербург",
+    "regionId": "RU-SPE",
+    "coordinates": [
+      59.8137262,
+      30.4592842
+    ],
+    "distanceKm": 17.1,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-12941595062",
+    "name": "Татнефть АЗС №547",
+    "brand": "Татнефть",
+    "address": "г. Санкт-Петербург, АЗС №547",
+    "city": "Санкт-Петербург",
+    "regionId": "RU-SPE",
+    "coordinates": [
+      59.799661,
+      30.389377
+    ],
+    "distanceKm": 17.2,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-439690236",
+    "name": "Teboil АЗС №11162",
+    "brand": "Teboil",
+    "address": "г. Санкт-Петербург, АЗС №11162",
+    "city": "Санкт-Петербург",
+    "regionId": "RU-SPE",
+    "coordinates": [
+      59.8122167,
+      30.4620884
+    ],
+    "distanceKm": 17.3,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-1554795558",
+    "name": "АЗС АЗС №351",
+    "brand": "АЗС",
+    "address": "г. Санкт-Петербург, АЗС №351",
+    "city": "Санкт-Петербург",
+    "regionId": "RU-SPE",
+    "coordinates": [
+      60.0897675,
+      30.175324
+    ],
+    "distanceKm": 17.4,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-119216716",
+    "name": "Газпромнефть АЗС №7",
+    "brand": "Газпромнефть",
+    "address": "г. Санкт-Петербург, Таллинское шоссе, 151 к1",
+    "city": "Санкт-Петербург",
+    "regionId": "RU-SPE",
+    "coordinates": [
+      59.8108383,
+      30.168675
+    ],
+    "distanceKm": 17.5,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-197709104",
+    "name": "Газпромнефть АЗС №75",
+    "brand": "Газпромнефть",
+    "address": "г. Санкт-Петербург, Витебский проспект, 145",
+    "city": "Санкт-Петербург",
+    "regionId": "RU-SPE",
+    "coordinates": [
+      59.7967625,
+      30.3901128
+    ],
+    "distanceKm": 17.5,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-124100904",
+    "name": "Татнефть АЗС №519",
+    "brand": "Татнефть",
+    "address": "г. Санкт-Петербург, Московское шоссе, 18",
+    "city": "Санкт-Петербург",
+    "regionId": "RU-SPE",
+    "coordinates": [
+      59.7988812,
+      30.4017158
+    ],
+    "distanceKm": 17.5,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-13742822004",
+    "name": "Газпром АЗС №20",
+    "brand": "Газпром",
+    "address": "г. Санкт-Петербург, 3-й Бадаевский проезд, 3, стр1",
+    "city": "Санкт-Петербург",
+    "regionId": "RU-SPE",
+    "coordinates": [
+      59.7984184,
+      30.4089435
+    ],
+    "distanceKm": 17.6,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-499670538",
+    "name": "Газпромнефть АЗС №15",
+    "brand": "Газпромнефть",
+    "address": "г. Санкт-Петербург, Выборгское шоссе, 503 к5",
+    "city": "Санкт-Петербург",
+    "regionId": "RU-SPE",
+    "coordinates": [
+      60.1052641,
+      30.2485391
+    ],
+    "distanceKm": 17.7,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-253043182",
+    "name": "АЗС АЗС №425",
+    "brand": "АЗС",
+    "address": "г. Санкт-Петербург, Дорога Жизни, 6Е",
+    "city": "Санкт-Петербург",
+    "regionId": "RU-SPE",
+    "coordinates": [
+      60.0200275,
+      30.6018951
+    ],
+    "distanceKm": 17.7,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-12941595055",
+    "name": "Татнефть АЗС №538",
+    "brand": "Татнефть",
+    "address": "г. Санкт-Петербург, АЗС №538",
+    "city": "Санкт-Петербург",
+    "regionId": "RU-SPE",
+    "coordinates": [
+      59.8084739,
+      30.4649818
+    ],
+    "distanceKm": 17.8,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-436839390",
+    "name": "Роснефть АЗС №343",
+    "brand": "Роснефть",
+    "address": "г. Санкт-Петербург, АЗС №343",
+    "city": "Санкт-Петербург",
+    "regionId": "RU-SPE",
+    "coordinates": [
+      59.8300868,
+      30.5316787
+    ],
+    "distanceKm": 17.9,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-439690237",
+    "name": "Сургутнефтегаз АЗС №141",
+    "brand": "Сургутнефтегаз",
+    "address": "г. Санкт-Петербург, Витебский проспект, 153",
+    "city": "Санкт-Петербург",
+    "regionId": "RU-SPE",
+    "coordinates": [
+      59.7937968,
+      30.3908659
+    ],
+    "distanceKm": 17.9,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-902249480",
+    "name": "Татнефть АЗС №318",
+    "brand": "Татнефть",
+    "address": "г. Санкт-Петербург, Горское шоссе, 1",
+    "city": "Санкт-Петербург",
+    "regionId": "RU-SPE",
+    "coordinates": [
+      60.1064997,
+      30.2445254
+    ],
+    "distanceKm": 17.9,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-320896611",
+    "name": "Teboil АЗС №140",
+    "brand": "Teboil",
+    "address": "г. Санкт-Петербург, Витебский проспект, 157",
+    "city": "Санкт-Петербург",
+    "regionId": "RU-SPE",
+    "coordinates": [
+      59.7922285,
+      30.391389
+    ],
+    "distanceKm": 18,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-790400672",
+    "name": "АЗС АЗС №119",
+    "brand": "АЗС",
+    "address": "г. Колпино, улица Культуры, 19 литА",
+    "city": "Колпино",
+    "regionId": "RU-SPE",
+    "coordinates": [
+      59.7524999,
+      30.6082324
+    ],
+    "distanceKm": 0.5,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-14002045901",
+    "name": "АЗС АЗС №1",
+    "brand": "АЗС",
+    "address": "г. Колпино, Межевая улица",
+    "city": "Колпино",
+    "regionId": "RU-SPE",
+    "coordinates": [
+      59.7579401,
+      30.600663
+    ],
+    "distanceKm": 0.9,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-74089943",
+    "name": "Лукойл АЗС №12",
+    "brand": "Лукойл",
+    "address": "г. Колпино, Загородная улица, 17",
+    "city": "Колпино",
+    "regionId": "RU-SPE",
+    "coordinates": [
+      59.7697254,
+      30.5949696
+    ],
+    "distanceKm": 2.2,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-51790910",
+    "name": "Роснефть АЗС №411",
+    "brand": "Роснефть",
+    "address": "г. Колпино, Заводской проспект",
+    "city": "Колпино",
+    "regionId": "RU-SPE",
+    "coordinates": [
+      59.7296827,
+      30.5833595
+    ],
+    "distanceKm": 2.4,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-1202604336",
+    "name": "АЗС АЗС №6",
+    "brand": "АЗС",
+    "address": "г. Колпино, улица Тельмана",
+    "city": "Колпино",
+    "regionId": "RU-SPE",
+    "coordinates": [
+      59.7294882,
+      30.6130948
+    ],
+    "distanceKm": 2.4,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-104141399",
+    "name": "АЗС АЗС №37",
+    "brand": "АЗС",
+    "address": "г. Колпино, Заводской проспект, 17",
+    "city": "Колпино",
+    "regionId": "RU-SPE",
+    "coordinates": [
+      59.7299457,
+      30.5794831
+    ],
+    "distanceKm": 2.5,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-1202347919",
+    "name": "АЗС АЗС №5",
+    "brand": "АЗС",
+    "address": "г. Колпино, улица Тельмана",
+    "city": "Колпино",
+    "regionId": "RU-SPE",
+    "coordinates": [
+      59.7285691,
+      30.612453
+    ],
+    "distanceKm": 2.5,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-469742082",
+    "name": "Лукойл АЗС №8",
+    "brand": "Лукойл",
+    "address": "г. Колпино, Заводской проспект, 3",
+    "city": "Колпино",
+    "regionId": "RU-SPE",
+    "coordinates": [
+      59.7361641,
+      30.5595373
+    ],
+    "distanceKm": 2.7,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-469632373",
+    "name": "Сургутнефтегаз АЗС №9",
+    "brand": "Сургутнефтегаз",
+    "address": "г. Колпино, Финляндская улица, 30 к2 литА",
+    "city": "Колпино",
+    "regionId": "RU-SPE",
+    "coordinates": [
+      59.7528818,
+      30.5511915
+    ],
+    "distanceKm": 2.8,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-1540109107",
+    "name": "АЗС АЗС №10",
+    "brand": "АЗС",
+    "address": "г. Колпино, Финляндская улица",
+    "city": "Колпино",
+    "regionId": "RU-SPE",
+    "coordinates": [
+      59.7534694,
+      30.5509036
+    ],
+    "distanceKm": 2.8,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-1266747539",
+    "name": "Газпромнефть АЗС №7",
+    "brand": "Газпромнефть",
+    "address": "г. Колпино, Финляндская улица, 35/1",
+    "city": "Колпино",
+    "regionId": "RU-SPE",
+    "coordinates": [
+      59.7544855,
+      30.5346581
+    ],
+    "distanceKm": 3.7,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-469916282",
+    "name": "Лукойл АЗС №47111",
+    "brand": "Лукойл",
+    "address": "г. Колпино, Московское шоссе",
+    "city": "Колпино",
+    "regionId": "RU-SPE",
+    "coordinates": [
+      59.7081539,
+      30.5688498
+    ],
+    "distanceKm": 5,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-96236531",
+    "name": "АЗС АЗС №1",
+    "brand": "АЗС",
+    "address": "г. Пушкин, Новодеревенская улица, 5",
+    "city": "Пушкин",
+    "regionId": "RU-SPE",
+    "coordinates": [
+      59.7214354,
+      30.4330789
+    ],
+    "distanceKm": 1.1,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-91616893",
+    "name": "Газпромнефть АЗС №27",
+    "brand": "Газпромнефть",
+    "address": "г. Пушкин, Фильтровское шоссе, 1",
+    "city": "Пушкин",
+    "regionId": "RU-SPE",
+    "coordinates": [
+      59.7112105,
+      30.4367962
+    ],
+    "distanceKm": 1.3,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-71176279",
+    "name": "Роснефть АЗС №313",
+    "brand": "Роснефть",
+    "address": "г. Пушкин, Дворцовая улица, 23",
+    "city": "Пушкин",
+    "regionId": "RU-SPE",
+    "coordinates": [
+      59.7256158,
+      30.3993342
+    ],
+    "distanceKm": 1.4,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-107886627",
+    "name": "Роснефть АЗС №397",
+    "brand": "Роснефть",
+    "address": "г. Пушкин, Оранжерейная улица",
+    "city": "Пушкин",
+    "regionId": "RU-SPE",
+    "coordinates": [
+      59.730991,
+      30.4239265
+    ],
+    "distanceKm": 1.6,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-790161378",
+    "name": "Роснефть АЗС №336",
+    "brand": "Роснефть",
+    "address": "г. Пушкин, Новодеревенская улица, 14 литА",
+    "city": "Пушкин",
+    "regionId": "RU-SPE",
+    "coordinates": [
+      59.724843,
+      30.4437343
+    ],
+    "distanceKm": 1.8,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-790161379",
+    "name": "Лукойл АЗС №180",
+    "brand": "Лукойл",
+    "address": "г. Пушкин, Гусарская улица, 10А",
+    "city": "Пушкин",
+    "regionId": "RU-SPE",
+    "coordinates": [
+      59.6993821,
+      30.3939569
+    ],
+    "distanceKm": 2.3,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-93925949",
+    "name": "Роснефть АЗС №324",
+    "brand": "Роснефть",
+    "address": "г. Пушкин, Фильтровское шоссе, 12",
+    "city": "Пушкин",
+    "regionId": "RU-SPE",
+    "coordinates": [
+      59.6986746,
+      30.4401395
+    ],
+    "distanceKm": 2.4,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-804398511",
+    "name": "Газпром АЗС №4",
+    "brand": "Газпром",
+    "address": "г. Пушкин, Казанская дорога, 5",
+    "city": "Пушкин",
+    "regionId": "RU-SPE",
+    "coordinates": [
+      59.6983056,
+      30.3900123
+    ],
+    "distanceKm": 2.5,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-37415056",
+    "name": "АЗС АЗС №12",
+    "brand": "АЗС",
+    "address": "г. Пушкин, Сетевая улица, 11",
+    "city": "Пушкин",
+    "regionId": "RU-SPE",
+    "coordinates": [
+      59.7314573,
+      30.4518178
+    ],
+    "distanceKm": 2.6,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-11675772307",
+    "name": "АЗС АЗС №1",
+    "brand": "АЗС",
+    "address": "г. Пушкин, Кузьминское шоссе",
+    "city": "Пушкин",
+    "regionId": "RU-SPE",
+    "coordinates": [
+      59.7324522,
+      30.3793007
+    ],
+    "distanceKm": 2.7,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-164972355",
+    "name": "Роснефть АЗС №370",
+    "brand": "Роснефть",
+    "address": "г. Пушкин, Петербургское шоссе",
+    "city": "Пушкин",
+    "regionId": "RU-SPE",
+    "coordinates": [
+      59.7436304,
+      30.3950129
+    ],
+    "distanceKm": 3.2,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-82449761",
+    "name": "Газпромнефть АЗС №36",
+    "brand": "Газпромнефть",
+    "address": "г. Пушкин, Красносельское шоссе, 64",
+    "city": "Пушкин",
+    "regionId": "RU-SPE",
+    "coordinates": [
+      59.7031252,
+      30.3585991
+    ],
+    "distanceKm": 3.6,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-92189057",
+    "name": "Татнефть АЗС №548",
+    "brand": "Татнефть",
+    "address": "г. Пушкин, Колпинское шоссе, 117",
+    "city": "Пушкин",
+    "regionId": "RU-SPE",
+    "coordinates": [
+      59.7343931,
+      30.4738166
+    ],
+    "distanceKm": 3.8,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-52194852",
+    "name": "Роснефть АЗС №317",
+    "brand": "Роснефть",
+    "address": "г. Петергоф, Санкт-Петербургский проспект, 67",
+    "city": "Петергоф",
+    "regionId": "RU-SPE",
+    "coordinates": [
+      59.8829043,
+      29.8911284
+    ],
+    "distanceKm": 0.5,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-103508726",
+    "name": "Лукойл АЗС №163",
+    "brand": "Лукойл",
+    "address": "г. Петергоф, улица Первого Мая, 2",
+    "city": "Петергоф",
+    "regionId": "RU-SPE",
+    "coordinates": [
+      59.8770138,
+      29.858216
+    ],
+    "distanceKm": 2.4,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-52345560",
+    "name": "АЗС АЗС №1",
+    "brand": "АЗС",
+    "address": "г. Петергоф, улица Первого Мая, 89А",
+    "city": "Петергоф",
+    "regionId": "RU-SPE",
+    "coordinates": [
+      59.8837415,
+      29.8318703
+    ],
+    "distanceKm": 3.8,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-788666620",
+    "name": "Лукойл АЗС №190",
+    "brand": "Лукойл",
+    "address": "г. Петергоф, улица Демьяна Бедного, 29",
+    "city": "Петергоф",
+    "regionId": "RU-SPE",
+    "coordinates": [
+      59.8612429,
+      29.9537965
+    ],
+    "distanceKm": 3.9,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-125418363",
+    "name": "Сургутнефтегаз АЗС №200",
+    "brand": "Сургутнефтегаз",
+    "address": "г. Красное Село, Привокзальная улица, 18 литД",
+    "city": "Красное Село",
+    "regionId": "RU-SPE",
+    "coordinates": [
+      59.7348058,
+      30.0989582
+    ],
+    "distanceKm": 0.7,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-349610167",
+    "name": "АЗС АЗС №8",
+    "brand": "АЗС",
+    "address": "г. Красное Село, Дудергофская улица",
+    "city": "Красное Село",
+    "regionId": "RU-SPE",
+    "coordinates": [
+      59.7349327,
+      30.1108078
+    ],
+    "distanceKm": 1.4,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-1315627167",
+    "name": "Татнефть АЗС №359",
+    "brand": "Татнефть",
+    "address": "г. Красное Село, Гвардейский переулок",
+    "city": "Красное Село",
+    "regionId": "RU-SPE",
+    "coordinates": [
+      59.7327855,
+      30.1172685
+    ],
+    "distanceKm": 1.7,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-125402814",
+    "name": "Газпромнефть АЗС №12",
+    "brand": "Газпромнефть",
+    "address": "г. Красное Село, Гатчинское шоссе, 17 литА",
+    "city": "Красное Село",
+    "regionId": "RU-SPE",
+    "coordinates": [
+      59.7165545,
+      30.0796631
+    ],
+    "distanceKm": 1.9,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-125054391",
+    "name": "Лукойл АЗС №133",
+    "brand": "Лукойл",
+    "address": "г. Красное Село, Кингисеппское шоссе, 24",
+    "city": "Красное Село",
+    "regionId": "RU-SPE",
+    "coordinates": [
+      59.7197269,
+      30.0644664
+    ],
+    "distanceKm": 2,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-1264391975",
+    "name": "Лукойл АЗС №123",
+    "brand": "Лукойл",
+    "address": "г. Красное Село, Кингисеппское шоссе, 57",
+    "city": "Красное Село",
+    "regionId": "RU-SPE",
+    "coordinates": [
+      59.718948,
+      30.0515882
+    ],
+    "distanceKm": 2.5,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-530861623",
+    "name": "Татнефть АЗС №358",
+    "brand": "Татнефть",
+    "address": "г. Красное Село, Кингисеппское шоссе",
+    "city": "Красное Село",
+    "regionId": "RU-SPE",
+    "coordinates": [
+      59.7169181,
+      30.0479801
+    ],
+    "distanceKm": 2.8,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-125967126",
+    "name": "Роснефть АЗС №12",
+    "brand": "Роснефть",
+    "address": "г. Красное Село, проспект Ленина, 2 к4",
+    "city": "Красное Село",
+    "regionId": "RU-SPE",
+    "coordinates": [
+      59.7615704,
+      30.1140855
+    ],
+    "distanceKm": 3.5,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-1294636644",
+    "name": "АЗС АЗС №5",
+    "brand": "АЗС",
+    "address": "г. Красное Село, Гатчинское шоссе",
+    "city": "Красное Село",
+    "regionId": "RU-SPE",
+    "coordinates": [
+      59.699477,
+      30.0992412
+    ],
+    "distanceKm": 3.9,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-12244062610",
+    "name": "Лукойл АЗС №78083",
+    "brand": "Лукойл",
+    "address": "г. Сестрорецк, Приморское шоссе",
+    "city": "Сестрорецк",
+    "regionId": "RU-SPE",
+    "coordinates": [
+      60.0834143,
+      29.9564142
+    ],
+    "distanceKm": 1.9,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-12941595067",
+    "name": "Татнефть АЗС №439",
+    "brand": "Татнефть",
+    "address": "г. Сестрорецк, Приморское шоссе",
+    "city": "Сестрорецк",
+    "regionId": "RU-SPE",
+    "coordinates": [
+      60.0830802,
+      29.9568901
+    ],
+    "distanceKm": 2,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-519224253",
+    "name": "Газпромнефть АЗС №60",
+    "brand": "Газпромнефть",
+    "address": "г. Сестрорецк, Приморское шоссе, 264",
+    "city": "Сестрорецк",
+    "regionId": "RU-SPE",
+    "coordinates": [
+      60.0812878,
+      29.9582819
+    ],
+    "distanceKm": 2.1,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-519224254",
+    "name": "Роснефть АЗС №406",
+    "brand": "Роснефть",
+    "address": "г. Сестрорецк, Приморское шоссе, 262",
+    "city": "Сестрорецк",
+    "regionId": "RU-SPE",
+    "coordinates": [
+      60.0803979,
+      29.9592135
+    ],
+    "distanceKm": 2.2,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-56455879",
+    "name": "Татнефть АЗС №512",
+    "brand": "Татнефть",
+    "address": "г. Сестрорецк, Приморское шоссе, 315",
+    "city": "Сестрорецк",
+    "regionId": "RU-SPE",
+    "coordinates": [
+      60.1215033,
+      29.9763749
+    ],
+    "distanceKm": 2.5,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-94405730",
+    "name": "Роснефть АЗС №327",
+    "brand": "Роснефть",
+    "address": "г. Сестрорецк, Малая Ленинградская улица, 64А",
+    "city": "Сестрорецк",
+    "regionId": "RU-SPE",
+    "coordinates": [
+      60.0759561,
+      29.9687073
+    ],
+    "distanceKm": 2.7,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-13890817174",
+    "name": "АЗС АЗС №1",
+    "brand": "АЗС",
+    "address": "г. Сестрорецк, Приморское шоссе, 251",
+    "city": "Сестрорецк",
+    "regionId": "RU-SPE",
+    "coordinates": [
+      60.0713045,
+      29.969645
+    ],
+    "distanceKm": 3.2,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-182421921",
+    "name": "Лукойл АЗС №156",
+    "brand": "Лукойл",
+    "address": "г. Сестрорецк, Приморское шоссе",
+    "city": "Сестрорецк",
+    "regionId": "RU-SPE",
+    "coordinates": [
+      60.1321044,
+      29.9868659
+    ],
+    "distanceKm": 3.7,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-131701263",
+    "name": "Роснефть АЗС №360",
+    "brand": "Роснефть",
+    "address": "г. Кронштадт, Кронштадтское шоссе, 5",
+    "city": "Кронштадт",
+    "regionId": "RU-SPE",
+    "coordinates": [
+      60.0035074,
+      29.7596637
+    ],
+    "distanceKm": 0.6,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-204524914",
+    "name": "Газпромнефть АЗС №21",
+    "brand": "Газпромнефть",
+    "address": "г. Кронштадт, Кронштадтское шоссе, 15",
+    "city": "Кронштадт",
+    "regionId": "RU-SPE",
+    "coordinates": [
+      60.0085943,
+      29.7370571
+    ],
+    "distanceKm": 1.9,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-173680115",
+    "name": "Лукойл АЗС №132",
+    "brand": "Лукойл",
+    "address": "г. Кронштадт, улица Гидростроителей, 3",
+    "city": "Кронштадт",
+    "regionId": "RU-SPE",
+    "coordinates": [
+      60.010578,
+      29.7167954
+    ],
+    "distanceKm": 3,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-181602550",
+    "name": "Роснефть АЗС №8",
+    "brand": "Роснефть",
+    "address": "г. Кронштадт, улица Гидростроителей, 9",
+    "city": "Кронштадт",
+    "regionId": "RU-SPE",
+    "coordinates": [
+      60.0069162,
+      29.7121834
+    ],
+    "distanceKm": 3.1,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-13364384638",
+    "name": "Роснефть АЗС №ПЗС 904 Кронштадт",
+    "brand": "Роснефть",
+    "address": "г. Кронштадт, КАД",
+    "city": "Кронштадт",
+    "regionId": "RU-SPE",
+    "coordinates": [
+      59.9946191,
+      29.7063702
+    ],
+    "distanceKm": 3.4,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-643473131",
+    "name": "Газпромнефть АЗС №16",
+    "brand": "Газпромнефть",
+    "address": "г. Ломоносов, улица Победы, 27",
+    "city": "Ломоносов",
+    "regionId": "RU-SPE",
+    "coordinates": [
+      59.9014455,
+      29.7687854
+    ],
+    "distanceKm": 1.1,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-508095645",
+    "name": "Роснефть АЗС №6",
+    "brand": "Роснефть",
+    "address": "г. Ломоносов, улица Федюнинского",
+    "city": "Ломоносов",
+    "regionId": "RU-SPE",
+    "coordinates": [
+      59.8931062,
+      29.7946466
+    ],
+    "distanceKm": 2.2,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-114931493",
+    "name": "Лукойл АЗС №143",
+    "brand": "Лукойл",
+    "address": "г. Ломоносов, Краснофлотское шоссе, 18",
+    "city": "Ломоносов",
+    "regionId": "RU-SPE",
+    "coordinates": [
+      59.9191309,
+      29.7361101
+    ],
+    "distanceKm": 2.4,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-9007662650",
+    "name": "Роснефть АЗС №372",
+    "brand": "Роснефть",
+    "address": "г. Ломоносов, Морская улица, 94",
+    "city": "Ломоносов",
+    "regionId": "RU-SPE",
+    "coordinates": [
+      59.9021926,
+      29.8184431
+    ],
+    "distanceKm": 2.5,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-93925949",
+    "name": "Роснефть АЗС №324",
+    "brand": "Роснефть",
+    "address": "г. Павловск, Фильтровское шоссе, 12",
+    "city": "Павловск",
+    "regionId": "RU-SPE",
+    "coordinates": [
+      59.6986746,
+      30.4401395
+    ],
+    "distanceKm": 1.7,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-790161379",
+    "name": "Лукойл АЗС №180",
+    "brand": "Лукойл",
+    "address": "г. Павловск, Гусарская улица, 10А",
+    "city": "Павловск",
+    "regionId": "RU-SPE",
+    "coordinates": [
+      59.6993821,
+      30.3939569
+    ],
+    "distanceKm": 2.8,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-804398511",
+    "name": "Газпром АЗС №2",
+    "brand": "Газпром",
+    "address": "г. Павловск, Казанская дорога, 5",
+    "city": "Павловск",
+    "regionId": "RU-SPE",
+    "coordinates": [
+      59.6983056,
+      30.3900123
+    ],
+    "distanceKm": 2.9,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-91616893",
+    "name": "Газпромнефть АЗС №27",
+    "brand": "Газпромнефть",
+    "address": "г. Павловск, Фильтровское шоссе, 1",
+    "city": "Павловск",
+    "regionId": "RU-SPE",
+    "coordinates": [
+      59.7112105,
+      30.4367962
+    ],
+    "distanceKm": 3.1,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-1209027272",
+    "name": "АЗС АЗС №4",
+    "brand": "АЗС",
+    "address": "г. Павловск, 13-я аллея",
+    "city": "Павловск",
+    "regionId": "RU-SPE",
+    "coordinates": [
+      59.654027,
+      30.429197
+    ],
+    "distanceKm": 3.3,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-1033536537",
+    "name": "АЗС АЗС №3",
+    "brand": "АЗС",
+    "address": "г. Павловск, Аллейная улица",
+    "city": "Павловск",
+    "regionId": "RU-SPE",
+    "coordinates": [
+      59.6530297,
+      30.4289352
+    ],
+    "distanceKm": 3.4,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-203668104",
+    "name": "Лукойл АЗС №82",
+    "brand": "Лукойл",
+    "address": "г. Зеленогорск, проспект Ленина, 46",
+    "city": "Зеленогорск",
+    "regionId": "RU-SPE",
+    "coordinates": [
+      60.2034095,
+      29.7047577
+    ],
+    "distanceKm": 0.5,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-313088252",
+    "name": "Роснефть АЗС №376",
+    "brand": "Роснефть",
+    "address": "г. Зеленогорск, Торфяная улица, 27Б",
+    "city": "Зеленогорск",
+    "regionId": "RU-SPE",
+    "coordinates": [
+      60.2033991,
+      29.6904597
+    ],
+    "distanceKm": 0.6,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  }
+]

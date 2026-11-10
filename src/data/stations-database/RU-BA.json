@@ -1,0 +1,4946 @@
+[
+  {
+    "id": "osm-69322246",
+    "name": "Башнефть АЗС №02-145",
+    "brand": "Башнефть",
+    "address": "г. Уфа, Оренбургская улица, 2",
+    "city": "Уфа",
+    "regionId": "RU-BA",
+    "coordinates": [
+      54.7405635,
+      55.9770812
+    ],
+    "distanceKm": 1,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-1308123070",
+    "name": "Башнефть АЗС №81",
+    "brand": "Башнефть",
+    "address": "г. Уфа, Оренбургская улица",
+    "city": "Уфа",
+    "regionId": "RU-BA",
+    "coordinates": [
+      54.7402611,
+      55.978431
+    ],
+    "distanceKm": 1.1,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-69322264",
+    "name": "Лукойл АЗС №02012",
+    "brand": "Лукойл",
+    "address": "г. Уфа, проспект Октября",
+    "city": "Уфа",
+    "regionId": "RU-BA",
+    "coordinates": [
+      54.7397804,
+      55.9838644
+    ],
+    "distanceKm": 1.3,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-1119699915",
+    "name": "Башнефть АЗС №02-103",
+    "brand": "Башнефть",
+    "address": "г. Уфа, Большая Гражданская улица",
+    "city": "Уфа",
+    "regionId": "RU-BA",
+    "coordinates": [
+      54.7447851,
+      55.9762256
+    ],
+    "distanceKm": 1.4,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-1119699871",
+    "name": "Башнефть АЗС №02-148",
+    "brand": "Башнефть",
+    "address": "г. Уфа, улица Ветошникова",
+    "city": "Уфа",
+    "regionId": "RU-BA",
+    "coordinates": [
+      54.720167,
+      55.9696311
+    ],
+    "distanceKm": 1.5,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-12901986880",
+    "name": "Башнефть АЗС №28",
+    "brand": "Башнефть",
+    "address": "г. Уфа, проспект Салавата Юлаева",
+    "city": "Уфа",
+    "regionId": "RU-BA",
+    "coordinates": [
+      54.7224071,
+      55.9815915
+    ],
+    "distanceKm": 1.5,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-118408446",
+    "name": "Башнефть АЗС №02-290",
+    "brand": "Башнефть",
+    "address": "г. Уфа, Амурская улица, 30 к1",
+    "city": "Уфа",
+    "regionId": "RU-BA",
+    "coordinates": [
+      54.7206668,
+      55.973714
+    ],
+    "distanceKm": 1.5,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-1359224632",
+    "name": "Башнефть АЗС №22",
+    "brand": "Башнефть",
+    "address": "г. Уфа, проспект Салавата Юлаева",
+    "city": "Уфа",
+    "regionId": "RU-BA",
+    "coordinates": [
+      54.7180277,
+      55.9666593
+    ],
+    "distanceKm": 1.7,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-2434092043",
+    "name": "Лукойл АЗС №02098",
+    "brand": "Лукойл",
+    "address": "г. Уфа, проспект Салавата Юлаева",
+    "city": "Уфа",
+    "regionId": "RU-BA",
+    "coordinates": [
+      54.7262536,
+      55.9920064
+    ],
+    "distanceKm": 1.8,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-5516566717",
+    "name": "Башнефть АЗС №02-152",
+    "brand": "Башнефть",
+    "address": "г. Уфа, улица Воровского",
+    "city": "Уфа",
+    "regionId": "RU-BA",
+    "coordinates": [
+      54.7168969,
+      55.9602785
+    ],
+    "distanceKm": 1.9,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-3221804599",
+    "name": "Башнефть АЗС №1",
+    "brand": "Башнефть",
+    "address": "г. Уфа, Бакалинская улица",
+    "city": "Уфа",
+    "regionId": "RU-BA",
+    "coordinates": [
+      54.7191743,
+      55.9820215
+    ],
+    "distanceKm": 1.9,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-12901986872",
+    "name": "Башнефть АЗС №02-220",
+    "brand": "Башнефть",
+    "address": "г. Уфа, Сочинская улица",
+    "city": "Уфа",
+    "regionId": "RU-BA",
+    "coordinates": [
+      54.7138277,
+      55.959928
+    ],
+    "distanceKm": 2.2,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-1119699834",
+    "name": "Башнефть АЗС №02-117",
+    "brand": "Башнефть",
+    "address": "г. Уфа, улица Сагита Агиша",
+    "city": "Уфа",
+    "regionId": "RU-BA",
+    "coordinates": [
+      54.7291079,
+      55.999884
+    ],
+    "distanceKm": 2.2,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-130110589",
+    "name": "Башнефть АЗС №02-108",
+    "brand": "Башнефть",
+    "address": "г. Уфа, Большая Гражданская улица, 1",
+    "city": "Уфа",
+    "regionId": "RU-BA",
+    "coordinates": [
+      54.7524517,
+      55.9803706
+    ],
+    "distanceKm": 2.3,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-759566810",
+    "name": "Башнефть АЗС №02-112",
+    "brand": "Башнефть",
+    "address": "г. Уфа, улица Гали Ибрагимова",
+    "city": "Уфа",
+    "regionId": "RU-BA",
+    "coordinates": [
+      54.7250678,
+      56.0012716
+    ],
+    "distanceKm": 2.4,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-1161944485",
+    "name": "Башнефть АЗС №02-255",
+    "brand": "Башнефть",
+    "address": "г. Уфа, улица Менделеева",
+    "city": "Уфа",
+    "regionId": "RU-BA",
+    "coordinates": [
+      54.71005,
+      55.9770766
+    ],
+    "distanceKm": 2.7,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-225431886",
+    "name": "Башнефть АЗС №02-107",
+    "brand": "Башнефть",
+    "address": "г. Уфа, Большая Шерстомойная улица, 42",
+    "city": "Уфа",
+    "regionId": "RU-BA",
+    "coordinates": [
+      54.7422433,
+      55.9277082
+    ],
+    "distanceKm": 2.7,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-1072503472",
+    "name": "Башнефть АЗС №02-101",
+    "brand": "Башнефть",
+    "address": "г. Уфа, улица Пушкина",
+    "city": "Уфа",
+    "regionId": "RU-BA",
+    "coordinates": [
+      54.725492,
+      55.924567
+    ],
+    "distanceKm": 2.8,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-12043232838",
+    "name": "Башнефть АЗС №18",
+    "brand": "Башнефть",
+    "address": "г. Уфа, Большая Шерстомойная улица, 40/1а",
+    "city": "Уфа",
+    "regionId": "RU-BA",
+    "coordinates": [
+      54.7429612,
+      55.9254393
+    ],
+    "distanceKm": 2.9,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-1331908756",
+    "name": "Башнефть АЗС №02-271",
+    "brand": "Башнефть",
+    "address": "г. Уфа, АЗС №02-271",
+    "city": "Уфа",
+    "regionId": "RU-BA",
+    "coordinates": [
+      54.7076683,
+      55.9775694
+    ],
+    "distanceKm": 2.9,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-12901986878",
+    "name": "Башнефть АЗС №02-238",
+    "brand": "Башнефть",
+    "address": "г. Уфа, улица Менделеева, 157",
+    "city": "Уфа",
+    "regionId": "RU-BA",
+    "coordinates": [
+      54.7182998,
+      56.0055868
+    ],
+    "distanceKm": 3,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-12821285228",
+    "name": "Башнефть АЗС №23",
+    "brand": "Башнефть",
+    "address": "г. Уфа, АЗС №23",
+    "city": "Уфа",
+    "regionId": "RU-BA",
+    "coordinates": [
+      54.706152,
+      55.9738384
+    ],
+    "distanceKm": 3.1,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-225402636",
+    "name": "Башнефть АЗС №76",
+    "brand": "Башнефть",
+    "address": "г. Уфа, Силикатная улица, 19 к1",
+    "city": "Уфа",
+    "regionId": "RU-BA",
+    "coordinates": [
+      54.7451709,
+      55.923063
+    ],
+    "distanceKm": 3.1,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-1331908762",
+    "name": "Лукойл АЗС №02131",
+    "brand": "Лукойл",
+    "address": "г. Уфа, АЗС №02131",
+    "city": "Уфа",
+    "regionId": "RU-BA",
+    "coordinates": [
+      54.7122523,
+      56.0001631
+    ],
+    "distanceKm": 3.2,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-236716817",
+    "name": "Башнефть АЗС №78",
+    "brand": "Башнефть",
+    "address": "г. Уфа, АЗС №78",
+    "city": "Уфа",
+    "regionId": "RU-BA",
+    "coordinates": [
+      54.7051594,
+      55.974728
+    ],
+    "distanceKm": 3.2,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-875341870",
+    "name": "Лукойл АЗС №02132",
+    "brand": "Лукойл",
+    "address": "г. Уфа, Комсомольская улица",
+    "city": "Уфа",
+    "regionId": "RU-BA",
+    "coordinates": [
+      54.7518518,
+      56.0070155
+    ],
+    "distanceKm": 3.3,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-870541947",
+    "name": "Башнефть АЗС №02-221",
+    "brand": "Башнефть",
+    "address": "г. Уфа, АЗС №02-221",
+    "city": "Уфа",
+    "regionId": "RU-BA",
+    "coordinates": [
+      54.7310519,
+      56.0240714
+    ],
+    "distanceKm": 3.7,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-885115172",
+    "name": "Лукойл АЗС №02137",
+    "brand": "Лукойл",
+    "address": "г. Уфа, АЗС №02137",
+    "city": "Уфа",
+    "regionId": "RU-BA",
+    "coordinates": [
+      54.7643997,
+      55.9457873
+    ],
+    "distanceKm": 3.7,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-2893891108",
+    "name": "Башнефть АЗС №19",
+    "brand": "Башнефть",
+    "address": "г. Уфа, АЗС №19",
+    "city": "Уфа",
+    "regionId": "RU-BA",
+    "coordinates": [
+      54.7016401,
+      55.9455547
+    ],
+    "distanceKm": 3.8,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-885968097",
+    "name": "Башнефть АЗС №02-219",
+    "brand": "Башнефть",
+    "address": "г. Уфа, АЗС №02-219",
+    "city": "Уфа",
+    "regionId": "RU-BA",
+    "coordinates": [
+      54.7501944,
+      56.0188215
+    ],
+    "distanceKm": 3.8,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-1331908792",
+    "name": "Лукойл АЗС №02005",
+    "brand": "Лукойл",
+    "address": "г. Уфа, АЗС №02005",
+    "city": "Уфа",
+    "regionId": "RU-BA",
+    "coordinates": [
+      54.6989143,
+      55.9843137
+    ],
+    "distanceKm": 4,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-778178464",
+    "name": "Башнефть АЗС №4",
+    "brand": "Башнефть",
+    "address": "г. Уфа, АЗС №4",
+    "city": "Уфа",
+    "regionId": "RU-BA",
+    "coordinates": [
+      54.7695277,
+      55.9559196
+    ],
+    "distanceKm": 4.1,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-12902325257",
+    "name": "Башнефть АЗС №15",
+    "brand": "Башнефть",
+    "address": "г. Уфа, АЗС №15",
+    "city": "Уфа",
+    "regionId": "RU-BA",
+    "coordinates": [
+      54.6956573,
+      55.9737714
+    ],
+    "distanceKm": 4.2,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-95070472",
+    "name": "Лукойл АЗС №02129",
+    "brand": "Лукойл",
+    "address": "г. Уфа, улица Шафиева, 11А",
+    "city": "Уфа",
+    "regionId": "RU-BA",
+    "coordinates": [
+      54.7612436,
+      56.0105009
+    ],
+    "distanceKm": 4.2,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-289382292",
+    "name": "Башнефть АЗС №02-111",
+    "brand": "Башнефть",
+    "address": "г. Уфа, Луганская улица, 34Б",
+    "city": "Уфа",
+    "regionId": "RU-BA",
+    "coordinates": [
+      54.7540375,
+      56.0243158
+    ],
+    "distanceKm": 4.4,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-1078814298",
+    "name": "Башнефть АЗС №02-102",
+    "brand": "Башнефть",
+    "address": "г. Уфа, АЗС №02-102",
+    "city": "Уфа",
+    "regionId": "RU-BA",
+    "coordinates": [
+      54.6982238,
+      56.0072491
+    ],
+    "distanceKm": 4.7,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-4472696818",
+    "name": "Газпромнефть АЗС №51",
+    "brand": "Газпромнефть",
+    "address": "г. Уфа, Затонское шоссе, 22",
+    "city": "Уфа",
+    "regionId": "RU-BA",
+    "coordinates": [
+      54.7745733,
+      55.9540731
+    ],
+    "distanceKm": 4.7,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-225434475",
+    "name": "Башнефть АЗС №02-084",
+    "brand": "Башнефть",
+    "address": "г. Уфа, улица Менделеева, 217Б",
+    "city": "Уфа",
+    "regionId": "RU-BA",
+    "coordinates": [
+      54.7536255,
+      56.0331405
+    ],
+    "distanceKm": 4.8,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-289382291",
+    "name": "Башнефть АЗС №02-001",
+    "brand": "Башнефть",
+    "address": "г. Уфа, АЗС №02-001",
+    "city": "Уфа",
+    "regionId": "RU-BA",
+    "coordinates": [
+      54.7623611,
+      56.0233247
+    ],
+    "distanceKm": 4.9,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-1241690711",
+    "name": "Башнефть АЗС №02-249",
+    "brand": "Башнефть",
+    "address": "г. Уфа, Камышлинская улица",
+    "city": "Уфа",
+    "regionId": "RU-BA",
+    "coordinates": [
+      54.7708892,
+      55.9125997
+    ],
+    "distanceKm": 5.4,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-4263191220",
+    "name": "Башнефть АЗС №50",
+    "brand": "Башнефть",
+    "address": "г. Уфа, АЗС №50",
+    "city": "Уфа",
+    "regionId": "RU-BA",
+    "coordinates": [
+      54.7729062,
+      55.9026107
+    ],
+    "distanceKm": 6,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-1119699798",
+    "name": "Башнефть АЗС №02-196",
+    "brand": "Башнефть",
+    "address": "г. Уфа, АЗС №02-196",
+    "city": "Уфа",
+    "regionId": "RU-BA",
+    "coordinates": [
+      54.7733893,
+      56.0359112
+    ],
+    "distanceKm": 6.3,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-93125901",
+    "name": "Башнефть АЗС №02-212",
+    "brand": "Башнефть",
+    "address": "г. Уфа, АЗС №02-212",
+    "city": "Уфа",
+    "regionId": "RU-BA",
+    "coordinates": [
+      54.7651727,
+      56.0470366
+    ],
+    "distanceKm": 6.3,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-1096552819",
+    "name": "Башнефть АЗС №02-222",
+    "brand": "Башнефть",
+    "address": "г. Уфа, АЗС №02-222",
+    "city": "Уфа",
+    "regionId": "RU-BA",
+    "coordinates": [
+      54.7817962,
+      56.0382457
+    ],
+    "distanceKm": 7.1,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-800954836",
+    "name": "Лукойл АЗС №02130",
+    "brand": "Лукойл",
+    "address": "г. Уфа, АЗС №02130",
+    "city": "Уфа",
+    "regionId": "RU-BA",
+    "coordinates": [
+      54.77065,
+      56.0565631
+    ],
+    "distanceKm": 7.1,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-1119699863",
+    "name": "Башнефть АЗС №02-192",
+    "brand": "Башнефть",
+    "address": "г. Уфа, АЗС №02-192",
+    "city": "Уфа",
+    "regionId": "RU-BA",
+    "coordinates": [
+      54.7783838,
+      56.05046
+    ],
+    "distanceKm": 7.3,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-512435010",
+    "name": "Башнефть АЗС №02-120",
+    "brand": "Башнефть",
+    "address": "г. Уфа, АЗС №02-120",
+    "city": "Уфа",
+    "regionId": "RU-BA",
+    "coordinates": [
+      54.7059098,
+      55.8496006
+    ],
+    "distanceKm": 8.1,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-697304886",
+    "name": "Лукойл АЗС №02033",
+    "brand": "Лукойл",
+    "address": "г. Уфа, АЗС №02033",
+    "city": "Уфа",
+    "regionId": "RU-BA",
+    "coordinates": [
+      54.7039552,
+      55.8473615
+    ],
+    "distanceKm": 8.3,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-1119699784",
+    "name": "Башнефть АЗС №02-134",
+    "brand": "Башнефть",
+    "address": "г. Уфа, АЗС №02-134",
+    "city": "Уфа",
+    "regionId": "RU-BA",
+    "coordinates": [
+      54.7797367,
+      56.0692294
+    ],
+    "distanceKm": 8.4,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-1203082274",
+    "name": "Лукойл АЗС №02133",
+    "brand": "Лукойл",
+    "address": "г. Уфа, АЗС №02133",
+    "city": "Уфа",
+    "regionId": "RU-BA",
+    "coordinates": [
+      54.7910045,
+      55.8797637
+    ],
+    "distanceKm": 8.5,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-1130905010",
+    "name": "Башнефть АЗС №58",
+    "brand": "Башнефть",
+    "address": "г. Уфа, АЗС №58",
+    "city": "Уфа",
+    "regionId": "RU-BA",
+    "coordinates": [
+      54.7891453,
+      56.0575365
+    ],
+    "distanceKm": 8.5,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-12824202047",
+    "name": "Башнефть АЗС №60",
+    "brand": "Башнефть",
+    "address": "г. Уфа, АЗС №60",
+    "city": "Уфа",
+    "regionId": "RU-BA",
+    "coordinates": [
+      54.7845939,
+      56.0762666
+    ],
+    "distanceKm": 9.1,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-885123901",
+    "name": "Башнефть АЗС №85",
+    "brand": "Башнефть",
+    "address": "г. Уфа, Вишнёвая улица, 1/3",
+    "city": "Уфа",
+    "regionId": "RU-BA",
+    "coordinates": [
+      54.7987715,
+      55.8760284
+    ],
+    "distanceKm": 9.3,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-800706710",
+    "name": "Башнефть АЗС №02-151",
+    "brand": "Башнефть",
+    "address": "г. Уфа, АЗС №02-151",
+    "city": "Уфа",
+    "regionId": "RU-BA",
+    "coordinates": [
+      54.8036475,
+      56.047941
+    ],
+    "distanceKm": 9.4,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-14089780399",
+    "name": "Башнефть АЗС №62",
+    "brand": "Башнефть",
+    "address": "г. Уфа, АЗС №62",
+    "city": "Уфа",
+    "regionId": "RU-BA",
+    "coordinates": [
+      54.7915652,
+      56.0809171
+    ],
+    "distanceKm": 9.8,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-1483317610",
+    "name": "Башнефть АЗС №02-270",
+    "brand": "Башнефть",
+    "address": "г. Уфа, АЗС №02-270",
+    "city": "Уфа",
+    "regionId": "RU-BA",
+    "coordinates": [
+      54.6955344,
+      55.8263812
+    ],
+    "distanceKm": 9.9,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-1738994082",
+    "name": "Лукойл АЗС №02134",
+    "brand": "Лукойл",
+    "address": "г. Уфа, АЗС №02134",
+    "city": "Уфа",
+    "regionId": "RU-BA",
+    "coordinates": [
+      54.6472067,
+      55.9201802
+    ],
+    "distanceKm": 10,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-12581515798",
+    "name": "ОПТИ АЗС №61",
+    "brand": "ОПТИ",
+    "address": "г. Уфа, АЗС №61",
+    "city": "Уфа",
+    "regionId": "RU-BA",
+    "coordinates": [
+      54.797291,
+      56.0753903
+    ],
+    "distanceKm": 10,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-5468568032",
+    "name": "Газпромнефть АЗС №43",
+    "brand": "Газпромнефть",
+    "address": "г. Уфа, АЗС №43",
+    "city": "Уфа",
+    "regionId": "RU-BA",
+    "coordinates": [
+      54.8001065,
+      55.8591926
+    ],
+    "distanceKm": 10.1,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-12221599853",
+    "name": "IRBIS АЗС №46",
+    "brand": "IRBIS",
+    "address": "г. Уфа, улица Стройучасток, 32/2",
+    "city": "Уфа",
+    "regionId": "RU-BA",
+    "coordinates": [
+      54.8008443,
+      55.8621803
+    ],
+    "distanceKm": 10.1,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-8231184654",
+    "name": "Башнефть АЗС №44",
+    "brand": "Башнефть",
+    "address": "г. Уфа, АЗС №44",
+    "city": "Уфа",
+    "regionId": "RU-BA",
+    "coordinates": [
+      54.8009877,
+      55.8583629
+    ],
+    "distanceKm": 10.2,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-1119699777",
+    "name": "Башнефть АЗС №02-204",
+    "brand": "Башнефть",
+    "address": "г. Уфа, АЗС №02-204",
+    "city": "Уфа",
+    "regionId": "RU-BA",
+    "coordinates": [
+      54.7996788,
+      56.077128
+    ],
+    "distanceKm": 10.2,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-5360186422",
+    "name": "Башнефть АЗС №11",
+    "brand": "Башнефть",
+    "address": "г. Уфа, АЗС №11",
+    "city": "Уфа",
+    "regionId": "RU-BA",
+    "coordinates": [
+      54.7214282,
+      55.8066468
+    ],
+    "distanceKm": 10.4,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-1212241030",
+    "name": "Башнефть АЗС №64",
+    "brand": "Башнефть",
+    "address": "г. Уфа, АЗС №64",
+    "city": "Уфа",
+    "regionId": "RU-BA",
+    "coordinates": [
+      54.8000718,
+      56.0792519
+    ],
+    "distanceKm": 10.4,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-796741190",
+    "name": "Башнефть АЗС №02-121",
+    "brand": "Башнефть",
+    "address": "г. Уфа, АЗС №02-121",
+    "city": "Уфа",
+    "regionId": "RU-BA",
+    "coordinates": [
+      54.8103045,
+      56.0576876
+    ],
+    "distanceKm": 10.4,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-800706711",
+    "name": "Башнефть АЗС №02-251",
+    "brand": "Башнефть",
+    "address": "г. Уфа, АЗС №02-251",
+    "city": "Уфа",
+    "regionId": "RU-BA",
+    "coordinates": [
+      54.8117039,
+      56.0556304
+    ],
+    "distanceKm": 10.4,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-10965832589",
+    "name": "Башнефть АЗС №02-106",
+    "brand": "Башнефть",
+    "address": "г. Уфа, АЗС №02-106",
+    "city": "Уфа",
+    "regionId": "RU-BA",
+    "coordinates": [
+      54.8032662,
+      55.8565761
+    ],
+    "distanceKm": 10.5,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-1119699842",
+    "name": "Башнефть АЗС №02-116",
+    "brand": "Башнефть",
+    "address": "г. Уфа, АЗС №02-116",
+    "city": "Уфа",
+    "regionId": "RU-BA",
+    "coordinates": [
+      54.8072485,
+      56.0787291
+    ],
+    "distanceKm": 10.9,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-240530843",
+    "name": "Башнефть АЗС №02-225",
+    "brand": "Башнефть",
+    "address": "г. Уфа, АЗС №02-225",
+    "city": "Уфа",
+    "regionId": "RU-BA",
+    "coordinates": [
+      54.6592951,
+      56.07876
+    ],
+    "distanceKm": 10.9,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-773680847",
+    "name": "Башнефть АЗС №86",
+    "brand": "Башнефть",
+    "address": "г. Уфа, АЗС №86",
+    "city": "Уфа",
+    "regionId": "RU-BA",
+    "coordinates": [
+      54.8189876,
+      55.8827345
+    ],
+    "distanceKm": 10.9,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-579812904",
+    "name": "Лукойл АЗС №02097",
+    "brand": "Лукойл",
+    "address": "г. Уфа, АЗС №02097",
+    "city": "Уфа",
+    "regionId": "RU-BA",
+    "coordinates": [
+      54.6599443,
+      56.0829701
+    ],
+    "distanceKm": 11.1,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-1377291444",
+    "name": "Башнефть АЗС №9",
+    "brand": "Башнефть",
+    "address": "г. Уфа, Армянская улица, 2 к1",
+    "city": "Уфа",
+    "regionId": "RU-BA",
+    "coordinates": [
+      54.6856833,
+      55.8127836
+    ],
+    "distanceKm": 11.2,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-11006970747",
+    "name": "ОПТИ АЗС №32",
+    "brand": "ОПТИ",
+    "address": "г. Уфа, АЗС №32",
+    "city": "Уфа",
+    "regionId": "RU-BA",
+    "coordinates": [
+      54.650371,
+      56.0646915
+    ],
+    "distanceKm": 11.2,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-11006973181",
+    "name": "ОПТИ АЗС №33",
+    "brand": "ОПТИ",
+    "address": "г. Уфа, АЗС №33",
+    "city": "Уфа",
+    "regionId": "RU-BA",
+    "coordinates": [
+      54.6492754,
+      56.0650134
+    ],
+    "distanceKm": 11.3,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-1119699857",
+    "name": "Башнефть АЗС №02-247",
+    "brand": "Башнефть",
+    "address": "г. Уфа, АЗС №02-247",
+    "city": "Уфа",
+    "regionId": "RU-BA",
+    "coordinates": [
+      54.804056,
+      56.0967297
+    ],
+    "distanceKm": 11.5,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-476603963",
+    "name": "Башнефть АЗС №02-109",
+    "brand": "Башнефть",
+    "address": "г. Уфа, АЗС №02-109",
+    "city": "Уфа",
+    "regionId": "RU-BA",
+    "coordinates": [
+      54.6313784,
+      55.9287561
+    ],
+    "distanceKm": 11.6,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-1119699753",
+    "name": "Башнефть АЗС №02-114",
+    "brand": "Башнефть",
+    "address": "г. Уфа, АЗС №02-114",
+    "city": "Уфа",
+    "regionId": "RU-BA",
+    "coordinates": [
+      54.784268,
+      56.1236767
+    ],
+    "distanceKm": 11.6,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-11008322738",
+    "name": "Башнефть АЗС №02-105",
+    "brand": "Башнефть",
+    "address": "г. Уфа, АЗС №02-105",
+    "city": "Уфа",
+    "regionId": "RU-BA",
+    "coordinates": [
+      54.6787999,
+      55.8056277
+    ],
+    "distanceKm": 12,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-385146417",
+    "name": "Башнефть АЗС №101",
+    "brand": "Башнефть",
+    "address": "г. Уфа, АЗС №101",
+    "city": "Уфа",
+    "regionId": "RU-BA",
+    "coordinates": [
+      54.8021808,
+      56.1098501
+    ],
+    "distanceKm": 12,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-2423725360",
+    "name": "Башнефть АЗС №2",
+    "brand": "Башнефть",
+    "address": "г. Уфа, АЗС №2",
+    "city": "Уфа",
+    "regionId": "RU-BA",
+    "coordinates": [
+      54.678527,
+      55.8043512
+    ],
+    "distanceKm": 12.1,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-388515813",
+    "name": "Башнефть АЗС №02-154",
+    "brand": "Башнефть",
+    "address": "г. Уфа, Интернациональная улица, 149 к1",
+    "city": "Уфа",
+    "regionId": "RU-BA",
+    "coordinates": [
+      54.8014029,
+      56.1137325
+    ],
+    "distanceKm": 12.1,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-2046226752",
+    "name": "Лукойл АЗС №02128",
+    "brand": "Лукойл",
+    "address": "г. Уфа, Индустриальное шоссе, 118А",
+    "city": "Уфа",
+    "regionId": "RU-BA",
+    "coordinates": [
+      54.7977245,
+      56.1201491
+    ],
+    "distanceKm": 12.2,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-800705207",
+    "name": "Башнефть АЗС №103",
+    "brand": "Башнефть",
+    "address": "г. Уфа, АЗС №103",
+    "city": "Уфа",
+    "regionId": "RU-BA",
+    "coordinates": [
+      54.8004291,
+      56.1164809
+    ],
+    "distanceKm": 12.2,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-1738994077",
+    "name": "Лукойл АЗС №02136",
+    "brand": "Лукойл",
+    "address": "г. Уфа, Аэропортовская улица, 1",
+    "city": "Уфа",
+    "regionId": "RU-BA",
+    "coordinates": [
+      54.6224711,
+      55.9275641
+    ],
+    "distanceKm": 12.6,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-6089416232",
+    "name": "Башнефть АЗС №70",
+    "brand": "Башнефть",
+    "address": "г. Уфа, Сельская Богородская улица, 27 к1",
+    "city": "Уфа",
+    "regionId": "RU-BA",
+    "coordinates": [
+      54.7872993,
+      56.1387313
+    ],
+    "distanceKm": 12.6,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-1119699856",
+    "name": "Башнефть АЗС №02-203",
+    "brand": "Башнефть",
+    "address": "г. Уфа, улица Валерия Лесунова, 1",
+    "city": "Уфа",
+    "regionId": "RU-BA",
+    "coordinates": [
+      54.7874635,
+      56.1406902
+    ],
+    "distanceKm": 12.7,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-2337912049",
+    "name": "Лукойл АЗС №02127",
+    "brand": "Лукойл",
+    "address": "г. Уфа, Индустриальное шоссе",
+    "city": "Уфа",
+    "regionId": "RU-BA",
+    "coordinates": [
+      54.7968188,
+      56.1307565
+    ],
+    "distanceKm": 12.7,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-377607386",
+    "name": "Башнефть АЗС №104",
+    "brand": "Башнефть",
+    "address": "г. Уфа, Сельская Богородская улица, 6А",
+    "city": "Уфа",
+    "regionId": "RU-BA",
+    "coordinates": [
+      54.7891002,
+      56.1386304
+    ],
+    "distanceKm": 12.7,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-105703342",
+    "name": "Лукойл АЗС №02013",
+    "brand": "Лукойл",
+    "address": "г. Уфа, АЗС №02013",
+    "city": "Уфа",
+    "regionId": "RU-BA",
+    "coordinates": [
+      54.8250025,
+      56.0963961
+    ],
+    "distanceKm": 13.2,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-798297091",
+    "name": "Башнефть АЗС №97",
+    "brand": "Башнефть",
+    "address": "г. Уфа, АЗС №97",
+    "city": "Уфа",
+    "regionId": "RU-BA",
+    "coordinates": [
+      54.8342368,
+      56.076518
+    ],
+    "distanceKm": 13.2,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-4687384963",
+    "name": "Башнефть АЗС №2",
+    "brand": "Башнефть",
+    "address": "г. Уфа, АЗС №2",
+    "city": "Уфа",
+    "regionId": "RU-BA",
+    "coordinates": [
+      54.6202385,
+      55.8920452
+    ],
+    "distanceKm": 13.5,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-1119699852",
+    "name": "Башнефть АЗС №02-143",
+    "brand": "Башнефть",
+    "address": "г. Уфа, АЗС №02-143",
+    "city": "Уфа",
+    "regionId": "RU-BA",
+    "coordinates": [
+      54.6733846,
+      55.7847529
+    ],
+    "distanceKm": 13.5,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-1119699876",
+    "name": "Башнефть АЗС №02-104",
+    "brand": "Башнефть",
+    "address": "г. Уфа, АЗС №02-104",
+    "city": "Уфа",
+    "regionId": "RU-BA",
+    "coordinates": [
+      54.6129072,
+      55.9242423
+    ],
+    "distanceKm": 13.7,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-1111865114",
+    "name": "Башнефть АЗС №02-122",
+    "brand": "Башнефть",
+    "address": "г. Уфа, АЗС №02-122",
+    "city": "Уфа",
+    "regionId": "RU-BA",
+    "coordinates": [
+      54.8170351,
+      56.1240596
+    ],
+    "distanceKm": 13.7,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-798297104",
+    "name": "Башнефть АЗС №98",
+    "brand": "Башнефть",
+    "address": "г. Уфа, Новоалександровское шоссе, 39/1",
+    "city": "Уфа",
+    "regionId": "RU-BA",
+    "coordinates": [
+      54.8393229,
+      56.0744028
+    ],
+    "distanceKm": 13.7,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-287270695",
+    "name": "Башнефть АЗС №02-113",
+    "brand": "Башнефть",
+    "address": "г. Уфа, АЗС №02-113",
+    "city": "Уфа",
+    "regionId": "RU-BA",
+    "coordinates": [
+      54.838897,
+      56.0810571
+    ],
+    "distanceKm": 13.8,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-1119699811",
+    "name": "Башнефть АЗС №02-135",
+    "brand": "Башнефть",
+    "address": "г. Уфа, АЗС №02-135",
+    "city": "Уфа",
+    "regionId": "RU-BA",
+    "coordinates": [
+      54.8256107,
+      56.114624
+    ],
+    "distanceKm": 14,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-12941595089",
+    "name": "Татнефть АЗС №681",
+    "brand": "Татнефть",
+    "address": "г. Уфа, АЗС №681",
+    "city": "Уфа",
+    "regionId": "RU-BA",
+    "coordinates": [
+      54.6718855,
+      55.7710016
+    ],
+    "distanceKm": 14.3,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-779867479",
+    "name": "Башнефть АЗС №02-186",
+    "brand": "Башнефть",
+    "address": "г. Уфа, АЗС №02-186",
+    "city": "Уфа",
+    "regionId": "RU-BA",
+    "coordinates": [
+      54.846192,
+      56.0756468
+    ],
+    "distanceKm": 14.4,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-4535182592",
+    "name": "Башнефть АЗС №41",
+    "brand": "Башнефть",
+    "address": "г. Уфа, АЗС №41",
+    "city": "Уфа",
+    "regionId": "RU-BA",
+    "coordinates": [
+      54.6691728,
+      56.1636567
+    ],
+    "distanceKm": 14.5,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-1131126656",
+    "name": "Башнефть АЗС №02-244",
+    "brand": "Башнефть",
+    "address": "г. Уфа, АЗС №02-244",
+    "city": "Уфа",
+    "regionId": "RU-BA",
+    "coordinates": [
+      54.8289276,
+      56.1200877
+    ],
+    "distanceKm": 14.5,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-1119699932",
+    "name": "Башнефть АЗС №02-283",
+    "brand": "Башнефть",
+    "address": "г. Уфа, АЗС №02-283",
+    "city": "Уфа",
+    "regionId": "RU-BA",
+    "coordinates": [
+      54.836362,
+      55.8251594
+    ],
+    "distanceKm": 14.6,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-14026319701",
+    "name": "Башнефть АЗС №42",
+    "brand": "Башнефть",
+    "address": "г. Уфа, АЗС №42",
+    "city": "Уфа",
+    "regionId": "RU-BA",
+    "coordinates": [
+      54.6708135,
+      56.167974
+    ],
+    "distanceKm": 14.7,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-1131141001",
+    "name": "Газпром АЗС №75",
+    "brand": "Газпром",
+    "address": "г. Уфа, улица Свободы, 84 к5",
+    "city": "Уфа",
+    "regionId": "RU-BA",
+    "coordinates": [
+      54.829184,
+      56.1255939
+    ],
+    "distanceKm": 14.7,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-798223468",
+    "name": "Башнефть АЗС №02-118",
+    "brand": "Башнефть",
+    "address": "г. Уфа, АЗС №02-118",
+    "city": "Уфа",
+    "regionId": "RU-BA",
+    "coordinates": [
+      54.8097741,
+      56.1592955
+    ],
+    "distanceKm": 15,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-1241613011",
+    "name": "Башнефть АЗС №02-065",
+    "brand": "Башнефть",
+    "address": "г. Стерлитамак, Вокзальная улица",
+    "city": "Стерлитамак",
+    "regionId": "RU-BA",
+    "coordinates": [
+      53.6366646,
+      55.95637
+    ],
+    "distanceKm": 0.6,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-332442394",
+    "name": "Башнефть АЗС №02-229",
+    "brand": "Башнефть",
+    "address": "г. Стерлитамак, Элеваторная улица, 23",
+    "city": "Стерлитамак",
+    "regionId": "RU-BA",
+    "coordinates": [
+      53.6450942,
+      55.952602
+    ],
+    "distanceKm": 1.3,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-1605163878",
+    "name": "Лукойл АЗС №02050",
+    "brand": "Лукойл",
+    "address": "г. Стерлитамак, улица Салтыкова-Щедрина",
+    "city": "Стерлитамак",
+    "regionId": "RU-BA",
+    "coordinates": [
+      53.6220465,
+      55.9328386
+    ],
+    "distanceKm": 1.7,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-13352990013",
+    "name": "Башнефть АЗС №63",
+    "brand": "Башнефть",
+    "address": "г. Стерлитамак, Черноморская улица, 25",
+    "city": "Стерлитамак",
+    "regionId": "RU-BA",
+    "coordinates": [
+      53.6239048,
+      55.9300826
+    ],
+    "distanceKm": 1.7,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-13352747829",
+    "name": "Башнефть АЗС №62",
+    "brand": "Башнефть",
+    "address": "г. Стерлитамак, проспект Ленина, 2Г",
+    "city": "Стерлитамак",
+    "regionId": "RU-BA",
+    "coordinates": [
+      53.6533035,
+      55.9468539
+    ],
+    "distanceKm": 2.2,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-95909171",
+    "name": "Башнефть АЗС №67",
+    "brand": "Башнефть",
+    "address": "г. Стерлитамак, улица Комарова",
+    "city": "Стерлитамак",
+    "regionId": "RU-BA",
+    "coordinates": [
+      53.6228679,
+      55.922501
+    ],
+    "distanceKm": 2.2,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-13352990027",
+    "name": "Башнефть АЗС №9",
+    "brand": "Башнефть",
+    "address": "г. Стерлитамак, улица Комарова",
+    "city": "Стерлитамак",
+    "regionId": "RU-BA",
+    "coordinates": [
+      53.6215748,
+      55.9207244
+    ],
+    "distanceKm": 2.3,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-12643164241",
+    "name": "Башнефть АЗС №02-166",
+    "brand": "Башнефть",
+    "address": "г. Стерлитамак, улица Сагитова, 16",
+    "city": "Стерлитамак",
+    "regionId": "RU-BA",
+    "coordinates": [
+      53.612795,
+      55.9477514
+    ],
+    "distanceKm": 2.3,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-672949431",
+    "name": "Башнефть АЗС №02-067",
+    "brand": "Башнефть",
+    "address": "г. Стерлитамак, Профсоюзная улица",
+    "city": "Стерлитамак",
+    "regionId": "RU-BA",
+    "coordinates": [
+      53.6534002,
+      55.9614839
+    ],
+    "distanceKm": 2.4,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-95910009",
+    "name": "Башнефть АЗС №64",
+    "brand": "Башнефть",
+    "address": "г. Стерлитамак, Элеваторная улица, 9",
+    "city": "Стерлитамак",
+    "regionId": "RU-BA",
+    "coordinates": [
+      53.6544006,
+      55.9594074
+    ],
+    "distanceKm": 2.4,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-12640355058",
+    "name": "Лукойл АЗС №02058",
+    "brand": "Лукойл",
+    "address": "г. Стерлитамак, улица 23 Мая, 155В",
+    "city": "Стерлитамак",
+    "regionId": "RU-BA",
+    "coordinates": [
+      53.6121831,
+      55.9354792
+    ],
+    "distanceKm": 2.5,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-1344274180",
+    "name": "Башнефть АЗС №23",
+    "brand": "Башнефть",
+    "address": "г. Стерлитамак, Профсоюзная улица, 17А",
+    "city": "Стерлитамак",
+    "regionId": "RU-BA",
+    "coordinates": [
+      53.6529241,
+      55.96895
+    ],
+    "distanceKm": 2.5,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-108759816",
+    "name": "Лукойл АЗС №02030",
+    "brand": "Лукойл",
+    "address": "г. Стерлитамак, АЗС №02030",
+    "city": "Стерлитамак",
+    "regionId": "RU-BA",
+    "coordinates": [
+      53.6499261,
+      55.9789538
+    ],
+    "distanceKm": 2.7,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-364334547",
+    "name": "Башнефть АЗС №34",
+    "brand": "Башнефть",
+    "address": "г. Стерлитамак, Элеваторная улица, 3А",
+    "city": "Стерлитамак",
+    "regionId": "RU-BA",
+    "coordinates": [
+      53.6563964,
+      55.9610736
+    ],
+    "distanceKm": 2.7,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-109226651",
+    "name": "Башнефть АЗС №02-074",
+    "brand": "Башнефть",
+    "address": "г. Стерлитамак, Западная улица, 7",
+    "city": "Стерлитамак",
+    "regionId": "RU-BA",
+    "coordinates": [
+      53.6426311,
+      55.9110237
+    ],
+    "distanceKm": 2.8,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-1107355524",
+    "name": "Татнефть АЗС №658",
+    "brand": "Татнефть",
+    "address": "г. Стерлитамак, АЗС №658",
+    "city": "Стерлитамак",
+    "regionId": "RU-BA",
+    "coordinates": [
+      53.6392774,
+      55.9065077
+    ],
+    "distanceKm": 2.9,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-335611868",
+    "name": "Газпромнефть АЗС №19",
+    "brand": "Газпромнефть",
+    "address": "г. Стерлитамак, АЗС №19",
+    "city": "Стерлитамак",
+    "regionId": "RU-BA",
+    "coordinates": [
+      53.655796,
+      55.9185443
+    ],
+    "distanceKm": 3.2,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-107502434",
+    "name": "Башнефть АЗС №02-068",
+    "brand": "Башнефть",
+    "address": "г. Стерлитамак, Западная улица, 24",
+    "city": "Стерлитамак",
+    "regionId": "RU-BA",
+    "coordinates": [
+      53.656237,
+      55.9197099
+    ],
+    "distanceKm": 3.2,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-95916306",
+    "name": "Лукойл АЗС №02074",
+    "brand": "Лукойл",
+    "address": "г. Стерлитамак, Техническая улица",
+    "city": "Стерлитамак",
+    "regionId": "RU-BA",
+    "coordinates": [
+      53.6624834,
+      55.9503121
+    ],
+    "distanceKm": 3.2,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-1258110509",
+    "name": "Башнефть АЗС №13",
+    "brand": "Башнефть",
+    "address": "г. Стерлитамак, Раевский тракт",
+    "city": "Стерлитамак",
+    "regionId": "RU-BA",
+    "coordinates": [
+      53.6407798,
+      55.9017529
+    ],
+    "distanceKm": 3.3,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-1108760748",
+    "name": "Башнефть АЗС №41",
+    "brand": "Башнефть",
+    "address": "г. Стерлитамак, улица Новосёлов",
+    "city": "Стерлитамак",
+    "regionId": "RU-BA",
+    "coordinates": [
+      53.6048697,
+      55.9625153
+    ],
+    "distanceKm": 3.3,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-107283979",
+    "name": "Башнефть АЗС №02-257",
+    "brand": "Башнефть",
+    "address": "г. Стерлитамак, улица Артёма, 92",
+    "city": "Стерлитамак",
+    "regionId": "RU-BA",
+    "coordinates": [
+      53.6229265,
+      55.9022449
+    ],
+    "distanceKm": 3.4,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-13352990037",
+    "name": "Башнефть АЗС №70",
+    "brand": "Башнефть",
+    "address": "г. Стерлитамак, Коммунистическая улица, 118",
+    "city": "Стерлитамак",
+    "regionId": "RU-BA",
+    "coordinates": [
+      53.6143833,
+      55.9070776
+    ],
+    "distanceKm": 3.5,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-1806010928",
+    "name": "Башнефть АЗС №14",
+    "brand": "Башнефть",
+    "address": "г. Стерлитамак, Раевский тракт",
+    "city": "Стерлитамак",
+    "regionId": "RU-BA",
+    "coordinates": [
+      53.6427297,
+      55.8968513
+    ],
+    "distanceKm": 3.7,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-12640077053",
+    "name": "Лукойл АЗС №02083",
+    "brand": "Лукойл",
+    "address": "г. Стерлитамак, Стерлибашевский тракт",
+    "city": "Стерлитамак",
+    "regionId": "RU-BA",
+    "coordinates": [
+      53.6012192,
+      55.9312173
+    ],
+    "distanceKm": 3.8,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-12640053571",
+    "name": "Башнефть АЗС №73",
+    "brand": "Башнефть",
+    "address": "г. Стерлитамак, улица Суханова, 9А",
+    "city": "Стерлитамак",
+    "regionId": "RU-BA",
+    "coordinates": [
+      53.598584,
+      55.9385271
+    ],
+    "distanceKm": 3.9,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-2429124771",
+    "name": "Башнефть АЗС №7",
+    "brand": "Башнефть",
+    "address": "г. Стерлитамак, Стерлибашевский тракт",
+    "city": "Стерлитамак",
+    "regionId": "RU-BA",
+    "coordinates": [
+      53.6007859,
+      55.9295602
+    ],
+    "distanceKm": 3.9,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-1229174425",
+    "name": "Башнефть АЗС №4",
+    "brand": "Башнефть",
+    "address": "г. Стерлитамак, Оренбургский тракт",
+    "city": "Стерлитамак",
+    "regionId": "RU-BA",
+    "coordinates": [
+      53.5983528,
+      55.9620974
+    ],
+    "distanceKm": 4,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-1229174143",
+    "name": "Башнефть АЗС №02-066",
+    "brand": "Башнефть",
+    "address": "г. Стерлитамак, АЗС №02-066",
+    "city": "Стерлитамак",
+    "regionId": "RU-BA",
+    "coordinates": [
+      53.5973917,
+      55.9613936
+    ],
+    "distanceKm": 4.1,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-10086505575",
+    "name": "Татнефть АЗС №657",
+    "brand": "Татнефть",
+    "address": "г. Стерлитамак, АЗС №657",
+    "city": "Стерлитамак",
+    "regionId": "RU-BA",
+    "coordinates": [
+      53.6738483,
+      55.9498971
+    ],
+    "distanceKm": 4.5,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-13353045498",
+    "name": "Башнефть АЗС №72",
+    "brand": "Башнефть",
+    "address": "г. Стерлитамак, Стерлибашевский тракт, 43",
+    "city": "Стерлитамак",
+    "regionId": "RU-BA",
+    "coordinates": [
+      53.5943615,
+      55.9132591
+    ],
+    "distanceKm": 5,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-1245188814",
+    "name": "Башнефть АЗС №24",
+    "brand": "Башнефть",
+    "address": "г. Стерлитамак, АЗС №24",
+    "city": "Стерлитамак",
+    "regionId": "RU-BA",
+    "coordinates": [
+      53.6839973,
+      55.949529
+    ],
+    "distanceKm": 5.6,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-109584609",
+    "name": "Башнефть АЗС №02-239",
+    "brand": "Башнефть",
+    "address": "г. Стерлитамак, АЗС №02-239",
+    "city": "Стерлитамак",
+    "regionId": "RU-BA",
+    "coordinates": [
+      53.6413376,
+      56.0344786
+    ],
+    "distanceKm": 5.6,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-1270106429",
+    "name": "Башнефть АЗС №5",
+    "brand": "Башнефть",
+    "address": "г. Стерлитамак, АЗС №5",
+    "city": "Стерлитамак",
+    "regionId": "RU-BA",
+    "coordinates": [
+      53.5827348,
+      55.9700347
+    ],
+    "distanceKm": 5.8,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-125599805",
+    "name": "Лукойл АЗС №02057",
+    "brand": "Лукойл",
+    "address": "г. Стерлитамак, АЗС №02057",
+    "city": "Стерлитамак",
+    "regionId": "RU-BA",
+    "coordinates": [
+      53.685365,
+      55.9494351
+    ],
+    "distanceKm": 5.8,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-115956018",
+    "name": "Башнефть АЗС №02-069",
+    "brand": "Башнефть",
+    "address": "г. Стерлитамак, АЗС №02-069",
+    "city": "Стерлитамак",
+    "regionId": "RU-BA",
+    "coordinates": [
+      53.6546322,
+      55.8477272
+    ],
+    "distanceKm": 7.1,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-13469982815",
+    "name": "Башнефть АЗС №6",
+    "brand": "Башнефть",
+    "address": "г. Салават, Уфимская улица",
+    "city": "Салават",
+    "regionId": "RU-BA",
+    "coordinates": [
+      53.3715761,
+      55.9208346
+    ],
+    "distanceKm": 1,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-10086505574",
+    "name": "Татнефть АЗС №656",
+    "brand": "Татнефть",
+    "address": "г. Салават, Северная улица",
+    "city": "Салават",
+    "regionId": "RU-BA",
+    "coordinates": [
+      53.3741078,
+      55.9261765
+    ],
+    "distanceKm": 1,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-12558449557",
+    "name": "Башнефть АЗС №8",
+    "brand": "Башнефть",
+    "address": "г. Салават, Первомайская улица",
+    "city": "Салават",
+    "regionId": "RU-BA",
+    "coordinates": [
+      53.3764128,
+      55.9249778
+    ],
+    "distanceKm": 1.2,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-12556106163",
+    "name": "Татнефть АЗС №655",
+    "brand": "Татнефть",
+    "address": "г. Салават, Октябрьская улица",
+    "city": "Салават",
+    "regionId": "RU-BA",
+    "coordinates": [
+      53.3573108,
+      55.9472066
+    ],
+    "distanceKm": 1.4,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-3237779834",
+    "name": "Лукойл АЗС №02069",
+    "brand": "Лукойл",
+    "address": "г. Салават, улица Чапаева",
+    "city": "Салават",
+    "regionId": "RU-BA",
+    "coordinates": [
+      53.3795514,
+      55.937465
+    ],
+    "distanceKm": 1.5,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-13466491282",
+    "name": "Башнефть АЗС №10",
+    "brand": "Башнефть",
+    "address": "г. Салават, улица Губкина",
+    "city": "Салават",
+    "regionId": "RU-BA",
+    "coordinates": [
+      53.3554111,
+      55.9490336
+    ],
+    "distanceKm": 1.6,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-5360169621",
+    "name": "Газпром АЗС №4",
+    "brand": "Газпром",
+    "address": "г. Салават, улица Нуриманова",
+    "city": "Салават",
+    "regionId": "RU-BA",
+    "coordinates": [
+      53.3780547,
+      55.9006757
+    ],
+    "distanceKm": 2.5,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-239073523",
+    "name": "Башнефть АЗС №16",
+    "brand": "Башнефть",
+    "address": "г. Салават, бульвар Космонавтов, 1А",
+    "city": "Салават",
+    "regionId": "RU-BA",
+    "coordinates": [
+      53.3519772,
+      55.9053458
+    ],
+    "distanceKm": 2.5,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-13466645136",
+    "name": "Башнефть АЗС №3",
+    "brand": "Башнефть",
+    "address": "г. Салават, Вокзальная улица",
+    "city": "Салават",
+    "regionId": "RU-BA",
+    "coordinates": [
+      53.3437121,
+      55.9162106
+    ],
+    "distanceKm": 2.8,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-2041503561",
+    "name": "Башнефть АЗС №02-061",
+    "brand": "Башнефть",
+    "address": "г. Салават, улица Нуриманова, 1Б",
+    "city": "Салават",
+    "regionId": "RU-BA",
+    "coordinates": [
+      53.38321,
+      55.9003461
+    ],
+    "distanceKm": 2.9,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-55794528",
+    "name": "Башнефть АЗС №02-062",
+    "brand": "Башнефть",
+    "address": "г. Салават, Вокзальная улица",
+    "city": "Салават",
+    "regionId": "RU-BA",
+    "coordinates": [
+      53.3417151,
+      55.9160348
+    ],
+    "distanceKm": 3,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-12553882852",
+    "name": "Башнефть АЗС №1",
+    "brand": "Башнефть",
+    "address": "г. Салават, Ленинградская улица",
+    "city": "Салават",
+    "regionId": "RU-BA",
+    "coordinates": [
+      53.3326477,
+      55.933577
+    ],
+    "distanceKm": 3.8,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-12553882857",
+    "name": "Башнефть АЗС №2",
+    "brand": "Башнефть",
+    "address": "г. Салават, проспект Заки Валиди",
+    "city": "Салават",
+    "regionId": "RU-BA",
+    "coordinates": [
+      53.3346377,
+      55.9520633
+    ],
+    "distanceKm": 3.8,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-12558478426",
+    "name": "Башнефть АЗС №12",
+    "brand": "Башнефть",
+    "address": "г. Салават, улица Молодогвардейцев",
+    "city": "Салават",
+    "regionId": "RU-BA",
+    "coordinates": [
+      53.3999677,
+      55.9142777
+    ],
+    "distanceKm": 3.9,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-12558478428",
+    "name": "Башнефть АЗС №02-063",
+    "brand": "Башнефть",
+    "address": "г. Салават, АЗС №02-063",
+    "city": "Салават",
+    "regionId": "RU-BA",
+    "coordinates": [
+      53.4033049,
+      55.9269677
+    ],
+    "distanceKm": 4.1,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-3250801061",
+    "name": "Лукойл АЗС №02094",
+    "brand": "Лукойл",
+    "address": "г. Салават, АЗС №02094",
+    "city": "Салават",
+    "regionId": "RU-BA",
+    "coordinates": [
+      53.4130034,
+      55.9288032
+    ],
+    "distanceKm": 5.2,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-5360169622",
+    "name": "Башнефть АЗС №15",
+    "brand": "Башнефть",
+    "address": "г. Салават, АЗС №15",
+    "city": "Салават",
+    "regionId": "RU-BA",
+    "coordinates": [
+      53.4193928,
+      55.9291355
+    ],
+    "distanceKm": 5.9,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-1240791047",
+    "name": "Башнефть АЗС №02-022",
+    "brand": "Башнефть",
+    "address": "г. Нефтекамск, Дорожная улица, 46",
+    "city": "Нефтекамск",
+    "regionId": "RU-BA",
+    "coordinates": [
+      56.0819151,
+      54.2576531
+    ],
+    "distanceKm": 1,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-5314642831",
+    "name": "Башнефть АЗС №3",
+    "brand": "Башнефть",
+    "address": "г. Нефтекамск, Юбилейный проспект, 21В",
+    "city": "Нефтекамск",
+    "regionId": "RU-BA",
+    "coordinates": [
+      56.0851326,
+      54.229339
+    ],
+    "distanceKm": 1.1,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-1977133645",
+    "name": "Лукойл АЗС №02027",
+    "brand": "Лукойл",
+    "address": "г. Нефтекамск, АЗС №02027",
+    "city": "Нефтекамск",
+    "regionId": "RU-BA",
+    "coordinates": [
+      56.0803872,
+      54.2387197
+    ],
+    "distanceKm": 1.1,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-2076438759",
+    "name": "Башнефть АЗС №02-198",
+    "brand": "Башнефть",
+    "address": "г. Нефтекамск, АЗС №02-198",
+    "city": "Нефтекамск",
+    "regionId": "RU-BA",
+    "coordinates": [
+      56.0979364,
+      54.2556799
+    ],
+    "distanceKm": 1.2,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-12067510317",
+    "name": "Башнефть АЗС №9",
+    "brand": "Башнефть",
+    "address": "г. Нефтекамск, АЗС №9",
+    "city": "Нефтекамск",
+    "regionId": "RU-BA",
+    "coordinates": [
+      56.096188,
+      54.2605368
+    ],
+    "distanceKm": 1.2,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-1349221140",
+    "name": "Башнефть АЗС №5",
+    "brand": "Башнефть",
+    "address": "г. Нефтекамск, АЗС №5",
+    "city": "Нефтекамск",
+    "regionId": "RU-BA",
+    "coordinates": [
+      56.077032,
+      54.251366
+    ],
+    "distanceKm": 1.4,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-1972172345",
+    "name": "Башнефть АЗС №02-240",
+    "brand": "Башнефть",
+    "address": "г. Нефтекамск, АЗС №02-240",
+    "city": "Нефтекамск",
+    "regionId": "RU-BA",
+    "coordinates": [
+      56.0924931,
+      54.2686457
+    ],
+    "distanceKm": 1.4,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-1217591897",
+    "name": "Лукойл АЗС №02020",
+    "brand": "Лукойл",
+    "address": "г. Нефтекамск, улица Энергетиков, 2",
+    "city": "Нефтекамск",
+    "regionId": "RU-BA",
+    "coordinates": [
+      56.1025069,
+      54.2414715
+    ],
+    "distanceKm": 1.5,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-1217591853",
+    "name": "Татнефть АЗС №652",
+    "brand": "Татнефть",
+    "address": "г. Нефтекамск, АЗС №652",
+    "city": "Нефтекамск",
+    "regionId": "RU-BA",
+    "coordinates": [
+      56.1045731,
+      54.2330898
+    ],
+    "distanceKm": 1.9,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-13890856418",
+    "name": "Башнефть АЗС №2",
+    "brand": "Башнефть",
+    "address": "г. Нефтекамск, АЗС №2",
+    "city": "Нефтекамск",
+    "regionId": "RU-BA",
+    "coordinates": [
+      56.0733199,
+      54.2309735
+    ],
+    "distanceKm": 2,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-5321456521",
+    "name": "Башнефть АЗС №18",
+    "brand": "Башнефть",
+    "address": "г. Нефтекамск, Янаульская улица, 2Д",
+    "city": "Нефтекамск",
+    "regionId": "RU-BA",
+    "coordinates": [
+      56.097989,
+      54.2747771
+    ],
+    "distanceKm": 2,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-1982479956",
+    "name": "Лукойл АЗС №13",
+    "brand": "Лукойл",
+    "address": "г. Нефтекамск, АЗС №13",
+    "city": "Нефтекамск",
+    "regionId": "RU-BA",
+    "coordinates": [
+      56.0721813,
+      54.2666862
+    ],
+    "distanceKm": 2.2,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-1217591932",
+    "name": "Башнефть АЗС №02-129",
+    "brand": "Башнефть",
+    "address": "г. Нефтекамск, Магистральная улица, 2Б",
+    "city": "Нефтекамск",
+    "regionId": "RU-BA",
+    "coordinates": [
+      56.0994126,
+      54.2758276
+    ],
+    "distanceKm": 2.2,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-1982479567",
+    "name": "Башнефть АЗС №02-213",
+    "brand": "Башнефть",
+    "address": "г. Нефтекамск, АЗС №02-213",
+    "city": "Нефтекамск",
+    "regionId": "RU-BA",
+    "coordinates": [
+      56.0709762,
+      54.2676733
+    ],
+    "distanceKm": 2.4,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-1240791032",
+    "name": "Башнефть АЗС №02-053",
+    "brand": "Башнефть",
+    "address": "г. Нефтекамск, Янаульская улица, 4",
+    "city": "Нефтекамск",
+    "regionId": "RU-BA",
+    "coordinates": [
+      56.0995829,
+      54.2822143
+    ],
+    "distanceKm": 2.5,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-13296053174",
+    "name": "Башнефть АЗС №20",
+    "brand": "Башнефть",
+    "address": "г. Нефтекамск, АЗС №20",
+    "city": "Нефтекамск",
+    "regionId": "RU-BA",
+    "coordinates": [
+      56.1001585,
+      54.2871799
+    ],
+    "distanceKm": 2.8,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-5363154349",
+    "name": "Башнефть АЗС №11",
+    "brand": "Башнефть",
+    "address": "г. Нефтекамск, АЗС №11",
+    "city": "Нефтекамск",
+    "regionId": "RU-BA",
+    "coordinates": [
+      56.0634967,
+      54.2707323
+    ],
+    "distanceKm": 3.2,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-13296119608",
+    "name": "Башнефть АЗС №21",
+    "brand": "Башнефть",
+    "address": "г. Нефтекамск, АЗС №21",
+    "city": "Нефтекамск",
+    "regionId": "RU-BA",
+    "coordinates": [
+      56.1021956,
+      54.2959535
+    ],
+    "distanceKm": 3.4,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-5363154344",
+    "name": "Башнефть АЗС №1",
+    "brand": "Башнефть",
+    "address": "г. Нефтекамск, АЗС №1",
+    "city": "Нефтекамск",
+    "regionId": "RU-BA",
+    "coordinates": [
+      56.060081,
+      54.2738637
+    ],
+    "distanceKm": 3.6,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-4846979746",
+    "name": "Башнефть АЗС №02-281",
+    "brand": "Башнефть",
+    "address": "г. Нефтекамск, АЗС №02-281",
+    "city": "Нефтекамск",
+    "regionId": "RU-BA",
+    "coordinates": [
+      56.0852666,
+      54.3105135
+    ],
+    "distanceKm": 4,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-1240790996",
+    "name": "Башнефть АЗС №14",
+    "brand": "Башнефть",
+    "address": "г. Нефтекамск, АЗС №14",
+    "city": "Нефтекамск",
+    "regionId": "RU-BA",
+    "coordinates": [
+      56.0853553,
+      54.3120398
+    ],
+    "distanceKm": 4.1,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-1990148257",
+    "name": "Лукойл АЗС №02082",
+    "brand": "Лукойл",
+    "address": "г. Нефтекамск, Автозаводская улица, 26",
+    "city": "Нефтекамск",
+    "regionId": "RU-BA",
+    "coordinates": [
+      56.1068169,
+      54.3056181
+    ],
+    "distanceKm": 4.2,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-13296121544",
+    "name": "Башнефть АЗС №23",
+    "brand": "Башнефть",
+    "address": "г. Нефтекамск, АЗС №23",
+    "city": "Нефтекамск",
+    "regionId": "RU-BA",
+    "coordinates": [
+      56.1075315,
+      54.3068543
+    ],
+    "distanceKm": 4.3,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-1361959818",
+    "name": "Башнефть АЗС №02-199",
+    "brand": "Башнефть",
+    "address": "г. Нефтекамск, улица Ленина, 2А",
+    "city": "Нефтекамск",
+    "regionId": "RU-BA",
+    "coordinates": [
+      56.1191977,
+      54.1690421
+    ],
+    "distanceKm": 5.9,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-1241661189",
+    "name": "Башнефть АЗС №02-064",
+    "brand": "Башнефть",
+    "address": "г. Октябрьский, АЗС №02-064",
+    "city": "Октябрьский",
+    "regionId": "RU-BA",
+    "coordinates": [
+      54.4890479,
+      53.4711395
+    ],
+    "distanceKm": 1,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-436400020",
+    "name": "Башнефть АЗС №23",
+    "brand": "Башнефть",
+    "address": "г. Октябрьский, улица Куйбышева, 46",
+    "city": "Октябрьский",
+    "regionId": "RU-BA",
+    "coordinates": [
+      54.4912942,
+      53.4936306
+    ],
+    "distanceKm": 1.1,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-2116668716",
+    "name": "Башнефть АЗС №02-174",
+    "brand": "Башнефть",
+    "address": "г. Октябрьский, АЗС №02-174",
+    "city": "Октябрьский",
+    "regionId": "RU-BA",
+    "coordinates": [
+      54.4939132,
+      53.4879168
+    ],
+    "distanceKm": 1.2,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-4477310271",
+    "name": "Башнефть АЗС №9",
+    "brand": "Башнефть",
+    "address": "г. Октябрьский, АЗС №9",
+    "city": "Октябрьский",
+    "regionId": "RU-BA",
+    "coordinates": [
+      54.4853367,
+      53.5053199
+    ],
+    "distanceKm": 1.4,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-4297533789",
+    "name": "Татнефть АЗС №628",
+    "brand": "Татнефть",
+    "address": "г. Октябрьский, АЗС №628",
+    "city": "Октябрьский",
+    "regionId": "RU-BA",
+    "coordinates": [
+      54.4937127,
+      53.4942131
+    ],
+    "distanceKm": 1.4,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-3237711661",
+    "name": "Лукойл АЗС №02006",
+    "brand": "Лукойл",
+    "address": "г. Октябрьский, проспект Ленина, 3А",
+    "city": "Октябрьский",
+    "regionId": "RU-BA",
+    "coordinates": [
+      54.4818595,
+      53.5075931
+    ],
+    "distanceKm": 1.6,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-11953848555",
+    "name": "Башнефть АЗС №16",
+    "brand": "Башнефть",
+    "address": "г. Октябрьский, АЗС №16",
+    "city": "Октябрьский",
+    "regionId": "RU-BA",
+    "coordinates": [
+      54.4978748,
+      53.5018361
+    ],
+    "distanceKm": 2,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-11953856369",
+    "name": "Башнефть АЗС №17",
+    "brand": "Башнефть",
+    "address": "г. Октябрьский, АЗС №17",
+    "city": "Октябрьский",
+    "regionId": "RU-BA",
+    "coordinates": [
+      54.5010004,
+      53.5062028
+    ],
+    "distanceKm": 2.5,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-4297527690",
+    "name": "Башнефть АЗС №8",
+    "brand": "Башнефть",
+    "address": "г. Октябрьский, улица Фрунзе, 4Б",
+    "city": "Октябрьский",
+    "regionId": "RU-BA",
+    "coordinates": [
+      54.4906555,
+      53.4456134
+    ],
+    "distanceKm": 2.6,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-465523935",
+    "name": "Башнефть АЗС №02-153",
+    "brand": "Башнефть",
+    "address": "г. Октябрьский, Кооперативная улица, 1А",
+    "city": "Октябрьский",
+    "regionId": "RU-BA",
+    "coordinates": [
+      54.5035221,
+      53.5075338
+    ],
+    "distanceKm": 2.7,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-1429028356",
+    "name": "Башнефть АЗС №02-089",
+    "brand": "Башнефть",
+    "address": "г. Октябрьский, АЗС №02-089",
+    "city": "Октябрьский",
+    "regionId": "RU-BA",
+    "coordinates": [
+      54.4955429,
+      53.445097
+    ],
+    "distanceKm": 2.8,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-199570319",
+    "name": "Башнефть АЗС №02-091",
+    "brand": "Башнефть",
+    "address": "г. Октябрьский, Северная улица, 6",
+    "city": "Октябрьский",
+    "regionId": "RU-BA",
+    "coordinates": [
+      54.4941921,
+      53.4442401
+    ],
+    "distanceKm": 2.8,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-436400015",
+    "name": "Башнефть АЗС №21",
+    "brand": "Башнефть",
+    "address": "г. Октябрьский, Северная улица, 4/",
+    "city": "Октябрьский",
+    "regionId": "RU-BA",
+    "coordinates": [
+      54.4944876,
+      53.4423259
+    ],
+    "distanceKm": 2.9,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-10978602038",
+    "name": "Башнефть АЗС №02-293",
+    "brand": "Башнефть",
+    "address": "г. Октябрьский, АЗС №02-293",
+    "city": "Октябрьский",
+    "regionId": "RU-BA",
+    "coordinates": [
+      54.5015372,
+      53.5180229
+    ],
+    "distanceKm": 3,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-199570302",
+    "name": "Башнефть АЗС №22",
+    "brand": "Башнефть",
+    "address": "г. Октябрьский, Северная улица, 4",
+    "city": "Октябрьский",
+    "regionId": "RU-BA",
+    "coordinates": [
+      54.4964251,
+      53.4424629
+    ],
+    "distanceKm": 3,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-2036230112",
+    "name": "Башнефть АЗС №02-098",
+    "brand": "Башнефть",
+    "address": "г. Октябрьский, АЗС №02-098",
+    "city": "Октябрьский",
+    "regionId": "RU-BA",
+    "coordinates": [
+      54.4821749,
+      53.539503
+    ],
+    "distanceKm": 3.6,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-3363431052",
+    "name": "Башнефть АЗС №13",
+    "brand": "Башнефть",
+    "address": "г. Октябрьский, АЗС №13",
+    "city": "Октябрьский",
+    "regionId": "RU-BA",
+    "coordinates": [
+      54.4811164,
+      53.547738
+    ],
+    "distanceKm": 4.2,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-1241661168",
+    "name": "Башнефть АЗС №02-050",
+    "brand": "Башнефть",
+    "address": "г. Октябрьский, АЗС №02-050",
+    "city": "Октябрьский",
+    "regionId": "RU-BA",
+    "coordinates": [
+      54.4482516,
+      53.4431786
+    ],
+    "distanceKm": 4.7,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-8285850982",
+    "name": "Башнефть АЗС №3",
+    "brand": "Башнефть",
+    "address": "г. Октябрьский, АЗС №3",
+    "city": "Октябрьский",
+    "regionId": "RU-BA",
+    "coordinates": [
+      54.4850684,
+      53.4085144
+    ],
+    "distanceKm": 4.8,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-2099590859",
+    "name": "Газпром АЗС №5",
+    "brand": "Газпром",
+    "address": "г. Октябрьский, М-5 \"Урал\" 1287-й км, 5",
+    "city": "Октябрьский",
+    "regionId": "RU-BA",
+    "coordinates": [
+      54.440731,
+      53.4561119
+    ],
+    "distanceKm": 5.1,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-908737159",
+    "name": "Лукойл АЗС №16012",
+    "brand": "Лукойл",
+    "address": "г. Октябрьский, АЗС №16012",
+    "city": "Октябрьский",
+    "regionId": "RU-BA",
+    "coordinates": [
+      54.4763484,
+      53.4038635
+    ],
+    "distanceKm": 5.2,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-381989705",
+    "name": "Башнефть АЗС №19",
+    "brand": "Башнефть",
+    "address": "г. Октябрьский, Кооперативная улица, 113",
+    "city": "Октябрьский",
+    "regionId": "RU-BA",
+    "coordinates": [
+      54.5192552,
+      53.5366423
+    ],
+    "distanceKm": 5.3,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-1083686007",
+    "name": "Башнефть АЗС №1",
+    "brand": "Башнефть",
+    "address": "г. Октябрьский, АЗС №1",
+    "city": "Октябрьский",
+    "regionId": "RU-BA",
+    "coordinates": [
+      54.4337306,
+      53.4728707
+    ],
+    "distanceKm": 5.6,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-545998061",
+    "name": "Башнефть АЗС №11",
+    "brand": "Башнефть",
+    "address": "г. Октябрьский, АЗС №11",
+    "city": "Октябрьский",
+    "regionId": "RU-BA",
+    "coordinates": [
+      54.4447684,
+      53.5537565
+    ],
+    "distanceKm": 6.3,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-359608387",
+    "name": "Башнефть АЗС №02-214",
+    "brand": "Башнефть",
+    "address": "г. Туймазы, АЗС №02-214",
+    "city": "Туймазы",
+    "regionId": "RU-BA",
+    "coordinates": [
+      54.5914815,
+      53.7075224
+    ],
+    "distanceKm": 1.1,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-5758546825",
+    "name": "Башнефть АЗС №3",
+    "brand": "Башнефть",
+    "address": "г. Туймазы, АЗС №3",
+    "city": "Туймазы",
+    "regionId": "RU-BA",
+    "coordinates": [
+      54.594711,
+      53.7191924
+    ],
+    "distanceKm": 1.4,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-549925460",
+    "name": "Башнефть АЗС №8",
+    "brand": "Башнефть",
+    "address": "г. Туймазы, АЗС №8",
+    "city": "Туймазы",
+    "regionId": "RU-BA",
+    "coordinates": [
+      54.6066111,
+      53.6805808
+    ],
+    "distanceKm": 1.5,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-4604862400",
+    "name": "Башнефть АЗС №02-087",
+    "brand": "Башнефть",
+    "address": "г. Туймазы, Советская улица, 2/2",
+    "city": "Туймазы",
+    "regionId": "RU-BA",
+    "coordinates": [
+      54.6151413,
+      53.6995207
+    ],
+    "distanceKm": 1.7,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-482448852",
+    "name": "Лукойл АЗС №02018",
+    "brand": "Лукойл",
+    "address": "г. Туймазы, улица Салавата Юлаева, 2",
+    "city": "Туймазы",
+    "regionId": "RU-BA",
+    "coordinates": [
+      54.615477,
+      53.6894729
+    ],
+    "distanceKm": 1.8,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-1281404728",
+    "name": "Лукойл АЗС №02023",
+    "brand": "Лукойл",
+    "address": "г. Туймазы, улица Гафурова, 41",
+    "city": "Туймазы",
+    "regionId": "RU-BA",
+    "coordinates": [
+      54.5987104,
+      53.730743
+    ],
+    "distanceKm": 2,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-618569124",
+    "name": "Башнефть АЗС №02-160",
+    "brand": "Башнефть",
+    "address": "г. Туймазы, АЗС №02-160",
+    "city": "Туймазы",
+    "regionId": "RU-BA",
+    "coordinates": [
+      54.6183304,
+      53.6851209
+    ],
+    "distanceKm": 2.3,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-2041503650",
+    "name": "Башнефть АЗС №02-137",
+    "brand": "Башнефть",
+    "address": "г. Туймазы, АЗС №02-137",
+    "city": "Туймазы",
+    "regionId": "RU-BA",
+    "coordinates": [
+      54.6115086,
+      53.7355956
+    ],
+    "distanceKm": 2.6,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-550709335",
+    "name": "Башнефть АЗС №7",
+    "brand": "Башнефть",
+    "address": "г. Туймазы, АЗС №7",
+    "city": "Туймазы",
+    "regionId": "RU-BA",
+    "coordinates": [
+      54.5844347,
+      53.6531628
+    ],
+    "distanceKm": 3.5,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-5530152384",
+    "name": "Башнефть АЗС №4",
+    "brand": "Башнефть",
+    "address": "г. Белорецк, улица Блюхера, 10",
+    "city": "Белорецк",
+    "regionId": "RU-BA",
+    "coordinates": [
+      53.9675101,
+      58.3871624
+    ],
+    "distanceKm": 0.8,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-1807713516",
+    "name": "Башнефть АЗС №7",
+    "brand": "Башнефть",
+    "address": "г. Белорецк, АЗС №7",
+    "city": "Белорецк",
+    "regionId": "RU-BA",
+    "coordinates": [
+      53.9688671,
+      58.4240269
+    ],
+    "distanceKm": 1.6,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-511990972",
+    "name": "Башнефть АЗС №9",
+    "brand": "Башнефть",
+    "address": "г. Белорецк, АЗС №9",
+    "city": "Белорецк",
+    "regionId": "RU-BA",
+    "coordinates": [
+      53.9807112,
+      58.3925768
+    ],
+    "distanceKm": 1.6,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-7232110455",
+    "name": "Башнефть АЗС №3",
+    "brand": "Башнефть",
+    "address": "г. Белорецк, АЗС №3",
+    "city": "Белорецк",
+    "regionId": "RU-BA",
+    "coordinates": [
+      53.9593671,
+      58.3749539
+    ],
+    "distanceKm": 1.8,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-319243267",
+    "name": "Башнефть АЗС №02-185",
+    "brand": "Башнефть",
+    "address": "г. Белорецк, АЗС №02-185",
+    "city": "Белорецк",
+    "regionId": "RU-BA",
+    "coordinates": [
+      53.960902,
+      58.3718554
+    ],
+    "distanceKm": 1.9,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-1588164062",
+    "name": "Лукойл АЗС №02",
+    "brand": "Лукойл",
+    "address": "г. Белорецк, АЗС №02",
+    "city": "Белорецк",
+    "regionId": "RU-BA",
+    "coordinates": [
+      53.9489868,
+      58.4234275
+    ],
+    "distanceKm": 2.5,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-1588164078",
+    "name": "Башнефть АЗС №02-008",
+    "brand": "Башнефть",
+    "address": "г. Белорецк, АЗС №02-008",
+    "city": "Белорецк",
+    "regionId": "RU-BA",
+    "coordinates": [
+      53.9604412,
+      58.4444949
+    ],
+    "distanceKm": 3,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-1116252975",
+    "name": "Башнефть АЗС №1",
+    "brand": "Башнефть",
+    "address": "г. Белорецк, АЗС №1",
+    "city": "Белорецк",
+    "regionId": "RU-BA",
+    "coordinates": [
+      53.9558835,
+      58.3538443
+    ],
+    "distanceKm": 3.2,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-1543934424",
+    "name": "Башнефть АЗС №02-007",
+    "brand": "Башнефть",
+    "address": "г. Белорецк, улица Блюхера, 120",
+    "city": "Белорецк",
+    "regionId": "RU-BA",
+    "coordinates": [
+      53.9533701,
+      58.3458702
+    ],
+    "distanceKm": 3.8,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-1233421310",
+    "name": "Башнефть АЗС №02-162",
+    "brand": "Башнефть",
+    "address": "г. Ишимбай, АЗС №02-162",
+    "city": "Ишимбай",
+    "regionId": "RU-BA",
+    "coordinates": [
+      53.4432987,
+      56.0291497
+    ],
+    "distanceKm": 1.6,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-1033597097",
+    "name": "Башнефть АЗС №4",
+    "brand": "Башнефть",
+    "address": "г. Ишимбай, АЗС №4",
+    "city": "Ишимбай",
+    "regionId": "RU-BA",
+    "coordinates": [
+      53.4419597,
+      56.0295035
+    ],
+    "distanceKm": 1.7,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-107287890",
+    "name": "Газпромнефть АЗС №9",
+    "brand": "Газпромнефть",
+    "address": "г. Ишимбай, АЗС №9",
+    "city": "Ишимбай",
+    "regionId": "RU-BA",
+    "coordinates": [
+      53.4420256,
+      56.0294464
+    ],
+    "distanceKm": 1.7,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-1221614024",
+    "name": "Башнефть АЗС №02-072",
+    "brand": "Башнефть",
+    "address": "г. Ишимбай, АЗС №02-072",
+    "city": "Ишимбай",
+    "regionId": "RU-BA",
+    "coordinates": [
+      53.4360545,
+      56.03429
+    ],
+    "distanceKm": 2.1,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-8317761716",
+    "name": "Башнефть АЗС №1",
+    "brand": "Башнефть",
+    "address": "г. Ишимбай, АЗС №1",
+    "city": "Ишимбай",
+    "regionId": "RU-BA",
+    "coordinates": [
+      53.43806,
+      56.0173611
+    ],
+    "distanceKm": 2.5,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-1035270089",
+    "name": "Башнефть АЗС №02-149",
+    "brand": "Башнефть",
+    "address": "г. Ишимбай, АЗС №02-149",
+    "city": "Ишимбай",
+    "regionId": "RU-BA",
+    "coordinates": [
+      53.4765927,
+      56.0396061
+    ],
+    "distanceKm": 2.5,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-110371677",
+    "name": "Башнефть АЗС №10",
+    "brand": "Башнефть",
+    "address": "г. Ишимбай, АЗС №10",
+    "city": "Ишимбай",
+    "regionId": "RU-BA",
+    "coordinates": [
+      53.4424326,
+      56.0753645
+    ],
+    "distanceKm": 2.5,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-8313881075",
+    "name": "Башнефть АЗС №3",
+    "brand": "Башнефть",
+    "address": "г. Ишимбай, АЗС №3",
+    "city": "Ишимбай",
+    "regionId": "RU-BA",
+    "coordinates": [
+      53.4302208,
+      56.0586147
+    ],
+    "distanceKm": 2.9,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-894462732",
+    "name": "Башнефть АЗС №7",
+    "brand": "Башнефть",
+    "address": "г. Ишимбай, АЗС №7",
+    "city": "Ишимбай",
+    "regionId": "RU-BA",
+    "coordinates": [
+      53.4384569,
+      56.0066089
+    ],
+    "distanceKm": 3,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-894931957",
+    "name": "Башнефть АЗС №8",
+    "brand": "Башнефть",
+    "address": "г. Ишимбай, АЗС №8",
+    "city": "Ишимбай",
+    "regionId": "RU-BA",
+    "coordinates": [
+      53.4273094,
+      56.0643429
+    ],
+    "distanceKm": 3.3,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-2143599486",
+    "name": "Башнефть АЗС №7",
+    "brand": "Башнефть",
+    "address": "г. Белебей, АЗС №7",
+    "city": "Белебей",
+    "regionId": "RU-BA",
+    "coordinates": [
+      54.0995368,
+      54.1427732
+    ],
+    "distanceKm": 0.6,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-3046887711",
+    "name": "Башнефть АЗС №6",
+    "brand": "Башнефть",
+    "address": "г. Белебей, АЗС №6",
+    "city": "Белебей",
+    "regionId": "RU-BA",
+    "coordinates": [
+      54.0971608,
+      54.1235822
+    ],
+    "distanceKm": 0.7,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-2076438875",
+    "name": "Башнефть АЗС №4",
+    "brand": "Башнефть",
+    "address": "г. Белебей, АЗС №4",
+    "city": "Белебей",
+    "regionId": "RU-BA",
+    "coordinates": [
+      54.0954522,
+      54.1225946
+    ],
+    "distanceKm": 0.9,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-3046904781",
+    "name": "Башнефть АЗС №5",
+    "brand": "Башнефть",
+    "address": "г. Белебей, АЗС №5",
+    "city": "Белебей",
+    "regionId": "RU-BA",
+    "coordinates": [
+      54.0901761,
+      54.135206
+    ],
+    "distanceKm": 1.1,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-1773882780",
+    "name": "Башнефть АЗС №02-215",
+    "brand": "Башнефть",
+    "address": "г. Белебей, АЗС №02-215",
+    "city": "Белебей",
+    "regionId": "RU-BA",
+    "coordinates": [
+      54.084961,
+      54.1185632
+    ],
+    "distanceKm": 1.9,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-1341921570",
+    "name": "Башнефть АЗС №8",
+    "brand": "Башнефть",
+    "address": "г. Белебей, АЗС №8",
+    "city": "Белебей",
+    "regionId": "RU-BA",
+    "coordinates": [
+      54.1118227,
+      54.1564209
+    ],
+    "distanceKm": 2,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-121310578",
+    "name": "Башнефть АЗС №10",
+    "brand": "Башнефть",
+    "address": "г. Белебей, улица В.И.Ленина, 7",
+    "city": "Белебей",
+    "regionId": "RU-BA",
+    "coordinates": [
+      54.1067728,
+      54.1016114
+    ],
+    "distanceKm": 2.2,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-1773882781",
+    "name": "Башнефть АЗС №02-275",
+    "brand": "Башнефть",
+    "address": "г. Белебей, АЗС №02-275",
+    "city": "Белебей",
+    "regionId": "RU-BA",
+    "coordinates": [
+      54.1144351,
+      54.1044792
+    ],
+    "distanceKm": 2.5,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-731786553",
+    "name": "Башнефть АЗС №02-004",
+    "brand": "Башнефть",
+    "address": "г. Белебей, АЗС №02-004",
+    "city": "Белебей",
+    "regionId": "RU-BA",
+    "coordinates": [
+      54.1245501,
+      54.0919507
+    ],
+    "distanceKm": 3.8,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-3237760251",
+    "name": "Лукойл АЗС №02024",
+    "brand": "Лукойл",
+    "address": "г. Белебей, АЗС №02024",
+    "city": "Белебей",
+    "regionId": "RU-BA",
+    "coordinates": [
+      54.113268,
+      54.0731219
+    ],
+    "distanceKm": 4.2,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-1252839669",
+    "name": "Башнефть АЗС №02-041",
+    "brand": "Башнефть",
+    "address": "г. Кумертау, АЗС №02-041",
+    "city": "Кумертау",
+    "regionId": "RU-BA",
+    "coordinates": [
+      52.7694735,
+      55.7863665
+    ],
+    "distanceKm": 0.4,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-95921251",
+    "name": "Башнефть АЗС №5",
+    "brand": "Башнефть",
+    "address": "г. Кумертау, АЗС №5",
+    "city": "Кумертау",
+    "regionId": "RU-BA",
+    "coordinates": [
+      52.7714332,
+      55.7962447
+    ],
+    "distanceKm": 1,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-810018341",
+    "name": "Башнефть АЗС №02-208",
+    "brand": "Башнефть",
+    "address": "г. Кумертау, АЗС №02-208",
+    "city": "Кумертау",
+    "regionId": "RU-BA",
+    "coordinates": [
+      52.7668729,
+      55.8156484
+    ],
+    "distanceKm": 2.2,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-3705469071",
+    "name": "Башнефть АЗС №3",
+    "brand": "Башнефть",
+    "address": "г. Кумертау, АЗС №3",
+    "city": "Кумертау",
+    "regionId": "RU-BA",
+    "coordinates": [
+      52.7681422,
+      55.8284461
+    ],
+    "distanceKm": 3,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-351920045",
+    "name": "Газпром АЗС №1",
+    "brand": "Газпром",
+    "address": "г. Кумертау, АЗС №1",
+    "city": "Кумертау",
+    "regionId": "RU-BA",
+    "coordinates": [
+      52.7585527,
+      55.827454
+    ],
+    "distanceKm": 3.1,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-6443547571",
+    "name": "Башнефть АЗС №2",
+    "brand": "Башнефть",
+    "address": "г. Кумертау, АЗС №2",
+    "city": "Кумертау",
+    "regionId": "RU-BA",
+    "coordinates": [
+      52.7603872,
+      55.8330317
+    ],
+    "distanceKm": 3.4,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-1094992679",
+    "name": "Башнефть АЗС №8",
+    "brand": "Башнефть",
+    "address": "г. Сибай, АЗС №8",
+    "city": "Сибай",
+    "regionId": "RU-BA",
+    "coordinates": [
+      52.7068729,
+      58.6509193
+    ],
+    "distanceKm": 0.8,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-282039647",
+    "name": "Башнефть АЗС №02-080",
+    "brand": "Башнефть",
+    "address": "г. Сибай, Зилаирское шоссе, 5/2",
+    "city": "Сибай",
+    "regionId": "RU-BA",
+    "coordinates": [
+      52.7029812,
+      58.6608413
+    ],
+    "distanceKm": 0.8,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-4111929691",
+    "name": "Башнефть АЗС №1",
+    "brand": "Башнефть",
+    "address": "г. Сибай, АЗС №1",
+    "city": "Сибай",
+    "regionId": "RU-BA",
+    "coordinates": [
+      52.704091,
+      58.6646136
+    ],
+    "distanceKm": 1.1,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-1096337892",
+    "name": "Газпром АЗС №10",
+    "brand": "Газпром",
+    "address": "г. Сибай, АЗС №10",
+    "city": "Сибай",
+    "regionId": "RU-BA",
+    "coordinates": [
+      52.7012297,
+      58.6724664
+    ],
+    "distanceKm": 1.5,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-2016817827",
+    "name": "Башнефть АЗС №02-155",
+    "brand": "Башнефть",
+    "address": "г. Сибай, Зилаирское шоссе, 13",
+    "city": "Сибай",
+    "regionId": "RU-BA",
+    "coordinates": [
+      52.698874,
+      58.6732441
+    ],
+    "distanceKm": 1.6,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-193653092",
+    "name": "Башнефть АЗС №02-278",
+    "brand": "Башнефть",
+    "address": "г. Сибай, Восточное шоссе, 1/9",
+    "city": "Сибай",
+    "regionId": "RU-BA",
+    "coordinates": [
+      52.7112908,
+      58.6780262
+    ],
+    "distanceKm": 2.3,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-337925719",
+    "name": "Башнефть АЗС №7",
+    "brand": "Башнефть",
+    "address": "г. Сибай, Баймакская улица, 143",
+    "city": "Сибай",
+    "regionId": "RU-BA",
+    "coordinates": [
+      52.6807466,
+      58.6333799
+    ],
+    "distanceKm": 2.4,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-10197052365",
+    "name": "Башнефть АЗС №4",
+    "brand": "Башнефть",
+    "address": "г. Сибай, Индустриальное шоссе, 3/3",
+    "city": "Сибай",
+    "regionId": "RU-BA",
+    "coordinates": [
+      52.7206169,
+      58.6922871
+    ],
+    "distanceKm": 3.7,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-10978525873",
+    "name": "Башнефть АЗС №02-179",
+    "brand": "Башнефть",
+    "address": "г. Сибай, АЗС №02-179",
+    "city": "Сибай",
+    "regionId": "RU-BA",
+    "coordinates": [
+      52.7214147,
+      58.6963525
+    ],
+    "distanceKm": 3.9,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-193653087",
+    "name": "Башнефть АЗС №13",
+    "brand": "Башнефть",
+    "address": "г. Сибай, АЗС №13",
+    "city": "Сибай",
+    "regionId": "RU-BA",
+    "coordinates": [
+      52.7216148,
+      58.6949914
+    ],
+    "distanceKm": 3.9,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-4111612804",
+    "name": "Башнефть АЗС №3",
+    "brand": "Башнефть",
+    "address": "г. Сибай, АЗС №3",
+    "city": "Сибай",
+    "regionId": "RU-BA",
+    "coordinates": [
+      52.7372112,
+      58.6457263
+    ],
+    "distanceKm": 4.1,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-1108518512",
+    "name": "Башнефть АЗС №12",
+    "brand": "Башнефть",
+    "address": "г. Сибай, улица Белова, 23",
+    "city": "Сибай",
+    "regionId": "RU-BA",
+    "coordinates": [
+      52.7311852,
+      58.6812994
+    ],
+    "distanceKm": 4.1,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-2481917956",
+    "name": "Башнефть АЗС №5",
+    "brand": "Башнефть",
+    "address": "г. Сибай, АЗС №5",
+    "city": "Сибай",
+    "regionId": "RU-BA",
+    "coordinates": [
+      52.7276233,
+      58.6929119
+    ],
+    "distanceKm": 4.2,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-1565405827",
+    "name": "Башнефть АЗС №2",
+    "brand": "Башнефть",
+    "address": "г. Мелеуз, АЗС №2",
+    "city": "Мелеуз",
+    "regionId": "RU-BA",
+    "coordinates": [
+      52.9546236,
+      55.9071298
+    ],
+    "distanceKm": 1.8,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-938244285",
+    "name": "Лукойл АЗС №02016",
+    "brand": "Лукойл",
+    "address": "г. Мелеуз, АЗС №02016",
+    "city": "Мелеуз",
+    "regionId": "RU-BA",
+    "coordinates": [
+      52.9633683,
+      55.9504093
+    ],
+    "distanceKm": 1.9,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-179081030",
+    "name": "Газпромнефть АЗС №7",
+    "brand": "Газпромнефть",
+    "address": "г. Мелеуз, АЗС №7",
+    "city": "Мелеуз",
+    "regionId": "RU-BA",
+    "coordinates": [
+      52.9645728,
+      55.9112054
+    ],
+    "distanceKm": 2.2,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-356215067",
+    "name": "Башнефть АЗС №02-245",
+    "brand": "Башнефть",
+    "address": "г. Мелеуз, АЗС №02-245",
+    "city": "Мелеуз",
+    "regionId": "RU-BA",
+    "coordinates": [
+      52.9305926,
+      55.9183138
+    ],
+    "distanceKm": 2.4,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-814904722",
+    "name": "Башнефть АЗС №8",
+    "brand": "Башнефть",
+    "address": "г. Мелеуз, площадь Заготсбытбазы, 2",
+    "city": "Мелеуз",
+    "regionId": "RU-BA",
+    "coordinates": [
+      52.9750195,
+      55.9250748
+    ],
+    "distanceKm": 2.8,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-1240743638",
+    "name": "Башнефть АЗС №02-280",
+    "brand": "Башнефть",
+    "address": "г. Мелеуз, Смоленская улица, 193",
+    "city": "Мелеуз",
+    "regionId": "RU-BA",
+    "coordinates": [
+      52.9700157,
+      55.9605844
+    ],
+    "distanceKm": 2.9,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-1240743635",
+    "name": "Башнефть АЗС №02-048",
+    "brand": "Башнефть",
+    "address": "г. Мелеуз, АЗС №02-048",
+    "city": "Мелеуз",
+    "regionId": "RU-BA",
+    "coordinates": [
+      52.9758658,
+      55.9214054
+    ],
+    "distanceKm": 3,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-1240743637",
+    "name": "Башнефть АЗС №№ 47",
+    "brand": "Башнефть",
+    "address": "г. Мелеуз, площадь Нефтебазы",
+    "city": "Мелеуз",
+    "regionId": "RU-BA",
+    "coordinates": [
+      52.9777697,
+      55.945664
+    ],
+    "distanceKm": 3.2,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-128618788",
+    "name": "Башнефть АЗС №9",
+    "brand": "Башнефть",
+    "address": "г. Мелеуз, АЗС №9",
+    "city": "Мелеуз",
+    "regionId": "RU-BA",
+    "coordinates": [
+      52.9830609,
+      55.9448386
+    ],
+    "distanceKm": 3.8,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-862753902",
+    "name": "Башнефть АЗС №02-182",
+    "brand": "Башнефть",
+    "address": "г. Бирск, Коммунистическая улица, 95",
+    "city": "Бирск",
+    "regionId": "RU-BA",
+    "coordinates": [
+      55.4096573,
+      55.5531486
+    ],
+    "distanceKm": 1.5,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-1240762305",
+    "name": "Башнефть АЗС №02-019",
+    "brand": "Башнефть",
+    "address": "г. Бирск, улица Мира, 141",
+    "city": "Бирск",
+    "regionId": "RU-BA",
+    "coordinates": [
+      55.4171094,
+      55.5652854
+    ],
+    "distanceKm": 2,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-2382158900",
+    "name": "Башнефть АЗС №2",
+    "brand": "Башнефть",
+    "address": "г. Бирск, АЗС №2",
+    "city": "Бирск",
+    "regionId": "RU-BA",
+    "coordinates": [
+      55.4254915,
+      55.5723324
+    ],
+    "distanceKm": 2.6,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-533394992",
+    "name": "Башнефть АЗС №8",
+    "brand": "Башнефть",
+    "address": "г. Бирск, АЗС №8",
+    "city": "Бирск",
+    "regionId": "RU-BA",
+    "coordinates": [
+      55.4300267,
+      55.5681541
+    ],
+    "distanceKm": 2.7,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-2076439074",
+    "name": "Башнефть АЗС №02-259",
+    "brand": "Башнефть",
+    "address": "г. Бирск, АЗС №02-259",
+    "city": "Бирск",
+    "regionId": "RU-BA",
+    "coordinates": [
+      55.4283391,
+      55.5730361
+    ],
+    "distanceKm": 2.8,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-2557443195",
+    "name": "Башнефть АЗС №4",
+    "brand": "Башнефть",
+    "address": "г. Бирск, АЗС №4",
+    "city": "Бирск",
+    "regionId": "RU-BA",
+    "coordinates": [
+      55.4191497,
+      55.5767735
+    ],
+    "distanceKm": 2.8,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-515873258",
+    "name": "Башнефть АЗС №9",
+    "brand": "Башнефть",
+    "address": "г. Бирск, АЗС №9",
+    "city": "Бирск",
+    "regionId": "RU-BA",
+    "coordinates": [
+      55.4408183,
+      55.5496797
+    ],
+    "distanceKm": 2.9,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-2122300513",
+    "name": "Башнефть АЗС №5",
+    "brand": "Башнефть",
+    "address": "г. Бирск, АЗС №5",
+    "city": "Бирск",
+    "regionId": "RU-BA",
+    "coordinates": [
+      55.4262711,
+      55.5812735
+    ],
+    "distanceKm": 3.2,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-1240762316",
+    "name": "Башнефть АЗС №02-156",
+    "brand": "Башнефть",
+    "address": "г. Бирск, АЗС №02-156",
+    "city": "Бирск",
+    "regionId": "RU-BA",
+    "coordinates": [
+      55.4323373,
+      55.5849641
+    ],
+    "distanceKm": 3.7,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-40555367",
+    "name": "Башнефть АЗС №02-211",
+    "brand": "Башнефть",
+    "address": "г. Учалы, Российская улица, 6",
+    "city": "Учалы",
+    "regionId": "RU-BA",
+    "coordinates": [
+      54.3295149,
+      59.3661822
+    ],
+    "distanceKm": 1.8,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-39716638",
+    "name": "Башнефть АЗС №02-124",
+    "brand": "Башнефть",
+    "address": "г. Учалы, Горнозаводская улица, 24А",
+    "city": "Учалы",
+    "regionId": "RU-BA",
+    "coordinates": [
+      54.325299,
+      59.4141306
+    ],
+    "distanceKm": 2.2,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-697210695",
+    "name": "Лукойл АЗС №02084",
+    "brand": "Лукойл",
+    "address": "г. Учалы, Кунакбаевская улица, 16",
+    "city": "Учалы",
+    "regionId": "RU-BA",
+    "coordinates": [
+      54.3361098,
+      59.3663819
+    ],
+    "distanceKm": 2.4,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-46156966",
+    "name": "Башнефть АЗС №3",
+    "brand": "Башнефть",
+    "address": "г. Учалы, АЗС №3",
+    "city": "Учалы",
+    "regionId": "RU-BA",
+    "coordinates": [
+      54.28734,
+      59.3987689
+    ],
+    "distanceKm": 3.4,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-729755857",
+    "name": "Башнефть АЗС №1",
+    "brand": "Башнефть",
+    "address": "г. Учалы, АЗС №1",
+    "city": "Учалы",
+    "regionId": "RU-BA",
+    "coordinates": [
+      54.2866008,
+      59.4009461
+    ],
+    "distanceKm": 3.5,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-1341221535",
+    "name": "Башнефть АЗС №4",
+    "brand": "Башнефть",
+    "address": "г. Благовещенск, АЗС №4",
+    "city": "Благовещенск",
+    "regionId": "RU-BA",
+    "coordinates": [
+      55.0430179,
+      55.9967346
+    ],
+    "distanceKm": 1.4,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-1341220096",
+    "name": "Башнефть АЗС №02-115",
+    "brand": "Башнефть",
+    "address": "г. Благовещенск, Шоссейная улица",
+    "city": "Благовещенск",
+    "regionId": "RU-BA",
+    "coordinates": [
+      55.0402742,
+      56.0045278
+    ],
+    "distanceKm": 1.6,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-1341223385",
+    "name": "Башнефть АЗС №2",
+    "brand": "Башнефть",
+    "address": "г. Благовещенск, АЗС №2",
+    "city": "Благовещенск",
+    "regionId": "RU-BA",
+    "coordinates": [
+      55.0506426,
+      55.9898662
+    ],
+    "distanceKm": 2,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-442713625",
+    "name": "Башнефть АЗС №5",
+    "brand": "Башнефть",
+    "address": "г. Благовещенск, АЗС №5",
+    "city": "Благовещенск",
+    "regionId": "RU-BA",
+    "coordinates": [
+      55.054853,
+      55.9498334
+    ],
+    "distanceKm": 3.2,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-660120157",
+    "name": "Башнефть АЗС №02-210",
+    "brand": "Башнефть",
+    "address": "г. Благовещенск, улица Седова, 125",
+    "city": "Благовещенск",
+    "regionId": "RU-BA",
+    "coordinates": [
+      55.0553599,
+      55.9477029
+    ],
+    "distanceKm": 3.3,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-570049673",
+    "name": "Башнефть АЗС №02-026",
+    "brand": "Башнефть",
+    "address": "г. Дюртюли, АЗС №02-026",
+    "city": "Дюртюли",
+    "regionId": "RU-BA",
+    "coordinates": [
+      55.476297,
+      54.8639926
+    ],
+    "distanceKm": 0.8,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-2486220118",
+    "name": "Башнефть АЗС №2",
+    "brand": "Башнефть",
+    "address": "г. Дюртюли, АЗС №2",
+    "city": "Дюртюли",
+    "regionId": "RU-BA",
+    "coordinates": [
+      55.47537,
+      54.863722
+    ],
+    "distanceKm": 0.9,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-619073934",
+    "name": "Лукойл АЗС №02017",
+    "brand": "Лукойл",
+    "address": "г. Дюртюли, АЗС №02017",
+    "city": "Дюртюли",
+    "regionId": "RU-BA",
+    "coordinates": [
+      55.4975417,
+      54.8549685
+    ],
+    "distanceKm": 1.7,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-1798289671",
+    "name": "Башнефть АЗС №02-266",
+    "brand": "Башнефть",
+    "address": "г. Дюртюли, АЗС №02-266",
+    "city": "Дюртюли",
+    "regionId": "RU-BA",
+    "coordinates": [
+      55.5011954,
+      54.8323016
+    ],
+    "distanceKm": 2.9,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-1356628461",
+    "name": "Башнефть АЗС №02-241",
+    "brand": "Башнефть",
+    "address": "г. Янаул, АЗС №02-241",
+    "city": "Янаул",
+    "regionId": "RU-BA",
+    "coordinates": [
+      56.265725,
+      54.9507111
+    ],
+    "distanceKm": 1.1,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-2076438762",
+    "name": "Башнефть АЗС №02-189",
+    "brand": "Башнефть",
+    "address": "г. Янаул, АЗС №02-189",
+    "city": "Янаул",
+    "regionId": "RU-BA",
+    "coordinates": [
+      56.2691164,
+      54.956019
+    ],
+    "distanceKm": 1.4,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-1356509587",
+    "name": "Башнефть АЗС №1",
+    "brand": "Башнефть",
+    "address": "г. Янаул, АЗС №1",
+    "city": "Янаул",
+    "regionId": "RU-BA",
+    "coordinates": [
+      56.2482562,
+      54.922993
+    ],
+    "distanceKm": 2.1,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-2874541573",
+    "name": "Башнефть АЗС №02-224",
+    "brand": "Башнефть",
+    "address": "г. Янаул, Уфимская улица, 31",
+    "city": "Янаул",
+    "regionId": "RU-BA",
+    "coordinates": [
+      56.2504043,
+      54.9723758
+    ],
+    "distanceKm": 3,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-2041503568",
+    "name": "Башнефть АЗС №02-017",
+    "brand": "Башнефть",
+    "address": "г. Давлеканово, АЗС №02-017",
+    "city": "Давлеканово",
+    "regionId": "RU-BA",
+    "coordinates": [
+      54.2166986,
+      55.0325894
+    ],
+    "distanceKm": 0,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-5745222743",
+    "name": "Башнефть АЗС №2",
+    "brand": "Башнефть",
+    "address": "г. Давлеканово, АЗС №2",
+    "city": "Давлеканово",
+    "regionId": "RU-BA",
+    "coordinates": [
+      54.2147086,
+      55.0021798
+    ],
+    "distanceKm": 2,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-1424287609",
+    "name": "Башнефть АЗС №02-228",
+    "brand": "Башнефть",
+    "address": "г. Давлеканово, АЗС №02-228",
+    "city": "Давлеканово",
+    "regionId": "RU-BA",
+    "coordinates": [
+      54.239364,
+      55.0467773
+    ],
+    "distanceKm": 2.7,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-2940170706",
+    "name": "Башнефть АЗС №1",
+    "brand": "Башнефть",
+    "address": "г. Давлеканово, АЗС №1",
+    "city": "Давлеканово",
+    "regionId": "RU-BA",
+    "coordinates": [
+      54.2155426,
+      54.9909056
+    ],
+    "distanceKm": 2.8,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-6700191218",
+    "name": "Башнефть АЗС №3",
+    "brand": "Башнефть",
+    "address": "г. Баймак, АЗС №3",
+    "city": "Баймак",
+    "regionId": "RU-BA",
+    "coordinates": [
+      52.5785271,
+      58.3199017
+    ],
+    "distanceKm": 0.6,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-10978602039",
+    "name": "Башнефть АЗС №02-292",
+    "brand": "Башнефть",
+    "address": "г. Баймак, АЗС №02-292",
+    "city": "Баймак",
+    "regionId": "RU-BA",
+    "coordinates": [
+      52.5856596,
+      58.3068465
+    ],
+    "distanceKm": 0.7,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-6700261507",
+    "name": "Башнефть АЗС №4",
+    "brand": "Башнефть",
+    "address": "г. Баймак, Сибайская улица",
+    "city": "Баймак",
+    "regionId": "RU-BA",
+    "coordinates": [
+      52.5767479,
+      58.3206367
+    ],
+    "distanceKm": 0.8,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-4985140430",
+    "name": "Башнефть АЗС №1",
+    "brand": "Башнефть",
+    "address": "г. Баймак, улица Куйбышева, 67Б",
+    "city": "Баймак",
+    "regionId": "RU-BA",
+    "coordinates": [
+      52.5754433,
+      58.3151169
+    ],
+    "distanceKm": 0.9,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-137634658",
+    "name": "Башнефть АЗС №02-077",
+    "brand": "Башнефть",
+    "address": "г. Баймак, АЗС №02-077",
+    "city": "Баймак",
+    "regionId": "RU-BA",
+    "coordinates": [
+      52.5797635,
+      58.3307179
+    ],
+    "distanceKm": 1,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-2078758034",
+    "name": "Башнефть АЗС №02-047",
+    "brand": "Башнефть",
+    "address": "г. Агидель, улица Первых Строителей, 24",
+    "city": "Агидель",
+    "regionId": "RU-BA",
+    "coordinates": [
+      55.9083686,
+      53.9379102
+    ],
+    "distanceKm": 1,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  }
+]
