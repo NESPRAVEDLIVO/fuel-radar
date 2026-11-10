@@ -159,13 +159,42 @@
   }
 }
 
+.sectionHeaderRow {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.5rem;
+  margin-bottom: 0.75rem;
+  flex-wrap: wrap;
+}
+
 .sectionTitle {
   font-size: 0.75rem;
   font-weight: 700;
   text-transform: uppercase;
   letter-spacing: 0.05em;
   color: #94a3b8;
-  margin: 0 0 0.75rem 0;
+  margin: 0;
+}
+
+.priceSourceBadge {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.35rem;
+  font-size: 0.6875rem;
+  font-weight: 600;
+  color: #34d399;
+  background-color: rgba(16, 185, 129, 0.12);
+  border: 1px solid rgba(16, 185, 129, 0.25);
+  padding: 0.2rem 0.5rem;
+  border-radius: 9999px;
+  line-height: 1;
+}
+
+:global([data-theme='light']) .priceSourceBadge {
+  color: #059669;
+  background-color: #ecfdf5;
+  border-color: #a7f3d0;
 }
 
 .fuelsList {

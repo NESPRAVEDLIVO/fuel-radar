@@ -5,6 +5,7 @@ import React, { useState, useRef, useEffect, useMemo } from 'react';
 import { useFuelStore } from '@/store/useFuelStore';
 import { ALL_RUSSIA_REGIONS } from '@/data/allRegionsData';
 import { getCitiesForRegion, REGION_CITIES_MAP, CityInfo } from '@/data/citiesData';
+import { getStationCountForCity } from '@/data/cityStationCounts';
 import { MapPin, Search, X, Check, HelpCircle } from 'lucide-react';
 import styles from './RegionCityBar.module.css';
 
@@ -15,6 +16,7 @@ interface SearchItem {
   lat?: number;
   lon?: number;
   population?: number;
+  stationCount?: number;
 }
 
 export const RegionCityBar: React.FC = () => {
@@ -23,6 +25,7 @@ export const RegionCityBar: React.FC = () => {
     selectedCity,
     setSelectedCity,
     setSelectedRegion,
+    stations,
   } = useFuelStore();
 
   const [searchQuery, setSearchQuery] = useState('');
@@ -63,6 +66,7 @@ export const RegionCityBar: React.FC = () => {
           lat: c.lat,
           lon: c.lon,
           population: c.population || 0,
+          stationCount: c.stationCount ?? getStationCountForCity(c.name, c.population),
         });
       });
     });
@@ -83,6 +87,7 @@ export const RegionCityBar: React.FC = () => {
           lat: c.lat,
           lon: c.lon,
           population: c.population || 0,
+          stationCount: c.stationCount ?? getStationCountForCity(c.name, c.population),
         }));
       }
       return allSearchableCities.slice(0, 10);
@@ -129,6 +134,7 @@ export const RegionCityBar: React.FC = () => {
         lat: item.lat || 56.0,
         lon: item.lon || 60.0,
         population: item.population || 0,
+        stationCount: item.stationCount ?? getStationCountForCity(item.cityName, item.population),
       };
       setActiveChips((prev) => [newCityObj, ...prev].slice(0, 10));
     }
@@ -187,7 +193,12 @@ export const RegionCityBar: React.FC = () => {
             <div className={styles.dropdown}>
               {searchResults.length > 0 ? (
                 searchResults.map((item) => {
-                  const isSelected = item.cityName === selectedCity;
+                  const isSelected = item.cityName.toLowerCase() === (selectedCity || '').toLowerCase();
+                  const dropdownCount =
+                    isSelected && stations.length > 0
+                      ? stations.length
+                      : item.stationCount;
+
                   return (
                     <button
                       key={`${item.regionId}-${item.cityName}`}
@@ -203,7 +214,7 @@ export const RegionCityBar: React.FC = () => {
                           ({item.regionName})
                         </span>
                       </div>
-                      {isSelected && <Check className="w-4 h-4 text-emerald-500" />}
+                      {isSelected && <Check className="w-4 h-4 text-emerald-500 shrink-0" />}
                     </button>
                   );
                 })
@@ -224,6 +235,13 @@ export const RegionCityBar: React.FC = () => {
                 Boolean(selectedCity) &&
                 city.name.toLowerCase() === selectedCity.toLowerCase();
 
+              const badgeCount =
+                isActive && stations.length > 0
+                  ? stations.length
+                  : (typeof city.stationCount === 'number' && city.stationCount > 0
+                      ? city.stationCount
+                      : getStationCountForCity(city.name, city.population));
+
               return (
                 <button
                   key={city.name}
@@ -236,7 +254,12 @@ export const RegionCityBar: React.FC = () => {
                   }}
                   className={`${styles.cityChip} ${isActive ? styles.cityChipActive : ''}`}
                 >
-                  {city.name}
+                  <span className={styles.cityNameText}>{city.name}</span>
+                  {typeof badgeCount === 'number' && badgeCount > 0 && (
+                    <span className={`${styles.cityBadge} ${isActive ? styles.cityBadgeActive : ''}`}>
+                      {badgeCount}
+                    </span>
+                  )}
                 </button>
               );
             })}

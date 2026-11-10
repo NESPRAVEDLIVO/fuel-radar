@@ -21,6 +21,7 @@ export interface GasStation {
   distanceKm: number; // Расстояние до заправки (как в Т-Банке)
   fuels: FuelItem[];
   status: 'open' | 'limited' | 'closed';
+  priceSource?: 'omt_index' | 'direct';
 }
 
 export interface RegionAnalytics {

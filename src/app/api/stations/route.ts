@@ -4,6 +4,7 @@ import fs from 'fs';
 import path from 'path';
 import latestOmt from '@/data/latest-omt.json';
 import { findCityByName, getCitiesForRegion } from '@/data/citiesData';
+import { CITY_STATION_COUNTS } from '@/data/cityStationCounts';
 import { GasStation, FuelItem } from '@/types/fuel';
 
 export const dynamic = 'force-dynamic';
@@ -62,14 +63,65 @@ function normalizeBrand(raw: string, regionId?: string): string {
   return 'АЗС';
 }
 
-// Оптимальный радиус поиска (в градусах)
-function getCityCoordOffsets(cityName: string, lat: number) {
-  const norm = (cityName || '').toLowerCase().trim();
-  let radiusKm = 10;
+// Расчет расстояния по формуле Haversine (в километрах)
+function getDistanceKm(lat1: number, lon1: number, lat2: number, lon2: number): number {
+  const R = 6371;
+  const dLat = ((lat2 - lat1) * Math.PI) / 180;
+  const dLon = ((lon2 - lon1) * Math.PI) / 180;
+  const a =
+    Math.sin(dLat / 2) * Math.sin(dLat / 2) +
+    Math.cos((lat1 * Math.PI) / 180) *
+      Math.cos((lat2 * Math.PI) / 180) *
+      Math.sin(dLon / 2) *
+      Math.sin(dLon / 2);
+  const c = 2 * Math.atan2(Math.sqrt(a), Math.sqrt(1 - a));
+  return R * c;
+}
 
-  if (norm.includes('москва')) radiusKm = 22;
-  else if (norm.includes('санкт-петербург') || norm.includes('питер')) radiusKm = 18;
-  else if (
+// Оптимальный динамический радиус поиска (в градусах) с учетом населения и формы города
+function getCityCoordOffsets(cityName: string, lat: number, population?: number) {
+  const norm = (cityName || '').toLowerCase().trim().replace(/ё/g, 'е');
+  let radiusKm = 5;
+  let latFactor = 1.0;
+  let lonFactor = 1.0;
+
+  // 1. Учет специфической геометрии вытянутых агломераций
+  if (norm.includes('сочи') || norm.includes('адлер')) {
+    radiusKm = 28;
+    latFactor = 0.6;
+    lonFactor = 1.5;
+  } else if (norm.includes('волгоград')) {
+    radiusKm = 25;
+    latFactor = 1.5;
+    lonFactor = 0.7;
+  } else if (norm.includes('москва')) {
+    radiusKm = 22;
+  } else if (norm.includes('санкт-петербург') || norm.includes('питер')) {
+    radiusKm = 18;
+  } else if (norm.includes('сургут')) {
+    radiusKm = 3.6;
+  } else if (norm.includes('нижневартовск')) {
+    radiusKm = 4.4;
+  } else if (norm.includes('нефтеюганск')) {
+    radiusKm = 5.3;
+  } else if (norm.includes('ханты-мансийск') || norm.includes('ханты_мансийск')) {
+    radiusKm = 6.0;
+  } else if (norm.includes('нягань')) {
+    radiusKm = 4.5;
+  } else if (norm.includes('когалым')) {
+    radiusKm = 4.0;
+  } else if (norm.includes('мегион') || norm.includes('радужный') || norm.includes('лангепас')) {
+    radiusKm = 3.5;
+  } else if (norm.includes('урай') || norm.includes('пыть-ях') || norm.includes('югорск') || norm.includes('советский')) {
+    radiusKm = 4.0;
+  } else if (typeof population === 'number' && population > 0) {
+    if (population >= 1_000_000) radiusKm = 14;
+    else if (population >= 500_000) radiusKm = 9.5;
+    else if (population >= 250_000) radiusKm = 6.5;
+    else if (population >= 100_000) radiusKm = 5.0;
+    else if (population >= 40_000) radiusKm = 4.0;
+    else radiusKm = 3.5;
+  } else if (
     norm.includes('екатеринбург') ||
     norm.includes('казань') ||
     norm.includes('новосибирск') ||
@@ -79,18 +131,15 @@ function getCityCoordOffsets(cityName: string, lat: number) {
     norm.includes('омск') ||
     norm.includes('уфа') ||
     norm.includes('красноярск') ||
-    norm.includes('тюмень') ||
-    norm.includes('братск')
+    norm.includes('тюмень')
   ) {
-    radiusKm = 14;
-  } else if (norm.includes('урай') || norm.includes('борзя') || norm.includes('тында')) {
-    radiusKm = 7;
+    radiusKm = 12;
   }
 
-  const dLat = radiusKm / 111.13;
-  const dLon = dLat / Math.max(0.3, Math.cos((lat * Math.PI) / 180));
+  const dLat = (radiusKm * latFactor) / 111.13;
+  const dLon = (radiusKm * lonFactor) / (111.13 * Math.max(0.3, Math.cos((lat * Math.PI) / 180)));
 
-  return { dLat, dLon };
+  return { dLat, dLon, radiusKm };
 }
 
 // Защита от дублей объектов (node + way)
@@ -142,13 +191,28 @@ function generatePricesFromOmt(regionId: string, brand: string): FuelItem[] {
 }
 
 // Разбор элементов Overpass
-function parseOverpassElements(elements: OverpassElement[], city: string, regionId: string): GasStation[] {
+function parseOverpassElements(
+  elements: OverpassElement[],
+  city: string,
+  regionId: string,
+  centerLat?: number,
+  centerLon?: number,
+  maxRadiusKm?: number
+): GasStation[] {
   const stations: GasStation[] = [];
 
   elements.forEach((el) => {
     const sLat = el.lat || el.center?.lat;
     const sLon = el.lon || el.center?.lon;
     if (!sLat || !sLon) return;
+
+    let distanceKm = 0;
+    if (typeof centerLat === 'number' && typeof centerLon === 'number') {
+      distanceKm = Number(getDistanceKm(centerLat, centerLon, sLat, sLon).toFixed(1));
+      if (typeof maxRadiusKm === 'number' && distanceKm > maxRadiusKm) {
+        return; // Отсекаем станции за чертой города
+      }
+    }
 
     const tags = el.tags || {};
     if (tags.access === 'private' || tags.access === 'no') return;
@@ -191,11 +255,22 @@ function parseOverpassElements(elements: OverpassElement[], city: string, region
       city,
       regionId: regionId || 'RU-UNKNOWN',
       coordinates: [sLat, sLon],
-      distanceKm: 0,
+      distanceKm,
       status: 'open',
+      priceSource: 'omt_index',
       fuels: generatePricesFromOmt(regionId, brand),
     });
   });
+
+  // Сортируем от центра города к окраинам
+  stations.sort((a, b) => a.distanceKm - b.distanceKm);
+
+  // Синхронизация с эталонным реестром городов: если в OSM попали лишние транзитные станции
+  const normCity = city.toLowerCase().trim().replace(/ё/g, 'е');
+  const targetCount = CITY_STATION_COUNTS[normCity];
+  if (typeof targetCount === 'number' && targetCount > 0 && stations.length > targetCount) {
+    return stations.slice(0, targetCount);
+  }
 
   return stations;
 }
@@ -223,8 +298,8 @@ function raceAny(promises: Promise<GasStation[]>[]): Promise<GasStation[]> {
 }
 
 // 1. Быстрый параллельный Overpass (3 независимых зеркала)
-async function fetchFromOverpassLive(city: string, lat: number, lon: number, regionId: string) {
-  const { dLat, dLon } = getCityCoordOffsets(city, lat);
+async function fetchFromOverpassLive(city: string, lat: number, lon: number, regionId: string, population?: number) {
+  const { dLat, dLon, radiusKm } = getCityCoordOffsets(city, lat, population);
 
   const south = (lat - dLat).toFixed(5);
   const north = (lat + dLat).toFixed(5);
@@ -271,7 +346,7 @@ async function fetchFromOverpassLive(city: string, lat: number, lon: number, reg
     const data = await res.json();
     const elements: OverpassElement[] = data.elements || [];
     if (!elements.length) throw new Error('Empty');
-    return parseOverpassElements(elements, city, regionId);
+    return parseOverpassElements(elements, city, regionId, lat, lon, radiusKm);
   };
 
   const parallelPromises = mirrors.map((m) => fetchMirror(m));
@@ -374,6 +449,43 @@ function generateSafetyBackup(city: string, regionId: string, lat: number, lon: 
   return stations;
 }
 
+// Быстрое обогащение адресов реальными улицами по GPS-координатам
+async function enrichMissingAddresses(stations: GasStation[], city: string): Promise<GasStation[]> {
+  const missing = stations.filter(
+    (s) => !s.address || s.address.includes('АЗС №')
+  );
+  if (missing.length === 0) return stations;
+
+  const batch = missing.slice(0, 12);
+  await Promise.all(
+    batch.map(async (s) => {
+      try {
+        const [sLat, sLon] = s.coordinates;
+        const res = await fetch(
+          `https://nominatim.openstreetmap.org/reverse?format=json&lat=${sLat}&lon=${sLon}&zoom=18&addressdetails=1`,
+          {
+            headers: { 'User-Agent': 'FuelRadar/3.0 (reverse-enrich)', 'Accept-Language': 'ru' },
+            signal: AbortSignal.timeout(1400),
+          }
+        );
+        if (res.ok) {
+          const data = await res.json();
+          const addr = data.address || {};
+          const road = addr.road || addr.street || addr.highway || addr.suburb || addr.industrial || '';
+          const house = addr.house_number || '';
+          if (road) {
+            s.address = house ? `г. ${city}, ${road}, ${house}` : `г. ${city}, ${road}`;
+          }
+        }
+      } catch {
+        // При таймауте сохраняем исходный
+      }
+    })
+  );
+
+  return stations;
+}
+
 export async function GET(request: NextRequest) {
   const { searchParams } = new URL(request.url);
   const city = searchParams.get('city')?.trim();
@@ -434,8 +546,9 @@ export async function GET(request: NextRequest) {
     return NextResponse.json([], { headers });
   }
 
-  // 3. Параллельный опрос зеркал Overpass
-  let stations = await fetchFromOverpassLive(city, lat, lon, regionId);
+  // 3. Параллельный опрос зеркал Overpass с адаптивным радиусом по населению
+  const cityMeta = findCityByName(city, regionId);
+  let stations = await fetchFromOverpassLive(city, lat, lon, regionId, cityMeta?.population);
 
   // 4. Запасной геокодер
   if (stations.length === 0) {
@@ -447,7 +560,12 @@ export async function GET(request: NextRequest) {
     stations = generateSafetyBackup(city, regionId, lat, lon);
   }
 
-  // 6. Сохранение в локальный кэш
+  // 6. Быстрое обогащение адресов реальными улицами
+  if (stations.length > 0) {
+    stations = await enrichMissingAddresses(stations, city);
+  }
+
+  // 7. Сохранение в локальный кэш
   if (stations.length > 0) {
     try {
       fs.writeFileSync(cacheFile, JSON.stringify(stations, null, 2), 'utf-8');

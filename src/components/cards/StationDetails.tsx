@@ -6,7 +6,7 @@ import { motion, AnimatePresence, PanInfo } from 'framer-motion';
 import { useFuelStore } from '@/store/useFuelStore';
 import { FuelType } from '@/types/fuel';
 import { ALL_RUSSIA_REGIONS } from '@/data/allRegionsData';
-import { X, Navigation } from 'lucide-react';
+import { X, Navigation, ShieldCheck } from 'lucide-react';
 import styles from './StationDetails.module.css';
 
 export const StationDetails: React.FC = () => {
@@ -235,7 +235,16 @@ export const StationDetails: React.FC = () => {
             </div>
 
             <div className={styles.section}>
-              <h4 className={styles.sectionTitle}>Цены и наличие топлива</h4>
+              <div className={styles.sectionHeaderRow}>
+                <h4 className={styles.sectionTitle}>Цены и наличие топлива</h4>
+                <div
+                  className={styles.priceSourceBadge}
+                  title="Цены сформированы на основе официального биржевого индекса ОМТ региона с учётом спреда сети"
+                >
+                  <ShieldCheck className="w-3.5 h-3.5 text-emerald-400 shrink-0" />
+                  <span>Индекс ОМТ региона</span>
+                </div>
+              </div>
               <div className={styles.fuelsList}>
                 {station.fuels.map((fuel) => (
                   <div

@@ -73,7 +73,7 @@ export const CityStationsMap: React.FC = () => {
           <div class="${styles.tbankPin} ${isSelected ? styles.tbankPinActive : ''}">
             ${brandIconHtml}
             <div class="${styles.pinContent}">
-              <span class="${styles.pinTitle}">${station.brand}</span>
+              <span class="${styles.pinTitle}">${station.name || station.brand}</span>
               <div class="${styles.pinPriceRow}">
                 <span class="${styles.pinFuelBadge}">${fuelName}</span>
                 <span class="${styles.pinSeparator}">·</span>
@@ -91,6 +91,13 @@ export const CityStationsMap: React.FC = () => {
         });
 
         const marker = L.marker(station.coordinates, { icon });
+
+        if (station.address) {
+          marker.bindTooltip(`<b>${station.name || station.brand}</b><br/>${station.address}`, {
+            direction: 'top',
+            offset: [0, -18],
+          });
+        }
 
         marker.on('click', () => {
           setSelectedStation(station.id);

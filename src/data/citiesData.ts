@@ -1,5 +1,5 @@
-// src/data/citiesData.ts
 import citiesJson from './citiesData.json';
+import { getStationCountForCity } from './cityStationCounts';
 
 export interface CityInfo {
   name: string;
@@ -7,6 +7,7 @@ export interface CityInfo {
   lon: number;
   population?: number;
   isCapital?: boolean;
+  stationCount?: number;
 }
 
 // База всех городов РФ
@@ -46,7 +47,10 @@ export function getCitiesForRegion(regionId: string, limit: number = 30): CityIn
   if (!regionId) return [];
   const canonical = REGION_ID_NORM[regionId] || regionId;
   const list = REGION_CITIES_MAP[canonical] || REGION_CITIES_MAP[regionId] || [];
-  return list.slice(0, limit);
+  return list.slice(0, limit).map((c) => ({
+    ...c,
+    stationCount: c.stationCount ?? getStationCountForCity(c.name, c.population),
+  }));
 }
 
 // Быстрый поиск координат города
@@ -54,16 +58,21 @@ export function findCityByName(cityName: string, targetRegionId?: string): CityI
   if (!cityName) return null;
   const clean = cityName.toLowerCase().trim();
 
+  const enrich = (city: CityInfo): CityInfo => ({
+    ...city,
+    stationCount: city.stationCount ?? getStationCountForCity(city.name, city.population),
+  });
+
   if (targetRegionId) {
     const canonical = REGION_ID_NORM[targetRegionId] || targetRegionId;
     const list = REGION_CITIES_MAP[canonical] || [];
     const inRegion = list.find((c) => c.name.toLowerCase() === clean);
-    if (inRegion) return inRegion;
+    if (inRegion) return enrich(inRegion);
   }
 
   for (const list of Object.values(REGION_CITIES_MAP)) {
     const found = list.find((c) => c.name.toLowerCase() === clean);
-    if (found) return found;
+    if (found) return enrich(found);
   }
 
   return null;

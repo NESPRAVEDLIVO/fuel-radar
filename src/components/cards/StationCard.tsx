@@ -41,7 +41,7 @@ export const StationCard: React.FC<StationCardProps> = ({
         <BrandAvatar brand={station.brand} size={68} />
 
         <div className={styles.metaInfo}>
-          <span className={styles.brandName}>{station.brand}</span>
+          <span className={styles.brandName}>{station.name || station.brand}</span>
           <span className={styles.address}>{station.address}</span>
         </div>
       </div>
