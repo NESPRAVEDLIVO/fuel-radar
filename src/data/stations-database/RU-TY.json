@@ -1,0 +1,514 @@
+[
+  {
+    "id": "nom-217882273",
+    "name": "ОПТИ АЗС №1",
+    "brand": "ОПТИ",
+    "address": "г. Кызыл, улица Калинина, 138/1",
+    "city": "Кызыл",
+    "regionId": "RU-TY",
+    "coordinates": [
+      51.6938811,
+      94.3691702
+    ],
+    "distanceKm": 0.7,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-218083105",
+    "name": "Роснефть АЗС №19",
+    "brand": "Роснефть",
+    "address": "г. Кызыл, улица Калинина, 29",
+    "city": "Кызыл",
+    "regionId": "RU-TY",
+    "coordinates": [
+      51.6934558,
+      94.3710941
+    ],
+    "distanceKm": 0.8,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-215675279",
+    "name": "Роснефть АЗС №15",
+    "brand": "Роснефть",
+    "address": "г. Кызыл, улица Калинина",
+    "city": "Кызыл",
+    "regionId": "RU-TY",
+    "coordinates": [
+      51.6892491,
+      94.3625532
+    ],
+    "distanceKm": 1.2,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-218086703",
+    "name": "Роснефть АЗС №9",
+    "brand": "Роснефть",
+    "address": "г. Кызыл, «Енисей», 7 литВ",
+    "city": "Кызыл",
+    "regionId": "RU-TY",
+    "coordinates": [
+      51.6825767,
+      94.346508
+    ],
+    "distanceKm": 2.4,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-216317119",
+    "name": "Роснефть АЗС №7",
+    "brand": "Роснефть",
+    "address": "г. Кызыл, Московская улица, 28/1",
+    "city": "Кызыл",
+    "regionId": "RU-TY",
+    "coordinates": [
+      51.6983573,
+      94.4055085
+    ],
+    "distanceKm": 2.7,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-218059450",
+    "name": "Роснефть АЗС №3",
+    "brand": "Роснефть",
+    "address": "г. Кызыл, Ангарский бульвар, 3",
+    "city": "Кызыл",
+    "regionId": "RU-TY",
+    "coordinates": [
+      51.6970123,
+      94.4167794
+    ],
+    "distanceKm": 3.5,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-215668666",
+    "name": "ОПТИ АЗС №11",
+    "brand": "ОПТИ",
+    "address": "г. Кызыл, улица Ооржака Лопсанчапа, 43А",
+    "city": "Кызыл",
+    "regionId": "RU-TY",
+    "coordinates": [
+      51.6964421,
+      94.4234969
+    ],
+    "distanceKm": 3.9,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-218139209",
+    "name": "Роснефть АЗС №14",
+    "brand": "Роснефть",
+    "address": "г. Кызыл, Курагинская улица",
+    "city": "Кызыл",
+    "regionId": "RU-TY",
+    "coordinates": [
+      51.7252756,
+      94.408284
+    ],
+    "distanceKm": 4,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-218033500",
+    "name": "Роснефть АЗС №2",
+    "brand": "Роснефть",
+    "address": "г. Кызыл, улица Калинина",
+    "city": "Кызыл",
+    "regionId": "RU-TY",
+    "coordinates": [
+      51.7035265,
+      94.4286395
+    ],
+    "distanceKm": 4.3,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-216797141",
+    "name": "Роснефть АЗС №8",
+    "brand": "Роснефть",
+    "address": "г. Кызыл, улица Калинина, 1Ж",
+    "city": "Кызыл",
+    "regionId": "RU-TY",
+    "coordinates": [
+      51.7035449,
+      94.4307295
+    ],
+    "distanceKm": 4.4,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-216337606",
+    "name": "Роснефть АЗС №16",
+    "brand": "Роснефть",
+    "address": "г. Кызыл, Абаканская улица",
+    "city": "Кызыл",
+    "regionId": "RU-TY",
+    "coordinates": [
+      51.7290198,
+      94.4107911
+    ],
+    "distanceKm": 4.4,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-217758661",
+    "name": "Роснефть АЗС №5",
+    "brand": "Роснефть",
+    "address": "г. Кызыл, улица Калинина",
+    "city": "Кызыл",
+    "regionId": "RU-TY",
+    "coordinates": [
+      51.7038312,
+      94.4321637
+    ],
+    "distanceKm": 4.5,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-215667439",
+    "name": "ОПТИ АЗС №6",
+    "brand": "ОПТИ",
+    "address": "г. Кызыл, Бай-Хаакская улица",
+    "city": "Кызыл",
+    "regionId": "RU-TY",
+    "coordinates": [
+      51.6966891,
+      94.4340992
+    ],
+    "distanceKm": 4.7,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-216371545",
+    "name": "Роснефть АЗС №4",
+    "brand": "Роснефть",
+    "address": "г. Кызыл, Магистральная улица, 30",
+    "city": "Кызыл",
+    "regionId": "RU-TY",
+    "coordinates": [
+      51.7040888,
+      94.4393292
+    ],
+    "distanceKm": 5,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-217660920",
+    "name": "Роснефть АЗС №12",
+    "brand": "Роснефть",
+    "address": "г. Кызыл, Интернациональная улица",
+    "city": "Кызыл",
+    "regionId": "RU-TY",
+    "coordinates": [
+      51.7056643,
+      94.4520249
+    ],
+    "distanceKm": 5.9,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-218063634",
+    "name": "Роснефть АЗС №17",
+    "brand": "Роснефть",
+    "address": "г. Кызыл, улица 75-летия Победы",
+    "city": "Кызыл",
+    "regionId": "RU-TY",
+    "coordinates": [
+      51.6927959,
+      94.454635
+    ],
+    "distanceKm": 6.1,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-217885911",
+    "name": "ОПТИ АЗС №18",
+    "brand": "ОПТИ",
+    "address": "г. Кызыл, «Енисей»",
+    "city": "Кызыл",
+    "regionId": "RU-TY",
+    "coordinates": [
+      51.65536,
+      94.30108
+    ],
+    "distanceKm": 6.7,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-218520599",
+    "name": "Роснефть АЗС №6",
+    "brand": "Роснефть",
+    "address": "г. Ак-Довурак, Чадан - Ак-Довурак",
+    "city": "Ак-Довурак",
+    "regionId": "RU-TY",
+    "coordinates": [
+      51.1509781,
+      90.6013598
+    ],
+    "distanceKm": 1.7,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-218299894",
+    "name": "Роснефть АЗС №1",
+    "brand": "Роснефть",
+    "address": "г. Ак-Довурак, Чадан - Ак-Довурак",
+    "city": "Ак-Довурак",
+    "regionId": "RU-TY",
+    "coordinates": [
+      51.1643198,
+      90.5728549
+    ],
+    "distanceKm": 1.9,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-218461071",
+    "name": "ОПТИ АЗС №5",
+    "brand": "ОПТИ",
+    "address": "г. Ак-Довурак, улица Буян-Бадыргы Ноян",
+    "city": "Ак-Довурак",
+    "regionId": "RU-TY",
+    "coordinates": [
+      51.1497033,
+      90.5951155
+    ],
+    "distanceKm": 1.9,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-218046738",
+    "name": "Роснефть АЗС №3",
+    "brand": "Роснефть",
+    "address": "г. Ак-Довурак, Чадан - Ак-Довурак",
+    "city": "Ак-Довурак",
+    "regionId": "RU-TY",
+    "coordinates": [
+      51.1859232,
+      90.596304
+    ],
+    "distanceKm": 2.2,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-218399452",
+    "name": "Роснефть АЗС №4",
+    "brand": "Роснефть",
+    "address": "г. Ак-Довурак, 93К-01",
+    "city": "Ак-Довурак",
+    "regionId": "RU-TY",
+    "coordinates": [
+      51.1620122,
+      90.5667923
+    ],
+    "distanceKm": 2.4,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-218419961",
+    "name": "Роснефть АЗС №2",
+    "brand": "Роснефть",
+    "address": "г. Ак-Довурак, 93К-01",
+    "city": "Ак-Довурак",
+    "regionId": "RU-TY",
+    "coordinates": [
+      51.1689557,
+      90.5513052
+    ],
+    "distanceKm": 3.4,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-217576384",
+    "name": "Роснефть АЗС №2",
+    "brand": "Роснефть",
+    "address": "г. Шагонар, «Енисей»",
+    "city": "Шагонар",
+    "regionId": "RU-TY",
+    "coordinates": [
+      51.5213699,
+      92.9265956
+    ],
+    "distanceKm": 2.3,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-217606013",
+    "name": "Роснефть АЗС №1",
+    "brand": "Роснефть",
+    "address": "г. Шагонар, «Енисей»",
+    "city": "Шагонар",
+    "regionId": "RU-TY",
+    "coordinates": [
+      51.5305255,
+      92.9517705
+    ],
+    "distanceKm": 3.6,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-218357661",
+    "name": "Роснефть АЗС №3",
+    "brand": "Роснефть",
+    "address": "г. Чадан, «Енисей»",
+    "city": "Чадан",
+    "regionId": "RU-TY",
+    "coordinates": [
+      51.2923537,
+      91.5835106
+    ],
+    "distanceKm": 1.5,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-218288854",
+    "name": "ОПТИ АЗС №2",
+    "brand": "ОПТИ",
+    "address": "г. Чадан, улица Комарова",
+    "city": "Чадан",
+    "regionId": "RU-TY",
+    "coordinates": [
+      51.2913296,
+      91.5850987
+    ],
+    "distanceKm": 1.6,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-218612269",
+    "name": "ОПТИ АЗС №4",
+    "brand": "ОПТИ",
+    "address": "г. Чадан, «Енисей»",
+    "city": "Чадан",
+    "regionId": "RU-TY",
+    "coordinates": [
+      51.2924993,
+      91.5958249
+    ],
+    "distanceKm": 2.3,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-218350803",
+    "name": "Роснефть АЗС №1",
+    "brand": "Роснефть",
+    "address": "г. Чадан, «Енисей»",
+    "city": "Чадан",
+    "regionId": "RU-TY",
+    "coordinates": [
+      51.2877406,
+      91.4946251
+    ],
+    "distanceKm": 5,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-216920257",
+    "name": "Роснефть АЗС №1",
+    "brand": "Роснефть",
+    "address": "г. Туран, «Енисей»",
+    "city": "Туран",
+    "regionId": "RU-TY",
+    "coordinates": [
+      52.1381545,
+      93.9083324
+    ],
+    "distanceKm": 1,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-215406377",
+    "name": "Роснефть АЗС №2",
+    "brand": "Роснефть",
+    "address": "г. Туран, «Енисей»",
+    "city": "Туран",
+    "regionId": "RU-TY",
+    "coordinates": [
+      52.1367699,
+      93.9098428
+    ],
+    "distanceKm": 1,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-217018242",
+    "name": "Роснефть АЗС №3",
+    "brand": "Роснефть",
+    "address": "г. Туран, «Енисей»",
+    "city": "Туран",
+    "regionId": "RU-TY",
+    "coordinates": [
+      52.1344019,
+      93.9141252
+    ],
+    "distanceKm": 1.2,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  }
+]

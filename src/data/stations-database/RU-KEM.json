@@ -1,0 +1,3682 @@
+[
+  {
+    "id": "nom-216622645",
+    "name": "Газпромнефть АЗС №42",
+    "brand": "Газпромнефть",
+    "address": "г. Кемерово, Советский проспект",
+    "city": "Кемерово",
+    "regionId": "RU-KEM",
+    "coordinates": [
+      55.3599628,
+      86.0678548
+    ],
+    "distanceKm": 1.5,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-216788345",
+    "name": "Лукойл АЗС №13",
+    "brand": "Лукойл",
+    "address": "г. Кемерово, Советский проспект, 12/1",
+    "city": "Кемерово",
+    "regionId": "RU-KEM",
+    "coordinates": [
+      55.3602506,
+      86.0663776
+    ],
+    "distanceKm": 1.6,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-216638829",
+    "name": "Газпромнефть АЗС №12",
+    "brand": "Газпромнефть",
+    "address": "г. Кемерово, улица Лермонтова, 13 к1",
+    "city": "Кемерово",
+    "regionId": "RU-KEM",
+    "coordinates": [
+      55.3553985,
+      86.061102
+    ],
+    "distanceKm": 1.8,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-216652543",
+    "name": "Газпромнефть АЗС №1",
+    "brand": "Газпромнефть",
+    "address": "г. Кемерово, Красноармейская улица, 54",
+    "city": "Кемерово",
+    "regionId": "RU-KEM",
+    "coordinates": [
+      55.3545843,
+      86.0603177
+    ],
+    "distanceKm": 1.9,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-216572492",
+    "name": "Газпромнефть АЗС №23",
+    "brand": "Газпромнефть",
+    "address": "г. Кемерово, Октябрьский проспект, 32/1",
+    "city": "Кемерово",
+    "regionId": "RU-KEM",
+    "coordinates": [
+      55.3490614,
+      86.1314372
+    ],
+    "distanceKm": 2.7,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-216802035",
+    "name": "Газпромнефть АЗС №7",
+    "brand": "Газпромнефть",
+    "address": "г. Кемерово, Красноармейская улица",
+    "city": "Кемерово",
+    "regionId": "RU-KEM",
+    "coordinates": [
+      55.3572657,
+      86.0418606
+    ],
+    "distanceKm": 3,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-216572540",
+    "name": "Газпромнефть АЗС №4",
+    "brand": "Газпромнефть",
+    "address": "г. Кемерово, Притомский проспект, 20А",
+    "city": "Кемерово",
+    "regionId": "RU-KEM",
+    "coordinates": [
+      55.3585956,
+      86.1390979
+    ],
+    "distanceKm": 3.2,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-216598038",
+    "name": "Газпромнефть АЗС №35",
+    "brand": "Газпромнефть",
+    "address": "г. Кемерово, Мариинская улица",
+    "city": "Кемерово",
+    "regionId": "RU-KEM",
+    "coordinates": [
+      55.3815285,
+      86.0729992
+    ],
+    "distanceKm": 3.2,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-216808015",
+    "name": "Газпромнефть АЗС №47",
+    "brand": "Газпромнефть",
+    "address": "г. Кемерово, Автозаводская улица",
+    "city": "Кемерово",
+    "regionId": "RU-KEM",
+    "coordinates": [
+      55.3247484,
+      86.0774292
+    ],
+    "distanceKm": 3.4,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-216611463",
+    "name": "Газпромнефть АЗС №6",
+    "brand": "Газпромнефть",
+    "address": "г. Кемерово, улица Семашко, 87",
+    "city": "Кемерово",
+    "regionId": "RU-KEM",
+    "coordinates": [
+      55.3398646,
+      86.0411147
+    ],
+    "distanceKm": 3.5,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-216602936",
+    "name": "Газпромнефть АЗС №36",
+    "brand": "Газпромнефть",
+    "address": "г. Кемерово, Ишимская улица",
+    "city": "Кемерово",
+    "regionId": "RU-KEM",
+    "coordinates": [
+      55.3838849,
+      86.0677106
+    ],
+    "distanceKm": 3.6,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-216620166",
+    "name": "Газпромнефть АЗС №8",
+    "brand": "Газпромнефть",
+    "address": "г. Кемерово, Молодёжный проспект, 59",
+    "city": "Кемерово",
+    "regionId": "RU-KEM",
+    "coordinates": [
+      55.3231554,
+      86.1124491
+    ],
+    "distanceKm": 3.7,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-216586248",
+    "name": "Газпромнефть АЗС №15",
+    "brand": "Газпромнефть",
+    "address": "г. Кемерово, Молодёжный проспект, 15 к1",
+    "city": "Кемерово",
+    "regionId": "RU-KEM",
+    "coordinates": [
+      55.324265,
+      86.1159547
+    ],
+    "distanceKm": 3.7,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-226562725",
+    "name": "Газпромнефть АЗС №32",
+    "brand": "Газпромнефть",
+    "address": "г. Кемерово, улица Клары Цеткин",
+    "city": "Кемерово",
+    "regionId": "RU-KEM",
+    "coordinates": [
+      55.3487287,
+      86.0305742
+    ],
+    "distanceKm": 3.8,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-216680552",
+    "name": "Лукойл АЗС №5",
+    "brand": "Лукойл",
+    "address": "г. Кемерово, проспект Химиков",
+    "city": "Кемерово",
+    "regionId": "RU-KEM",
+    "coordinates": [
+      55.3338976,
+      86.1427399
+    ],
+    "distanceKm": 4,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-216573114",
+    "name": "Газпромнефть АЗС №19",
+    "brand": "Газпромнефть",
+    "address": "г. Кемерово, Московский проспект, 20",
+    "city": "Кемерово",
+    "regionId": "RU-KEM",
+    "coordinates": [
+      55.3562664,
+      86.1523366
+    ],
+    "distanceKm": 4,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-216680666",
+    "name": "Газпромнефть АЗС №24",
+    "brand": "Газпромнефть",
+    "address": "г. Кемерово, улица Терешковой, 37/1",
+    "city": "Кемерово",
+    "regionId": "RU-KEM",
+    "coordinates": [
+      55.3344181,
+      86.1425596
+    ],
+    "distanceKm": 4,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-216788876",
+    "name": "Газпромнефть АЗС №39",
+    "brand": "Газпромнефть",
+    "address": "г. Кемерово, улица Терешковой, 1 к1",
+    "city": "Кемерово",
+    "regionId": "RU-KEM",
+    "coordinates": [
+      55.3878577,
+      86.1102779
+    ],
+    "distanceKm": 4,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-216609642",
+    "name": "Газпромнефть АЗС №45",
+    "brand": "Газпромнефть",
+    "address": "г. Кемерово, бульвар имени Академика Леонида Семёнововича Барбараша (бывш Сосновый)",
+    "city": "Кемерово",
+    "regionId": "RU-KEM",
+    "coordinates": [
+      55.3861299,
+      86.1182326
+    ],
+    "distanceKm": 4,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-216549567",
+    "name": "Газпромнефть АЗС №17",
+    "brand": "Газпромнефть",
+    "address": "г. Кемерово, улица Юрия Двужильного, 11",
+    "city": "Кемерово",
+    "regionId": "RU-KEM",
+    "coordinates": [
+      55.3171608,
+      86.0978598
+    ],
+    "distanceKm": 4.1,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-216646517",
+    "name": "Газпромнефть АЗС №20",
+    "brand": "Газпромнефть",
+    "address": "г. Кемерово, 1-я Стахановская улица, 26",
+    "city": "Кемерово",
+    "regionId": "RU-KEM",
+    "coordinates": [
+      55.3650687,
+      86.0281609
+    ],
+    "distanceKm": 4.1,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-216652319",
+    "name": "Газпромнефть АЗС №16",
+    "brand": "Газпромнефть",
+    "address": "г. Кемерово, улица Юрия Двужильного, 8 Г",
+    "city": "Кемерово",
+    "regionId": "RU-KEM",
+    "coordinates": [
+      55.3169797,
+      86.1005364
+    ],
+    "distanceKm": 4.2,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-216529024",
+    "name": "Татнефть АЗС №18",
+    "brand": "Татнефть",
+    "address": "г. Кемерово, бульвар имени Академика Л. С. Барбараша, 6/1",
+    "city": "Кемерово",
+    "regionId": "RU-KEM",
+    "coordinates": [
+      55.3915136,
+      86.1246677
+    ],
+    "distanceKm": 4.7,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-216611150",
+    "name": "Газпромнефть АЗС №40",
+    "brand": "Газпромнефть",
+    "address": "г. Кемерово, улица Терешковой, 39/5",
+    "city": "Кемерово",
+    "regionId": "RU-KEM",
+    "coordinates": [
+      55.3280624,
+      86.1484335
+    ],
+    "distanceKm": 4.7,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-218280602",
+    "name": "Лукойл АЗС №14",
+    "brand": "Лукойл",
+    "address": "г. Кемерово, Красноармейская улица",
+    "city": "Кемерово",
+    "regionId": "RU-KEM",
+    "coordinates": [
+      55.3557513,
+      86.0132874
+    ],
+    "distanceKm": 4.8,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-216636108",
+    "name": "Газпромнефть АЗС №41",
+    "brand": "Газпромнефть",
+    "address": "г. Кемерово, улица Терешковой",
+    "city": "Кемерово",
+    "regionId": "RU-KEM",
+    "coordinates": [
+      55.3264408,
+      86.154448
+    ],
+    "distanceKm": 5.1,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-216577177",
+    "name": "Газпром АЗС №3",
+    "brand": "Газпром",
+    "address": "г. Кемерово, Шатурская улица",
+    "city": "Кемерово",
+    "regionId": "RU-KEM",
+    "coordinates": [
+      55.3576474,
+      86.0071329
+    ],
+    "distanceKm": 5.2,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-216619346",
+    "name": "Газпромнефть АЗС №49",
+    "brand": "Газпромнефть",
+    "address": "г. Кемерово, Кожзаводская улица",
+    "city": "Кемерово",
+    "regionId": "RU-KEM",
+    "coordinates": [
+      55.3348139,
+      86.0118557
+    ],
+    "distanceKm": 5.4,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-216620340",
+    "name": "Газпромнефть АЗС №48",
+    "brand": "Газпромнефть",
+    "address": "г. Кемерово, Горноспасательная улица",
+    "city": "Кемерово",
+    "regionId": "RU-KEM",
+    "coordinates": [
+      55.4002249,
+      86.054131
+    ],
+    "distanceKm": 5.6,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-216983544",
+    "name": "Газпромнефть АЗС №34",
+    "brand": "Газпромнефть",
+    "address": "г. Кемерово, бульвар Строителей, 56к2",
+    "city": "Кемерово",
+    "regionId": "RU-KEM",
+    "coordinates": [
+      55.3328719,
+      86.1765671
+    ],
+    "distanceKm": 6,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-216625606",
+    "name": "Газпромнефть АЗС №11",
+    "brand": "Газпромнефть",
+    "address": "г. Кемерово, Волгоградская улица",
+    "city": "Кемерово",
+    "regionId": "RU-KEM",
+    "coordinates": [
+      55.3218263,
+      86.1681898
+    ],
+    "distanceKm": 6.1,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-216599236",
+    "name": "Газпромнефть АЗС №46",
+    "brand": "Газпромнефть",
+    "address": "г. Кемерово, Рекордная улица",
+    "city": "Кемерово",
+    "regionId": "RU-KEM",
+    "coordinates": [
+      55.3948266,
+      86.0243268
+    ],
+    "distanceKm": 6.1,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-216610077",
+    "name": "Газпромнефть АЗС №21",
+    "brand": "Газпромнефть",
+    "address": "г. Кемерово, проспект Химиков, 43 к1",
+    "city": "Кемерово",
+    "regionId": "RU-KEM",
+    "coordinates": [
+      55.3472116,
+      86.1868037
+    ],
+    "distanceKm": 6.2,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-217202423",
+    "name": "Газпромнефть АЗС №2",
+    "brand": "Газпромнефть",
+    "address": "г. Кемерово, улица Тухачевского, 64 к1",
+    "city": "Кемерово",
+    "regionId": "RU-KEM",
+    "coordinates": [
+      55.3059143,
+      86.1413718
+    ],
+    "distanceKm": 6.3,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-216620555",
+    "name": "Газпромнефть АЗС №33",
+    "brand": "Газпромнефть",
+    "address": "г. Кемерово, Инициативная улица",
+    "city": "Кемерово",
+    "regionId": "RU-KEM",
+    "coordinates": [
+      55.4001358,
+      86.0276888
+    ],
+    "distanceKm": 6.4,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-216623790",
+    "name": "Газпромнефть АЗС №38",
+    "brand": "Газпромнефть",
+    "address": "г. Кемерово, улица Нахимова, 210 к1",
+    "city": "Кемерово",
+    "regionId": "RU-KEM",
+    "coordinates": [
+      55.4120977,
+      86.1160352
+    ],
+    "distanceKm": 6.7,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-216874546",
+    "name": "Лукойл АЗС №30",
+    "brand": "Лукойл",
+    "address": "г. Кемерово, улица Ракитянского, 27 к1",
+    "city": "Кемерово",
+    "regionId": "RU-KEM",
+    "coordinates": [
+      55.4121556,
+      86.1284469
+    ],
+    "distanceKm": 6.9,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-216781448",
+    "name": "Газпромнефть АЗС №29",
+    "brand": "Газпромнефть",
+    "address": "г. Кемерово, Комсомольский проспект, 72/3",
+    "city": "Кемерово",
+    "regionId": "RU-KEM",
+    "coordinates": [
+      55.3357838,
+      86.1971131
+    ],
+    "distanceKm": 7.1,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-216639753",
+    "name": "Газпромнефть АЗС №25",
+    "brand": "Газпромнефть",
+    "address": "г. Кемерово, улица Тухачевского",
+    "city": "Кемерово",
+    "regionId": "RU-KEM",
+    "coordinates": [
+      55.2952282,
+      86.1414454
+    ],
+    "distanceKm": 7.3,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-216599331",
+    "name": "Газпромнефть АЗС №44",
+    "brand": "Газпромнефть",
+    "address": "г. Кемерово, улица Попова",
+    "city": "Кемерово",
+    "regionId": "RU-KEM",
+    "coordinates": [
+      55.4047547,
+      86.012848
+    ],
+    "distanceKm": 7.4,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-216866330",
+    "name": "Газпромнефть АЗС №10",
+    "brand": "Газпромнефть",
+    "address": "г. Кемерово, улица Ракитянского, 2/6",
+    "city": "Кемерово",
+    "regionId": "RU-KEM",
+    "coordinates": [
+      55.4216986,
+      86.1046624
+    ],
+    "distanceKm": 7.6,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-216782486",
+    "name": "Газпромнефть АЗС №22",
+    "brand": "Газпромнефть",
+    "address": "г. Кемерово, шоссе Егорова",
+    "city": "Кемерово",
+    "regionId": "RU-KEM",
+    "coordinates": [
+      55.415928,
+      86.0396059
+    ],
+    "distanceKm": 7.6,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-216743595",
+    "name": "Газпромнефть АЗС №27",
+    "brand": "Газпромнефть",
+    "address": "г. Кемерово, Рубиновая улица, 7",
+    "city": "Кемерово",
+    "regionId": "RU-KEM",
+    "coordinates": [
+      55.3030364,
+      86.1685219
+    ],
+    "distanceKm": 7.6,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-217127479",
+    "name": "Газпромнефть АЗС №43",
+    "brand": "Газпромнефть",
+    "address": "г. Кемерово, Ветеранов аллея (Яблочко снт)",
+    "city": "Кемерово",
+    "regionId": "RU-KEM",
+    "coordinates": [
+      55.2917219,
+      86.14044
+    ],
+    "distanceKm": 7.6,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-216590843",
+    "name": "Лукойл АЗС №50",
+    "brand": "Лукойл",
+    "address": "г. Кемерово, улица Тухачевского, 85",
+    "city": "Кемерово",
+    "regionId": "RU-KEM",
+    "coordinates": [
+      55.2877164,
+      86.138382
+    ],
+    "distanceKm": 8,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-216893328",
+    "name": "Газпромнефть АЗС №26",
+    "brand": "Газпромнефть",
+    "address": "г. Кемерово, 1-я Аллея",
+    "city": "Кемерово",
+    "regionId": "RU-KEM",
+    "coordinates": [
+      55.3888348,
+      86.2064256
+    ],
+    "distanceKm": 8.3,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-217027926",
+    "name": "Газпромнефть АЗС №28",
+    "brand": "Газпромнефть",
+    "address": "г. Кемерово, Западный проезд",
+    "city": "Кемерово",
+    "regionId": "RU-KEM",
+    "coordinates": [
+      55.3298434,
+      85.9530589
+    ],
+    "distanceKm": 9.1,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-216601027",
+    "name": "Газпромнефть АЗС №31",
+    "brand": "Газпромнефть",
+    "address": "г. Кемерово, улица Нахимова, 250 к1",
+    "city": "Кемерово",
+    "regionId": "RU-KEM",
+    "coordinates": [
+      55.4368076,
+      86.1375664
+    ],
+    "distanceKm": 9.7,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-216587250",
+    "name": "Газпромнефть АЗС №37",
+    "brand": "Газпромнефть",
+    "address": "г. Кемерово, улица Вахрушева",
+    "city": "Кемерово",
+    "regionId": "RU-KEM",
+    "coordinates": [
+      55.4394068,
+      86.1401828
+    ],
+    "distanceKm": 10,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-217018576",
+    "name": "Газпромнефть АЗС №9",
+    "brand": "Газпромнефть",
+    "address": "г. Кемерово, АЗС №9",
+    "city": "Кемерово",
+    "regionId": "RU-KEM",
+    "coordinates": [
+      55.3304701,
+      85.9316222
+    ],
+    "distanceKm": 10.3,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-217628180",
+    "name": "Газпромнефть АЗС №6",
+    "brand": "Газпромнефть",
+    "address": "г. Новокузнецк, улица Щорса, 13А",
+    "city": "Новокузнецк",
+    "regionId": "RU-KEM",
+    "coordinates": [
+      53.7496922,
+      87.0962307
+    ],
+    "distanceKm": 2,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-217272785",
+    "name": "Газпромнефть АЗС №23",
+    "brand": "Газпромнефть",
+    "address": "г. Новокузнецк, улица Димитрова",
+    "city": "Новокузнецк",
+    "regionId": "RU-KEM",
+    "coordinates": [
+      53.7511465,
+      87.0737547
+    ],
+    "distanceKm": 2.1,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-217350138",
+    "name": "Газпромнефть АЗС №49",
+    "brand": "Газпромнефть",
+    "address": "г. Новокузнецк, улица Димитрова, 5",
+    "city": "Новокузнецк",
+    "regionId": "RU-KEM",
+    "coordinates": [
+      53.7510351,
+      87.0669863
+    ],
+    "distanceKm": 2.2,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-217229147",
+    "name": "Газпромнефть АЗС №40",
+    "brand": "Газпромнефть",
+    "address": "г. Новокузнецк, Пролетарская улица",
+    "city": "Новокузнецк",
+    "regionId": "RU-KEM",
+    "coordinates": [
+      53.7412729,
+      87.1163183
+    ],
+    "distanceKm": 2.3,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-217234332",
+    "name": "ОПТИ АЗС №39",
+    "brand": "ОПТИ",
+    "address": "г. Новокузнецк, проспект Курако, 19А",
+    "city": "Новокузнецк",
+    "regionId": "RU-KEM",
+    "coordinates": [
+      53.7500011,
+      87.1099555
+    ],
+    "distanceKm": 2.5,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-217796952",
+    "name": "Газпромнефть АЗС №24",
+    "brand": "Газпромнефть",
+    "address": "г. Новокузнецк, Вокзальная улица",
+    "city": "Новокузнецк",
+    "regionId": "RU-KEM",
+    "coordinates": [
+      53.7424061,
+      87.1197172
+    ],
+    "distanceKm": 2.6,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-217263179",
+    "name": "Татнефть АЗС №27",
+    "brand": "Татнефть",
+    "address": "г. Новокузнецк, Рудокопровая улица",
+    "city": "Новокузнецк",
+    "regionId": "RU-KEM",
+    "coordinates": [
+      53.7578827,
+      87.0901157
+    ],
+    "distanceKm": 2.8,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-217731312",
+    "name": "Лукойл АЗС №5",
+    "brand": "Лукойл",
+    "address": "г. Новокузнецк, улица Димитрова",
+    "city": "Новокузнецк",
+    "regionId": "RU-KEM",
+    "coordinates": [
+      53.7515014,
+      87.049551
+    ],
+    "distanceKm": 3,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-217531102",
+    "name": "Газпромнефть АЗС №20",
+    "brand": "Газпромнефть",
+    "address": "г. Новокузнецк, Рудокопровая улица",
+    "city": "Новокузнецк",
+    "regionId": "RU-KEM",
+    "coordinates": [
+      53.7601097,
+      87.0820038
+    ],
+    "distanceKm": 3,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-217265796",
+    "name": "Газпромнефть АЗС №46",
+    "brand": "Газпромнефть",
+    "address": "г. Новокузнецк, Туркменская улица",
+    "city": "Новокузнецк",
+    "regionId": "RU-KEM",
+    "coordinates": [
+      53.7121852,
+      87.1235033
+    ],
+    "distanceKm": 3.5,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-220560249",
+    "name": "Лукойл АЗС №7",
+    "brand": "Лукойл",
+    "address": "г. Новокузнецк, улица Кутузова",
+    "city": "Новокузнецк",
+    "regionId": "RU-KEM",
+    "coordinates": [
+      53.7448382,
+      87.1352138
+    ],
+    "distanceKm": 3.6,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-217611340",
+    "name": "Лукойл АЗС №12",
+    "brand": "Лукойл",
+    "address": "г. Новокузнецк, Транспортная улица",
+    "city": "Новокузнецк",
+    "regionId": "RU-KEM",
+    "coordinates": [
+      53.741458,
+      87.1375298
+    ],
+    "distanceKm": 3.7,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-217343555",
+    "name": "Лукойл АЗС №11",
+    "brand": "Лукойл",
+    "address": "г. Новокузнецк, Туркменская улица, 54А",
+    "city": "Новокузнецк",
+    "regionId": "RU-KEM",
+    "coordinates": [
+      53.7060485,
+      87.1185353
+    ],
+    "distanceKm": 3.8,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-217270331",
+    "name": "Газпромнефть АЗС №31",
+    "brand": "Газпромнефть",
+    "address": "г. Новокузнецк, улица Николая Островского",
+    "city": "Новокузнецк",
+    "regionId": "RU-KEM",
+    "coordinates": [
+      53.7068326,
+      87.1198756
+    ],
+    "distanceKm": 3.8,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-217631558",
+    "name": "Лукойл АЗС №37",
+    "brand": "Лукойл",
+    "address": "г. Новокузнецк, улица Орджоникидзе, 1А",
+    "city": "Новокузнецк",
+    "regionId": "RU-KEM",
+    "coordinates": [
+      53.7660564,
+      87.1017945
+    ],
+    "distanceKm": 3.8,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-217619746",
+    "name": "Газпромнефть АЗС №44",
+    "brand": "Газпромнефть",
+    "address": "г. Новокузнецк, Транспортная улица, 20",
+    "city": "Новокузнецк",
+    "regionId": "RU-KEM",
+    "coordinates": [
+      53.740825,
+      87.1446197
+    ],
+    "distanceKm": 4.1,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-217521575",
+    "name": "Газпромнефть АЗС №32",
+    "brand": "Газпромнефть",
+    "address": "г. Новокузнецк, Туркменская улица",
+    "city": "Новокузнецк",
+    "regionId": "RU-KEM",
+    "coordinates": [
+      53.7002861,
+      87.1300606
+    ],
+    "distanceKm": 4.8,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-217281833",
+    "name": "Teboil АЗС №1",
+    "brand": "Teboil",
+    "address": "г. Новокузнецк, Транспортная улица",
+    "city": "Новокузнецк",
+    "regionId": "RU-KEM",
+    "coordinates": [
+      53.7439016,
+      87.1554691
+    ],
+    "distanceKm": 4.9,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-217263919",
+    "name": "Газпромнефть АЗС №25",
+    "brand": "Газпромнефть",
+    "address": "г. Новокузнецк, Полевая улица",
+    "city": "Новокузнецк",
+    "regionId": "RU-KEM",
+    "coordinates": [
+      53.7380531,
+      87.1625896
+    ],
+    "distanceKm": 5.2,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-217208075",
+    "name": "Газпромнефть АЗС №14",
+    "brand": "Газпромнефть",
+    "address": "г. Новокузнецк, Фестивальная улица",
+    "city": "Новокузнецк",
+    "regionId": "RU-KEM",
+    "coordinates": [
+      53.7755307,
+      87.124342
+    ],
+    "distanceKm": 5.4,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-217436611",
+    "name": "Газпромнефть АЗС №22",
+    "brand": "Газпромнефть",
+    "address": "г. Новокузнецк, улица Гончарова, 85",
+    "city": "Новокузнецк",
+    "regionId": "RU-KEM",
+    "coordinates": [
+      53.7517612,
+      87.0058444
+    ],
+    "distanceKm": 5.5,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-217235606",
+    "name": "Газпромнефть АЗС №29",
+    "brand": "Газпромнефть",
+    "address": "г. Новокузнецк, Транспортная улица",
+    "city": "Новокузнецк",
+    "regionId": "RU-KEM",
+    "coordinates": [
+      53.7470245,
+      87.1629141
+    ],
+    "distanceKm": 5.5,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-217279872",
+    "name": "Газпромнефть АЗС №33",
+    "brand": "Газпромнефть",
+    "address": "г. Новокузнецк, Запорожская улица",
+    "city": "Новокузнецк",
+    "regionId": "RU-KEM",
+    "coordinates": [
+      53.7705907,
+      87.1400054
+    ],
+    "distanceKm": 5.6,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-217488585",
+    "name": "Лукойл АЗС №41",
+    "brand": "Лукойл",
+    "address": "г. Новокузнецк, Транспортная улица",
+    "city": "Новокузнецк",
+    "regionId": "RU-KEM",
+    "coordinates": [
+      53.7478723,
+      87.1648286
+    ],
+    "distanceKm": 5.6,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-217250621",
+    "name": "Газпромнефть АЗС №13",
+    "brand": "Газпромнефть",
+    "address": "г. Новокузнецк, проспект Строителей",
+    "city": "Новокузнецк",
+    "regionId": "RU-KEM",
+    "coordinates": [
+      53.7790141,
+      87.1315996
+    ],
+    "distanceKm": 6,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-217245082",
+    "name": "Газпромнефть АЗС №18",
+    "brand": "Газпромнефть",
+    "address": "г. Новокузнецк, улица Гончарова",
+    "city": "Новокузнецк",
+    "regionId": "RU-KEM",
+    "coordinates": [
+      53.7580286,
+      87.0022209
+    ],
+    "distanceKm": 6,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-217261414",
+    "name": "Татнефть АЗС №26",
+    "brand": "Татнефть",
+    "address": "г. Новокузнецк, улица Гончарова, 177Б",
+    "city": "Новокузнецк",
+    "regionId": "RU-KEM",
+    "coordinates": [
+      53.7621221,
+      86.9989623
+    ],
+    "distanceKm": 6.4,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-217293751",
+    "name": "Teboil АЗС №2",
+    "brand": "Teboil",
+    "address": "г. Новокузнецк, Транспортная улица",
+    "city": "Новокузнецк",
+    "regionId": "RU-KEM",
+    "coordinates": [
+      53.757091,
+      87.1733516
+    ],
+    "distanceKm": 6.5,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-217292643",
+    "name": "Газпромнефть АЗС №30",
+    "brand": "Газпромнефть",
+    "address": "г. Новокузнецк, улица ДОЗ, 29",
+    "city": "Новокузнецк",
+    "regionId": "RU-KEM",
+    "coordinates": [
+      53.7882098,
+      87.1296554
+    ],
+    "distanceKm": 6.8,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-217343352",
+    "name": "Газпромнефть АЗС №48",
+    "brand": "Газпромнефть",
+    "address": "г. Новокузнецк, улица ДОЗ",
+    "city": "Новокузнецк",
+    "regionId": "RU-KEM",
+    "coordinates": [
+      53.7891338,
+      87.1278463
+    ],
+    "distanceKm": 6.9,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-217258351",
+    "name": "Газпромнефть АЗС №16",
+    "brand": "Газпромнефть",
+    "address": "г. Новокузнецк, Ильинское шоссе",
+    "city": "Новокузнецк",
+    "regionId": "RU-KEM",
+    "coordinates": [
+      53.7901528,
+      87.1302909
+    ],
+    "distanceKm": 7,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-217275707",
+    "name": "ОПТИ АЗС №47",
+    "brand": "ОПТИ",
+    "address": "г. Новокузнецк, Листвянское шоссе",
+    "city": "Новокузнецк",
+    "regionId": "RU-KEM",
+    "coordinates": [
+      53.6890913,
+      87.0000074
+    ],
+    "distanceKm": 7.4,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-217284678",
+    "name": "Лукойл АЗС №19",
+    "brand": "Лукойл",
+    "address": "г. Новокузнецк, Новокузнецк — Бийск",
+    "city": "Новокузнецк",
+    "regionId": "RU-KEM",
+    "coordinates": [
+      53.6748873,
+      87.1419956
+    ],
+    "distanceKm": 7.6,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-217229671",
+    "name": "Газпромнефть АЗС №15",
+    "brand": "Газпромнефть",
+    "address": "г. Новокузнецк, Малая улица, 1А",
+    "city": "Новокузнецк",
+    "regionId": "RU-KEM",
+    "coordinates": [
+      53.781322,
+      87.1700392
+    ],
+    "distanceKm": 7.8,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-217179806",
+    "name": "Газпромнефть АЗС №28",
+    "brand": "Газпромнефть",
+    "address": "г. Новокузнецк, Заводское шоссе, 10",
+    "city": "Новокузнецк",
+    "regionId": "RU-KEM",
+    "coordinates": [
+      53.7920417,
+      87.1548742
+    ],
+    "distanceKm": 8,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-217269463",
+    "name": "Газпромнефть АЗС №9",
+    "brand": "Газпромнефть",
+    "address": "г. Новокузнецк, Обход г. Новокузнецка",
+    "city": "Новокузнецк",
+    "regionId": "RU-KEM",
+    "coordinates": [
+      53.6592079,
+      87.1468623
+    ],
+    "distanceKm": 9.2,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-218975935",
+    "name": "Газпромнефть АЗС №50",
+    "brand": "Газпромнефть",
+    "address": "г. Новокузнецк, Новокузнецк — Бийск",
+    "city": "Новокузнецк",
+    "regionId": "RU-KEM",
+    "coordinates": [
+      53.6534049,
+      87.1275074
+    ],
+    "distanceKm": 9.4,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-217246030",
+    "name": "Газпромнефть АЗС №42",
+    "brand": "Газпромнефть",
+    "address": "г. Новокузнецк, Осинники — Сосновка",
+    "city": "Новокузнецк",
+    "regionId": "RU-KEM",
+    "coordinates": [
+      53.6520822,
+      87.1564669
+    ],
+    "distanceKm": 10.2,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-217925740",
+    "name": "Газпромнефть АЗС №36",
+    "brand": "Газпромнефть",
+    "address": "г. Новокузнецк, Технический проезд, 31А",
+    "city": "Новокузнецк",
+    "regionId": "RU-KEM",
+    "coordinates": [
+      53.7781913,
+      87.2222764
+    ],
+    "distanceKm": 10.4,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-217318081",
+    "name": "Газпромнефть АЗС №10",
+    "brand": "Газпромнефть",
+    "address": "г. Новокузнецк, улица Ленина",
+    "city": "Новокузнецк",
+    "regionId": "RU-KEM",
+    "coordinates": [
+      53.7831999,
+      87.2200228
+    ],
+    "distanceKm": 10.6,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-217509519",
+    "name": "Лукойл АЗС №43",
+    "brand": "Лукойл",
+    "address": "г. Новокузнецк, Пойменное шоссе",
+    "city": "Новокузнецк",
+    "regionId": "RU-KEM",
+    "coordinates": [
+      53.82159,
+      87.1430281
+    ],
+    "distanceKm": 10.6,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-217304609",
+    "name": "Газпромнефть АЗС №45",
+    "brand": "Газпромнефть",
+    "address": "г. Новокузнецк, Ильинское шоссе",
+    "city": "Новокузнецк",
+    "regionId": "RU-KEM",
+    "coordinates": [
+      53.8292662,
+      87.1172617
+    ],
+    "distanceKm": 10.9,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-217178800",
+    "name": "Газпромнефть АЗС №8",
+    "brand": "Газпромнефть",
+    "address": "г. Новокузнецк, Малоэтажная улица, 12",
+    "city": "Новокузнецк",
+    "regionId": "RU-KEM",
+    "coordinates": [
+      53.7870467,
+      87.22869
+    ],
+    "distanceKm": 11.3,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-217289195",
+    "name": "Газпромнефть АЗС №17",
+    "brand": "Газпромнефть",
+    "address": "г. Новокузнецк, Анодная улица",
+    "city": "Новокузнецк",
+    "regionId": "RU-KEM",
+    "coordinates": [
+      53.7920215,
+      87.2265598
+    ],
+    "distanceKm": 11.5,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-217239630",
+    "name": "Газпромнефть АЗС №4",
+    "brand": "Газпромнефть",
+    "address": "г. Новокузнецк, улица Ленина, 161",
+    "city": "Новокузнецк",
+    "regionId": "RU-KEM",
+    "coordinates": [
+      53.7917477,
+      87.2363104
+    ],
+    "distanceKm": 12,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-217363938",
+    "name": "Газпромнефть АЗС №1",
+    "brand": "Газпромнефть",
+    "address": "г. Прокопьевск, улица Верхняя Манеиха",
+    "city": "Прокопьевск",
+    "regionId": "RU-KEM",
+    "coordinates": [
+      53.8683193,
+      86.7385728
+    ],
+    "distanceKm": 2.2,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-217666332",
+    "name": "Газпромнефть АЗС №14",
+    "brand": "Газпромнефть",
+    "address": "г. Прокопьевск, проспект Шахтёров",
+    "city": "Прокопьевск",
+    "regionId": "RU-KEM",
+    "coordinates": [
+      53.8910135,
+      86.7482905
+    ],
+    "distanceKm": 2.2,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-217619783",
+    "name": "Татнефть АЗС №7",
+    "brand": "Татнефть",
+    "address": "г. Прокопьевск, проспект Шахтёров",
+    "city": "Прокопьевск",
+    "regionId": "RU-KEM",
+    "coordinates": [
+      53.8953645,
+      86.7451937
+    ],
+    "distanceKm": 2.3,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-217358391",
+    "name": "Газпромнефть АЗС №3",
+    "brand": "Газпромнефть",
+    "address": "г. Прокопьевск, Вокзальная улица",
+    "city": "Прокопьевск",
+    "regionId": "RU-KEM",
+    "coordinates": [
+      53.8981005,
+      86.7458084
+    ],
+    "distanceKm": 2.5,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-215276267",
+    "name": "Газпромнефть АЗС №8",
+    "brand": "Газпромнефть",
+    "address": "г. Прокопьевск, Активная улица",
+    "city": "Прокопьевск",
+    "regionId": "RU-KEM",
+    "coordinates": [
+      53.8630835,
+      86.6725026
+    ],
+    "distanceKm": 3.7,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-215957654",
+    "name": "Татнефть АЗС №20",
+    "brand": "Татнефть",
+    "address": "г. Прокопьевск, проспект Гагарина",
+    "city": "Прокопьевск",
+    "regionId": "RU-KEM",
+    "coordinates": [
+      53.8729265,
+      86.6596739
+    ],
+    "distanceKm": 3.9,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-215287504",
+    "name": "Газпромнефть АЗС №19",
+    "brand": "Газпромнефть",
+    "address": "г. Прокопьевск, улица Изыскателей",
+    "city": "Прокопьевск",
+    "regionId": "RU-KEM",
+    "coordinates": [
+      53.8996266,
+      86.6616629
+    ],
+    "distanceKm": 4,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-216928381",
+    "name": "Газпромнефть АЗС №13",
+    "brand": "Газпромнефть",
+    "address": "г. Прокопьевск, улица Морозовой",
+    "city": "Прокопьевск",
+    "regionId": "RU-KEM",
+    "coordinates": [
+      53.9172869,
+      86.6819999
+    ],
+    "distanceKm": 4.4,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-217701463",
+    "name": "Газпромнефть АЗС №23",
+    "brand": "Газпромнефть",
+    "address": "г. Прокопьевск, Луговая улица, 1",
+    "city": "Прокопьевск",
+    "regionId": "RU-KEM",
+    "coordinates": [
+      53.8650104,
+      86.6556146
+    ],
+    "distanceKm": 4.5,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-216929689",
+    "name": "Газпромнефть АЗС №2",
+    "brand": "Газпромнефть",
+    "address": "г. Прокопьевск, улица Шишкина",
+    "city": "Прокопьевск",
+    "regionId": "RU-KEM",
+    "coordinates": [
+      53.8902814,
+      86.6464479
+    ],
+    "distanceKm": 4.7,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-217790703",
+    "name": "Газпромнефть АЗС №10",
+    "brand": "Газпромнефть",
+    "address": "г. Прокопьевск, Энергетическая улица",
+    "city": "Прокопьевск",
+    "regionId": "RU-KEM",
+    "coordinates": [
+      53.9006245,
+      86.7860358
+    ],
+    "distanceKm": 4.9,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-217608885",
+    "name": "Газпромнефть АЗС №5",
+    "brand": "Газпромнефть",
+    "address": "г. Прокопьевск, Ноградская улица, 21 к2",
+    "city": "Прокопьевск",
+    "regionId": "RU-KEM",
+    "coordinates": [
+      53.8750581,
+      86.6287809
+    ],
+    "distanceKm": 5.8,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-217532850",
+    "name": "Газпромнефть АЗС №12",
+    "brand": "Газпромнефть",
+    "address": "г. Прокопьевск, Ноградская улица, 21 к1",
+    "city": "Прокопьевск",
+    "regionId": "RU-KEM",
+    "coordinates": [
+      53.8742394,
+      86.6287731
+    ],
+    "distanceKm": 5.8,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-217816578",
+    "name": "Газпромнефть АЗС №9",
+    "brand": "Газпромнефть",
+    "address": "г. Прокопьевск, улица Гайдара",
+    "city": "Прокопьевск",
+    "regionId": "RU-KEM",
+    "coordinates": [
+      53.8582554,
+      86.6324578
+    ],
+    "distanceKm": 6.2,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-217789581",
+    "name": "Татнефть АЗС №17",
+    "brand": "Татнефть",
+    "address": "г. Прокопьевск, улица Зои Космодемьянской",
+    "city": "Прокопьевск",
+    "regionId": "RU-KEM",
+    "coordinates": [
+      53.9384844,
+      86.7279389
+    ],
+    "distanceKm": 6.2,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-217607086",
+    "name": "Газпромнефть АЗС №24",
+    "brand": "Газпромнефть",
+    "address": "г. Прокопьевск, Рождественская улица, 5",
+    "city": "Прокопьевск",
+    "regionId": "RU-KEM",
+    "coordinates": [
+      53.8481308,
+      86.6442336
+    ],
+    "distanceKm": 6.2,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-217681190",
+    "name": "ОПТИ АЗС №15",
+    "brand": "ОПТИ",
+    "address": "г. Прокопьевск, Проектная улица",
+    "city": "Прокопьевск",
+    "regionId": "RU-KEM",
+    "coordinates": [
+      53.89897,
+      86.81449
+    ],
+    "distanceKm": 6.6,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-217792280",
+    "name": "Газпромнефть АЗС №16",
+    "brand": "Газпромнефть",
+    "address": "г. Прокопьевск, Образцовая улица",
+    "city": "Прокопьевск",
+    "regionId": "RU-KEM",
+    "coordinates": [
+      53.9149467,
+      86.8040337
+    ],
+    "distanceKm": 6.7,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-217810886",
+    "name": "Газпромнефть АЗС №18",
+    "brand": "Газпромнефть",
+    "address": "г. Прокопьевск, Солидарная улица",
+    "city": "Прокопьевск",
+    "regionId": "RU-KEM",
+    "coordinates": [
+      53.9445539,
+      86.7249153
+    ],
+    "distanceKm": 6.8,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-217617976",
+    "name": "Газпромнефть АЗС №21",
+    "brand": "Газпромнефть",
+    "address": "г. Прокопьевск, 10-й микрорайон",
+    "city": "Прокопьевск",
+    "regionId": "RU-KEM",
+    "coordinates": [
+      53.8831362,
+      86.6085747
+    ],
+    "distanceKm": 7.1,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-217578541",
+    "name": "Газпромнефть АЗС №4",
+    "brand": "Газпромнефть",
+    "address": "г. Прокопьевск, Тырган-Красный Камень",
+    "city": "Прокопьевск",
+    "regionId": "RU-KEM",
+    "coordinates": [
+      53.8997476,
+      86.6101034
+    ],
+    "distanceKm": 7.2,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-217272851",
+    "name": "Татнефть АЗС №22",
+    "brand": "Татнефть",
+    "address": "г. Прокопьевск, Пионерская улица",
+    "city": "Прокопьевск",
+    "regionId": "RU-KEM",
+    "coordinates": [
+      53.8355164,
+      86.7956981
+    ],
+    "distanceKm": 7.4,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-217035343",
+    "name": "ОПТИ АЗС №11",
+    "brand": "ОПТИ",
+    "address": "г. Прокопьевск, 32Н-511",
+    "city": "Прокопьевск",
+    "regionId": "RU-KEM",
+    "coordinates": [
+      53.877088,
+      86.6033848
+    ],
+    "distanceKm": 7.5,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-217473100",
+    "name": "Газпромнефть АЗС №6",
+    "brand": "Газпромнефть",
+    "address": "г. Междуреченск, проезд Горького",
+    "city": "Междуреченск",
+    "regionId": "RU-KEM",
+    "coordinates": [
+      53.6791854,
+      88.0528346
+    ],
+    "distanceKm": 0.5,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-217352507",
+    "name": "Газпромнефть АЗС №1",
+    "brand": "Газпромнефть",
+    "address": "г. Междуреченск, улица Карташова",
+    "city": "Междуреченск",
+    "regionId": "RU-KEM",
+    "coordinates": [
+      53.694306,
+      88.0584892
+    ],
+    "distanceKm": 1.3,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-217246098",
+    "name": "Лукойл АЗС №7",
+    "brand": "Лукойл",
+    "address": "г. Междуреченск, Весенняя улица",
+    "city": "Междуреченск",
+    "regionId": "RU-KEM",
+    "coordinates": [
+      53.6798536,
+      88.0753517
+    ],
+    "distanceKm": 1.7,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-217487254",
+    "name": "Газпромнефть АЗС №2",
+    "brand": "Газпромнефть",
+    "address": "г. Междуреченск, проспект Шахтёров",
+    "city": "Междуреченск",
+    "regionId": "RU-KEM",
+    "coordinates": [
+      53.7046132,
+      88.0280137
+    ],
+    "distanceKm": 2.8,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-217192846",
+    "name": "Газпромнефть АЗС №4",
+    "brand": "Газпромнефть",
+    "address": "г. Междуреченск, Вокзальная улица",
+    "city": "Междуреченск",
+    "regionId": "RU-KEM",
+    "coordinates": [
+      53.7054757,
+      88.0108345
+    ],
+    "distanceKm": 3.6,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-217338111",
+    "name": "Татнефть АЗС №3",
+    "brand": "Татнефть",
+    "address": "г. Междуреченск, улица Орджоникидзе",
+    "city": "Междуреченск",
+    "regionId": "RU-KEM",
+    "coordinates": [
+      53.7063873,
+      88.0072502
+    ],
+    "distanceKm": 3.8,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-217632513",
+    "name": "Лукойл АЗС №5",
+    "brand": "Лукойл",
+    "address": "г. Междуреченск, улица Орджоникидзе",
+    "city": "Междуреченск",
+    "regionId": "RU-KEM",
+    "coordinates": [
+      53.7066469,
+      88.006587
+    ],
+    "distanceKm": 3.9,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-215694157",
+    "name": "Газпромнефть АЗС №11",
+    "brand": "Газпромнефть",
+    "address": "г. Ленинск-Кузнецкий, улица Суворова",
+    "city": "Ленинск-Кузнецкий",
+    "regionId": "RU-KEM",
+    "coordinates": [
+      54.6475954,
+      86.2031024
+    ],
+    "distanceKm": 2.4,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-215693582",
+    "name": "Газпромнефть АЗС №5",
+    "brand": "Газпромнефть",
+    "address": "г. Ленинск-Кузнецкий, Ламповая улица",
+    "city": "Ленинск-Кузнецкий",
+    "regionId": "RU-KEM",
+    "coordinates": [
+      54.6547696,
+      86.2061422
+    ],
+    "distanceKm": 2.6,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-216141853",
+    "name": "Газпромнефть АЗС №2",
+    "brand": "Газпромнефть",
+    "address": "г. Ленинск-Кузнецкий, улица Чайковского",
+    "city": "Ленинск-Кузнецкий",
+    "regionId": "RU-KEM",
+    "coordinates": [
+      54.6457876,
+      86.2111431
+    ],
+    "distanceKm": 2.9,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-217390522",
+    "name": "Татнефть АЗС №6",
+    "brand": "Татнефть",
+    "address": "г. Ленинск-Кузнецкий, Новосибирск — Ленинск-Кузнецкий — Кемерово — Юрга",
+    "city": "Ленинск-Кузнецкий",
+    "regionId": "RU-KEM",
+    "coordinates": [
+      54.6681649,
+      86.1243527
+    ],
+    "distanceKm": 3.4,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-219555125",
+    "name": "Газпромнефть АЗС №4",
+    "brand": "Газпромнефть",
+    "address": "г. Ленинск-Кузнецкий, улица Шевцовой",
+    "city": "Ленинск-Кузнецкий",
+    "regionId": "RU-KEM",
+    "coordinates": [
+      54.6812558,
+      86.1907566
+    ],
+    "distanceKm": 3.8,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-215682088",
+    "name": "Лукойл АЗС №8",
+    "brand": "Лукойл",
+    "address": "г. Ленинск-Кузнецкий, улица Шевцовой",
+    "city": "Ленинск-Кузнецкий",
+    "regionId": "RU-KEM",
+    "coordinates": [
+      54.6816631,
+      86.1880648
+    ],
+    "distanceKm": 3.8,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-215695966",
+    "name": "Газпромнефть АЗС №9",
+    "brand": "Газпромнефть",
+    "address": "г. Ленинск-Кузнецкий, 32К-449",
+    "city": "Ленинск-Кузнецкий",
+    "regionId": "RU-KEM",
+    "coordinates": [
+      54.6558734,
+      86.2278269
+    ],
+    "distanceKm": 4,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-218479606",
+    "name": "Газпромнефть АЗС №1",
+    "brand": "Газпромнефть",
+    "address": "г. Ленинск-Кузнецкий, Ленинск-Кузнецкий — Промышленная",
+    "city": "Ленинск-Кузнецкий",
+    "regionId": "RU-KEM",
+    "coordinates": [
+      54.6747276,
+      86.1032379
+    ],
+    "distanceKm": 4.9,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-215678908",
+    "name": "Газпромнефть АЗС №3",
+    "brand": "Газпромнефть",
+    "address": "г. Ленинск-Кузнецкий, Надёжная улица",
+    "city": "Ленинск-Кузнецкий",
+    "regionId": "RU-KEM",
+    "coordinates": [
+      54.690531,
+      86.2118794
+    ],
+    "distanceKm": 5.4,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-218897240",
+    "name": "Газпромнефть АЗС №13",
+    "brand": "Газпромнефть",
+    "address": "г. Ленинск-Кузнецкий, 32К-449",
+    "city": "Ленинск-Кузнецкий",
+    "regionId": "RU-KEM",
+    "coordinates": [
+      54.6387274,
+      86.2488448
+    ],
+    "distanceKm": 5.4,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-216143114",
+    "name": "Газпромнефть АЗС №12",
+    "brand": "Газпромнефть",
+    "address": "г. Ленинск-Кузнецкий, Кемерово — Новокузнецк",
+    "city": "Ленинск-Кузнецкий",
+    "regionId": "RU-KEM",
+    "coordinates": [
+      54.6422995,
+      86.2559366
+    ],
+    "distanceKm": 5.8,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-217157984",
+    "name": "Газпромнефть АЗС №4",
+    "brand": "Газпромнефть",
+    "address": "г. Киселёвск, Ленинск-Кузнецкий — Новокузнецк — Междуреченск",
+    "city": "Киселёвск",
+    "regionId": "RU-KEM",
+    "coordinates": [
+      53.984282,
+      86.6968334
+    ],
+    "distanceKm": 0.2,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-217541800",
+    "name": "Газпромнефть АЗС №6",
+    "brand": "Газпромнефть",
+    "address": "г. Киселёвск, Колхозная улица, 1",
+    "city": "Киселёвск",
+    "regionId": "RU-KEM",
+    "coordinates": [
+      53.9860892,
+      86.6950758
+    ],
+    "distanceKm": 0.4,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-216611554",
+    "name": "Газпромнефть АЗС №3",
+    "brand": "Газпромнефть",
+    "address": "г. Киселёвск, Ленинск-Кузнецкий — Новокузнецк — Междуреченск",
+    "city": "Киселёвск",
+    "regionId": "RU-KEM",
+    "coordinates": [
+      54.0178998,
+      86.6875255
+    ],
+    "distanceKm": 3.9,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-216758088",
+    "name": "Газпромнефть АЗС №5",
+    "brand": "Газпромнефть",
+    "address": "г. Киселёвск, Ленинск-Кузнецкий — Новокузнецк — Междуреченск",
+    "city": "Киселёвск",
+    "regionId": "RU-KEM",
+    "coordinates": [
+      54.01677,
+      86.6838
+    ],
+    "distanceKm": 3.9,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-217033333",
+    "name": "Газпромнефть АЗС №10",
+    "brand": "Газпромнефть",
+    "address": "г. Киселёвск, Транспортная улица, 35",
+    "city": "Киселёвск",
+    "regionId": "RU-KEM",
+    "coordinates": [
+      54.0104192,
+      86.6523939
+    ],
+    "distanceKm": 4.3,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-217183636",
+    "name": "Газпромнефть АЗС №2",
+    "brand": "Газпромнефть",
+    "address": "г. Киселёвск, Солидарная улица",
+    "city": "Киселёвск",
+    "regionId": "RU-KEM",
+    "coordinates": [
+      53.9445539,
+      86.7249153
+    ],
+    "distanceKm": 4.6,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-216876922",
+    "name": "Татнефть АЗС №8",
+    "brand": "Татнефть",
+    "address": "г. Киселёвск, Транспортная улица",
+    "city": "Киселёвск",
+    "regionId": "RU-KEM",
+    "coordinates": [
+      54.0083372,
+      86.6425931
+    ],
+    "distanceKm": 4.7,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-217576520",
+    "name": "Татнефть АЗС №7",
+    "brand": "Татнефть",
+    "address": "г. Киселёвск, улица Зои Космодемьянской",
+    "city": "Киселёвск",
+    "regionId": "RU-KEM",
+    "coordinates": [
+      53.9384844,
+      86.7279389
+    ],
+    "distanceKm": 5.3,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-216674836",
+    "name": "Газпромнефть АЗС №1",
+    "brand": "Газпромнефть",
+    "address": "г. Киселёвск, улица Ленина",
+    "city": "Киселёвск",
+    "regionId": "RU-KEM",
+    "coordinates": [
+      54.008276,
+      86.6281008
+    ],
+    "distanceKm": 5.5,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-216794313",
+    "name": "Газпромнефть АЗС №7",
+    "brand": "Газпромнефть",
+    "address": "г. Юрга, улица Машиностроителей, 55",
+    "city": "Юрга",
+    "regionId": "RU-KEM",
+    "coordinates": [
+      55.7291793,
+      84.9101785
+    ],
+    "distanceKm": 0.8,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-216796768",
+    "name": "Газпромнефть АЗС №9",
+    "brand": "Газпромнефть",
+    "address": "г. Юрга, Р-384",
+    "city": "Юрга",
+    "regionId": "RU-KEM",
+    "coordinates": [
+      55.7391932,
+      84.8923069
+    ],
+    "distanceKm": 0.8,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-216722435",
+    "name": "Газпромнефть АЗС №2",
+    "brand": "Газпромнефть",
+    "address": "г. Юрга, улица Машиностроителей",
+    "city": "Юрга",
+    "regionId": "RU-KEM",
+    "coordinates": [
+      55.7256494,
+      84.9101713
+    ],
+    "distanceKm": 1.1,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-217154174",
+    "name": "Газпромнефть АЗС №12",
+    "brand": "Газпромнефть",
+    "address": "г. Юрга, Окрайная улица",
+    "city": "Юрга",
+    "regionId": "RU-KEM",
+    "coordinates": [
+      55.7452559,
+      84.8793974
+    ],
+    "distanceKm": 1.8,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-217179320",
+    "name": "Роснефть АЗС №1",
+    "brand": "Роснефть",
+    "address": "г. Юрга, Шоссейная улица",
+    "city": "Юрга",
+    "regionId": "RU-KEM",
+    "coordinates": [
+      55.718398,
+      84.8856494
+    ],
+    "distanceKm": 1.9,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-216792025",
+    "name": "Газпромнефть АЗС №3",
+    "brand": "Газпромнефть",
+    "address": "г. Юрга, Береговая улица",
+    "city": "Юрга",
+    "regionId": "RU-KEM",
+    "coordinates": [
+      55.7451124,
+      84.9232524
+    ],
+    "distanceKm": 2,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-216778112",
+    "name": "Лукойл АЗС №8",
+    "brand": "Лукойл",
+    "address": "г. Юрга, Московская улица",
+    "city": "Юрга",
+    "regionId": "RU-KEM",
+    "coordinates": [
+      55.717174,
+      84.887302
+    ],
+    "distanceKm": 2,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-216728739",
+    "name": "Газпромнефть АЗС №10",
+    "brand": "Газпромнефть",
+    "address": "г. Юрга, Московская улица, 86А",
+    "city": "Юрга",
+    "regionId": "RU-KEM",
+    "coordinates": [
+      55.7142165,
+      84.902209
+    ],
+    "distanceKm": 2.1,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-216770046",
+    "name": "Газпромнефть АЗС №5",
+    "brand": "Газпромнефть",
+    "address": "г. Юрга, Р-384",
+    "city": "Юрга",
+    "regionId": "RU-KEM",
+    "coordinates": [
+      55.7236966,
+      84.8663606
+    ],
+    "distanceKm": 2.4,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-216793411",
+    "name": "Газпромнефть АЗС №13",
+    "brand": "Газпромнефть",
+    "address": "г. Юрга, улица Исайченко",
+    "city": "Юрга",
+    "regionId": "RU-KEM",
+    "coordinates": [
+      55.729227,
+      84.9384655
+    ],
+    "distanceKm": 2.5,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-216780777",
+    "name": "Газпромнефть АЗС №15",
+    "brand": "Газпромнефть",
+    "address": "г. Юрга, проспект Победы, 39А",
+    "city": "Юрга",
+    "regionId": "RU-KEM",
+    "coordinates": [
+      55.7078622,
+      84.9199689
+    ],
+    "distanceKm": 3.1,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-216965495",
+    "name": "Газпромнефть АЗС №14",
+    "brand": "Газпромнефть",
+    "address": "г. Юрга, проспект Победы",
+    "city": "Юрга",
+    "regionId": "RU-KEM",
+    "coordinates": [
+      55.7068658,
+      84.9208779
+    ],
+    "distanceKm": 3.2,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-216745072",
+    "name": "Газпромнефть АЗС №6",
+    "brand": "Газпромнефть",
+    "address": "г. Юрга, Р-384",
+    "city": "Юрга",
+    "regionId": "RU-KEM",
+    "coordinates": [
+      55.7259146,
+      84.8280356
+    ],
+    "distanceKm": 4.6,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-216780415",
+    "name": "Газпромнефть АЗС №16",
+    "brand": "Газпромнефть",
+    "address": "г. Юрга, Интернациональная улица",
+    "city": "Юрга",
+    "regionId": "RU-KEM",
+    "coordinates": [
+      55.7043145,
+      84.8328597
+    ],
+    "distanceKm": 5.3,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-216669807",
+    "name": "Газпромнефть АЗС №4",
+    "brand": "Газпромнефть",
+    "address": "г. Белово, улица Волошиной, 1",
+    "city": "Белово",
+    "regionId": "RU-KEM",
+    "coordinates": [
+      54.4269726,
+      86.3057863
+    ],
+    "distanceKm": 1.2,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-218336313",
+    "name": "Лукойл АЗС №16",
+    "brand": "Лукойл",
+    "address": "г. Белово, улица Ленина, 1/2",
+    "city": "Белово",
+    "regionId": "RU-KEM",
+    "coordinates": [
+      54.4268565,
+      86.3070838
+    ],
+    "distanceKm": 1.2,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-216768099",
+    "name": "Газпромнефть АЗС №10",
+    "brand": "Газпромнефть",
+    "address": "г. Белово, 32К-27",
+    "city": "Белово",
+    "regionId": "RU-KEM",
+    "coordinates": [
+      54.4058277,
+      86.2860077
+    ],
+    "distanceKm": 1.5,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-217343757",
+    "name": "Газпромнефть АЗС №13",
+    "brand": "Газпромнефть",
+    "address": "г. Белово, Путепроводная улица",
+    "city": "Белово",
+    "regionId": "RU-KEM",
+    "coordinates": [
+      54.4095786,
+      86.3238392
+    ],
+    "distanceKm": 1.7,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-217050890",
+    "name": "Газпромнефть АЗС №9",
+    "brand": "Газпромнефть",
+    "address": "г. Белово, улица Волошиной",
+    "city": "Белово",
+    "regionId": "RU-KEM",
+    "coordinates": [
+      54.4304085,
+      86.2755303
+    ],
+    "distanceKm": 2.2,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-217024308",
+    "name": "Газпромнефть АЗС №14",
+    "brand": "Газпромнефть",
+    "address": "г. Белово, улица Пушкина, 360/1",
+    "city": "Белово",
+    "regionId": "RU-KEM",
+    "coordinates": [
+      54.4122311,
+      86.333947
+    ],
+    "distanceKm": 2.3,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-217162948",
+    "name": "Газпромнефть АЗС №12",
+    "brand": "Газпромнефть",
+    "address": "г. Белово, 32К-27",
+    "city": "Белово",
+    "regionId": "RU-KEM",
+    "coordinates": [
+      54.4010863,
+      86.2747048
+    ],
+    "distanceKm": 2.4,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-216709425",
+    "name": "Газпромнефть АЗС №3",
+    "brand": "Газпромнефть",
+    "address": "г. Белово, Аэродромная улица, 20/1",
+    "city": "Белово",
+    "regionId": "RU-KEM",
+    "coordinates": [
+      54.439982,
+      86.308295
+    ],
+    "distanceKm": 2.6,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-216864027",
+    "name": "Газпромнефть АЗС №7",
+    "brand": "Газпромнефть",
+    "address": "г. Белово, Белово — Салаир",
+    "city": "Белово",
+    "regionId": "RU-KEM",
+    "coordinates": [
+      54.404622,
+      86.263854
+    ],
+    "distanceKm": 2.7,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-216706066",
+    "name": "Газпромнефть АЗС №5",
+    "brand": "Газпромнефть",
+    "address": "г. Белово, Аэродромная улица",
+    "city": "Белово",
+    "regionId": "RU-KEM",
+    "coordinates": [
+      54.4408753,
+      86.3095869
+    ],
+    "distanceKm": 2.8,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-216861052",
+    "name": "Газпромнефть АЗС №11",
+    "brand": "Газпромнефть",
+    "address": "г. Белово, Белово — Инской",
+    "city": "Белово",
+    "regionId": "RU-KEM",
+    "coordinates": [
+      54.4125908,
+      86.3473882
+    ],
+    "distanceKm": 3.1,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-216698918",
+    "name": "Газпромнефть АЗС №15",
+    "brand": "Газпромнефть",
+    "address": "г. Белово, 2-я Рабочая улица",
+    "city": "Белово",
+    "regionId": "RU-KEM",
+    "coordinates": [
+      54.4518206,
+      86.3192662
+    ],
+    "distanceKm": 4.1,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-216861331",
+    "name": "Газпромнефть АЗС №2",
+    "brand": "Газпромнефть",
+    "address": "г. Белово, Аэродромная улица",
+    "city": "Белово",
+    "regionId": "RU-KEM",
+    "coordinates": [
+      54.4571944,
+      86.3194954
+    ],
+    "distanceKm": 4.7,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-216822254",
+    "name": "Татнефть АЗС №1",
+    "brand": "Татнефть",
+    "address": "г. Белово, Аэродромная улица",
+    "city": "Белово",
+    "regionId": "RU-KEM",
+    "coordinates": [
+      54.4597723,
+      86.3182447
+    ],
+    "distanceKm": 4.9,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-216872779",
+    "name": "Татнефть АЗС №17",
+    "brand": "Татнефть",
+    "address": "г. Белово, улица Разина, 69",
+    "city": "Белово",
+    "regionId": "RU-KEM",
+    "coordinates": [
+      54.3832719,
+      86.3657245
+    ],
+    "distanceKm": 5.6,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-216621753",
+    "name": "Газпромнефть АЗС №6",
+    "brand": "Газпромнефть",
+    "address": "г. Белово, Секционная улица",
+    "city": "Белово",
+    "regionId": "RU-KEM",
+    "coordinates": [
+      54.3721752,
+      86.3519686
+    ],
+    "distanceKm": 6,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-214300424",
+    "name": "Лукойл АЗС №12",
+    "brand": "Лукойл",
+    "address": "г. Анжеро-Судженск, улица Пушкина",
+    "city": "Анжеро-Судженск",
+    "regionId": "RU-KEM",
+    "coordinates": [
+      56.0793776,
+      86.028922
+    ],
+    "distanceKm": 0.5,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-215427735",
+    "name": "Газпромнефть АЗС №2",
+    "brand": "Газпромнефть",
+    "address": "г. Анжеро-Судженск, улица Максима Горького",
+    "city": "Анжеро-Судженск",
+    "regionId": "RU-KEM",
+    "coordinates": [
+      56.0917423,
+      86.0179266
+    ],
+    "distanceKm": 1.3,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-216602664",
+    "name": "Газпромнефть АЗС №11",
+    "brand": "Газпромнефть",
+    "address": "г. Анжеро-Судженск, Станционная улица",
+    "city": "Анжеро-Судженск",
+    "regionId": "RU-KEM",
+    "coordinates": [
+      56.072206,
+      86.041098
+    ],
+    "distanceKm": 1.3,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-216705198",
+    "name": "Татнефть АЗС №5",
+    "brand": "Татнефть",
+    "address": "г. Анжеро-Судженск, Электрический переулок",
+    "city": "Анжеро-Судженск",
+    "regionId": "RU-KEM",
+    "coordinates": [
+      56.0853429,
+      86.0117617
+    ],
+    "distanceKm": 1.4,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-216857194",
+    "name": "Газпромнефть АЗС №7",
+    "brand": "Газпромнефть",
+    "address": "г. Анжеро-Судженск, Прокопьевская улица",
+    "city": "Анжеро-Судженск",
+    "regionId": "RU-KEM",
+    "coordinates": [
+      56.0759039,
+      86.0517024
+    ],
+    "distanceKm": 1.4,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-216604584",
+    "name": "Газпромнефть АЗС №8",
+    "brand": "Газпромнефть",
+    "address": "г. Анжеро-Судженск, улица Чапаева",
+    "city": "Анжеро-Судженск",
+    "regionId": "RU-KEM",
+    "coordinates": [
+      56.0812365,
+      86.0109472
+    ],
+    "distanceKm": 1.4,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-215020025",
+    "name": "Газпромнефть АЗС №3",
+    "brand": "Газпромнефть",
+    "address": "г. Анжеро-Судженск, Кубанская улица",
+    "city": "Анжеро-Судженск",
+    "regionId": "RU-KEM",
+    "coordinates": [
+      56.0964421,
+      86.0251458
+    ],
+    "distanceKm": 1.5,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-216592433",
+    "name": "Газпромнефть АЗС №4",
+    "brand": "Газпромнефть",
+    "address": "г. Анжеро-Судженск, улица Кемсеть",
+    "city": "Анжеро-Судженск",
+    "regionId": "RU-KEM",
+    "coordinates": [
+      56.0635589,
+      86.0111439
+    ],
+    "distanceKm": 2.6,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-215176682",
+    "name": "Татнефть АЗС №6",
+    "brand": "Татнефть",
+    "address": "г. Анжеро-Судженск, улица Кемсеть",
+    "city": "Анжеро-Судженск",
+    "regionId": "RU-KEM",
+    "coordinates": [
+      56.063824,
+      86.0064538
+    ],
+    "distanceKm": 2.7,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-214336699",
+    "name": "Газпромнефть АЗС №1",
+    "brand": "Газпромнефть",
+    "address": "г. Анжеро-Судженск, улица Матросова",
+    "city": "Анжеро-Судженск",
+    "regionId": "RU-KEM",
+    "coordinates": [
+      56.056675,
+      86.0217308
+    ],
+    "distanceKm": 3.1,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-216825413",
+    "name": "Газпромнефть АЗС №10",
+    "brand": "Газпромнефть",
+    "address": "г. Анжеро-Судженск, Анжеро-Судженск — Яя — Ижморский",
+    "city": "Анжеро-Судженск",
+    "regionId": "RU-KEM",
+    "coordinates": [
+      56.0907956,
+      86.0808321
+    ],
+    "distanceKm": 3.1,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-216535051",
+    "name": "Газпромнефть АЗС №9",
+    "brand": "Газпромнефть",
+    "address": "г. Анжеро-Судженск, улица Чередниченко",
+    "city": "Анжеро-Судженск",
+    "regionId": "RU-KEM",
+    "coordinates": [
+      56.1296158,
+      86.0363446
+    ],
+    "distanceKm": 5.2,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-217579139",
+    "name": "Газпромнефть АЗС №3",
+    "brand": "Газпромнефть",
+    "address": "г. Берёзовский, 32Н-458",
+    "city": "Берёзовский",
+    "regionId": "RU-KEM",
+    "coordinates": [
+      55.6647985,
+      86.2836671
+    ],
+    "distanceKm": 2.1,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-217529447",
+    "name": "Газпромнефть АЗС №2",
+    "brand": "Газпромнефть",
+    "address": "г. Берёзовский, улица Нижний Барзасс",
+    "city": "Берёзовский",
+    "regionId": "RU-KEM",
+    "coordinates": [
+      55.6449696,
+      86.2594122
+    ],
+    "distanceKm": 2.5,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-217509080",
+    "name": "Газпромнефть АЗС №4",
+    "brand": "Газпромнефть",
+    "address": "г. Берёзовский, Кемерово — Анжеро-Судженск",
+    "city": "Берёзовский",
+    "regionId": "RU-KEM",
+    "coordinates": [
+      55.6467684,
+      86.1922323
+    ],
+    "distanceKm": 4.2,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-217703001",
+    "name": "Газпромнефть АЗС №1",
+    "brand": "Газпромнефть",
+    "address": "г. Берёзовский, Пионерская улица, 52А",
+    "city": "Берёзовский",
+    "regionId": "RU-KEM",
+    "coordinates": [
+      55.6243782,
+      86.248053
+    ],
+    "distanceKm": 4.7,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-216878681",
+    "name": "Газпромнефть АЗС №9",
+    "brand": "Газпромнефть",
+    "address": "г. Мариинск, улица П.Осипенко",
+    "city": "Мариинск",
+    "regionId": "RU-KEM",
+    "coordinates": [
+      56.2179454,
+      87.7538285
+    ],
+    "distanceKm": 0.3,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-216614472",
+    "name": "Газпромнефть АЗС №8",
+    "brand": "Газпромнефть",
+    "address": "г. Мариинск, Вокзальная улица",
+    "city": "Мариинск",
+    "regionId": "RU-KEM",
+    "coordinates": [
+      56.2172282,
+      87.7622885
+    ],
+    "distanceKm": 0.8,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-216361935",
+    "name": "Газпромнефть АЗС №11",
+    "brand": "Газпромнефть",
+    "address": "г. Мариинск, улица Фрунзе",
+    "city": "Мариинск",
+    "regionId": "RU-KEM",
+    "coordinates": [
+      56.2178117,
+      87.765463
+    ],
+    "distanceKm": 1,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-216625833",
+    "name": "Газпромнефть АЗС №5",
+    "brand": "Газпромнефть",
+    "address": "г. Мариинск, улица С.Лазо",
+    "city": "Мариинск",
+    "regionId": "RU-KEM",
+    "coordinates": [
+      56.2230534,
+      87.7656744
+    ],
+    "distanceKm": 1.2,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-216461759",
+    "name": "Газпромнефть АЗС №4",
+    "brand": "Газпромнефть",
+    "address": "г. Мариинск, Томск — Мариинск",
+    "city": "Мариинск",
+    "regionId": "RU-KEM",
+    "coordinates": [
+      56.2272545,
+      87.7355102
+    ],
+    "distanceKm": 1.5,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-214321026",
+    "name": "Газпромнефть АЗС №10",
+    "brand": "Газпромнефть",
+    "address": "г. Мариинск, Загородная улица",
+    "city": "Мариинск",
+    "regionId": "RU-KEM",
+    "coordinates": [
+      56.2255666,
+      87.7692028
+    ],
+    "distanceKm": 1.5,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-216671186",
+    "name": "Газпромнефть АЗС №3",
+    "brand": "Газпромнефть",
+    "address": "г. Мариинск, Перевалочная улица",
+    "city": "Мариинск",
+    "regionId": "RU-KEM",
+    "coordinates": [
+      56.2014795,
+      87.7197432
+    ],
+    "distanceKm": 2.5,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-214406495",
+    "name": "Газпромнефть АЗС №1",
+    "brand": "Газпромнефть",
+    "address": "г. Мариинск, улица 50 лет Октября, 78В",
+    "city": "Мариинск",
+    "regionId": "RU-KEM",
+    "coordinates": [
+      56.2011671,
+      87.7147393
+    ],
+    "distanceKm": 2.8,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-216724713",
+    "name": "Газпромнефть АЗС №2",
+    "brand": "Газпромнефть",
+    "address": "г. Мариинск, улица Котовского, 21",
+    "city": "Мариинск",
+    "regionId": "RU-KEM",
+    "coordinates": [
+      56.1961508,
+      87.7059057
+    ],
+    "distanceKm": 3.6,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-215786815",
+    "name": "Газпромнефть АЗС №7",
+    "brand": "Газпромнефть",
+    "address": "г. Мариинск, улица Котовского",
+    "city": "Мариинск",
+    "regionId": "RU-KEM",
+    "coordinates": [
+      56.1900072,
+      87.7018849
+    ],
+    "distanceKm": 4.2,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-216693155",
+    "name": "Татнефть АЗС №6",
+    "brand": "Татнефть",
+    "address": "г. Мариинск, улица Котовского",
+    "city": "Мариинск",
+    "regionId": "RU-KEM",
+    "coordinates": [
+      56.1747678,
+      87.6978745
+    ],
+    "distanceKm": 5.7,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-217446978",
+    "name": "Газпромнефть АЗС №5",
+    "brand": "Газпромнефть",
+    "address": "г. Осинники, улица Кирова",
+    "city": "Осинники",
+    "regionId": "RU-KEM",
+    "coordinates": [
+      53.6165559,
+      87.3277363
+    ],
+    "distanceKm": 0.4,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-217233908",
+    "name": "Газпромнефть АЗС №2",
+    "brand": "Газпромнефть",
+    "address": "г. Осинники, Магистральный проезд",
+    "city": "Осинники",
+    "regionId": "RU-KEM",
+    "coordinates": [
+      53.6109768,
+      87.327535
+    ],
+    "distanceKm": 0.7,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-217627242",
+    "name": "Лукойл АЗС №4",
+    "brand": "Лукойл",
+    "address": "г. Осинники, Магистральный проезд",
+    "city": "Осинники",
+    "regionId": "RU-KEM",
+    "coordinates": [
+      53.6113285,
+      87.3274521
+    ],
+    "distanceKm": 0.7,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-217254128",
+    "name": "Газпромнефть АЗС №1",
+    "brand": "Газпромнефть",
+    "address": "г. Осинники, Магистральный проезд",
+    "city": "Осинники",
+    "regionId": "RU-KEM",
+    "coordinates": [
+      53.609861,
+      87.327429
+    ],
+    "distanceKm": 0.9,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-217413450",
+    "name": "Газпромнефть АЗС №3",
+    "brand": "Газпромнефть",
+    "address": "г. Осинники, улица Революции",
+    "city": "Осинники",
+    "regionId": "RU-KEM",
+    "coordinates": [
+      53.6017988,
+      87.3311049
+    ],
+    "distanceKm": 1.7,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-218512603",
+    "name": "Газпромнефть АЗС №2",
+    "brand": "Газпромнефть",
+    "address": "г. Мыски, Олимпийская улица",
+    "city": "Мыски",
+    "regionId": "RU-KEM",
+    "coordinates": [
+      53.7145842,
+      87.8069835
+    ],
+    "distanceKm": 1.7,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-218100005",
+    "name": "Газпромнефть АЗС №1",
+    "brand": "Газпромнефть",
+    "address": "г. Мыски, Дорожная улица",
+    "city": "Мыски",
+    "regionId": "RU-KEM",
+    "coordinates": [
+      53.718378,
+      87.7888202
+    ],
+    "distanceKm": 2.7,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-217159067",
+    "name": "Газпромнефть АЗС №2",
+    "brand": "Газпромнефть",
+    "address": "г. Топки, Горная улица, 23",
+    "city": "Топки",
+    "regionId": "RU-KEM",
+    "coordinates": [
+      55.284981,
+      85.6490025
+    ],
+    "distanceKm": 2.1,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-218426408",
+    "name": "Газпромнефть АЗС №3",
+    "brand": "Газпромнефть",
+    "address": "г. Топки, Подъезд к г. Топки",
+    "city": "Топки",
+    "regionId": "RU-KEM",
+    "coordinates": [
+      55.2839301,
+      85.6497209
+    ],
+    "distanceKm": 2.1,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-216816847",
+    "name": "Газпромнефть АЗС №1",
+    "brand": "Газпромнефть",
+    "address": "г. Топки, 32К-460",
+    "city": "Топки",
+    "regionId": "RU-KEM",
+    "coordinates": [
+      55.2949444,
+      85.6781722
+    ],
+    "distanceKm": 4.1,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-216614043",
+    "name": "Газпромнефть АЗС №6",
+    "brand": "Газпромнефть",
+    "address": "г. Полысаево, улица Крупской",
+    "city": "Полысаево",
+    "regionId": "RU-KEM",
+    "coordinates": [
+      54.5920983,
+      86.2900307
+    ],
+    "distanceKm": 1,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-215699253",
+    "name": "Татнефть АЗС №8",
+    "brand": "Татнефть",
+    "address": "г. Полысаево, улица Крупской, 152",
+    "city": "Полысаево",
+    "regionId": "RU-KEM",
+    "coordinates": [
+      54.6152891,
+      86.2693063
+    ],
+    "distanceKm": 1.9,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-215686009",
+    "name": "Газпромнефть АЗС №3",
+    "brand": "Газпромнефть",
+    "address": "г. Полысаево, Кемерово — Новокузнецк",
+    "city": "Полысаево",
+    "regionId": "RU-KEM",
+    "coordinates": [
+      54.6184178,
+      86.273601
+    ],
+    "distanceKm": 2.1,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-215692512",
+    "name": "Газпромнефть АЗС №4",
+    "brand": "Газпромнефть",
+    "address": "г. Полысаево, 32К-449",
+    "city": "Полысаево",
+    "regionId": "RU-KEM",
+    "coordinates": [
+      54.6212715,
+      86.2663732
+    ],
+    "distanceKm": 2.6,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-218897240",
+    "name": "Газпромнефть АЗС №7",
+    "brand": "Газпромнефть",
+    "address": "г. Полысаево, 32К-449",
+    "city": "Полысаево",
+    "regionId": "RU-KEM",
+    "coordinates": [
+      54.6387274,
+      86.2488448
+    ],
+    "distanceKm": 4.8,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-216143114",
+    "name": "Газпромнефть АЗС №5",
+    "brand": "Газпромнефть",
+    "address": "г. Полысаево, Кемерово — Новокузнецк",
+    "city": "Полысаево",
+    "regionId": "RU-KEM",
+    "coordinates": [
+      54.6422995,
+      86.2559366
+    ],
+    "distanceKm": 5,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-217210179",
+    "name": "Газпромнефть АЗС №1",
+    "brand": "Газпромнефть",
+    "address": "г. Тайга, Интернациональная улица",
+    "city": "Тайга",
+    "regionId": "RU-KEM",
+    "coordinates": [
+      56.0622006,
+      85.6494003
+    ],
+    "distanceKm": 2.1,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-216749614",
+    "name": "Газпромнефть АЗС №2",
+    "brand": "Газпромнефть",
+    "address": "г. Гурьевск, улица Мичурина, 2",
+    "city": "Гурьевск",
+    "regionId": "RU-KEM",
+    "coordinates": [
+      54.2948354,
+      85.9531896
+    ],
+    "distanceKm": 1.8,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-216829591",
+    "name": "Газпромнефть АЗС №4",
+    "brand": "Газпромнефть",
+    "address": "г. Гурьевск, улица Шевченко",
+    "city": "Гурьевск",
+    "regionId": "RU-KEM",
+    "coordinates": [
+      54.2896913,
+      85.9733827
+    ],
+    "distanceKm": 2.7,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-216731576",
+    "name": "Газпромнефть АЗС №1",
+    "brand": "Газпромнефть",
+    "address": "г. Гурьевск, Гурьевск — Урск",
+    "city": "Гурьевск",
+    "regionId": "RU-KEM",
+    "coordinates": [
+      54.3108832,
+      85.9412973
+    ],
+    "distanceKm": 3.1,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-217079796",
+    "name": "Газпромнефть АЗС №3",
+    "brand": "Газпромнефть",
+    "address": "г. Гурьевск, переулок Нефтяников, 2",
+    "city": "Гурьевск",
+    "regionId": "RU-KEM",
+    "coordinates": [
+      54.2864956,
+      85.9941125
+    ],
+    "distanceKm": 4,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-217872417",
+    "name": "ОПТИ АЗС №4",
+    "brand": "ОПТИ",
+    "address": "г. Таштагол, улица Нестерова",
+    "city": "Таштагол",
+    "regionId": "RU-KEM",
+    "coordinates": [
+      52.763091,
+      87.8639345
+    ],
+    "distanceKm": 0.4,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-217721856",
+    "name": "Татнефть АЗС №3",
+    "brand": "Татнефть",
+    "address": "г. Таштагол, улица М.Горького, 2А",
+    "city": "Таштагол",
+    "regionId": "RU-KEM",
+    "coordinates": [
+      52.7620144,
+      87.8679651
+    ],
+    "distanceKm": 0.5,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-217841478",
+    "name": "Газпромнефть АЗС №2",
+    "brand": "Газпромнефть",
+    "address": "г. Таштагол, улица Островского, 1",
+    "city": "Таштагол",
+    "regionId": "RU-KEM",
+    "coordinates": [
+      52.7588095,
+      87.861762
+    ],
+    "distanceKm": 0.9,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-218203764",
+    "name": "Лукойл АЗС №5",
+    "brand": "Лукойл",
+    "address": "г. Таштагол, улица Поспелова, 30",
+    "city": "Таштагол",
+    "regionId": "RU-KEM",
+    "coordinates": [
+      52.7669667,
+      87.8510447
+    ],
+    "distanceKm": 1.1,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-218266515",
+    "name": "ОПТИ АЗС №1",
+    "brand": "ОПТИ",
+    "address": "г. Таштагол, улица Левитана, 60",
+    "city": "Таштагол",
+    "regionId": "RU-KEM",
+    "coordinates": [
+      52.8015199,
+      87.8526683
+    ],
+    "distanceKm": 4,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-216224567",
+    "name": "Татнефть АЗС №1",
+    "brand": "Татнефть",
+    "address": "г. Калтан, Шуштепская улица, 10А",
+    "city": "Калтан",
+    "regionId": "RU-KEM",
+    "coordinates": [
+      53.5334333,
+      87.2704905
+    ],
+    "distanceKm": 1.9,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-216749542",
+    "name": "Газпромнефть АЗС №1",
+    "brand": "Газпромнефть",
+    "address": "г. Салаир, Белово — Салаир",
+    "city": "Салаир",
+    "regionId": "RU-KEM",
+    "coordinates": [
+      54.2375034,
+      85.8130513
+    ],
+    "distanceKm": 1,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  }
+]

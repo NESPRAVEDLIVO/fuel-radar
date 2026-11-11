@@ -1,0 +1,1810 @@
+[
+  {
+    "id": "nom-199192895",
+    "name": "Лукойл АЗС №38",
+    "brand": "Лукойл",
+    "address": "г. Киров, Хлебозаводской проезд, 9/1",
+    "city": "Киров",
+    "regionId": "RU-KIR",
+    "coordinates": [
+      58.5983072,
+      49.6417143
+    ],
+    "distanceKm": 0.5,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-198892081",
+    "name": "Лукойл АЗС №50",
+    "brand": "Лукойл",
+    "address": "г. Киров, Московская улица, 89",
+    "city": "Киров",
+    "regionId": "RU-KIR",
+    "coordinates": [
+      58.6034848,
+      49.6439834
+    ],
+    "distanceKm": 0.5,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-198904333",
+    "name": "Лукойл АЗС №48",
+    "brand": "Лукойл",
+    "address": "г. Киров, Сельскохозяйственный проезд, 14",
+    "city": "Киров",
+    "regionId": "RU-KIR",
+    "coordinates": [
+      58.6058417,
+      49.6383193
+    ],
+    "distanceKm": 0.9,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-199353503",
+    "name": "Движение АЗС №9",
+    "brand": "Движение",
+    "address": "г. Киров, Московская улица, 106В",
+    "city": "Киров",
+    "regionId": "RU-KIR",
+    "coordinates": [
+      58.6025636,
+      49.6274841
+    ],
+    "distanceKm": 1.3,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-198912360",
+    "name": "IRBIS АЗС №43",
+    "brand": "IRBIS",
+    "address": "г. Киров, улица Воровского, 107А",
+    "city": "Киров",
+    "regionId": "RU-KIR",
+    "coordinates": [
+      58.5937466,
+      49.6289597
+    ],
+    "distanceKm": 1.4,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-199360232",
+    "name": "Лукойл АЗС №3",
+    "brand": "Лукойл",
+    "address": "г. Киров, Солнечная улица, 9",
+    "city": "Киров",
+    "regionId": "RU-KIR",
+    "coordinates": [
+      58.597875,
+      49.6238437
+    ],
+    "distanceKm": 1.5,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-199360506",
+    "name": "Лукойл АЗС №36",
+    "brand": "Лукойл",
+    "address": "г. Киров, улица Воровского",
+    "city": "Киров",
+    "regionId": "RU-KIR",
+    "coordinates": [
+      58.5959994,
+      49.6209461
+    ],
+    "distanceKm": 1.7,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-199476687",
+    "name": "Лукойл АЗС №33",
+    "brand": "Лукойл",
+    "address": "г. Киров, Московская улица",
+    "city": "Киров",
+    "regionId": "RU-KIR",
+    "coordinates": [
+      58.6033077,
+      49.6193358
+    ],
+    "distanceKm": 1.8,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-198895354",
+    "name": "Лукойл АЗС №4",
+    "brand": "Лукойл",
+    "address": "г. Киров, улица Лепсе",
+    "city": "Киров",
+    "regionId": "RU-KIR",
+    "coordinates": [
+      58.6141606,
+      49.6275233
+    ],
+    "distanceKm": 2,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-198883138",
+    "name": "Лукойл АЗС №32",
+    "brand": "Лукойл",
+    "address": "г. Киров, Владимирская улица, 1",
+    "city": "Киров",
+    "regionId": "RU-KIR",
+    "coordinates": [
+      58.619169,
+      49.6574337
+    ],
+    "distanceKm": 2.2,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-199316817",
+    "name": "Лукойл АЗС №18",
+    "brand": "Лукойл",
+    "address": "г. Киров, улица Лепсе, 25А",
+    "city": "Киров",
+    "regionId": "RU-KIR",
+    "coordinates": [
+      58.6187601,
+      49.6320131
+    ],
+    "distanceKm": 2.3,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-199034750",
+    "name": "Движение АЗС №11",
+    "brand": "Движение",
+    "address": "г. Киров, улица Лепсе, 23А",
+    "city": "Киров",
+    "regionId": "RU-KIR",
+    "coordinates": [
+      58.6193697,
+      49.6326994
+    ],
+    "distanceKm": 2.4,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-199160577",
+    "name": "Лукойл АЗС №1",
+    "brand": "Лукойл",
+    "address": "г. Киров, улица Ленина",
+    "city": "Киров",
+    "regionId": "RU-KIR",
+    "coordinates": [
+      58.5856452,
+      49.6833466
+    ],
+    "distanceKm": 2.5,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-198975972",
+    "name": "Лукойл АЗС №45",
+    "brand": "Лукойл",
+    "address": "г. Киров, улица Северное Кольцо",
+    "city": "Киров",
+    "regionId": "RU-KIR",
+    "coordinates": [
+      58.6236907,
+      49.660758
+    ],
+    "distanceKm": 2.7,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-199726018",
+    "name": "Лукойл АЗС №10",
+    "brand": "Лукойл",
+    "address": "г. Киров, Автотранспортный переулок, 4",
+    "city": "Киров",
+    "regionId": "RU-KIR",
+    "coordinates": [
+      58.5757484,
+      49.665194
+    ],
+    "distanceKm": 2.8,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-199498605",
+    "name": "Лукойл АЗС №12",
+    "brand": "Лукойл",
+    "address": "г. Киров, Производственная улица, 26Ж",
+    "city": "Киров",
+    "regionId": "RU-KIR",
+    "coordinates": [
+      58.5848712,
+      49.6122255
+    ],
+    "distanceKm": 2.8,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-199691404",
+    "name": "Лукойл АЗС №21",
+    "brand": "Лукойл",
+    "address": "г. Киров, Автотранспортный переулок",
+    "city": "Киров",
+    "regionId": "RU-KIR",
+    "coordinates": [
+      58.5761624,
+      49.666809
+    ],
+    "distanceKm": 2.8,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-198903830",
+    "name": "Лукойл АЗС №35",
+    "brand": "Лукойл",
+    "address": "г. Киров, Солнечный проезд",
+    "city": "Киров",
+    "regionId": "RU-KIR",
+    "coordinates": [
+      58.5852925,
+      49.609778
+    ],
+    "distanceKm": 2.8,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-199018822",
+    "name": "Движение АЗС №22",
+    "brand": "Движение",
+    "address": "г. Киров, Производственная улица",
+    "city": "Киров",
+    "regionId": "RU-KIR",
+    "coordinates": [
+      58.5834073,
+      49.6090515
+    ],
+    "distanceKm": 3,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-198894862",
+    "name": "Лукойл АЗС №34",
+    "brand": "Лукойл",
+    "address": "г. Киров, Производственная улица, 28/4",
+    "city": "Киров",
+    "regionId": "RU-KIR",
+    "coordinates": [
+      58.5829055,
+      49.6104765
+    ],
+    "distanceKm": 3,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-199507661",
+    "name": "Лукойл АЗС №23",
+    "brand": "Лукойл",
+    "address": "г. Киров, улица Ломоносова, 1А",
+    "city": "Киров",
+    "regionId": "RU-KIR",
+    "coordinates": [
+      58.6129735,
+      49.6011488
+    ],
+    "distanceKm": 3.2,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-199318660",
+    "name": "Лукойл АЗС №8",
+    "brand": "Лукойл",
+    "address": "г. Киров, Производственная улица, 25",
+    "city": "Киров",
+    "regionId": "RU-KIR",
+    "coordinates": [
+      58.5791302,
+      49.6083767
+    ],
+    "distanceKm": 3.3,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-198925493",
+    "name": "Лукойл АЗС №14",
+    "brand": "Лукойл",
+    "address": "г. Киров, Заводская улица, 9З",
+    "city": "Киров",
+    "regionId": "RU-KIR",
+    "coordinates": [
+      58.6267565,
+      49.6761096
+    ],
+    "distanceKm": 3.3,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-198880390",
+    "name": "Движение АЗС №24",
+    "brand": "Движение",
+    "address": "г. Киров, улица Ломоносова, 1",
+    "city": "Киров",
+    "regionId": "RU-KIR",
+    "coordinates": [
+      58.6136208,
+      49.6001507
+    ],
+    "distanceKm": 3.3,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-198872439",
+    "name": "Газпром АЗС №25",
+    "brand": "Газпром",
+    "address": "г. Киров, улица Металлистов, 9",
+    "city": "Киров",
+    "regionId": "RU-KIR",
+    "coordinates": [
+      58.6164159,
+      49.601796
+    ],
+    "distanceKm": 3.3,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-423187426",
+    "name": "IRBIS АЗС №28",
+    "brand": "IRBIS",
+    "address": "г. Киров, Луганская улица, 53 к3",
+    "city": "Киров",
+    "regionId": "RU-KIR",
+    "coordinates": [
+      58.6135138,
+      49.596743
+    ],
+    "distanceKm": 3.4,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-200297301",
+    "name": "Лукойл АЗС №47",
+    "brand": "Лукойл",
+    "address": "г. Киров, улица Щорса, 62/1",
+    "city": "Киров",
+    "regionId": "RU-KIR",
+    "coordinates": [
+      58.5771745,
+      49.6057846
+    ],
+    "distanceKm": 3.6,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-199372635",
+    "name": "Лукойл АЗС №40",
+    "brand": "Лукойл",
+    "address": "г. Киров, Шоломовская слобода",
+    "city": "Киров",
+    "regionId": "RU-KIR",
+    "coordinates": [
+      58.6011543,
+      49.5823976
+    ],
+    "distanceKm": 3.9,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-199201932",
+    "name": "Движение АЗС №6",
+    "brand": "Движение",
+    "address": "г. Киров, улица Ленина, 196",
+    "city": "Киров",
+    "regionId": "RU-KIR",
+    "coordinates": [
+      58.5696807,
+      49.6858471
+    ],
+    "distanceKm": 4,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-198875421",
+    "name": "Движение АЗС №37",
+    "brand": "Движение",
+    "address": "г. Киров, Весенняя улица, 47З",
+    "city": "Киров",
+    "regionId": "RU-KIR",
+    "coordinates": [
+      58.6281738,
+      49.6058846
+    ],
+    "distanceKm": 4,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-198863557",
+    "name": "Движение АЗС №42",
+    "brand": "Движение",
+    "address": "г. Киров, Московская улица, 174",
+    "city": "Киров",
+    "regionId": "RU-KIR",
+    "coordinates": [
+      58.5989175,
+      49.580478
+    ],
+    "distanceKm": 4,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-198872518",
+    "name": "Лукойл АЗС №29",
+    "brand": "Лукойл",
+    "address": "г. Киров, Московская улица, 176",
+    "city": "Киров",
+    "regionId": "RU-KIR",
+    "coordinates": [
+      58.5983489,
+      49.5793012
+    ],
+    "distanceKm": 4.1,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-198892558",
+    "name": "Лукойл АЗС №41",
+    "brand": "Лукойл",
+    "address": "г. Киров, Московская улица, 178ГЗ",
+    "city": "Киров",
+    "regionId": "RU-KIR",
+    "coordinates": [
+      58.5977964,
+      49.5772755
+    ],
+    "distanceKm": 4.2,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-199541037",
+    "name": "Лукойл АЗС №26",
+    "brand": "Лукойл",
+    "address": "г. Киров, улица Щорса",
+    "city": "Киров",
+    "regionId": "RU-KIR",
+    "coordinates": [
+      58.5778834,
+      49.5841192
+    ],
+    "distanceKm": 4.5,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-199038124",
+    "name": "Движение АЗС №49",
+    "brand": "Движение",
+    "address": "г. Киров, улица Щорса, 68А",
+    "city": "Киров",
+    "regionId": "RU-KIR",
+    "coordinates": [
+      58.5771147,
+      49.5847739
+    ],
+    "distanceKm": 4.6,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-198984937",
+    "name": "Лукойл АЗС №27",
+    "brand": "Лукойл",
+    "address": "г. Киров, улица Щорса, 64Б",
+    "city": "Киров",
+    "regionId": "RU-KIR",
+    "coordinates": [
+      58.5731614,
+      49.5786094
+    ],
+    "distanceKm": 5.1,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-198885922",
+    "name": "Лукойл АЗС №31",
+    "brand": "Лукойл",
+    "address": "г. Киров, Проезжая улица, 15",
+    "city": "Киров",
+    "regionId": "RU-KIR",
+    "coordinates": [
+      58.6171334,
+      49.7371895
+    ],
+    "distanceKm": 5.4,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-199188547",
+    "name": "Движение АЗС №5",
+    "brand": "Движение",
+    "address": "г. Киров, Проезжая улица, 4",
+    "city": "Киров",
+    "regionId": "RU-KIR",
+    "coordinates": [
+      58.6162993,
+      49.7391932
+    ],
+    "distanceKm": 5.5,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-198888328",
+    "name": "Лукойл АЗС №13",
+    "brand": "Лукойл",
+    "address": "г. Киров, улица Дзержинского, 81А",
+    "city": "Киров",
+    "regionId": "RU-KIR",
+    "coordinates": [
+      58.640597,
+      49.591051
+    ],
+    "distanceKm": 5.7,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-199740607",
+    "name": "Движение АЗС №44",
+    "brand": "Движение",
+    "address": "г. Киров, улица Дзержинского, 104Б",
+    "city": "Киров",
+    "regionId": "RU-KIR",
+    "coordinates": [
+      58.6401156,
+      49.5888937
+    ],
+    "distanceKm": 5.7,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-198945365",
+    "name": "Лукойл АЗС №16",
+    "brand": "Лукойл",
+    "address": "г. Киров, улица Дзержинского, 104В",
+    "city": "Киров",
+    "regionId": "RU-KIR",
+    "coordinates": [
+      58.6429282,
+      49.5888565
+    ],
+    "distanceKm": 5.9,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-199268572",
+    "name": "Лукойл АЗС №2",
+    "brand": "Лукойл",
+    "address": "г. Киров, улица Павла Корчагина",
+    "city": "Киров",
+    "regionId": "RU-KIR",
+    "coordinates": [
+      58.6448264,
+      49.7126265
+    ],
+    "distanceKm": 6.2,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-198884280",
+    "name": "Лукойл АЗС №17",
+    "brand": "Лукойл",
+    "address": "г. Киров, улица Павла Корчагина, 88А",
+    "city": "Киров",
+    "regionId": "RU-KIR",
+    "coordinates": [
+      58.6478651,
+      49.7127569
+    ],
+    "distanceKm": 6.4,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-199168905",
+    "name": "Движение АЗС №7",
+    "brand": "Движение",
+    "address": "г. Киров, Проезжая улица, 52",
+    "city": "Киров",
+    "regionId": "RU-KIR",
+    "coordinates": [
+      58.6166217,
+      49.767511
+    ],
+    "distanceKm": 7.1,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-199486430",
+    "name": "Лукойл АЗС №19",
+    "brand": "Лукойл",
+    "address": "г. Киров, улица Павла Корчагина, 242",
+    "city": "Киров",
+    "regionId": "RU-KIR",
+    "coordinates": [
+      58.6711602,
+      49.6664391
+    ],
+    "distanceKm": 8,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-199743518",
+    "name": "Лукойл АЗС №30",
+    "brand": "Лукойл",
+    "address": "г. Киров, Р-243",
+    "city": "Киров",
+    "regionId": "RU-KIR",
+    "coordinates": [
+      58.6764789,
+      49.659862
+    ],
+    "distanceKm": 8.5,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-198885639",
+    "name": "Лукойл АЗС №20",
+    "brand": "Лукойл",
+    "address": "г. Киров, улица Павла Корчагина, 260",
+    "city": "Киров",
+    "regionId": "RU-KIR",
+    "coordinates": [
+      58.6774998,
+      49.6589423
+    ],
+    "distanceKm": 8.6,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-199150765",
+    "name": "Движение АЗС №5",
+    "brand": "Движение",
+    "address": "г. Кирово-Чепецк, Заводская улица, 1",
+    "city": "Кирово-Чепецк",
+    "regionId": "RU-KIR",
+    "coordinates": [
+      58.5571022,
+      50.0145912
+    ],
+    "distanceKm": 0.8,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-199185215",
+    "name": "Лукойл АЗС №3",
+    "brand": "Лукойл",
+    "address": "г. Кирово-Чепецк, Заводская улица",
+    "city": "Кирово-Чепецк",
+    "regionId": "RU-KIR",
+    "coordinates": [
+      58.5560533,
+      50.0033307
+    ],
+    "distanceKm": 1,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-199358466",
+    "name": "Движение АЗС №6",
+    "brand": "Движение",
+    "address": "г. Кирово-Чепецк, улица Братьев Васнецовых, 27",
+    "city": "Кирово-Чепецк",
+    "regionId": "RU-KIR",
+    "coordinates": [
+      58.5403862,
+      50.0475988
+    ],
+    "distanceKm": 2.1,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-202039239",
+    "name": "Лукойл АЗС №2",
+    "brand": "Лукойл",
+    "address": "г. Кирово-Чепецк, 33Р-013",
+    "city": "Кирово-Чепецк",
+    "regionId": "RU-KIR",
+    "coordinates": [
+      58.5301153,
+      50.0157139
+    ],
+    "distanceKm": 2.2,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-199369557",
+    "name": "Движение АЗС №7",
+    "brand": "Движение",
+    "address": "г. Кирово-Чепецк, улица Мелиораторов",
+    "city": "Кирово-Чепецк",
+    "regionId": "RU-KIR",
+    "coordinates": [
+      58.5230754,
+      49.9895184
+    ],
+    "distanceKm": 3.4,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-422670242",
+    "name": "Лукойл АЗС №1",
+    "brand": "Лукойл",
+    "address": "г. Кирово-Чепецк, Производственная улица",
+    "city": "Кирово-Чепецк",
+    "regionId": "RU-KIR",
+    "coordinates": [
+      58.5235752,
+      49.9768743
+    ],
+    "distanceKm": 3.7,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-199348913",
+    "name": "Лукойл АЗС №4",
+    "brand": "Лукойл",
+    "address": "г. Кирово-Чепецк, 33Р-013",
+    "city": "Кирово-Чепецк",
+    "regionId": "RU-KIR",
+    "coordinates": [
+      58.5175371,
+      49.9758692
+    ],
+    "distanceKm": 4.3,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-196812232",
+    "name": "Лукойл АЗС №3",
+    "brand": "Лукойл",
+    "address": "г. Вятские Поляны, улица Крупской",
+    "city": "Вятские Поляны",
+    "regionId": "RU-KIR",
+    "coordinates": [
+      56.2320055,
+      51.05819
+    ],
+    "distanceKm": 1.6,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-198915092",
+    "name": "Лукойл АЗС №7",
+    "brand": "Лукойл",
+    "address": "г. Вятские Поляны, Советская улица",
+    "city": "Вятские Поляны",
+    "regionId": "RU-KIR",
+    "coordinates": [
+      56.2087681,
+      51.0916161
+    ],
+    "distanceKm": 1.8,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-198139872",
+    "name": "Движение АЗС №8",
+    "brand": "Движение",
+    "address": "г. Вятские Поляны, Советская улица",
+    "city": "Вятские Поляны",
+    "regionId": "RU-KIR",
+    "coordinates": [
+      56.2084177,
+      51.0907003
+    ],
+    "distanceKm": 1.8,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-197438404",
+    "name": "Лукойл АЗС №2",
+    "brand": "Лукойл",
+    "address": "г. Вятские Поляны, улица Тойменка",
+    "city": "Вятские Поляны",
+    "regionId": "RU-KIR",
+    "coordinates": [
+      56.2368959,
+      51.0483923
+    ],
+    "distanceKm": 2.4,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-196810642",
+    "name": "Лукойл АЗС №4",
+    "brand": "Лукойл",
+    "address": "г. Вятские Поляны, Базовая улица, 1",
+    "city": "Вятские Поляны",
+    "regionId": "RU-KIR",
+    "coordinates": [
+      56.2102429,
+      51.030911
+    ],
+    "distanceKm": 2.5,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-198960467",
+    "name": "Лукойл АЗС №5",
+    "brand": "Лукойл",
+    "address": "г. Вятские Поляны, Базовая улица",
+    "city": "Вятские Поляны",
+    "regionId": "RU-KIR",
+    "coordinates": [
+      56.2125352,
+      51.0303817
+    ],
+    "distanceKm": 2.5,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-198911196",
+    "name": "Лукойл АЗС №1",
+    "brand": "Лукойл",
+    "address": "г. Вятские Поляны, Центральная улица",
+    "city": "Вятские Поляны",
+    "regionId": "RU-KIR",
+    "coordinates": [
+      56.2392846,
+      51.0343371
+    ],
+    "distanceKm": 3.1,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-198902795",
+    "name": "Лукойл АЗС №9",
+    "brand": "Лукойл",
+    "address": "г. Вятские Поляны, 33К-009",
+    "city": "Вятские Поляны",
+    "regionId": "RU-KIR",
+    "coordinates": [
+      56.1998295,
+      51.0055479
+    ],
+    "distanceKm": 4.4,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-199319415",
+    "name": "Движение АЗС №1",
+    "brand": "Движение",
+    "address": "г. Слободской, Вятский тракт",
+    "city": "Слободской",
+    "regionId": "RU-KIR",
+    "coordinates": [
+      58.7256931,
+      50.1597638
+    ],
+    "distanceKm": 0.2,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-199339847",
+    "name": "Лукойл АЗС №2",
+    "brand": "Лукойл",
+    "address": "г. Слободской, Красноармейская улица, 151",
+    "city": "Слободской",
+    "regionId": "RU-KIR",
+    "coordinates": [
+      58.7185527,
+      50.1757405
+    ],
+    "distanceKm": 1,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-202056470",
+    "name": "Движение АЗС №3",
+    "brand": "Движение",
+    "address": "г. Слободской, Советская улица, 137",
+    "city": "Слободской",
+    "regionId": "RU-KIR",
+    "coordinates": [
+      58.7138191,
+      50.193665
+    ],
+    "distanceKm": 2.2,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-197318242",
+    "name": "Лукойл АЗС №4",
+    "brand": "Лукойл",
+    "address": "г. Слободской, Шестаковская улица",
+    "city": "Слободской",
+    "regionId": "RU-KIR",
+    "coordinates": [
+      58.7494847,
+      50.1722762
+    ],
+    "distanceKm": 2.9,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-198928856",
+    "name": "Лукойл АЗС №1",
+    "brand": "Лукойл",
+    "address": "г. Котельнич, Даровская улица, 1",
+    "city": "Котельнич",
+    "regionId": "RU-KIR",
+    "coordinates": [
+      58.3085547,
+      48.3163671
+    ],
+    "distanceKm": 1.4,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-199325637",
+    "name": "Движение АЗС №2",
+    "brand": "Движение",
+    "address": "г. Котельнич, улица Победы, 82",
+    "city": "Котельнич",
+    "regionId": "RU-KIR",
+    "coordinates": [
+      58.2853279,
+      48.3064815
+    ],
+    "distanceKm": 2.3,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-198970129",
+    "name": "Движение АЗС №5",
+    "brand": "Движение",
+    "address": "г. Котельнич, Р-243",
+    "city": "Котельнич",
+    "regionId": "RU-KIR",
+    "coordinates": [
+      58.3225672,
+      48.268741
+    ],
+    "distanceKm": 4.5,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-203199723",
+    "name": "Лукойл АЗС №4",
+    "brand": "Лукойл",
+    "address": "г. Котельнич, Р-243",
+    "city": "Котельнич",
+    "regionId": "RU-KIR",
+    "coordinates": [
+      58.3294685,
+      48.2680957
+    ],
+    "distanceKm": 5,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-198006619",
+    "name": "Движение АЗС №3",
+    "brand": "Движение",
+    "address": "г. Омутнинск, Дорожная улица",
+    "city": "Омутнинск",
+    "regionId": "RU-KIR",
+    "coordinates": [
+      58.6892111,
+      52.1892694
+    ],
+    "distanceKm": 2.5,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-206164892",
+    "name": "Движение АЗС №2",
+    "brand": "Движение",
+    "address": "г. Омутнинск, Р-243",
+    "city": "Омутнинск",
+    "regionId": "RU-KIR",
+    "coordinates": [
+      58.6856511,
+      52.1484326
+    ],
+    "distanceKm": 2.9,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-198007024",
+    "name": "Лукойл АЗС №1",
+    "brand": "Лукойл",
+    "address": "г. Омутнинск, улица Трудовых Резервов, 123Б",
+    "city": "Омутнинск",
+    "regionId": "RU-KIR",
+    "coordinates": [
+      58.6954897,
+      52.2188489
+    ],
+    "distanceKm": 3.8,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-199047262",
+    "name": "Лукойл АЗС №2",
+    "brand": "Лукойл",
+    "address": "г. Советск, улица Строителей",
+    "city": "Советск",
+    "regionId": "RU-KIR",
+    "coordinates": [
+      57.5847554,
+      48.9383197
+    ],
+    "distanceKm": 1.8,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-199185371",
+    "name": "Движение АЗС №1",
+    "brand": "Движение",
+    "address": "г. Советск, улица Строителей, 20",
+    "city": "Советск",
+    "regionId": "RU-KIR",
+    "coordinates": [
+      57.5745576,
+      48.9499117
+    ],
+    "distanceKm": 3,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-199480405",
+    "name": "Лукойл АЗС №5",
+    "brand": "Лукойл",
+    "address": "г. Советск, 33Р-008",
+    "city": "Советск",
+    "regionId": "RU-KIR",
+    "coordinates": [
+      57.6315149,
+      48.9269976
+    ],
+    "distanceKm": 3.4,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-199242327",
+    "name": "Лукойл АЗС №3",
+    "brand": "Лукойл",
+    "address": "г. Советск, 33Р-008;33Н-010",
+    "city": "Советск",
+    "regionId": "RU-KIR",
+    "coordinates": [
+      57.5599169,
+      48.9478226
+    ],
+    "distanceKm": 4.6,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-199236279",
+    "name": "Лукойл АЗС №4",
+    "brand": "Лукойл",
+    "address": "г. Советск, улица Строителей, 72",
+    "city": "Советск",
+    "regionId": "RU-KIR",
+    "coordinates": [
+      57.5606182,
+      48.9500387
+    ],
+    "distanceKm": 4.6,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-198989584",
+    "name": "Лукойл АЗС №7",
+    "brand": "Лукойл",
+    "address": "г. Яранск, улица Механизаторов, 1А",
+    "city": "Яранск",
+    "regionId": "RU-KIR",
+    "coordinates": [
+      57.30504,
+      47.853865
+    ],
+    "distanceKm": 0.9,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-199317035",
+    "name": "Лукойл АЗС №4",
+    "brand": "Лукойл",
+    "address": "г. Яранск, улица Мира, 25",
+    "city": "Яранск",
+    "regionId": "RU-KIR",
+    "coordinates": [
+      57.3102754,
+      47.8431616
+    ],
+    "distanceKm": 1.7,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-198895270",
+    "name": "Движение АЗС №3",
+    "brand": "Движение",
+    "address": "г. Яранск, улица Карла Маркса, 146",
+    "city": "Яранск",
+    "regionId": "RU-KIR",
+    "coordinates": [
+      57.2884652,
+      47.8873108
+    ],
+    "distanceKm": 2,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-199000553",
+    "name": "Движение АЗС №6",
+    "brand": "Движение",
+    "address": "г. Яранск, 33Р-015",
+    "city": "Яранск",
+    "regionId": "RU-KIR",
+    "coordinates": [
+      57.3205726,
+      47.853642
+    ],
+    "distanceKm": 2.1,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-199433819",
+    "name": "Лукойл АЗС №1",
+    "brand": "Лукойл",
+    "address": "г. Яранск, 33Р-015",
+    "city": "Яранск",
+    "regionId": "RU-KIR",
+    "coordinates": [
+      57.2980513,
+      47.8258021
+    ],
+    "distanceKm": 2.6,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-198978441",
+    "name": "Лукойл АЗС №8",
+    "brand": "Лукойл",
+    "address": "г. Яранск, «Вятка»",
+    "city": "Яранск",
+    "regionId": "RU-KIR",
+    "coordinates": [
+      57.2755774,
+      47.8843645
+    ],
+    "distanceKm": 3.2,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-199261811",
+    "name": "Лукойл АЗС №2",
+    "brand": "Лукойл",
+    "address": "г. Яранск, 33Р-015",
+    "city": "Яранск",
+    "regionId": "RU-KIR",
+    "coordinates": [
+      57.2971868,
+      47.8075312
+    ],
+    "distanceKm": 3.7,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-199388191",
+    "name": "Лукойл АЗС №1",
+    "brand": "Лукойл",
+    "address": "г. Зуевка, Мелиоративная улица",
+    "city": "Зуевка",
+    "regionId": "RU-KIR",
+    "coordinates": [
+      58.4006554,
+      51.1537294
+    ],
+    "distanceKm": 1.4,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-199030032",
+    "name": "Движение АЗС №2",
+    "brand": "Движение",
+    "address": "г. Зуевка, 33Р-013",
+    "city": "Зуевка",
+    "regionId": "RU-KIR",
+    "coordinates": [
+      58.3744817,
+      51.1344436
+    ],
+    "distanceKm": 3.2,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-199327550",
+    "name": "Лукойл АЗС №3",
+    "brand": "Лукойл",
+    "address": "г. Зуевка, 33Р-013",
+    "city": "Зуевка",
+    "regionId": "RU-KIR",
+    "coordinates": [
+      58.3743155,
+      51.1344922
+    ],
+    "distanceKm": 3.2,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-199299485",
+    "name": "Лукойл АЗС №4",
+    "brand": "Лукойл",
+    "address": "г. Белая Холуница, Западная улица, 102",
+    "city": "Белая Холуница",
+    "regionId": "RU-KIR",
+    "coordinates": [
+      58.8409415,
+      50.8202286
+    ],
+    "distanceKm": 1.9,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-197235647",
+    "name": "Лукойл АЗС №1",
+    "brand": "Лукойл",
+    "address": "г. Белая Холуница, Юбилейная улица, 35В",
+    "city": "Белая Холуница",
+    "regionId": "RU-KIR",
+    "coordinates": [
+      58.8483732,
+      50.8244459
+    ],
+    "distanceKm": 2.2,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-199327140",
+    "name": "Движение АЗС №2",
+    "brand": "Движение",
+    "address": "г. Белая Холуница, Юбилейная улица, 44",
+    "city": "Белая Холуница",
+    "regionId": "RU-KIR",
+    "coordinates": [
+      58.8455237,
+      50.8166212
+    ],
+    "distanceKm": 2.4,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-199470878",
+    "name": "Лукойл АЗС №3",
+    "brand": "Лукойл",
+    "address": "г. Белая Холуница, Р-243",
+    "city": "Белая Холуница",
+    "regionId": "RU-KIR",
+    "coordinates": [
+      58.8497622,
+      50.8166281
+    ],
+    "distanceKm": 2.7,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-198077850",
+    "name": "Движение АЗС №1",
+    "brand": "Движение",
+    "address": "г. Луза, Пролетарская улица, 36",
+    "city": "Луза",
+    "regionId": "RU-KIR",
+    "coordinates": [
+      60.6355557,
+      47.2541664
+    ],
+    "distanceKm": 2.6,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-197932556",
+    "name": "Лукойл АЗС №1",
+    "brand": "Лукойл",
+    "address": "г. Кирс, улица Павлова",
+    "city": "Кирс",
+    "regionId": "RU-KIR",
+    "coordinates": [
+      59.3354344,
+      52.2426317
+    ],
+    "distanceKm": 0.3,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-199286102",
+    "name": "Движение АЗС №3",
+    "brand": "Движение",
+    "address": "г. Кирс, улица 1 Мая, 1А",
+    "city": "Кирс",
+    "regionId": "RU-KIR",
+    "coordinates": [
+      59.3305566,
+      52.236974
+    ],
+    "distanceKm": 0.9,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-199276983",
+    "name": "Лукойл АЗС №2",
+    "brand": "Лукойл",
+    "address": "г. Кирс, дорога Бронникова",
+    "city": "Кирс",
+    "regionId": "RU-KIR",
+    "coordinates": [
+      59.3306365,
+      52.2659302
+    ],
+    "distanceKm": 1.4,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-198734010",
+    "name": "Движение АЗС №1",
+    "brand": "Движение",
+    "address": "г. Уржум, Яранский тракт, 26Б",
+    "city": "Уржум",
+    "regionId": "RU-KIR",
+    "coordinates": [
+      57.1125498,
+      49.9862233
+    ],
+    "distanceKm": 0.9,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-198356795",
+    "name": "Лукойл АЗС №2",
+    "brand": "Лукойл",
+    "address": "г. Уржум, 33Р-002",
+    "city": "Уржум",
+    "regionId": "RU-KIR",
+    "coordinates": [
+      57.127686,
+      49.9885559
+    ],
+    "distanceKm": 1.4,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-198718122",
+    "name": "Лукойл АЗС №1",
+    "brand": "Лукойл",
+    "address": "г. Сосновка, улица Разина, 112",
+    "city": "Сосновка",
+    "regionId": "RU-KIR",
+    "coordinates": [
+      56.2619712,
+      51.2702515
+    ],
+    "distanceKm": 1.1,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-199078746",
+    "name": "Движение АЗС №4",
+    "brand": "Движение",
+    "address": "г. Сосновка, улица Разина, 110",
+    "city": "Сосновка",
+    "regionId": "RU-KIR",
+    "coordinates": [
+      56.26231,
+      51.26889
+    ],
+    "distanceKm": 1.2,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-197643839",
+    "name": "Лукойл АЗС №2",
+    "brand": "Лукойл",
+    "address": "г. Сосновка, Р169",
+    "city": "Сосновка",
+    "regionId": "RU-KIR",
+    "coordinates": [
+      56.2624568,
+      51.2293046
+    ],
+    "distanceKm": 3.3,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-198931734",
+    "name": "Движение АЗС №1",
+    "brand": "Движение",
+    "address": "г. Нолинск, Пригородная улица, 33",
+    "city": "Нолинск",
+    "regionId": "RU-KIR",
+    "coordinates": [
+      57.5610424,
+      49.9492592
+    ],
+    "distanceKm": 1,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-198372211",
+    "name": "Лукойл АЗС №2",
+    "brand": "Лукойл",
+    "address": "г. Нолинск, Пригородная улица, 33А",
+    "city": "Нолинск",
+    "regionId": "RU-KIR",
+    "coordinates": [
+      57.5616125,
+      49.9504248
+    ],
+    "distanceKm": 1.1,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-199218548",
+    "name": "Лукойл АЗС №3",
+    "brand": "Лукойл",
+    "address": "г. Нолинск, 33Н-210",
+    "city": "Нолинск",
+    "regionId": "RU-KIR",
+    "coordinates": [
+      57.5306796,
+      49.9732906
+    ],
+    "distanceKm": 3.8,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-196861560",
+    "name": "Лукойл АЗС №4",
+    "brand": "Лукойл",
+    "address": "г. Малмыж, улица Карла Маркса, 90",
+    "city": "Малмыж",
+    "regionId": "RU-KIR",
+    "coordinates": [
+      56.513626,
+      50.6587301
+    ],
+    "distanceKm": 1.7,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-198923007",
+    "name": "Лукойл АЗС №1",
+    "brand": "Лукойл",
+    "address": "г. Малмыж, Старый Вятский Тракт",
+    "city": "Малмыж",
+    "regionId": "RU-KIR",
+    "coordinates": [
+      56.5360845,
+      50.6249289
+    ],
+    "distanceKm": 3.7,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-198966284",
+    "name": "Лукойл АЗС №2",
+    "brand": "Лукойл",
+    "address": "г. Малмыж, 33Р-002",
+    "city": "Малмыж",
+    "regionId": "RU-KIR",
+    "coordinates": [
+      56.5378785,
+      50.6139198
+    ],
+    "distanceKm": 4.4,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-198901489",
+    "name": "Движение АЗС №5",
+    "brand": "Движение",
+    "address": "г. Малмыж, Пролетарская улица, 1Г",
+    "city": "Малмыж",
+    "regionId": "RU-KIR",
+    "coordinates": [
+      56.5052805,
+      50.613717
+    ],
+    "distanceKm": 4.6,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-198925483",
+    "name": "Лукойл АЗС №3",
+    "brand": "Лукойл",
+    "address": "г. Малмыж, 33Р-001",
+    "city": "Малмыж",
+    "regionId": "RU-KIR",
+    "coordinates": [
+      56.5007783,
+      50.6089583
+    ],
+    "distanceKm": 5,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-199446127",
+    "name": "Лукойл АЗС №1",
+    "brand": "Лукойл",
+    "address": "г. Мураши, 33Р-023",
+    "city": "Мураши",
+    "regionId": "RU-KIR",
+    "coordinates": [
+      59.3580348,
+      48.9824554
+    ],
+    "distanceKm": 3,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-199269582",
+    "name": "Лукойл АЗС №2",
+    "brand": "Лукойл",
+    "address": "г. Мураши, 33Р-023, 2Б",
+    "city": "Мураши",
+    "regionId": "RU-KIR",
+    "coordinates": [
+      59.397373,
+      49.0330321
+    ],
+    "distanceKm": 4.1,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-200174095",
+    "name": "Движение АЗС №1",
+    "brand": "Движение",
+    "address": "г. Орлов, улица Баумана",
+    "city": "Орлов",
+    "regionId": "RU-KIR",
+    "coordinates": [
+      58.5472374,
+      48.8980647
+    ],
+    "distanceKm": 0.9,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-199656919",
+    "name": "Лукойл АЗС №2",
+    "brand": "Лукойл",
+    "address": "г. Орлов, Р-243, 2Б",
+    "city": "Орлов",
+    "regionId": "RU-KIR",
+    "coordinates": [
+      58.5548261,
+      48.9041492
+    ],
+    "distanceKm": 1.8,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  }
+]

@@ -1,0 +1,1442 @@
+[
+  {
+    "id": "nom-169883461",
+    "name": "Лукойл АЗС №22",
+    "brand": "Лукойл",
+    "address": "г. Великий Новгород, улица Германа, 19",
+    "city": "Великий Новгород",
+    "regionId": "RU-NGR",
+    "coordinates": [
+      58.5306106,
+      31.2577717
+    ],
+    "distanceKm": 1.2,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-169460004",
+    "name": "Газпромнефть АЗС №43",
+    "brand": "Газпромнефть",
+    "address": "г. Великий Новгород, Орловская улица, 42",
+    "city": "Великий Новгород",
+    "regionId": "RU-NGR",
+    "coordinates": [
+      58.5162444,
+      31.2568464
+    ],
+    "distanceKm": 1.4,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-170044167",
+    "name": "Сургутнефтегаз АЗС №34",
+    "brand": "Сургутнефтегаз",
+    "address": "г. Великий Новгород, Колмовская набережная, 2",
+    "city": "Великий Новгород",
+    "regionId": "RU-NGR",
+    "coordinates": [
+      58.5384669,
+      31.2761878
+    ],
+    "distanceKm": 1.5,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-169990668",
+    "name": "Роснефть АЗС №25",
+    "brand": "Роснефть",
+    "address": "г. Великий Новгород, Прусская улица, 31",
+    "city": "Великий Новгород",
+    "regionId": "RU-NGR",
+    "coordinates": [
+      58.5168319,
+      31.2529131
+    ],
+    "distanceKm": 1.6,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-170044602",
+    "name": "Сургутнефтегаз АЗС №42",
+    "brand": "Сургутнефтегаз",
+    "address": "г. Великий Новгород, переход запрещён!",
+    "city": "Великий Новгород",
+    "regionId": "RU-NGR",
+    "coordinates": [
+      58.5361178,
+      31.2582499
+    ],
+    "distanceKm": 1.6,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-169380512",
+    "name": "Роснефть АЗС №26",
+    "brand": "Роснефть",
+    "address": "г. Великий Новгород, Нехинская улица",
+    "city": "Великий Новгород",
+    "regionId": "RU-NGR",
+    "coordinates": [
+      58.5230601,
+      31.2466331
+    ],
+    "distanceKm": 1.7,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-169781494",
+    "name": "Сургутнефтегаз АЗС №27",
+    "brand": "Сургутнефтегаз",
+    "address": "г. Великий Новгород, Нехинская улица",
+    "city": "Великий Новгород",
+    "regionId": "RU-NGR",
+    "coordinates": [
+      58.5236505,
+      31.2429078
+    ],
+    "distanceKm": 1.9,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-169579753",
+    "name": "Сургутнефтегаз АЗС №40",
+    "brand": "Сургутнефтегаз",
+    "address": "г. Великий Новгород, Большая Санкт-Петербургская улица, 41А",
+    "city": "Великий Новгород",
+    "regionId": "RU-NGR",
+    "coordinates": [
+      58.5407377,
+      31.2598434
+    ],
+    "distanceKm": 2,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-419813304",
+    "name": "Сургутнефтегаз АЗС №15",
+    "brand": "Сургутнефтегаз",
+    "address": "г. Великий Новгород, проспект Александра Корсунова",
+    "city": "Великий Новгород",
+    "regionId": "RU-NGR",
+    "coordinates": [
+      58.5435395,
+      31.2606847
+    ],
+    "distanceKm": 2.2,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-169384258",
+    "name": "Лукойл АЗС №20",
+    "brand": "Лукойл",
+    "address": "г. Великий Новгород, проспект Александра Корсунова",
+    "city": "Великий Новгород",
+    "regionId": "RU-NGR",
+    "coordinates": [
+      58.543541,
+      31.2607351
+    ],
+    "distanceKm": 2.2,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-169818164",
+    "name": "Лукойл АЗС №23",
+    "brand": "Лукойл",
+    "address": "г. Великий Новгород, Нехинская улица",
+    "city": "Великий Новгород",
+    "regionId": "RU-NGR",
+    "coordinates": [
+      58.5239688,
+      31.237535
+    ],
+    "distanceKm": 2.2,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-170124873",
+    "name": "Сургутнефтегаз АЗС №41",
+    "brand": "Сургутнефтегаз",
+    "address": "г. Великий Новгород, Черепичная улица",
+    "city": "Великий Новгород",
+    "regionId": "RU-NGR",
+    "coordinates": [
+      58.545484,
+      31.2703721
+    ],
+    "distanceKm": 2.3,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-170125937",
+    "name": "Сургутнефтегаз АЗС №16",
+    "brand": "Сургутнефтегаз",
+    "address": "г. Великий Новгород, проспект Александра Корсунова, 6",
+    "city": "Великий Новгород",
+    "regionId": "RU-NGR",
+    "coordinates": [
+      58.544252,
+      31.2543383
+    ],
+    "distanceKm": 2.5,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-169991638",
+    "name": "Роснефть АЗС №44",
+    "brand": "Роснефть",
+    "address": "г. Великий Новгород, проспект Мира",
+    "city": "Великий Новгород",
+    "regionId": "RU-NGR",
+    "coordinates": [
+      58.5250343,
+      31.2316492
+    ],
+    "distanceKm": 2.5,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-170057092",
+    "name": "Сургутнефтегаз АЗС №13",
+    "brand": "Сургутнефтегаз",
+    "address": "г. Великий Новгород, Парковая улица, 23 к2",
+    "city": "Великий Новгород",
+    "regionId": "RU-NGR",
+    "coordinates": [
+      58.5472305,
+      31.295577
+    ],
+    "distanceKm": 2.7,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-169444829",
+    "name": "Газпромнефть АЗС №4",
+    "brand": "Газпромнефть",
+    "address": "г. Великий Новгород, улица Державина",
+    "city": "Великий Новгород",
+    "regionId": "RU-NGR",
+    "coordinates": [
+      58.5486116,
+      31.2962697
+    ],
+    "distanceKm": 2.9,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-169939649",
+    "name": "Лукойл АЗС №7",
+    "brand": "Лукойл",
+    "address": "г. Великий Новгород, улица Советской Армии, 1",
+    "city": "Великий Новгород",
+    "regionId": "RU-NGR",
+    "coordinates": [
+      58.5480865,
+      31.2981077
+    ],
+    "distanceKm": 2.9,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-169712520",
+    "name": "Роснефть АЗС №19",
+    "brand": "Роснефть",
+    "address": "г. Великий Новгород, улица Державина",
+    "city": "Великий Новгород",
+    "regionId": "RU-NGR",
+    "coordinates": [
+      58.5451412,
+      31.3105974
+    ],
+    "distanceKm": 3,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-169856362",
+    "name": "Лукойл АЗС №48",
+    "brand": "Лукойл",
+    "address": "г. Великий Новгород, Сырковское шоссе",
+    "city": "Великий Новгород",
+    "regionId": "RU-NGR",
+    "coordinates": [
+      58.5521892,
+      31.2649313
+    ],
+    "distanceKm": 3.1,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-169736429",
+    "name": "Татнефть АЗС №29",
+    "brand": "Татнефть",
+    "address": "г. Великий Новгород, улица Державина",
+    "city": "Великий Новгород",
+    "regionId": "RU-NGR",
+    "coordinates": [
+      58.5396169,
+      31.3227481
+    ],
+    "distanceKm": 3.2,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-169678891",
+    "name": "Сургутнефтегаз АЗС №47",
+    "brand": "Сургутнефтегаз",
+    "address": "г. Великий Новгород, Московская улица, 44",
+    "city": "Великий Новгород",
+    "regionId": "RU-NGR",
+    "coordinates": [
+      58.5325503,
+      31.3277446
+    ],
+    "distanceKm": 3.2,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-169495866",
+    "name": "Сургутнефтегаз АЗС №21",
+    "brand": "Сургутнефтегаз",
+    "address": "г. Великий Новгород, Базовый переулок",
+    "city": "Великий Новгород",
+    "regionId": "RU-NGR",
+    "coordinates": [
+      58.5535175,
+      31.2594851
+    ],
+    "distanceKm": 3.3,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-169865507",
+    "name": "Сургутнефтегаз АЗС №28",
+    "brand": "Сургутнефтегаз",
+    "address": "г. Великий Новгород, улица Якова Павлова",
+    "city": "Великий Новгород",
+    "regionId": "RU-NGR",
+    "coordinates": [
+      58.5444716,
+      31.318799
+    ],
+    "distanceKm": 3.3,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-169345169",
+    "name": "Сургутнефтегаз АЗС №37",
+    "brand": "Сургутнефтегаз",
+    "address": "г. Великий Новгород, улица Державина, 23",
+    "city": "Великий Новгород",
+    "regionId": "RU-NGR",
+    "coordinates": [
+      58.5360775,
+      31.327356
+    ],
+    "distanceKm": 3.3,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-169535966",
+    "name": "Сургутнефтегаз АЗС №32",
+    "brand": "Сургутнефтегаз",
+    "address": "г. Великий Новгород, улица Павла Левитта, 15А",
+    "city": "Великий Новгород",
+    "regionId": "RU-NGR",
+    "coordinates": [
+      58.5553259,
+      31.2734598
+    ],
+    "distanceKm": 3.4,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-169380741",
+    "name": "Сургутнефтегаз АЗС №8",
+    "brand": "Сургутнефтегаз",
+    "address": "г. Великий Новгород, Пригородный переулок",
+    "city": "Великий Новгород",
+    "regionId": "RU-NGR",
+    "coordinates": [
+      58.5358162,
+      31.3309159
+    ],
+    "distanceKm": 3.5,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-419813301",
+    "name": "Сургутнефтегаз АЗС №12",
+    "brand": "Сургутнефтегаз",
+    "address": "г. Великий Новгород, Юрьевское шоссе, 2 к1",
+    "city": "Великий Новгород",
+    "regionId": "RU-NGR",
+    "coordinates": [
+      58.4965933,
+      31.2508342
+    ],
+    "distanceKm": 3.5,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-169838728",
+    "name": "Роснефть АЗС №33",
+    "brand": "Роснефть",
+    "address": "г. Великий Новгород, Большая Санкт-Петербургская улица",
+    "city": "Великий Новгород",
+    "regionId": "RU-NGR",
+    "coordinates": [
+      58.5562051,
+      31.270808
+    ],
+    "distanceKm": 3.5,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-169437058",
+    "name": "Сургутнефтегаз АЗС №9",
+    "brand": "Сургутнефтегаз",
+    "address": "г. Великий Новгород, проспект Александра Корсунова, 38А",
+    "city": "Великий Новгород",
+    "regionId": "RU-NGR",
+    "coordinates": [
+      58.5477539,
+      31.2302025
+    ],
+    "distanceKm": 3.6,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-169761233",
+    "name": "Роснефть АЗС №31",
+    "brand": "Роснефть",
+    "address": "г. Великий Новгород, проспект Александра Корсунова",
+    "city": "Великий Новгород",
+    "regionId": "RU-NGR",
+    "coordinates": [
+      58.5477161,
+      31.2302526
+    ],
+    "distanceKm": 3.6,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-169969891",
+    "name": "Роснефть АЗС №38",
+    "brand": "Роснефть",
+    "address": "г. Великий Новгород, Псковская улица, 147",
+    "city": "Великий Новгород",
+    "regionId": "RU-NGR",
+    "coordinates": [
+      58.5042702,
+      31.2282687
+    ],
+    "distanceKm": 3.6,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-169380870",
+    "name": "Сургутнефтегаз АЗС №30",
+    "brand": "Сургутнефтегаз",
+    "address": "г. Великий Новгород, Сырковское шоссе",
+    "city": "Великий Новгород",
+    "regionId": "RU-NGR",
+    "coordinates": [
+      58.5554542,
+      31.2466637
+    ],
+    "distanceKm": 3.8,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-169509707",
+    "name": "Газпромнефть АЗС №6",
+    "brand": "Газпромнефть",
+    "address": "г. Великий Новгород, улица Радищева",
+    "city": "Великий Новгород",
+    "regionId": "RU-NGR",
+    "coordinates": [
+      58.5618696,
+      31.274857
+    ],
+    "distanceKm": 4.1,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-169422336",
+    "name": "Сургутнефтегаз АЗС №11",
+    "brand": "Сургутнефтегаз",
+    "address": "г. Великий Новгород, улица Радищева, 4",
+    "city": "Великий Новгород",
+    "regionId": "RU-NGR",
+    "coordinates": [
+      58.5625072,
+      31.2726997
+    ],
+    "distanceKm": 4.2,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-169695665",
+    "name": "Сургутнефтегаз АЗС №46",
+    "brand": "Сургутнефтегаз",
+    "address": "г. Великий Новгород, Сырковское шоссе, 30А",
+    "city": "Великий Новгород",
+    "regionId": "RU-NGR",
+    "coordinates": [
+      58.5599281,
+      31.2490554
+    ],
+    "distanceKm": 4.2,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-169510078",
+    "name": "Татнефть АЗС №5",
+    "brand": "Татнефть",
+    "address": "г. Великий Новгород, Большая Санкт-Петербургская улица",
+    "city": "Великий Новгород",
+    "regionId": "RU-NGR",
+    "coordinates": [
+      58.5642913,
+      31.2791264
+    ],
+    "distanceKm": 4.4,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-169689853",
+    "name": "Сургутнефтегаз АЗС №49",
+    "brand": "Сургутнефтегаз",
+    "address": "г. Великий Новгород, Тепличная улица",
+    "city": "Великий Новгород",
+    "regionId": "RU-NGR",
+    "coordinates": [
+      58.5519013,
+      31.2184114
+    ],
+    "distanceKm": 4.4,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-169843475",
+    "name": "Сургутнефтегаз АЗС №18",
+    "brand": "Сургутнефтегаз",
+    "address": "г. Великий Новгород, Рабочая улица",
+    "city": "Великий Новгород",
+    "regionId": "RU-NGR",
+    "coordinates": [
+      58.5714418,
+      31.2760452
+    ],
+    "distanceKm": 5.2,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-169841266",
+    "name": "Роснефть АЗС №24",
+    "brand": "Роснефть",
+    "address": "г. Великий Новгород, Большая Санкт-Петербургская улица",
+    "city": "Великий Новгород",
+    "regionId": "RU-NGR",
+    "coordinates": [
+      58.5734974,
+      31.2851653
+    ],
+    "distanceKm": 5.4,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-170030051",
+    "name": "Сургутнефтегаз АЗС №35",
+    "brand": "Сургутнефтегаз",
+    "address": "г. Великий Новгород, Большая Санкт-Петербургская улица, 173А",
+    "city": "Великий Новгород",
+    "regionId": "RU-NGR",
+    "coordinates": [
+      58.5738942,
+      31.2834149
+    ],
+    "distanceKm": 5.5,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-169420433",
+    "name": "Teboil АЗС №1",
+    "brand": "Teboil",
+    "address": "г. Великий Новгород, Кречная улица",
+    "city": "Великий Новгород",
+    "regionId": "RU-NGR",
+    "coordinates": [
+      58.5750964,
+      31.2892481
+    ],
+    "distanceKm": 5.6,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-169978598",
+    "name": "Teboil АЗС №2",
+    "brand": "Teboil",
+    "address": "г. Великий Новгород, Лужское шоссе",
+    "city": "Великий Новгород",
+    "regionId": "RU-NGR",
+    "coordinates": [
+      58.5749056,
+      31.2796001
+    ],
+    "distanceKm": 5.6,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-169404196",
+    "name": "Сургутнефтегаз АЗС №36",
+    "brand": "Сургутнефтегаз",
+    "address": "г. Великий Новгород, Лужское шоссе, 6",
+    "city": "Великий Новгород",
+    "regionId": "RU-NGR",
+    "coordinates": [
+      58.5787078,
+      31.2771695
+    ],
+    "distanceKm": 6,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-169873032",
+    "name": "Газпром АЗС №14",
+    "brand": "Газпром",
+    "address": "г. Великий Новгород, Сырковское шоссе, 72",
+    "city": "Великий Новгород",
+    "regionId": "RU-NGR",
+    "coordinates": [
+      58.5829075,
+      31.2462036
+    ],
+    "distanceKm": 6.7,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-170048916",
+    "name": "Сургутнефтегаз АЗС №45",
+    "brand": "Сургутнефтегаз",
+    "address": "г. Великий Новгород, Сырковское шоссе",
+    "city": "Великий Новгород",
+    "regionId": "RU-NGR",
+    "coordinates": [
+      58.5829964,
+      31.2457675
+    ],
+    "distanceKm": 6.7,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-169689848",
+    "name": "Сургутнефтегаз АЗС №3",
+    "brand": "Сургутнефтегаз",
+    "address": "г. Великий Новгород, Лужское шоссе",
+    "city": "Великий Новгород",
+    "regionId": "RU-NGR",
+    "coordinates": [
+      58.5843194,
+      31.2491214
+    ],
+    "distanceKm": 6.8,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-198445000",
+    "name": "Сургутнефтегаз АЗС №8",
+    "brand": "Сургутнефтегаз",
+    "address": "г. Боровичи, Советская улица, 116А",
+    "city": "Боровичи",
+    "regionId": "RU-NGR",
+    "coordinates": [
+      58.3933145,
+      33.9292429
+    ],
+    "distanceKm": 1.3,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-198462703",
+    "name": "Роснефть АЗС №4",
+    "brand": "Роснефть",
+    "address": "г. Боровичи, улица Мира",
+    "city": "Боровичи",
+    "regionId": "RU-NGR",
+    "coordinates": [
+      58.3893562,
+      33.9353137
+    ],
+    "distanceKm": 1.4,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-198516904",
+    "name": "Сургутнефтегаз АЗС №7",
+    "brand": "Сургутнефтегаз",
+    "address": "г. Боровичи, улица Газа",
+    "city": "Боровичи",
+    "regionId": "RU-NGR",
+    "coordinates": [
+      58.3765736,
+      33.9315888
+    ],
+    "distanceKm": 1.6,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-198606141",
+    "name": "Лукойл АЗС №2",
+    "brand": "Лукойл",
+    "address": "г. Боровичи, улица Металлистов",
+    "city": "Боровичи",
+    "regionId": "RU-NGR",
+    "coordinates": [
+      58.3793291,
+      33.8853108
+    ],
+    "distanceKm": 1.7,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-198316176",
+    "name": "Сургутнефтегаз АЗС №1",
+    "brand": "Сургутнефтегаз",
+    "address": "г. Боровичи, Ржевская улица, 20",
+    "city": "Боровичи",
+    "regionId": "RU-NGR",
+    "coordinates": [
+      58.3805492,
+      33.8798252
+    ],
+    "distanceKm": 2,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-198256256",
+    "name": "Сургутнефтегаз АЗС №5",
+    "brand": "Сургутнефтегаз",
+    "address": "г. Боровичи, улица Софьи Перовской, 75",
+    "city": "Боровичи",
+    "regionId": "RU-NGR",
+    "coordinates": [
+      58.4021985,
+      33.891785
+    ],
+    "distanceKm": 2,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-197974919",
+    "name": "Сургутнефтегаз АЗС №3",
+    "brand": "Сургутнефтегаз",
+    "address": "г. Боровичи, Транзитная улица",
+    "city": "Боровичи",
+    "regionId": "RU-NGR",
+    "coordinates": [
+      58.375933,
+      33.942213
+    ],
+    "distanceKm": 2.2,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-198352547",
+    "name": "Сургутнефтегаз АЗС №6",
+    "brand": "Сургутнефтегаз",
+    "address": "г. Боровичи, Окуловская улица",
+    "city": "Боровичи",
+    "regionId": "RU-NGR",
+    "coordinates": [
+      58.3873314,
+      33.854392
+    ],
+    "distanceKm": 3.3,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-171127710",
+    "name": "Газпромнефть АЗС №3",
+    "brand": "Газпромнефть",
+    "address": "г. Старая Русса, улица Бетховена",
+    "city": "Старая Русса",
+    "regionId": "RU-NGR",
+    "coordinates": [
+      57.9960277,
+      31.3613658
+    ],
+    "distanceKm": 1.6,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-169357985",
+    "name": "Сургутнефтегаз АЗС №5",
+    "brand": "Сургутнефтегаз",
+    "address": "г. Старая Русса, Санкт-Петербургская улица",
+    "city": "Старая Русса",
+    "regionId": "RU-NGR",
+    "coordinates": [
+      58.0005409,
+      31.3390764
+    ],
+    "distanceKm": 2,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-169311417",
+    "name": "Лукойл АЗС №1",
+    "brand": "Лукойл",
+    "address": "г. Старая Русса, Санкт-Петербургская улица",
+    "city": "Старая Русса",
+    "regionId": "RU-NGR",
+    "coordinates": [
+      58.002528,
+      31.3321666
+    ],
+    "distanceKm": 2.4,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-173784834",
+    "name": "Роснефть АЗС №2",
+    "brand": "Роснефть",
+    "address": "г. Старая Русса, 49К-11",
+    "city": "Старая Русса",
+    "regionId": "RU-NGR",
+    "coordinates": [
+      57.988796,
+      31.3923503
+    ],
+    "distanceKm": 2.6,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-169285430",
+    "name": "Сургутнефтегаз АЗС №4",
+    "brand": "Сургутнефтегаз",
+    "address": "г. Старая Русса, улица Строителей",
+    "city": "Старая Русса",
+    "regionId": "RU-NGR",
+    "coordinates": [
+      58.0028466,
+      31.3244615
+    ],
+    "distanceKm": 2.6,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-169372097",
+    "name": "Сургутнефтегаз АЗС №6",
+    "brand": "Сургутнефтегаз",
+    "address": "г. Старая Русса, Санкт-Петербургская улица",
+    "city": "Старая Русса",
+    "regionId": "RU-NGR",
+    "coordinates": [
+      58.0067315,
+      31.3288809
+    ],
+    "distanceKm": 2.9,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-167392156",
+    "name": "Сургутнефтегаз АЗС №7",
+    "brand": "Сургутнефтегаз",
+    "address": "г. Старая Русса, 49К-15",
+    "city": "Старая Русса",
+    "regionId": "RU-NGR",
+    "coordinates": [
+      58.0056421,
+      31.3171668
+    ],
+    "distanceKm": 3.1,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-170096196",
+    "name": "Сургутнефтегаз АЗС №8",
+    "brand": "Сургутнефтегаз",
+    "address": "г. Старая Русса, 49К-15",
+    "city": "Старая Русса",
+    "regionId": "RU-NGR",
+    "coordinates": [
+      57.9527012,
+      31.3660224
+    ],
+    "distanceKm": 3.5,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-169553399",
+    "name": "Роснефть АЗС №3",
+    "brand": "Роснефть",
+    "address": "г. Чудово, «Россия»",
+    "city": "Чудово",
+    "regionId": "RU-NGR",
+    "coordinates": [
+      59.1237481,
+      31.6377546
+    ],
+    "distanceKm": 1.3,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-169499320",
+    "name": "Сургутнефтегаз АЗС №1",
+    "brand": "Сургутнефтегаз",
+    "address": "г. Чудово, 49К-07",
+    "city": "Чудово",
+    "regionId": "RU-NGR",
+    "coordinates": [
+      59.1346445,
+      31.731516
+    ],
+    "distanceKm": 4.2,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-167360312",
+    "name": "Сургутнефтегаз АЗС №2",
+    "brand": "Сургутнефтегаз",
+    "address": "г. Чудово, «Россия»",
+    "city": "Чудово",
+    "regionId": "RU-NGR",
+    "coordinates": [
+      59.1579822,
+      31.5924944
+    ],
+    "distanceKm": 5.1,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-197608387",
+    "name": "Сургутнефтегаз АЗС №6",
+    "brand": "Сургутнефтегаз",
+    "address": "г. Валдай, Железнодорожная улица",
+    "city": "Валдай",
+    "regionId": "RU-NGR",
+    "coordinates": [
+      57.9725283,
+      33.2431125
+    ],
+    "distanceKm": 0.8,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-197751288",
+    "name": "Сургутнефтегаз АЗС №7",
+    "brand": "Сургутнефтегаз",
+    "address": "г. Валдай, «Россия»",
+    "city": "Валдай",
+    "regionId": "RU-NGR",
+    "coordinates": [
+      57.9667389,
+      33.2342482
+    ],
+    "distanceKm": 0.9,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-197342931",
+    "name": "Сургутнефтегаз АЗС №2",
+    "brand": "Сургутнефтегаз",
+    "address": "г. Валдай, «Россия»",
+    "city": "Валдай",
+    "regionId": "RU-NGR",
+    "coordinates": [
+      57.9581227,
+      33.2482695
+    ],
+    "distanceKm": 1,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-197920576",
+    "name": "Газпромнефть АЗС №5",
+    "brand": "Газпромнефть",
+    "address": "г. Валдай, «Россия»",
+    "city": "Валдай",
+    "regionId": "RU-NGR",
+    "coordinates": [
+      57.9559807,
+      33.2559395
+    ],
+    "distanceKm": 1.2,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-197742935",
+    "name": "Роснефть АЗС №4",
+    "brand": "Роснефть",
+    "address": "г. Валдай, Молодёжная улица",
+    "city": "Валдай",
+    "regionId": "RU-NGR",
+    "coordinates": [
+      57.9821326,
+      33.2331662
+    ],
+    "distanceKm": 2,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-197270121",
+    "name": "Сургутнефтегаз АЗС №3",
+    "brand": "Сургутнефтегаз",
+    "address": "г. Валдай, проспект Васильева",
+    "city": "Валдай",
+    "regionId": "RU-NGR",
+    "coordinates": [
+      57.9893745,
+      33.2076197
+    ],
+    "distanceKm": 3.6,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-197376449",
+    "name": "Газпромнефть АЗС №1",
+    "brand": "Газпромнефть",
+    "address": "г. Валдай, «Россия»",
+    "city": "Валдай",
+    "regionId": "RU-NGR",
+    "coordinates": [
+      57.9879702,
+      33.2006812
+    ],
+    "distanceKm": 3.8,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-197564814",
+    "name": "Сургутнефтегаз АЗС №1",
+    "brand": "Сургутнефтегаз",
+    "address": "г. Пестово, Славная улица, 1Г",
+    "city": "Пестово",
+    "regionId": "RU-NGR",
+    "coordinates": [
+      58.5977002,
+      35.822065
+    ],
+    "distanceKm": 0.4,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-197973275",
+    "name": "Сургутнефтегаз АЗС №3",
+    "brand": "Сургутнефтегаз",
+    "address": "г. Пестово, Дорожная улица",
+    "city": "Пестово",
+    "regionId": "RU-NGR",
+    "coordinates": [
+      58.5833052,
+      35.8001466
+    ],
+    "distanceKm": 2.1,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-195829321",
+    "name": "Сургутнефтегаз АЗС №2",
+    "brand": "Сургутнефтегаз",
+    "address": "г. Пестово, Зелёная улица, 33",
+    "city": "Пестово",
+    "regionId": "RU-NGR",
+    "coordinates": [
+      58.5858307,
+      35.7676811
+    ],
+    "distanceKm": 3.2,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-197301576",
+    "name": "Сургутнефтегаз АЗС №2",
+    "brand": "Сургутнефтегаз",
+    "address": "г. Малая Вишера, Полевая улица",
+    "city": "Малая Вишера",
+    "regionId": "RU-NGR",
+    "coordinates": [
+      58.8575229,
+      32.2073169
+    ],
+    "distanceKm": 1,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-197461902",
+    "name": "Сургутнефтегаз АЗС №3",
+    "brand": "Сургутнефтегаз",
+    "address": "г. Малая Вишера, Пионерский переулок",
+    "city": "Малая Вишера",
+    "regionId": "RU-NGR",
+    "coordinates": [
+      58.8375663,
+      32.2026714
+    ],
+    "distanceKm": 1.6,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-197311485",
+    "name": "Сургутнефтегаз АЗС №1",
+    "brand": "Сургутнефтегаз",
+    "address": "г. Малая Вишера, улица Ленина, 65А",
+    "city": "Малая Вишера",
+    "regionId": "RU-NGR",
+    "coordinates": [
+      58.8377978,
+      32.1928442
+    ],
+    "distanceKm": 1.9,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-197938341",
+    "name": "Сургутнефтегаз АЗС №4",
+    "brand": "Сургутнефтегаз",
+    "address": "г. Малая Вишера, Малая Вишера — Любытино",
+    "city": "Малая Вишера",
+    "regionId": "RU-NGR",
+    "coordinates": [
+      58.8388967,
+      32.2523459
+    ],
+    "distanceKm": 2.4,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-198711058",
+    "name": "Газпромнефть АЗС №4",
+    "brand": "Газпромнефть",
+    "address": "г. Окуловка, Полевая улица, 90Б",
+    "city": "Окуловка",
+    "regionId": "RU-NGR",
+    "coordinates": [
+      58.3866464,
+      33.2912779
+    ],
+    "distanceKm": 0.6,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-197528902",
+    "name": "Сургутнефтегаз АЗС №5",
+    "brand": "Сургутнефтегаз",
+    "address": "г. Окуловка, А-122",
+    "city": "Окуловка",
+    "regionId": "RU-NGR",
+    "coordinates": [
+      58.3889417,
+      33.2926355
+    ],
+    "distanceKm": 0.8,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-197594596",
+    "name": "Роснефть АЗС №7",
+    "brand": "Роснефть",
+    "address": "г. Окуловка, Фестивальная улица, 2",
+    "city": "Окуловка",
+    "regionId": "RU-NGR",
+    "coordinates": [
+      58.3896234,
+      33.2929194
+    ],
+    "distanceKm": 0.8,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-197944178",
+    "name": "Сургутнефтегаз АЗС №1",
+    "brand": "Сургутнефтегаз",
+    "address": "г. Окуловка, А-122, 60",
+    "city": "Окуловка",
+    "regionId": "RU-NGR",
+    "coordinates": [
+      58.3895578,
+      33.2893363
+    ],
+    "distanceKm": 0.9,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-197312981",
+    "name": "Газпром АЗС №3",
+    "brand": "Газпром",
+    "address": "г. Окуловка, подъезд к МФЗ (многофункциональная зона)",
+    "city": "Окуловка",
+    "regionId": "RU-NGR",
+    "coordinates": [
+      58.3478746,
+      33.2914728
+    ],
+    "distanceKm": 4,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-197593128",
+    "name": "Лукойл АЗС №6",
+    "brand": "Лукойл",
+    "address": "г. Окуловка, «Нева»",
+    "city": "Окуловка",
+    "regionId": "RU-NGR",
+    "coordinates": [
+      58.3478345,
+      33.2857334
+    ],
+    "distanceKm": 4,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-197879179",
+    "name": "Газпром АЗС №2",
+    "brand": "Газпром",
+    "address": "г. Окуловка, «Нева»",
+    "city": "Окуловка",
+    "regionId": "RU-NGR",
+    "coordinates": [
+      58.345977,
+      33.2898987
+    ],
+    "distanceKm": 4.2,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-168799733",
+    "name": "Сургутнефтегаз АЗС №2",
+    "brand": "Сургутнефтегаз",
+    "address": "г. Сольцы, Псковская дорога",
+    "city": "Сольцы",
+    "regionId": "RU-NGR",
+    "coordinates": [
+      58.1243079,
+      30.3400589
+    ],
+    "distanceKm": 1.6,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-169417061",
+    "name": "Сургутнефтегаз АЗС №1",
+    "brand": "Сургутнефтегаз",
+    "address": "г. Сольцы, Новгородская улица, 161А",
+    "city": "Сольцы",
+    "regionId": "RU-NGR",
+    "coordinates": [
+      58.129873,
+      30.3588762
+    ],
+    "distanceKm": 2.9,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-171224720",
+    "name": "Сургутнефтегаз АЗС №2",
+    "brand": "Сургутнефтегаз",
+    "address": "г. Холм, 49К-15",
+    "city": "Холм",
+    "regionId": "RU-NGR",
+    "coordinates": [
+      57.1593109,
+      31.1682176
+    ],
+    "distanceKm": 1.4,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-170666342",
+    "name": "Сургутнефтегаз АЗС №1",
+    "brand": "Сургутнефтегаз",
+    "address": "г. Холм, А-122",
+    "city": "Холм",
+    "regionId": "RU-NGR",
+    "coordinates": [
+      57.1514113,
+      31.1593409
+    ],
+    "distanceKm": 1.5,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  }
+]

@@ -1,0 +1,962 @@
+[
+  {
+    "id": "nom-203371665",
+    "name": "Газпром АЗС №41",
+    "brand": "Газпром",
+    "address": "г. Астрахань, Боевая улица, 32",
+    "city": "Астрахань",
+    "regionId": "RU-AST",
+    "coordinates": [
+      46.3393764,
+      48.021831
+    ],
+    "distanceKm": 1.1,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-203045811",
+    "name": "Лукойл АЗС №14",
+    "brand": "Лукойл",
+    "address": "г. Астрахань, Адмиралтейская улица, 1 к2",
+    "city": "Астрахань",
+    "regionId": "RU-AST",
+    "coordinates": [
+      46.345854,
+      48.0213902
+    ],
+    "distanceKm": 1.7,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-203174562",
+    "name": "Лукойл АЗС №1",
+    "brand": "Лукойл",
+    "address": "г. Астрахань, Фунтовское шоссе",
+    "city": "Астрахань",
+    "regionId": "RU-AST",
+    "coordinates": [
+      46.3163288,
+      48.0368058
+    ],
+    "distanceKm": 1.9,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-203100771",
+    "name": "Лукойл АЗС №12",
+    "brand": "Лукойл",
+    "address": "г. Астрахань, улица Джона Рида",
+    "city": "Астрахань",
+    "regionId": "RU-AST",
+    "coordinates": [
+      46.3353229,
+      48.0577036
+    ],
+    "distanceKm": 1.9,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-203223900",
+    "name": "Лукойл АЗС №20",
+    "brand": "Лукойл",
+    "address": "г. Астрахань, Боевая улица, 131А",
+    "city": "Астрахань",
+    "regionId": "RU-AST",
+    "coordinates": [
+      46.3134337,
+      48.0231426
+    ],
+    "distanceKm": 2.3,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-203245301",
+    "name": "Лукойл АЗС №2",
+    "brand": "Лукойл",
+    "address": "г. Астрахань, Магнитогорская улица, 135",
+    "city": "Астрахань",
+    "regionId": "RU-AST",
+    "coordinates": [
+      46.3377515,
+      48.0640973
+    ],
+    "distanceKm": 2.4,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-203832656",
+    "name": "Лукойл АЗС №45",
+    "brand": "Лукойл",
+    "address": "г. Астрахань, Юго-Восточный проезд",
+    "city": "Астрахань",
+    "regionId": "RU-AST",
+    "coordinates": [
+      46.3332427,
+      48.0665883
+    ],
+    "distanceKm": 2.6,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-203053144",
+    "name": "Лукойл АЗС №29",
+    "brand": "Лукойл",
+    "address": "г. Астрахань, шоссе Энергетиков",
+    "city": "Астрахань",
+    "regionId": "RU-AST",
+    "coordinates": [
+      46.3311116,
+      48.0706941
+    ],
+    "distanceKm": 2.9,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-203037332",
+    "name": "Лукойл АЗС №9",
+    "brand": "Лукойл",
+    "address": "г. Астрахань, Балаклавская улица",
+    "city": "Астрахань",
+    "regionId": "RU-AST",
+    "coordinates": [
+      46.3177785,
+      48.0009869
+    ],
+    "distanceKm": 3,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-203027767",
+    "name": "Газпром АЗС №17",
+    "brand": "Газпром",
+    "address": "г. Астрахань, улица Академика Королёва, 43",
+    "city": "Астрахань",
+    "regionId": "RU-AST",
+    "coordinates": [
+      46.3588701,
+      48.0553425
+    ],
+    "distanceKm": 3.3,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-203591572",
+    "name": "Лукойл АЗС №33",
+    "brand": "Лукойл",
+    "address": "г. Астрахань, шоссе Энергетиков, 7А",
+    "city": "Астрахань",
+    "regionId": "RU-AST",
+    "coordinates": [
+      46.3272698,
+      48.076766
+    ],
+    "distanceKm": 3.4,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-203552353",
+    "name": "Лукойл АЗС №6",
+    "brand": "Лукойл",
+    "address": "г. Астрахань, улица Дзержинского, 167А",
+    "city": "Астрахань",
+    "regionId": "RU-AST",
+    "coordinates": [
+      46.3412505,
+      47.9878566
+    ],
+    "distanceKm": 3.6,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-203540616",
+    "name": "Лукойл АЗС №16",
+    "brand": "Лукойл",
+    "address": "г. Астрахань, улица Анри Барбюса",
+    "city": "Астрахань",
+    "regionId": "RU-AST",
+    "coordinates": [
+      46.3614237,
+      48.055974
+    ],
+    "distanceKm": 3.6,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-203037141",
+    "name": "Лукойл АЗС №13",
+    "brand": "Лукойл",
+    "address": "г. Астрахань, Аэропортовское шоссе, 44",
+    "city": "Астрахань",
+    "regionId": "RU-AST",
+    "coordinates": [
+      46.3016512,
+      48.0106591
+    ],
+    "distanceKm": 3.9,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-203109289",
+    "name": "Лукойл АЗС №25",
+    "brand": "Лукойл",
+    "address": "г. Астрахань, улица Софьи Перовской",
+    "city": "Астрахань",
+    "regionId": "RU-AST",
+    "coordinates": [
+      46.3470942,
+      48.0801645
+    ],
+    "distanceKm": 3.9,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-203153852",
+    "name": "Лукойл АЗС №38",
+    "brand": "Лукойл",
+    "address": "г. Астрахань, улица Пирогова, 179",
+    "city": "Астрахань",
+    "regionId": "RU-AST",
+    "coordinates": [
+      46.3428491,
+      47.9839704
+    ],
+    "distanceKm": 3.9,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-203439824",
+    "name": "Газпром АЗС №47",
+    "brand": "Газпром",
+    "address": "г. Астрахань, Ульяновский переулок, 27",
+    "city": "Астрахань",
+    "regionId": "RU-AST",
+    "coordinates": [
+      46.3441073,
+      47.9851435
+    ],
+    "distanceKm": 3.9,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-203125737",
+    "name": "Лукойл АЗС №37",
+    "brand": "Лукойл",
+    "address": "г. Астрахань, Заводская площадь, 82В",
+    "city": "Астрахань",
+    "regionId": "RU-AST",
+    "coordinates": [
+      46.3343205,
+      47.9799269
+    ],
+    "distanceKm": 4.1,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-203113857",
+    "name": "Газпром АЗС №21",
+    "brand": "Газпром",
+    "address": "г. Астрахань, Заводская площадь, 94Б",
+    "city": "Астрахань",
+    "regionId": "RU-AST",
+    "coordinates": [
+      46.3348044,
+      47.978888
+    ],
+    "distanceKm": 4.2,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-203305699",
+    "name": "Лукойл АЗС №11",
+    "brand": "Лукойл",
+    "address": "г. Астрахань, улица Пушкина",
+    "city": "Астрахань",
+    "regionId": "RU-AST",
+    "coordinates": [
+      46.3685042,
+      48.0088435
+    ],
+    "distanceKm": 4.3,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-416689149",
+    "name": "Газпром АЗС №39",
+    "brand": "Газпром",
+    "address": "г. Астрахань, улица Бориса Алексеева, 49Б",
+    "city": "Астрахань",
+    "regionId": "RU-AST",
+    "coordinates": [
+      46.361571,
+      48.0737492
+    ],
+    "distanceKm": 4.4,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-203057131",
+    "name": "Лукойл АЗС №35",
+    "brand": "Лукойл",
+    "address": "г. Астрахань, Покровская роща, 106",
+    "city": "Астрахань",
+    "regionId": "RU-AST",
+    "coordinates": [
+      46.3503434,
+      48.0926668
+    ],
+    "distanceKm": 4.9,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-203406346",
+    "name": "Газпром АЗС №10",
+    "brand": "Газпром",
+    "address": "г. Астрахань, Молдавская улица",
+    "city": "Астрахань",
+    "regionId": "RU-AST",
+    "coordinates": [
+      46.3680685,
+      47.9915964
+    ],
+    "distanceKm": 5,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-205925694",
+    "name": "Лукойл АЗС №4",
+    "brand": "Лукойл",
+    "address": "г. Астрахань, Аэропортовское шоссе",
+    "city": "Астрахань",
+    "regionId": "RU-AST",
+    "coordinates": [
+      46.2931719,
+      47.9989156
+    ],
+    "distanceKm": 5.2,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-203540627",
+    "name": "Лукойл АЗС №46",
+    "brand": "Лукойл",
+    "address": "г. Астрахань, 2-я Авиаторная улица",
+    "city": "Астрахань",
+    "regionId": "RU-AST",
+    "coordinates": [
+      46.2907896,
+      47.9986297
+    ],
+    "distanceKm": 5.4,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-203371111",
+    "name": "Лукойл АЗС №18",
+    "brand": "Лукойл",
+    "address": "г. Астрахань, Станция Нововолжская",
+    "city": "Астрахань",
+    "regionId": "RU-AST",
+    "coordinates": [
+      46.3620731,
+      47.9755336
+    ],
+    "distanceKm": 5.5,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-203033471",
+    "name": "Лукойл АЗС №15",
+    "brand": "Лукойл",
+    "address": "г. Астрахань, Рыбинская улица",
+    "city": "Астрахань",
+    "regionId": "RU-AST",
+    "coordinates": [
+      46.3609429,
+      48.0965974
+    ],
+    "distanceKm": 5.7,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-203110113",
+    "name": "Лукойл АЗС №30",
+    "brand": "Лукойл",
+    "address": "г. Астрахань, Ереванская улица, 2",
+    "city": "Астрахань",
+    "regionId": "RU-AST",
+    "coordinates": [
+      46.3724667,
+      48.082923
+    ],
+    "distanceKm": 5.8,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-203056864",
+    "name": "Лукойл АЗС №22",
+    "brand": "Лукойл",
+    "address": "г. Астрахань, улица Яблочкова, 2Г",
+    "city": "Астрахань",
+    "regionId": "RU-AST",
+    "coordinates": [
+      46.3739604,
+      48.0821568
+    ],
+    "distanceKm": 5.9,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-203575356",
+    "name": "Лукойл АЗС №24",
+    "brand": "Лукойл",
+    "address": "г. Астрахань, улица Станция Нововолжская, 1",
+    "city": "Астрахань",
+    "regionId": "RU-AST",
+    "coordinates": [
+      46.3693107,
+      47.9763545
+    ],
+    "distanceKm": 5.9,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-203073060",
+    "name": "Лукойл АЗС №19",
+    "brand": "Лукойл",
+    "address": "г. Астрахань, Началовское шоссе, 11В",
+    "city": "Астрахань",
+    "regionId": "RU-AST",
+    "coordinates": [
+      46.3464512,
+      48.1100089
+    ],
+    "distanceKm": 6.1,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-203172221",
+    "name": "Лукойл АЗС №34",
+    "brand": "Лукойл",
+    "address": "г. Астрахань, Николаевское шоссе",
+    "city": "Астрахань",
+    "regionId": "RU-AST",
+    "coordinates": [
+      46.3831364,
+      47.9985109
+    ],
+    "distanceKm": 6.1,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-203497190",
+    "name": "Газпром АЗС №26",
+    "brand": "Газпром",
+    "address": "г. Астрахань, Началовская улица, 8",
+    "city": "Астрахань",
+    "regionId": "RU-AST",
+    "coordinates": [
+      46.3427554,
+      48.1187127
+    ],
+    "distanceKm": 6.6,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-203220588",
+    "name": "Лукойл АЗС №3",
+    "brand": "Лукойл",
+    "address": "г. Астрахань, Магистральная улица",
+    "city": "Астрахань",
+    "regionId": "RU-AST",
+    "coordinates": [
+      46.3904438,
+      48.0000237
+    ],
+    "distanceKm": 6.8,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-203143328",
+    "name": "Лукойл АЗС №5",
+    "brand": "Лукойл",
+    "address": "г. Астрахань, Межевая улица",
+    "city": "Астрахань",
+    "regionId": "RU-AST",
+    "coordinates": [
+      46.3058073,
+      47.9534537
+    ],
+    "distanceKm": 6.9,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-203332512",
+    "name": "Газпром АЗС №40",
+    "brand": "Газпром",
+    "address": "г. Астрахань, Межевая улица",
+    "city": "Астрахань",
+    "regionId": "RU-AST",
+    "coordinates": [
+      46.3047552,
+      47.9522013
+    ],
+    "distanceKm": 7,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-203647482",
+    "name": "Лукойл АЗС №8",
+    "brand": "Лукойл",
+    "address": "г. Астрахань, Школьная улица",
+    "city": "Астрахань",
+    "regionId": "RU-AST",
+    "coordinates": [
+      46.3429001,
+      47.9392195
+    ],
+    "distanceKm": 7.3,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-203043368",
+    "name": "Лукойл АЗС №43",
+    "brand": "Лукойл",
+    "address": "г. Астрахань, улица Соколова, 1Г",
+    "city": "Астрахань",
+    "regionId": "RU-AST",
+    "coordinates": [
+      46.3594951,
+      48.125839
+    ],
+    "distanceKm": 7.7,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-203122628",
+    "name": "Лукойл АЗС №7",
+    "brand": "Лукойл",
+    "address": "г. Астрахань, 1-я Виноградная улица",
+    "city": "Астрахань",
+    "regionId": "RU-AST",
+    "coordinates": [
+      46.2763272,
+      47.9700923
+    ],
+    "distanceKm": 8,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-203641587",
+    "name": "Газпром АЗС №32",
+    "brand": "Газпром",
+    "address": "г. Астрахань, улица Адмирала Нахимова, 271А",
+    "city": "Астрахань",
+    "regionId": "RU-AST",
+    "coordinates": [
+      46.2744647,
+      47.9719133
+    ],
+    "distanceKm": 8.1,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-203293488",
+    "name": "Газпром АЗС №48",
+    "brand": "Газпром",
+    "address": "г. Астрахань, Ровная улица",
+    "city": "Астрахань",
+    "regionId": "RU-AST",
+    "coordinates": [
+      46.4028143,
+      47.9927557
+    ],
+    "distanceKm": 8.3,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-203550320",
+    "name": "Лукойл АЗС №28",
+    "brand": "Лукойл",
+    "address": "г. Астрахань, Камызякская улица, 6В",
+    "city": "Астрахань",
+    "regionId": "RU-AST",
+    "coordinates": [
+      46.2594842,
+      47.9994193
+    ],
+    "distanceKm": 8.6,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-203186445",
+    "name": "Лукойл АЗС №50",
+    "brand": "Лукойл",
+    "address": "г. Астрахань, Р-215",
+    "city": "Астрахань",
+    "regionId": "RU-AST",
+    "coordinates": [
+      46.3773885,
+      47.9417099
+    ],
+    "distanceKm": 8.6,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-203480179",
+    "name": "Лукойл АЗС №49",
+    "brand": "Лукойл",
+    "address": "г. Астрахань, улица Бабаевского",
+    "city": "Астрахань",
+    "regionId": "RU-AST",
+    "coordinates": [
+      46.3998578,
+      48.0983886
+    ],
+    "distanceKm": 8.9,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-193283325",
+    "name": "Лукойл АЗС №5",
+    "brand": "Лукойл",
+    "address": "г. Ахтубинск, улица Черно-Иванова",
+    "city": "Ахтубинск",
+    "regionId": "RU-AST",
+    "coordinates": [
+      48.2889345,
+      46.1695662
+    ],
+    "distanceKm": 0.7,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-193882626",
+    "name": "Лукойл АЗС №2",
+    "brand": "Лукойл",
+    "address": "г. Ахтубинск, улица Кочубея",
+    "city": "Ахтубинск",
+    "regionId": "RU-AST",
+    "coordinates": [
+      48.2885076,
+      46.1740505
+    ],
+    "distanceKm": 0.8,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-193834366",
+    "name": "Лукойл АЗС №6",
+    "brand": "Лукойл",
+    "address": "г. Ахтубинск, Трудовая улица",
+    "city": "Ахтубинск",
+    "regionId": "RU-AST",
+    "coordinates": [
+      48.2694583,
+      46.1848982
+    ],
+    "distanceKm": 2,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-193875008",
+    "name": "Лукойл АЗС №7",
+    "brand": "Лукойл",
+    "address": "г. Ахтубинск, улица Черно-Иванова, 1Б",
+    "city": "Ахтубинск",
+    "regionId": "RU-AST",
+    "coordinates": [
+      48.3010138,
+      46.1623118
+    ],
+    "distanceKm": 2,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-193898628",
+    "name": "Лукойл АЗС №4",
+    "brand": "Лукойл",
+    "address": "г. Ахтубинск, Астраханская улица, 64А",
+    "city": "Ахтубинск",
+    "regionId": "RU-AST",
+    "coordinates": [
+      48.2751064,
+      46.2073524
+    ],
+    "distanceKm": 3.1,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-193698294",
+    "name": "Лукойл АЗС №3",
+    "brand": "Лукойл",
+    "address": "г. Ахтубинск, Астраханская улица",
+    "city": "Ахтубинск",
+    "regionId": "RU-AST",
+    "coordinates": [
+      48.274093,
+      46.2081904
+    ],
+    "distanceKm": 3.2,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-191805675",
+    "name": "Газпром АЗС №1",
+    "brand": "Газпром",
+    "address": "г. Ахтубинск, улица Чаплыгина",
+    "city": "Ахтубинск",
+    "regionId": "RU-AST",
+    "coordinates": [
+      48.3174224,
+      46.154304
+    ],
+    "distanceKm": 3.9,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-193930219",
+    "name": "Лукойл АЗС №3",
+    "brand": "Лукойл",
+    "address": "г. Знаменск, Астраханская улица",
+    "city": "Знаменск",
+    "regionId": "RU-AST",
+    "coordinates": [
+      48.5898658,
+      45.7351776
+    ],
+    "distanceKm": 1.3,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-193320643",
+    "name": "Лукойл АЗС №2",
+    "brand": "Лукойл",
+    "address": "г. Знаменск, Астраханская улица",
+    "city": "Знаменск",
+    "regionId": "RU-AST",
+    "coordinates": [
+      48.5926632,
+      45.72367
+    ],
+    "distanceKm": 2.2,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-194214784",
+    "name": "Лукойл АЗС №1",
+    "brand": "Лукойл",
+    "address": "г. Знаменск, 12Р-001",
+    "city": "Знаменск",
+    "regionId": "RU-AST",
+    "coordinates": [
+      48.5841384,
+      45.7076405
+    ],
+    "distanceKm": 3.1,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-203826984",
+    "name": "Лукойл АЗС №1",
+    "brand": "Лукойл",
+    "address": "г. Харабали, Волжская улица",
+    "city": "Харабали",
+    "regionId": "RU-AST",
+    "coordinates": [
+      47.4201779,
+      47.2500753
+    ],
+    "distanceKm": 2.2,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-203290096",
+    "name": "Лукойл АЗС №2",
+    "brand": "Лукойл",
+    "address": "г. Камызяк, Камызяк — Каралат (от автостанции)",
+    "city": "Камызяк",
+    "regionId": "RU-AST",
+    "coordinates": [
+      46.1145694,
+      48.0796184
+    ],
+    "distanceKm": 0.2,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-201435721",
+    "name": "Лукойл АЗС №3",
+    "brand": "Лукойл",
+    "address": "г. Камызяк, Молодёжная улица, 13",
+    "city": "Камызяк",
+    "regionId": "RU-AST",
+    "coordinates": [
+      46.1201698,
+      48.0808506
+    ],
+    "distanceKm": 0.6,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-203408722",
+    "name": "Лукойл АЗС №1",
+    "brand": "Лукойл",
+    "address": "г. Камызяк, Лицейская улица, 1",
+    "city": "Камызяк",
+    "regionId": "RU-AST",
+    "coordinates": [
+      46.1056782,
+      48.0771712
+    ],
+    "distanceKm": 1.1,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-202406764",
+    "name": "Лукойл АЗС №1",
+    "brand": "Лукойл",
+    "address": "г. Нариманов, Производственная улица",
+    "city": "Нариманов",
+    "regionId": "RU-AST",
+    "coordinates": [
+      46.6834362,
+      47.8496886
+    ],
+    "distanceKm": 0,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-204714472",
+    "name": "Лукойл АЗС №2",
+    "brand": "Лукойл",
+    "address": "г. Нариманов, Волгоградская улица, 5",
+    "city": "Нариманов",
+    "regionId": "RU-AST",
+    "coordinates": [
+      46.6910927,
+      47.8448816
+    ],
+    "distanceKm": 0.9,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  }
+]

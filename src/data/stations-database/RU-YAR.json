@@ -1,0 +1,1698 @@
+[
+  {
+    "id": "nom-196376318",
+    "name": "Газпромнефть АЗС №8",
+    "brand": "Газпромнефть",
+    "address": "г. Ярославль, Мышкинский проезд",
+    "city": "Ярославль",
+    "regionId": "RU-YAR",
+    "coordinates": [
+      57.6152939,
+      39.8405173
+    ],
+    "distanceKm": 0.6,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-196429286",
+    "name": "Газпромнефть АЗС №15",
+    "brand": "Газпромнефть",
+    "address": "г. Ярославль, Большая Фёдоровская улица, 78А",
+    "city": "Ярославль",
+    "regionId": "RU-YAR",
+    "coordinates": [
+      57.6095212,
+      39.8614341
+    ],
+    "distanceKm": 1,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-196388139",
+    "name": "Газпромнефть АЗС №22",
+    "brand": "Газпромнефть",
+    "address": "г. Ярославль, Малая Пролетарская улица",
+    "city": "Ярославль",
+    "regionId": "RU-YAR",
+    "coordinates": [
+      57.6129127,
+      39.8765646
+    ],
+    "distanceKm": 1.6,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-198822791",
+    "name": "Газпромнефть АЗС №9",
+    "brand": "Газпромнефть",
+    "address": "г. Ярославль, Силикатное шоссе",
+    "city": "Ярославль",
+    "regionId": "RU-YAR",
+    "coordinates": [
+      57.5936152,
+      39.8611046
+    ],
+    "distanceKm": 2.6,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-196380156",
+    "name": "Роснефть АЗС №11",
+    "brand": "Роснефть",
+    "address": "г. Ярославль, Юго-Западная окружная дорога",
+    "city": "Ярославль",
+    "regionId": "RU-YAR",
+    "coordinates": [
+      57.5964241,
+      39.8075436
+    ],
+    "distanceKm": 3.4,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-198101264",
+    "name": "Газпромнефть АЗС №6",
+    "brand": "Газпромнефть",
+    "address": "г. Ярославль, Промышленное шоссе",
+    "city": "Ярославль",
+    "regionId": "RU-YAR",
+    "coordinates": [
+      57.6515783,
+      39.8227918
+    ],
+    "distanceKm": 4.2,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-198571311",
+    "name": "ОПТИ АЗС №28",
+    "brand": "ОПТИ",
+    "address": "г. Ярославль, проспект Фрунзе, 44",
+    "city": "Ярославль",
+    "regionId": "RU-YAR",
+    "coordinates": [
+      57.5879441,
+      39.9018738
+    ],
+    "distanceKm": 4.4,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-196378744",
+    "name": "ОПТИ АЗС №31",
+    "brand": "ОПТИ",
+    "address": "г. Ярославль, улица Ньютона",
+    "city": "Ярославль",
+    "regionId": "RU-YAR",
+    "coordinates": [
+      57.5769121,
+      39.8666009
+    ],
+    "distanceKm": 4.5,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-199730387",
+    "name": "Газпромнефть АЗС №50",
+    "brand": "Газпромнефть",
+    "address": "г. Ярославль, Юго-Западная окружная дорога",
+    "city": "Ярославль",
+    "regionId": "RU-YAR",
+    "coordinates": [
+      57.6214756,
+      39.7733608
+    ],
+    "distanceKm": 4.6,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-199734371",
+    "name": "Газпромнефть АЗС №49",
+    "brand": "Газпромнефть",
+    "address": "г. Ярославль, Юго-Западная окружная дорога",
+    "city": "Ярославль",
+    "regionId": "RU-YAR",
+    "coordinates": [
+      57.6205744,
+      39.7717184
+    ],
+    "distanceKm": 4.7,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-197022838",
+    "name": "Роснефть АЗС №27",
+    "brand": "Роснефть",
+    "address": "г. Ярославль, проспект Фрунзе, 52",
+    "city": "Ярославль",
+    "regionId": "RU-YAR",
+    "coordinates": [
+      57.5845425,
+      39.9058659
+    ],
+    "distanceKm": 4.9,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-196397728",
+    "name": "Роснефть АЗС №37",
+    "brand": "Роснефть",
+    "address": "г. Ярославль, Дачная улица, 2 литА",
+    "city": "Ярославль",
+    "regionId": "RU-YAR",
+    "coordinates": [
+      57.6444323,
+      39.914589
+    ],
+    "distanceKm": 4.9,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-196383380",
+    "name": "Газпромнефть АЗС №33",
+    "brand": "Газпромнефть",
+    "address": "г. Ярославль, улица Полушкина Роща, 25",
+    "city": "Ярославль",
+    "regionId": "RU-YAR",
+    "coordinates": [
+      57.6619851,
+      39.8501378
+    ],
+    "distanceKm": 5,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-198580244",
+    "name": "Газпромнефть АЗС №16",
+    "brand": "Газпромнефть",
+    "address": "г. Ярославль, «Холмогоры»",
+    "city": "Ярославль",
+    "regionId": "RU-YAR",
+    "coordinates": [
+      57.570997,
+      39.8366044
+    ],
+    "distanceKm": 5.1,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-196439032",
+    "name": "Газпромнефть АЗС №1",
+    "brand": "Газпромнефть",
+    "address": "г. Ярославль, улица Полушкина Роща",
+    "city": "Ярославль",
+    "regionId": "RU-YAR",
+    "coordinates": [
+      57.6643275,
+      39.8440791
+    ],
+    "distanceKm": 5.3,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-196391127",
+    "name": "Газпромнефть АЗС №23",
+    "brand": "Газпромнефть",
+    "address": "г. Ярославль, Выставочная улица",
+    "city": "Ярославль",
+    "regionId": "RU-YAR",
+    "coordinates": [
+      57.665209,
+      39.8397458
+    ],
+    "distanceKm": 5.4,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-196944714",
+    "name": "Teboil АЗС №2",
+    "brand": "Teboil",
+    "address": "г. Ярославль, «Холмогоры»",
+    "city": "Ярославль",
+    "regionId": "RU-YAR",
+    "coordinates": [
+      57.5682699,
+      39.8330456
+    ],
+    "distanceKm": 5.5,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-196378989",
+    "name": "Газпромнефть АЗС №36",
+    "brand": "Газпромнефть",
+    "address": "г. Ярославль, Промышленная улица",
+    "city": "Ярославль",
+    "regionId": "RU-YAR",
+    "coordinates": [
+      57.6597538,
+      39.8057748
+    ],
+    "distanceKm": 5.5,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-196384445",
+    "name": "Газпромнефть АЗС №38",
+    "brand": "Газпромнефть",
+    "address": "г. Ярославль, улица Шевелюха, 2",
+    "city": "Ярославль",
+    "regionId": "RU-YAR",
+    "coordinates": [
+      57.6543101,
+      39.9087197
+    ],
+    "distanceKm": 5.5,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-196379330",
+    "name": "Газпромнефть АЗС №19",
+    "brand": "Газпромнефть",
+    "address": "г. Ярославль, «Холмогоры»",
+    "city": "Ярославль",
+    "regionId": "RU-YAR",
+    "coordinates": [
+      57.5670238,
+      39.8298595
+    ],
+    "distanceKm": 5.6,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-196936354",
+    "name": "Газпромнефть АЗС №41",
+    "brand": "Газпромнефть",
+    "address": "г. Ярославль, Тормозное шоссе",
+    "city": "Ярославль",
+    "regionId": "RU-YAR",
+    "coordinates": [
+      57.5853629,
+      39.9240703
+    ],
+    "distanceKm": 5.6,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-199232648",
+    "name": "Газпромнефть АЗС №34",
+    "brand": "Газпромнефть",
+    "address": "г. Ярославль, Ленинградский проспект",
+    "city": "Ярославль",
+    "regionId": "RU-YAR",
+    "coordinates": [
+      57.6716385,
+      39.8336403
+    ],
+    "distanceKm": 6.2,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-198095337",
+    "name": "Роснефть АЗС №12",
+    "brand": "Роснефть",
+    "address": "г. Ярославль, Ленинградский проспект",
+    "city": "Ярославль",
+    "regionId": "RU-YAR",
+    "coordinates": [
+      57.6727209,
+      39.8334187
+    ],
+    "distanceKm": 6.3,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-204508445",
+    "name": "Газпромнефть АЗС №13",
+    "brand": "Газпромнефть",
+    "address": "г. Ярославль, Ленинградский проспект",
+    "city": "Ярославль",
+    "regionId": "RU-YAR",
+    "coordinates": [
+      57.6727054,
+      39.8248008
+    ],
+    "distanceKm": 6.4,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-199721209",
+    "name": "ОПТИ АЗС №20",
+    "brand": "ОПТИ",
+    "address": "г. Ярославль, «Холмогоры»",
+    "city": "Ярославль",
+    "regionId": "RU-YAR",
+    "coordinates": [
+      57.5612517,
+      39.8213194
+    ],
+    "distanceKm": 6.4,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-196386839",
+    "name": "Газпромнефть АЗС №32",
+    "brand": "Газпромнефть",
+    "address": "г. Ярославль, Тутаевское шоссе, 10А",
+    "city": "Ярославль",
+    "regionId": "RU-YAR",
+    "coordinates": [
+      57.6737251,
+      39.8372443
+    ],
+    "distanceKm": 6.4,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-198099329",
+    "name": "Газпромнефть АЗС №4",
+    "brand": "Газпромнефть",
+    "address": "г. Ярославль, Промышленное шоссе",
+    "city": "Ярославль",
+    "regionId": "RU-YAR",
+    "coordinates": [
+      57.6726621,
+      39.8047663
+    ],
+    "distanceKm": 6.8,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-198827483",
+    "name": "Татнефть АЗС №21",
+    "brand": "Татнефть",
+    "address": "г. Ярославль, Осташинская улица, 16",
+    "city": "Ярославль",
+    "regionId": "RU-YAR",
+    "coordinates": [
+      57.666061,
+      39.7743474
+    ],
+    "distanceKm": 7.1,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-196957123",
+    "name": "Газпромнефть АЗС №29",
+    "brand": "Газпромнефть",
+    "address": "г. Ярославль, проспект Машиностроителей",
+    "city": "Ярославль",
+    "regionId": "RU-YAR",
+    "coordinates": [
+      57.6438059,
+      39.9586138
+    ],
+    "distanceKm": 7.1,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-196385911",
+    "name": "Газпромнефть АЗС №3",
+    "brand": "Газпромнефть",
+    "address": "г. Ярославль, Промышленное шоссе",
+    "city": "Ярославль",
+    "regionId": "RU-YAR",
+    "coordinates": [
+      57.6761408,
+      39.8025291
+    ],
+    "distanceKm": 7.2,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-196392326",
+    "name": "Газпромнефть АЗС №25",
+    "brand": "Газпромнефть",
+    "address": "г. Ярославль, проспект Машиностроителей",
+    "city": "Ярославль",
+    "regionId": "RU-YAR",
+    "coordinates": [
+      57.6365869,
+      39.9649554
+    ],
+    "distanceKm": 7.2,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-196399798",
+    "name": "Газпромнефть АЗС №35",
+    "brand": "Газпромнефть",
+    "address": "г. Ярославль, улица Елены Колесовой",
+    "city": "Ярославль",
+    "regionId": "RU-YAR",
+    "coordinates": [
+      57.6787431,
+      39.8005441
+    ],
+    "distanceKm": 7.5,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-196399231",
+    "name": "Газпромнефть АЗС №24",
+    "brand": "Газпромнефть",
+    "address": "г. Ярославль, Камышовая улица",
+    "city": "Ярославль",
+    "regionId": "RU-YAR",
+    "coordinates": [
+      57.6788976,
+      39.9021947
+    ],
+    "distanceKm": 7.6,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-198104182",
+    "name": "Газпромнефть АЗС №40",
+    "brand": "Газпромнефть",
+    "address": "г. Ярославль, проспект Авиаторов",
+    "city": "Ярославль",
+    "regionId": "RU-YAR",
+    "coordinates": [
+      57.6593936,
+      39.9539194
+    ],
+    "distanceKm": 7.8,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-196366038",
+    "name": "Роснефть АЗС №17",
+    "brand": "Роснефть",
+    "address": "г. Ярославль, Тормозное шоссе",
+    "city": "Ярославль",
+    "regionId": "RU-YAR",
+    "coordinates": [
+      57.5631942,
+      39.9437839
+    ],
+    "distanceKm": 8.2,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-198104065",
+    "name": "Татнефть АЗС №42",
+    "brand": "Татнефть",
+    "address": "г. Ярославль, Северо-Восточная окружная автомобильная дорога",
+    "city": "Ярославль",
+    "regionId": "RU-YAR",
+    "coordinates": [
+      57.6710961,
+      39.9438848
+    ],
+    "distanceKm": 8.2,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-196388618",
+    "name": "ОПТИ АЗС №43",
+    "brand": "ОПТИ",
+    "address": "г. Ярославль, Северо-Восточная окружная автомобильная дорога",
+    "city": "Ярославль",
+    "regionId": "RU-YAR",
+    "coordinates": [
+      57.6819258,
+      39.9157677
+    ],
+    "distanceKm": 8.2,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-198104123",
+    "name": "Газпромнефть АЗС №45",
+    "brand": "Газпромнефть",
+    "address": "г. Ярославль, Северо-Восточная окружная автомобильная дорога",
+    "city": "Ярославль",
+    "regionId": "RU-YAR",
+    "coordinates": [
+      57.6696157,
+      39.9465553
+    ],
+    "distanceKm": 8.2,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-196391330",
+    "name": "ОПТИ АЗС №44",
+    "brand": "ОПТИ",
+    "address": "г. Ярославль, Северо-восточная окружная дорога",
+    "city": "Ярославль",
+    "regionId": "RU-YAR",
+    "coordinates": [
+      57.6844222,
+      39.911219
+    ],
+    "distanceKm": 8.4,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-196363974",
+    "name": "Газпром АЗС №48",
+    "brand": "Газпром",
+    "address": "г. Ярославль, «Холмогоры»",
+    "city": "Ярославль",
+    "regionId": "RU-YAR",
+    "coordinates": [
+      57.5377838,
+      39.7941497
+    ],
+    "distanceKm": 9.4,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-196375463",
+    "name": "Газпромнефть АЗС №18",
+    "brand": "Газпромнефть",
+    "address": "г. Ярославль, проспект Фрунзе, 108",
+    "city": "Ярославль",
+    "regionId": "RU-YAR",
+    "coordinates": [
+      57.5429053,
+      39.9680842
+    ],
+    "distanceKm": 10.8,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-196400531",
+    "name": "Газпромнефть АЗС №26",
+    "brand": "Газпромнефть",
+    "address": "г. Ярославль, Ленинградский проспект",
+    "city": "Ярославль",
+    "regionId": "RU-YAR",
+    "coordinates": [
+      57.7022646,
+      39.7576881
+    ],
+    "distanceKm": 11,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-198532046",
+    "name": "Лукойл АЗС №30",
+    "brand": "Лукойл",
+    "address": "г. Ярославль, Тутаевское шоссе, 120",
+    "city": "Ярославль",
+    "regionId": "RU-YAR",
+    "coordinates": [
+      57.7093077,
+      39.7817541
+    ],
+    "distanceKm": 11.1,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-198108617",
+    "name": "Роснефть АЗС №10",
+    "brand": "Роснефть",
+    "address": "г. Ярославль, Ленинградский проспект",
+    "city": "Ярославль",
+    "regionId": "RU-YAR",
+    "coordinates": [
+      57.7042289,
+      39.757744
+    ],
+    "distanceKm": 11.2,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-196414415",
+    "name": "Газпромнефть АЗС №14",
+    "brand": "Газпромнефть",
+    "address": "г. Ярославль, улица Строителей",
+    "city": "Ярославль",
+    "regionId": "RU-YAR",
+    "coordinates": [
+      57.7067362,
+      39.7604732
+    ],
+    "distanceKm": 11.3,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-196393901",
+    "name": "Газпромнефть АЗС №5",
+    "brand": "Газпромнефть",
+    "address": "г. Ярославль, Ленинградский проспект, 94",
+    "city": "Ярославль",
+    "regionId": "RU-YAR",
+    "coordinates": [
+      57.7081455,
+      39.7602076
+    ],
+    "distanceKm": 11.5,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-196363806",
+    "name": "Газпромнефть АЗС №47",
+    "brand": "Газпромнефть",
+    "address": "г. Ярославль, 78К-0024",
+    "city": "Ярославль",
+    "regionId": "RU-YAR",
+    "coordinates": [
+      57.5218851,
+      39.7746713
+    ],
+    "distanceKm": 11.5,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-198110535",
+    "name": "Газпромнефть АЗС №39",
+    "brand": "Газпромнефть",
+    "address": "г. Ярославль, Ярославль — Тутаев",
+    "city": "Ярославль",
+    "regionId": "RU-YAR",
+    "coordinates": [
+      57.7240609,
+      39.749751
+    ],
+    "distanceKm": 13.3,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-196406841",
+    "name": "Роснефть АЗС №7",
+    "brand": "Роснефть",
+    "address": "г. Ярославль, Большая Норская улица",
+    "city": "Ярославль",
+    "regionId": "RU-YAR",
+    "coordinates": [
+      57.7288361,
+      39.7441871
+    ],
+    "distanceKm": 14,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-198291878",
+    "name": "Лукойл АЗС №2",
+    "brand": "Лукойл",
+    "address": "г. Рыбинск, Арефинский тракт",
+    "city": "Рыбинск",
+    "regionId": "RU-YAR",
+    "coordinates": [
+      58.0573077,
+      38.8687241
+    ],
+    "distanceKm": 2.2,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-198400127",
+    "name": "Газпромнефть АЗС №8",
+    "brand": "Газпромнефть",
+    "address": "г. Рыбинск, Малаховская улица",
+    "city": "Рыбинск",
+    "regionId": "RU-YAR",
+    "coordinates": [
+      58.0434919,
+      38.795022
+    ],
+    "distanceKm": 2.4,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-417181962",
+    "name": "Газпромнефть АЗС №1",
+    "brand": "Газпромнефть",
+    "address": "г. Рыбинск, улица Труда, 116",
+    "city": "Рыбинск",
+    "regionId": "RU-YAR",
+    "coordinates": [
+      58.0334235,
+      38.8053303
+    ],
+    "distanceKm": 2.5,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-198085939",
+    "name": "Лукойл АЗС №6",
+    "brand": "Лукойл",
+    "address": "г. Рыбинск, проспект Революции, 1А",
+    "city": "Рыбинск",
+    "regionId": "RU-YAR",
+    "coordinates": [
+      58.041113,
+      38.7924762
+    ],
+    "distanceKm": 2.6,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-198467496",
+    "name": "Газпром АЗС №13",
+    "brand": "Газпром",
+    "address": "г. Рыбинск, проспект Революции, 1",
+    "city": "Рыбинск",
+    "regionId": "RU-YAR",
+    "coordinates": [
+      58.0403704,
+      38.792411
+    ],
+    "distanceKm": 2.6,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-197924912",
+    "name": "Газпромнефть АЗС №7",
+    "brand": "Газпромнефть",
+    "address": "г. Рыбинск, проспект Революции",
+    "city": "Рыбинск",
+    "regionId": "RU-YAR",
+    "coordinates": [
+      58.0395925,
+      38.791977
+    ],
+    "distanceKm": 2.7,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-198520599",
+    "name": "Газпромнефть АЗС №11",
+    "brand": "Газпромнефть",
+    "address": "г. Рыбинск, Пошехонский тракт, 15",
+    "city": "Рыбинск",
+    "regionId": "RU-YAR",
+    "coordinates": [
+      58.0748123,
+      38.84352
+    ],
+    "distanceKm": 2.8,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-197980156",
+    "name": "Татнефть АЗС №5",
+    "brand": "Татнефть",
+    "address": "г. Рыбинск, проспект Генерала Батова, 46",
+    "city": "Рыбинск",
+    "regionId": "RU-YAR",
+    "coordinates": [
+      58.0252641,
+      38.8637267
+    ],
+    "distanceKm": 3.3,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-198205065",
+    "name": "Газпромнефть АЗС №12",
+    "brand": "Газпромнефть",
+    "address": "г. Рыбинск, Большая Тоговщинская улица, 34",
+    "city": "Рыбинск",
+    "regionId": "RU-YAR",
+    "coordinates": [
+      58.065819,
+      38.786043
+    ],
+    "distanceKm": 3.3,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-197912931",
+    "name": "Татнефть АЗС №10",
+    "brand": "Татнефть",
+    "address": "г. Рыбинск, Ярославский тракт",
+    "city": "Рыбинск",
+    "regionId": "RU-YAR",
+    "coordinates": [
+      58.0353155,
+      38.8883496
+    ],
+    "distanceKm": 3.6,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-198437975",
+    "name": "Газпромнефть АЗС №14",
+    "brand": "Газпромнефть",
+    "address": "г. Рыбинск, 78К-0004",
+    "city": "Рыбинск",
+    "regionId": "RU-YAR",
+    "coordinates": [
+      58.0218444,
+      38.7863158
+    ],
+    "distanceKm": 4.2,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-197935824",
+    "name": "Лукойл АЗС №3",
+    "brand": "Лукойл",
+    "address": "г. Рыбинск, проспект Мира",
+    "city": "Рыбинск",
+    "regionId": "RU-YAR",
+    "coordinates": [
+      58.0576525,
+      38.7614191
+    ],
+    "distanceKm": 4.3,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-197862971",
+    "name": "Лукойл АЗС №15",
+    "brand": "Лукойл",
+    "address": "г. Рыбинск, Окружная дорога, 89А",
+    "city": "Рыбинск",
+    "regionId": "RU-YAR",
+    "coordinates": [
+      58.0117781,
+      38.8576704
+    ],
+    "distanceKm": 4.5,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-198157302",
+    "name": "Газпромнефть АЗС №4",
+    "brand": "Газпромнефть",
+    "address": "г. Рыбинск, Ярославский тракт, 150",
+    "city": "Рыбинск",
+    "regionId": "RU-YAR",
+    "coordinates": [
+      58.0251532,
+      38.9100531
+    ],
+    "distanceKm": 5.3,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-197870907",
+    "name": "Газпромнефть АЗС №6",
+    "brand": "Газпромнефть",
+    "address": "г. Тутаев, 78Н-0772",
+    "city": "Тутаев",
+    "regionId": "RU-YAR",
+    "coordinates": [
+      57.9003704,
+      39.5244661
+    ],
+    "distanceKm": 2,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-197901213",
+    "name": "Газпромнефть АЗС №1",
+    "brand": "Газпромнефть",
+    "address": "г. Тутаев, проспект 50-летия Победы",
+    "city": "Тутаев",
+    "regionId": "RU-YAR",
+    "coordinates": [
+      57.8592198,
+      39.5273263
+    ],
+    "distanceKm": 2.7,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-197781395",
+    "name": "Газпромнефть АЗС №5",
+    "brand": "Газпромнефть",
+    "address": "г. Тутаев, 78К-0001",
+    "city": "Тутаев",
+    "regionId": "RU-YAR",
+    "coordinates": [
+      57.8737765,
+      39.4876677
+    ],
+    "distanceKm": 2.9,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-198099969",
+    "name": "Газпромнефть АЗС №2",
+    "brand": "Газпромнефть",
+    "address": "г. Тутаев, Промышленная улица",
+    "city": "Тутаев",
+    "regionId": "RU-YAR",
+    "coordinates": [
+      57.8545238,
+      39.5260366
+    ],
+    "distanceKm": 3.2,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-198307622",
+    "name": "Газпромнефть АЗС №3",
+    "brand": "Газпромнефть",
+    "address": "г. Тутаев, Ярославль — Тутаев",
+    "city": "Тутаев",
+    "regionId": "RU-YAR",
+    "coordinates": [
+      57.849186,
+      39.5461678
+    ],
+    "distanceKm": 3.9,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-196383094",
+    "name": "Газпромнефть АЗС №5",
+    "brand": "Газпромнефть",
+    "address": "г. Переславль-Залесский, улица Свободы",
+    "city": "Переславль-Залесский",
+    "regionId": "RU-YAR",
+    "coordinates": [
+      56.7425702,
+      38.8884532
+    ],
+    "distanceKm": 2,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-196337206",
+    "name": "Газпромнефть АЗС №10",
+    "brand": "Газпромнефть",
+    "address": "г. Переславль-Залесский, Дорожный переулок",
+    "city": "Переславль-Залесский",
+    "regionId": "RU-YAR",
+    "coordinates": [
+      56.722133,
+      38.8356356
+    ],
+    "distanceKm": 2.2,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-196320634",
+    "name": "Газпромнефть АЗС №6",
+    "brand": "Газпромнефть",
+    "address": "г. Переславль-Залесский, Магистральная улица",
+    "city": "Переславль-Залесский",
+    "regionId": "RU-YAR",
+    "coordinates": [
+      56.7499452,
+      38.8885507
+    ],
+    "distanceKm": 2.4,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-198776238",
+    "name": "Газпромнефть АЗС №4",
+    "brand": "Газпромнефть",
+    "address": "г. Переславль-Залесский, улица Свободы, 102А",
+    "city": "Переславль-Залесский",
+    "regionId": "RU-YAR",
+    "coordinates": [
+      56.7372622,
+      38.9009289
+    ],
+    "distanceKm": 2.7,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-196334616",
+    "name": "Teboil АЗС №1",
+    "brand": "Teboil",
+    "address": "г. Переславль-Залесский, Московская улица, 150А",
+    "city": "Переславль-Залесский",
+    "regionId": "RU-YAR",
+    "coordinates": [
+      56.7115304,
+      38.8106944
+    ],
+    "distanceKm": 4.1,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-196333684",
+    "name": "Роснефть АЗС №14",
+    "brand": "Роснефть",
+    "address": "г. Переславль-Залесский, «Холмогоры»",
+    "city": "Переславль-Залесский",
+    "regionId": "RU-YAR",
+    "coordinates": [
+      56.7183419,
+      38.9214915
+    ],
+    "distanceKm": 4.6,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-196339927",
+    "name": "Газпромнефть АЗС №8",
+    "brand": "Газпромнефть",
+    "address": "г. Переславль-Залесский, М-8",
+    "city": "Переславль-Залесский",
+    "regionId": "RU-YAR",
+    "coordinates": [
+      56.6975015,
+      38.8301706
+    ],
+    "distanceKm": 4.8,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-196899310",
+    "name": "Роснефть АЗС №11",
+    "brand": "Роснефть",
+    "address": "г. Переславль-Залесский, 78К-0043",
+    "city": "Переславль-Залесский",
+    "regionId": "RU-YAR",
+    "coordinates": [
+      56.7081847,
+      38.7992172
+    ],
+    "distanceKm": 4.8,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-196322900",
+    "name": "Газпромнефть АЗС №2",
+    "brand": "Газпромнефть",
+    "address": "г. Переславль-Залесский, «Холмогоры»",
+    "city": "Переславль-Залесский",
+    "regionId": "RU-YAR",
+    "coordinates": [
+      56.6981126,
+      38.823295
+    ],
+    "distanceKm": 4.9,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-196338408",
+    "name": "Газпромнефть АЗС №7",
+    "brand": "Газпромнефть",
+    "address": "г. Переславль-Залесский, 78К-0043",
+    "city": "Переславль-Залесский",
+    "regionId": "RU-YAR",
+    "coordinates": [
+      56.7066335,
+      38.7997775
+    ],
+    "distanceKm": 4.9,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-196333253",
+    "name": "Роснефть АЗС №9",
+    "brand": "Роснефть",
+    "address": "г. Переславль-Залесский, 78К-0043",
+    "city": "Переславль-Залесский",
+    "regionId": "RU-YAR",
+    "coordinates": [
+      56.7803379,
+      38.8821625
+    ],
+    "distanceKm": 5,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-196332362",
+    "name": "Газпромнефть АЗС №12",
+    "brand": "Газпромнефть",
+    "address": "г. Переславль-Залесский, «Холмогоры»",
+    "city": "Переславль-Залесский",
+    "regionId": "RU-YAR",
+    "coordinates": [
+      56.7839028,
+      38.8827758
+    ],
+    "distanceKm": 5.3,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-196322673",
+    "name": "Газпромнефть АЗС №13",
+    "brand": "Газпромнефть",
+    "address": "г. Переславль-Залесский, «Холмогоры»",
+    "city": "Переславль-Залесский",
+    "regionId": "RU-YAR",
+    "coordinates": [
+      56.7464558,
+      38.9441213
+    ],
+    "distanceKm": 5.4,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-196417242",
+    "name": "Роснефть АЗС №2",
+    "brand": "Роснефть",
+    "address": "г. Углич, Ярославское шоссе, 68",
+    "city": "Углич",
+    "regionId": "RU-YAR",
+    "coordinates": [
+      57.538043,
+      38.3545099
+    ],
+    "distanceKm": 1.4,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-196422558",
+    "name": "Газпромнефть АЗС №3",
+    "brand": "Газпромнефть",
+    "address": "г. Углич, Ярославское шоссе",
+    "city": "Углич",
+    "regionId": "RU-YAR",
+    "coordinates": [
+      57.5388465,
+      38.3584347
+    ],
+    "distanceKm": 1.6,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-196394914",
+    "name": "Газпромнефть АЗС №4",
+    "brand": "Газпромнефть",
+    "address": "г. Углич, Рыбинское шоссе",
+    "city": "Углич",
+    "regionId": "RU-YAR",
+    "coordinates": [
+      57.5495168,
+      38.33504
+    ],
+    "distanceKm": 1.8,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-196415981",
+    "name": "Газпромнефть АЗС №5",
+    "brand": "Газпромнефть",
+    "address": "г. Углич, 78К-0009",
+    "city": "Углич",
+    "regionId": "RU-YAR",
+    "coordinates": [
+      57.5390663,
+      38.2956611
+    ],
+    "distanceKm": 2.3,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-199264127",
+    "name": "Роснефть АЗС №1",
+    "brand": "Роснефть",
+    "address": "г. Углич, Ростовское шоссе, 14",
+    "city": "Углич",
+    "regionId": "RU-YAR",
+    "coordinates": [
+      57.5116712,
+      38.3370437
+    ],
+    "distanceKm": 2.4,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-196350696",
+    "name": "Газпромнефть АЗС №1",
+    "brand": "Газпромнефть",
+    "address": "г. Ростов, Загородная улица",
+    "city": "Ростов",
+    "regionId": "RU-YAR",
+    "coordinates": [
+      57.1970429,
+      39.409237
+    ],
+    "distanceKm": 1.6,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-198066585",
+    "name": "Роснефть АЗС №4",
+    "brand": "Роснефть",
+    "address": "г. Ростов, Московское шоссе",
+    "city": "Ростов",
+    "regionId": "RU-YAR",
+    "coordinates": [
+      57.1816923,
+      39.3829809
+    ],
+    "distanceKm": 2,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-196344136",
+    "name": "Газпромнефть АЗС №3",
+    "brand": "Газпромнефть",
+    "address": "г. Ростов, улица Гоголя",
+    "city": "Ростов",
+    "regionId": "RU-YAR",
+    "coordinates": [
+      57.2016234,
+      39.4252534
+    ],
+    "distanceKm": 2.1,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-196347460",
+    "name": "Роснефть АЗС №5",
+    "brand": "Роснефть",
+    "address": "г. Ростов, Загородная улица, 42",
+    "city": "Ростов",
+    "regionId": "RU-YAR",
+    "coordinates": [
+      57.2015285,
+      39.4238149
+    ],
+    "distanceKm": 2.1,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-196349242",
+    "name": "Газпромнефть АЗС №2",
+    "brand": "Газпромнефть",
+    "address": "г. Ростов, Московское шоссе",
+    "city": "Ростов",
+    "regionId": "RU-YAR",
+    "coordinates": [
+      57.1816059,
+      39.3731166
+    ],
+    "distanceKm": 2.6,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-198549641",
+    "name": "Газпромнефть АЗС №8",
+    "brand": "Газпромнефть",
+    "address": "г. Ростов, «Холмогоры», 5",
+    "city": "Ростов",
+    "regionId": "RU-YAR",
+    "coordinates": [
+      57.2116363,
+      39.4438331
+    ],
+    "distanceKm": 3.5,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-198065979",
+    "name": "Газпромнефть АЗС №7",
+    "brand": "Газпромнефть",
+    "address": "г. Ростов, Посёлок Восход",
+    "city": "Ростов",
+    "regionId": "RU-YAR",
+    "coordinates": [
+      57.2123727,
+      39.4496989
+    ],
+    "distanceKm": 3.8,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-196353301",
+    "name": "ОПТИ АЗС №9",
+    "brand": "ОПТИ",
+    "address": "г. Ростов, «Холмогоры»",
+    "city": "Ростов",
+    "regionId": "RU-YAR",
+    "coordinates": [
+      57.1705545,
+      39.3585195
+    ],
+    "distanceKm": 3.8,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-196292782",
+    "name": "Газпромнефть АЗС №11",
+    "brand": "Газпромнефть",
+    "address": "г. Ростов, 78К-0003",
+    "city": "Ростов",
+    "regionId": "RU-YAR",
+    "coordinates": [
+      57.1985628,
+      39.347442
+    ],
+    "distanceKm": 4.5,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-196349371",
+    "name": "Роснефть АЗС №6",
+    "brand": "Роснефть",
+    "address": "г. Ростов, «Холмогоры»",
+    "city": "Ростов",
+    "regionId": "RU-YAR",
+    "coordinates": [
+      57.2226786,
+      39.4634165
+    ],
+    "distanceKm": 5.2,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-198028061",
+    "name": "Газпромнефть АЗС №2",
+    "brand": "Газпромнефть",
+    "address": "г. Гаврилов-Ям, проспект Машиностроителей",
+    "city": "Гаврилов-Ям",
+    "regionId": "RU-YAR",
+    "coordinates": [
+      57.3168865,
+      39.8399258
+    ],
+    "distanceKm": 2,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-198035533",
+    "name": "Газпромнефть АЗС №1",
+    "brand": "Газпромнефть",
+    "address": "г. Гаврилов-Ям, 78К-0007",
+    "city": "Гаврилов-Ям",
+    "regionId": "RU-YAR",
+    "coordinates": [
+      57.3358363,
+      39.8073131
+    ],
+    "distanceKm": 4.7,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-198050260",
+    "name": "Газпромнефть АЗС №3",
+    "brand": "Газпромнефть",
+    "address": "г. Гаврилов-Ям, 78Н-0171",
+    "city": "Гаврилов-Ям",
+    "regionId": "RU-YAR",
+    "coordinates": [
+      57.3094288,
+      39.9386258
+    ],
+    "distanceKm": 5.4,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-198151035",
+    "name": "Газпромнефть АЗС №2",
+    "brand": "Газпромнефть",
+    "address": "г. Данилов, Ярославская улица",
+    "city": "Данилов",
+    "regionId": "RU-YAR",
+    "coordinates": [
+      58.1723587,
+      40.1708991
+    ],
+    "distanceKm": 1.4,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-196796356",
+    "name": "Газпромнефть АЗС №1",
+    "brand": "Газпромнефть",
+    "address": "г. Данилов, «Холмогоры»",
+    "city": "Данилов",
+    "regionId": "RU-YAR",
+    "coordinates": [
+      58.2030549,
+      40.1314022
+    ],
+    "distanceKm": 3.8,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-198187377",
+    "name": "ОПТИ АЗС №3",
+    "brand": "ОПТИ",
+    "address": "г. Данилов, «Холмогоры»",
+    "city": "Данилов",
+    "regionId": "RU-YAR",
+    "coordinates": [
+      58.1440492,
+      40.1470262
+    ],
+    "distanceKm": 4.9,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-197131897",
+    "name": "Газпромнефть АЗС №1",
+    "brand": "Газпромнефть",
+    "address": "г. Мышкин, Угличская улица",
+    "city": "Мышкин",
+    "regionId": "RU-YAR",
+    "coordinates": [
+      57.7790318,
+      38.4328883
+    ],
+    "distanceKm": 1.1,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-197102401",
+    "name": "Газпромнефть АЗС №2",
+    "brand": "Газпромнефть",
+    "address": "г. Мышкин, 78К-0004",
+    "city": "Мышкин",
+    "regionId": "RU-YAR",
+    "coordinates": [
+      57.7996112,
+      38.5089706
+    ],
+    "distanceKm": 3.9,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-197671991",
+    "name": "Газпромнефть АЗС №1",
+    "brand": "Газпромнефть",
+    "address": "г. Пошехонье, 78К-0004",
+    "city": "Пошехонье",
+    "regionId": "RU-YAR",
+    "coordinates": [
+      58.51252,
+      39.108048
+    ],
+    "distanceKm": 1.5,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-198647242",
+    "name": "Газпромнефть АЗС №1",
+    "brand": "Газпромнефть",
+    "address": "г. Любим, 78К-0012",
+    "city": "Любим",
+    "regionId": "RU-YAR",
+    "coordinates": [
+      58.3670361,
+      40.7167491
+    ],
+    "distanceKm": 2.1,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  }
+]

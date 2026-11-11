@@ -1,0 +1,1170 @@
+[
+  {
+    "id": "osm-370927627",
+    "name": "Роснефть АЗС №17",
+    "brand": "Роснефть",
+    "address": "г. Петрозаводск, Вольная улица",
+    "city": "Петрозаводск",
+    "regionId": "RU-KR",
+    "coordinates": [
+      61.7935798,
+      34.3528188
+    ],
+    "distanceKm": 0.3,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-365580436",
+    "name": "Роснефть АЗС №16",
+    "brand": "Роснефть",
+    "address": "г. Петрозаводск, Автобусный проезд",
+    "city": "Петрозаводск",
+    "regionId": "RU-KR",
+    "coordinates": [
+      61.7871712,
+      34.339846
+    ],
+    "distanceKm": 1.1,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-370940456",
+    "name": "Роснефть АЗС №18",
+    "brand": "Роснефть",
+    "address": "г. Петрозаводск, Казарменская улица",
+    "city": "Петрозаводск",
+    "regionId": "RU-KR",
+    "coordinates": [
+      61.7840748,
+      34.3805793
+    ],
+    "distanceKm": 2.1,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-179613633",
+    "name": "Роснефть АЗС №35",
+    "brand": "Роснефть",
+    "address": "г. Петрозаводск, Первомайский проспект",
+    "city": "Петрозаводск",
+    "regionId": "RU-KR",
+    "coordinates": [
+      61.8004791,
+      34.3106369
+    ],
+    "distanceKm": 2.1,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-14165432301",
+    "name": "Лукойл АЗС №4",
+    "brand": "Лукойл",
+    "address": "г. Петрозаводск, АЗС №4",
+    "city": "Петрозаводск",
+    "regionId": "RU-KR",
+    "coordinates": [
+      61.7715564,
+      34.3603409
+    ],
+    "distanceKm": 2.8,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-364907461",
+    "name": "Роснефть АЗС №15",
+    "brand": "Роснефть",
+    "address": "г. Петрозаводск, улица Чапаева",
+    "city": "Петрозаводск",
+    "regionId": "RU-KR",
+    "coordinates": [
+      61.7795734,
+      34.3099016
+    ],
+    "distanceKm": 2.8,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-987940642",
+    "name": "Лукойл АЗС №34",
+    "brand": "Лукойл",
+    "address": "г. Петрозаводск, Лесной проспект",
+    "city": "Петрозаводск",
+    "regionId": "RU-KR",
+    "coordinates": [
+      61.7840594,
+      34.30211
+    ],
+    "distanceKm": 2.8,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-1350017992",
+    "name": "Роснефть АЗС №6",
+    "brand": "Роснефть",
+    "address": "г. Петрозаводск, улица Маршала Мерецкова",
+    "city": "Петрозаводск",
+    "regionId": "RU-KR",
+    "coordinates": [
+      61.7729185,
+      34.373461
+    ],
+    "distanceKm": 2.9,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-339967331",
+    "name": "Роснефть АЗС №26",
+    "brand": "Роснефть",
+    "address": "г. Петрозаводск, АЗС №26",
+    "city": "Петрозаводск",
+    "regionId": "RU-KR",
+    "coordinates": [
+      61.7714436,
+      34.3323572
+    ],
+    "distanceKm": 2.9,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-364907494",
+    "name": "Роснефть АЗС №35",
+    "brand": "Роснефть",
+    "address": "г. Петрозаводск, Верхнее чапаевское кольцо",
+    "city": "Петрозаводск",
+    "regionId": "RU-KR",
+    "coordinates": [
+      61.7772585,
+      34.3076511
+    ],
+    "distanceKm": 3,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-109067561",
+    "name": "Роснефть АЗС №36",
+    "brand": "Роснефть",
+    "address": "г. Петрозаводск, Заводская улица",
+    "city": "Петрозаводск",
+    "regionId": "RU-KR",
+    "coordinates": [
+      61.8088113,
+      34.2962824
+    ],
+    "distanceKm": 3.1,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-1355370888",
+    "name": "Роснефть АЗС №8",
+    "brand": "Роснефть",
+    "address": "г. Петрозаводск, АЗС №8",
+    "city": "Петрозаводск",
+    "regionId": "RU-KR",
+    "coordinates": [
+      61.8066273,
+      34.2881029
+    ],
+    "distanceKm": 3.4,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-34276629",
+    "name": "Роснефть АЗС №28",
+    "brand": "Роснефть",
+    "address": "г. Петрозаводск, улица Калинина",
+    "city": "Петрозаводск",
+    "regionId": "RU-KR",
+    "coordinates": [
+      61.7709882,
+      34.3900767
+    ],
+    "distanceKm": 3.5,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-109836406",
+    "name": "Лукойл АЗС №10242",
+    "brand": "Лукойл",
+    "address": "г. Петрозаводск, Шуйское шоссе",
+    "city": "Петрозаводск",
+    "regionId": "RU-KR",
+    "coordinates": [
+      61.810028,
+      34.2888013
+    ],
+    "distanceKm": 3.5,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-1355470870",
+    "name": "Роснефть АЗС №9",
+    "brand": "Роснефть",
+    "address": "г. Петрозаводск, Новосулажгорская улица",
+    "city": "Петрозаводск",
+    "regionId": "RU-KR",
+    "coordinates": [
+      61.8088362,
+      34.2819949
+    ],
+    "distanceKm": 3.8,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-339967335",
+    "name": "Роснефть АЗС №21",
+    "brand": "Роснефть",
+    "address": "г. Петрозаводск, АЗС №21",
+    "city": "Петрозаводск",
+    "regionId": "RU-KR",
+    "coordinates": [
+      61.7680944,
+      34.3904488
+    ],
+    "distanceKm": 3.8,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-1379644071",
+    "name": "Роснефть АЗС №10",
+    "brand": "Роснефть",
+    "address": "г. Петрозаводск, АЗС №10",
+    "city": "Петрозаводск",
+    "regionId": "RU-KR",
+    "coordinates": [
+      61.8145493,
+      34.28556
+    ],
+    "distanceKm": 3.9,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-1382545782",
+    "name": "Роснефть АЗС №13",
+    "brand": "Роснефть",
+    "address": "г. Петрозаводск, Шуйское шоссе, 10А",
+    "city": "Петрозаводск",
+    "regionId": "RU-KR",
+    "coordinates": [
+      61.8170352,
+      34.2822305
+    ],
+    "distanceKm": 4.2,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-3221374435",
+    "name": "Роснефть АЗС №21",
+    "brand": "Роснефть",
+    "address": "г. Петрозаводск, улица Ригачина",
+    "city": "Петрозаводск",
+    "regionId": "RU-KR",
+    "coordinates": [
+      61.7773666,
+      34.419239
+    ],
+    "distanceKm": 4.2,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-34274106",
+    "name": "Роснефть АЗС №31",
+    "brand": "Роснефть",
+    "address": "г. Петрозаводск, АЗС №31",
+    "city": "Петрозаводск",
+    "regionId": "RU-KR",
+    "coordinates": [
+      61.7578164,
+      34.3543447
+    ],
+    "distanceKm": 4.3,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-2948268952",
+    "name": "Роснефть АЗС №2",
+    "brand": "Роснефть",
+    "address": "г. Петрозаводск, улица Попова, 7Е",
+    "city": "Петрозаводск",
+    "regionId": "RU-KR",
+    "coordinates": [
+      61.7638577,
+      34.3017438
+    ],
+    "distanceKm": 4.4,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-393061823",
+    "name": "Роснефть АЗС №5",
+    "brand": "Роснефть",
+    "address": "г. Петрозаводск, АЗС №5",
+    "city": "Петрозаводск",
+    "regionId": "RU-KR",
+    "coordinates": [
+      61.7588,
+      34.376861
+    ],
+    "distanceKm": 4.4,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-400962639",
+    "name": "Лукойл АЗС №10199",
+    "brand": "Лукойл",
+    "address": "г. Петрозаводск, Лососинское шоссе, 48",
+    "city": "Петрозаводск",
+    "regionId": "RU-KR",
+    "coordinates": [
+      61.7612955,
+      34.3004703
+    ],
+    "distanceKm": 4.6,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-967564332",
+    "name": "Роснефть АЗС №24",
+    "brand": "Роснефть",
+    "address": "г. Петрозаводск, АЗС №24",
+    "city": "Петрозаводск",
+    "regionId": "RU-KR",
+    "coordinates": [
+      61.7610679,
+      34.2993749
+    ],
+    "distanceKm": 4.7,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-1364568382",
+    "name": "Роснефть АЗС №11",
+    "brand": "Роснефть",
+    "address": "г. Петрозаводск, АЗС №11",
+    "city": "Петрозаводск",
+    "regionId": "RU-KR",
+    "coordinates": [
+      61.8204451,
+      34.2742427
+    ],
+    "distanceKm": 4.8,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-34276499",
+    "name": "Роснефть АЗС №38",
+    "brand": "Роснефть",
+    "address": "г. Петрозаводск, улица Репникова, 1А",
+    "city": "Петрозаводск",
+    "regionId": "RU-KR",
+    "coordinates": [
+      61.7640766,
+      34.4139198
+    ],
+    "distanceKm": 4.9,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-34280499",
+    "name": "Роснефть АЗС №37",
+    "brand": "Роснефть",
+    "address": "г. Петрозаводск, АЗС №37",
+    "city": "Петрозаводск",
+    "regionId": "RU-KR",
+    "coordinates": [
+      61.8405363,
+      34.3283623
+    ],
+    "distanceKm": 5.1,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-5745272418",
+    "name": "Роснефть АЗС №20",
+    "brand": "Роснефть",
+    "address": "г. Петрозаводск, АЗС №20",
+    "city": "Петрозаводск",
+    "regionId": "RU-KR",
+    "coordinates": [
+      61.7586522,
+      34.4157142
+    ],
+    "distanceKm": 5.4,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-5745256746",
+    "name": "Роснефть АЗС №12",
+    "brand": "Роснефть",
+    "address": "г. Петрозаводск, АЗС №12",
+    "city": "Петрозаводск",
+    "regionId": "RU-KR",
+    "coordinates": [
+      61.824708,
+      34.2629447
+    ],
+    "distanceKm": 5.5,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-5745268925",
+    "name": "Роснефть АЗС №19",
+    "brand": "Роснефть",
+    "address": "г. Петрозаводск, АЗС №19",
+    "city": "Петрозаводск",
+    "regionId": "RU-KR",
+    "coordinates": [
+      61.7548237,
+      34.4149613
+    ],
+    "distanceKm": 5.7,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-5745277375",
+    "name": "Роснефть АЗС №22",
+    "brand": "Роснефть",
+    "address": "г. Петрозаводск, АЗС №22",
+    "city": "Петрозаводск",
+    "regionId": "RU-KR",
+    "coordinates": [
+      61.7665989,
+      34.4371552
+    ],
+    "distanceKm": 5.7,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-124478891",
+    "name": "Роснефть АЗС №30",
+    "brand": "Роснефть",
+    "address": "г. Петрозаводск, АЗС №30",
+    "city": "Петрозаводск",
+    "regionId": "RU-KR",
+    "coordinates": [
+      61.8206916,
+      34.2431771
+    ],
+    "distanceKm": 6.2,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-123936391",
+    "name": "Роснефть АЗС №33",
+    "brand": "Роснефть",
+    "address": "г. Петрозаводск, АЗС №33",
+    "city": "Петрозаводск",
+    "regionId": "RU-KR",
+    "coordinates": [
+      61.8493058,
+      34.2666081
+    ],
+    "distanceKm": 7.3,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-165061150",
+    "name": "Роснефть АЗС №29",
+    "brand": "Роснефть",
+    "address": "г. Петрозаводск, АЗС №29",
+    "city": "Петрозаводск",
+    "regionId": "RU-KR",
+    "coordinates": [
+      61.8201212,
+      34.217833
+    ],
+    "distanceKm": 7.4,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-420891289",
+    "name": "Роснефть АЗС №7",
+    "brand": "Роснефть",
+    "address": "г. Петрозаводск, Суоярвское шоссе, 10",
+    "city": "Петрозаводск",
+    "regionId": "RU-KR",
+    "coordinates": [
+      61.8210701,
+      34.2146059
+    ],
+    "distanceKm": 7.6,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-118300324",
+    "name": "Роснефть АЗС №32",
+    "brand": "Роснефть",
+    "address": "г. Петрозаводск, АЗС №32",
+    "city": "Петрозаводск",
+    "regionId": "RU-KR",
+    "coordinates": [
+      61.83734,
+      34.2046354
+    ],
+    "distanceKm": 8.9,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-60046650",
+    "name": "Роснефть АЗС №39",
+    "brand": "Роснефть",
+    "address": "г. Петрозаводск, АЗС №39",
+    "city": "Петрозаводск",
+    "regionId": "RU-KR",
+    "coordinates": [
+      61.7338793,
+      34.4657897
+    ],
+    "distanceKm": 9.2,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-639204482",
+    "name": "Роснефть АЗС №14",
+    "brand": "Роснефть",
+    "address": "г. Петрозаводск, АЗС №14",
+    "city": "Петрозаводск",
+    "regionId": "RU-KR",
+    "coordinates": [
+      61.8677894,
+      34.2330822
+    ],
+    "distanceKm": 10,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-5508482447",
+    "name": "Лукойл АЗС №10191",
+    "brand": "Лукойл",
+    "address": "г. Петрозаводск, АЗС №10191",
+    "city": "Петрозаводск",
+    "regionId": "RU-KR",
+    "coordinates": [
+      61.8211976,
+      34.1454857
+    ],
+    "distanceKm": 11.1,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-1312932900",
+    "name": "Роснефть АЗС №1",
+    "brand": "Роснефть",
+    "address": "г. Костомукша, улица Антикайнена, 6",
+    "city": "Костомукша",
+    "regionId": "RU-KR",
+    "coordinates": [
+      64.5867026,
+      30.6106119
+    ],
+    "distanceKm": 0.6,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-232811474",
+    "name": "Роснефть АЗС №4",
+    "brand": "Роснефть",
+    "address": "г. Костомукша, улица Строителей",
+    "city": "Костомукша",
+    "regionId": "RU-KR",
+    "coordinates": [
+      64.572282,
+      30.5754015
+    ],
+    "distanceKm": 1.7,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-1270054692",
+    "name": "Роснефть АЗС №2",
+    "brand": "Роснефть",
+    "address": "г. Костомукша, Приграничное шоссе",
+    "city": "Костомукша",
+    "regionId": "RU-KR",
+    "coordinates": [
+      64.6058546,
+      30.5984786
+    ],
+    "distanceKm": 2.5,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-1266632938",
+    "name": "Роснефть АЗС №3",
+    "brand": "Роснефть",
+    "address": "г. Костомукша, Приграничное шоссе",
+    "city": "Костомукша",
+    "regionId": "RU-KR",
+    "coordinates": [
+      64.608621,
+      30.6097101
+    ],
+    "distanceKm": 2.9,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-340094649",
+    "name": "Роснефть АЗС №13",
+    "brand": "Роснефть",
+    "address": "г. Костомукша, шоссе Горняков",
+    "city": "Костомукша",
+    "regionId": "RU-KR",
+    "coordinates": [
+      64.6070905,
+      30.6405732
+    ],
+    "distanceKm": 3.3,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-5745258763",
+    "name": "Роснефть АЗС №1",
+    "brand": "Роснефть",
+    "address": "г. Кондопога, Октябрьское шоссе",
+    "city": "Кондопога",
+    "regionId": "RU-KR",
+    "coordinates": [
+      62.2060443,
+      34.2820719
+    ],
+    "distanceKm": 1,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-1446670881",
+    "name": "Роснефть АЗС №5",
+    "brand": "Роснефть",
+    "address": "г. Кондопога, Октябрьское шоссе",
+    "city": "Кондопога",
+    "regionId": "RU-KR",
+    "coordinates": [
+      62.209225,
+      34.269318
+    ],
+    "distanceKm": 1,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-376352817",
+    "name": "Роснефть АЗС №4",
+    "brand": "Роснефть",
+    "address": "г. Кондопога, Петрозаводское шоссе",
+    "city": "Кондопога",
+    "regionId": "RU-KR",
+    "coordinates": [
+      62.1985625,
+      34.2312515
+    ],
+    "distanceKm": 1.8,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-34100562",
+    "name": "Роснефть АЗС №3",
+    "brand": "Роснефть",
+    "address": "г. Кондопога, Кондопожская улица",
+    "city": "Кондопога",
+    "regionId": "RU-KR",
+    "coordinates": [
+      62.1838649,
+      34.2858979
+    ],
+    "distanceKm": 2.1,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-340056315",
+    "name": "Роснефть АЗС №28",
+    "brand": "Роснефть",
+    "address": "г. Кондопога, Петрозаводское шоссе, 5А",
+    "city": "Кондопога",
+    "regionId": "RU-KR",
+    "coordinates": [
+      62.1768729,
+      34.2149314
+    ],
+    "distanceKm": 3.7,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-693703671",
+    "name": "Лукойл АЗС №10256",
+    "brand": "Лукойл",
+    "address": "г. Сегежа, Северная улица, 2",
+    "city": "Сегежа",
+    "regionId": "RU-KR",
+    "coordinates": [
+      63.7391847,
+      34.3021049
+    ],
+    "distanceKm": 1,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-187649639",
+    "name": "Роснефть АЗС №3",
+    "brand": "Роснефть",
+    "address": "г. Сегежа, Лесная улица",
+    "city": "Сегежа",
+    "regionId": "RU-KR",
+    "coordinates": [
+      63.75062,
+      34.317213
+    ],
+    "distanceKm": 1.9,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-340104923",
+    "name": "Роснефть АЗС №11",
+    "brand": "Роснефть",
+    "address": "г. Сегежа, Надвоицкое шоссе",
+    "city": "Сегежа",
+    "regionId": "RU-KR",
+    "coordinates": [
+      63.7560569,
+      34.3049656
+    ],
+    "distanceKm": 2.6,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-92216934",
+    "name": "Роснефть АЗС №4",
+    "brand": "Роснефть",
+    "address": "г. Сегежа, Выгозерская набережная, 81",
+    "city": "Сегежа",
+    "regionId": "RU-KR",
+    "coordinates": [
+      63.7546449,
+      34.3413404
+    ],
+    "distanceKm": 2.7,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-12492259330",
+    "name": "Роснефть АЗС №2",
+    "brand": "Роснефть",
+    "address": "г. Сортавала, улица Петрова",
+    "city": "Сортавала",
+    "regionId": "RU-KR",
+    "coordinates": [
+      61.6970608,
+      30.6752765
+    ],
+    "distanceKm": 0.6,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-229207718",
+    "name": "Лукойл АЗС №10010",
+    "brand": "Лукойл",
+    "address": "г. Сортавала, Выборгское шоссе, 28",
+    "city": "Сортавала",
+    "regionId": "RU-KR",
+    "coordinates": [
+      61.6921026,
+      30.6732898
+    ],
+    "distanceKm": 0.9,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-7321665703",
+    "name": "Роснефть АЗС №1",
+    "brand": "Роснефть",
+    "address": "г. Сортавала, Выборгское шоссе",
+    "city": "Сортавала",
+    "regionId": "RU-KR",
+    "coordinates": [
+      61.6912928,
+      30.6722662
+    ],
+    "distanceKm": 1,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-340053138",
+    "name": "Роснефть АЗС №4",
+    "brand": "Роснефть",
+    "address": "г. Сортавала, Выборгское шоссе",
+    "city": "Сортавала",
+    "regionId": "RU-KR",
+    "coordinates": [
+      61.6840152,
+      30.6629631
+    ],
+    "distanceKm": 1.8,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-149254599",
+    "name": "Роснефть АЗС №6",
+    "brand": "Роснефть",
+    "address": "г. Сортавала, Октябрьская улица",
+    "city": "Сортавала",
+    "regionId": "RU-KR",
+    "coordinates": [
+      61.705561,
+      30.7000767
+    ],
+    "distanceKm": 1.9,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-9910462301",
+    "name": "Роснефть АЗС №3",
+    "brand": "Роснефть",
+    "address": "г. Сортавала, Промышленная улица",
+    "city": "Сортавала",
+    "regionId": "RU-KR",
+    "coordinates": [
+      61.7011002,
+      30.7086311
+    ],
+    "distanceKm": 2.2,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-5811554044",
+    "name": "Роснефть АЗС №1",
+    "brand": "Роснефть",
+    "address": "г. Медвежьегорск, Верхняя улица",
+    "city": "Медвежьегорск",
+    "regionId": "RU-KR",
+    "coordinates": [
+      62.9223953,
+      34.4055251
+    ],
+    "distanceKm": 2.3,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-340094058",
+    "name": "Роснефть АЗС №8",
+    "brand": "Роснефть",
+    "address": "г. Медвежьегорск, Повенецкая улица, 1",
+    "city": "Медвежьегорск",
+    "regionId": "RU-KR",
+    "coordinates": [
+      62.9223827,
+      34.4940403
+    ],
+    "distanceKm": 2.3,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-340096937",
+    "name": "Роснефть АЗС №16",
+    "brand": "Роснефть",
+    "address": "г. Кемь, шоссе 1-го Мая, 27А",
+    "city": "Кемь",
+    "regionId": "RU-KR",
+    "coordinates": [
+      64.9455343,
+      34.5363029
+    ],
+    "distanceKm": 3,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-2926402926",
+    "name": "Роснефть АЗС №1",
+    "brand": "Роснефть",
+    "address": "г. Питкяранта, Садовая улица",
+    "city": "Питкяранта",
+    "regionId": "RU-KR",
+    "coordinates": [
+      61.5789129,
+      31.4644324
+    ],
+    "distanceKm": 1.7,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-340097899",
+    "name": "Роснефть АЗС №17",
+    "brand": "Роснефть",
+    "address": "г. Беломорск, Октябрьская улица",
+    "city": "Беломорск",
+    "regionId": "RU-KR",
+    "coordinates": [
+      64.513127,
+      34.7417753
+    ],
+    "distanceKm": 1.3,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-219989502",
+    "name": "Роснефть АЗС №3",
+    "brand": "Роснефть",
+    "address": "г. Олонец, Комсомольская улица, 30",
+    "city": "Олонец",
+    "regionId": "RU-KR",
+    "coordinates": [
+      60.9775657,
+      32.945087
+    ],
+    "distanceKm": 1.3,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-1703070598",
+    "name": "Роснефть АЗС №56",
+    "brand": "Роснефть",
+    "address": "г. Олонец, улица Свирских Дивизий, 26А",
+    "city": "Олонец",
+    "regionId": "RU-KR",
+    "coordinates": [
+      60.9705103,
+      32.978782
+    ],
+    "distanceKm": 1.6,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-339969862",
+    "name": "Роснефть АЗС №2",
+    "brand": "Роснефть",
+    "address": "г. Олонец, премыкание к а/д Р-21 'Кола' (Санкт-Петербург-Мурманск),, 284 км",
+    "city": "Олонец",
+    "regionId": "RU-KR",
+    "coordinates": [
+      61.0092224,
+      33.018862
+    ],
+    "distanceKm": 4,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-5779529956",
+    "name": "Роснефть АЗС №2",
+    "brand": "Роснефть",
+    "address": "г. Олонец, 86К-187",
+    "city": "Олонец",
+    "regionId": "RU-KR",
+    "coordinates": [
+      61.0229789,
+      33.0152855
+    ],
+    "distanceKm": 5.1,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-2085472140",
+    "name": "Роснефть АЗС №1",
+    "brand": "Роснефть",
+    "address": "г. Пудож, улица Машакова",
+    "city": "Пудож",
+    "regionId": "RU-KR",
+    "coordinates": [
+      61.8129956,
+      36.5664637
+    ],
+    "distanceKm": 2.3,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-491623200",
+    "name": "Роснефть АЗС №1",
+    "brand": "Роснефть",
+    "address": "г. Суоярви, 86К-10",
+    "city": "Суоярви",
+    "regionId": "RU-KR",
+    "coordinates": [
+      62.0761331,
+      32.3813395
+    ],
+    "distanceKm": 1.1,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-491623203",
+    "name": "Роснефть АЗС №2",
+    "brand": "Роснефть",
+    "address": "г. Суоярви, 86К-10",
+    "city": "Суоярви",
+    "regionId": "RU-KR",
+    "coordinates": [
+      62.0764735,
+      32.3906903
+    ],
+    "distanceKm": 1.5,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-1112114502",
+    "name": "Роснефть АЗС №2",
+    "brand": "Роснефть",
+    "address": "г. Лахденпохья, Ленинградское шоссе",
+    "city": "Лахденпохья",
+    "regionId": "RU-KR",
+    "coordinates": [
+      61.5233896,
+      30.1718259
+    ],
+    "distanceKm": 1.7,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-416786432",
+    "name": "Лукойл АЗС №10004",
+    "brand": "Лукойл",
+    "address": "г. Лахденпохья, Ленинградское шоссе, 58А",
+    "city": "Лахденпохья",
+    "regionId": "RU-KR",
+    "coordinates": [
+      61.5173083,
+      30.1424608
+    ],
+    "distanceKm": 3.1,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  }
+]

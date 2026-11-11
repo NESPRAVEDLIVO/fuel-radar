@@ -1,0 +1,1922 @@
+[
+  {
+    "id": "nom-197731745",
+    "name": "Teboil АЗС №4",
+    "brand": "Teboil",
+    "address": "г. Вологда, улица Горького, 131",
+    "city": "Вологда",
+    "regionId": "RU-VLG",
+    "coordinates": [
+      59.2143088,
+      39.9142745
+    ],
+    "distanceKm": 0.9,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-197770033",
+    "name": "Лукойл АЗС №16",
+    "brand": "Лукойл",
+    "address": "г. Вологда, улица Мальцева",
+    "city": "Вологда",
+    "regionId": "RU-VLG",
+    "coordinates": [
+      59.2152042,
+      39.8733496
+    ],
+    "distanceKm": 1.5,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-197860058",
+    "name": "Лукойл АЗС №28",
+    "brand": "Лукойл",
+    "address": "г. Вологда, Северная улица, 78",
+    "city": "Вологда",
+    "regionId": "RU-VLG",
+    "coordinates": [
+      59.2165682,
+      39.9305201
+    ],
+    "distanceKm": 1.7,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-197729852",
+    "name": "Лукойл АЗС №43",
+    "brand": "Лукойл",
+    "address": "г. Вологда, улица Можайского, 1",
+    "city": "Вологда",
+    "regionId": "RU-VLG",
+    "coordinates": [
+      59.2059923,
+      39.8773095
+    ],
+    "distanceKm": 1.8,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-197877853",
+    "name": "Лукойл АЗС №15",
+    "brand": "Лукойл",
+    "address": "г. Вологда, Козлёнская улица",
+    "city": "Вологда",
+    "regionId": "RU-VLG",
+    "coordinates": [
+      59.2006329,
+      39.9170236
+    ],
+    "distanceKm": 2,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-197721156",
+    "name": "Teboil АЗС №1",
+    "brand": "Teboil",
+    "address": "г. Вологда, Турундаевская улица",
+    "city": "Вологда",
+    "regionId": "RU-VLG",
+    "coordinates": [
+      59.201169,
+      39.9278301
+    ],
+    "distanceKm": 2.3,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-197794190",
+    "name": "Лукойл АЗС №24",
+    "brand": "Лукойл",
+    "address": "г. Вологда, Дальняя улица",
+    "city": "Вологда",
+    "regionId": "RU-VLG",
+    "coordinates": [
+      59.2301236,
+      39.9325368
+    ],
+    "distanceKm": 2.4,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-195728231",
+    "name": "Лукойл АЗС №25",
+    "brand": "Лукойл",
+    "address": "г. Вологда, Доронинская улица",
+    "city": "Вологда",
+    "regionId": "RU-VLG",
+    "coordinates": [
+      59.227711,
+      39.9366077
+    ],
+    "distanceKm": 2.4,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-195625701",
+    "name": "Газпром АЗС №21",
+    "brand": "Газпром",
+    "address": "г. Вологда, улица Мудрова",
+    "city": "Вологда",
+    "regionId": "RU-VLG",
+    "coordinates": [
+      59.2359903,
+      39.9251381
+    ],
+    "distanceKm": 2.6,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-197716061",
+    "name": "Лукойл АЗС №41",
+    "brand": "Лукойл",
+    "address": "г. Вологда, улица Мудрова, 40",
+    "city": "Вологда",
+    "regionId": "RU-VLG",
+    "coordinates": [
+      59.2373639,
+      39.9263115
+    ],
+    "distanceKm": 2.7,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-197495687",
+    "name": "Лукойл АЗС №30",
+    "brand": "Лукойл",
+    "address": "г. Вологда, улица Клубова, 18",
+    "city": "Вологда",
+    "regionId": "RU-VLG",
+    "coordinates": [
+      59.2296544,
+      39.8535777
+    ],
+    "distanceKm": 3,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-195599550",
+    "name": "Лукойл АЗС №35",
+    "brand": "Лукойл",
+    "address": "г. Вологда, Белозерское шоссе, 2К",
+    "city": "Вологда",
+    "regionId": "RU-VLG",
+    "coordinates": [
+      59.2355128,
+      39.8629636
+    ],
+    "distanceKm": 3,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-197637998",
+    "name": "Лукойл АЗС №31",
+    "brand": "Лукойл",
+    "address": "г. Вологда, улица Чернышевского, 118",
+    "city": "Вологда",
+    "regionId": "RU-VLG",
+    "coordinates": [
+      59.2452633,
+      39.8984263
+    ],
+    "distanceKm": 3.2,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-197714442",
+    "name": "Лукойл АЗС №5",
+    "brand": "Лукойл",
+    "address": "г. Вологда, улица Маршала Конева, 32",
+    "city": "Вологда",
+    "regionId": "RU-VLG",
+    "coordinates": [
+      59.1839409,
+      39.8961909
+    ],
+    "distanceKm": 3.6,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-197720733",
+    "name": "Лукойл АЗС №38",
+    "brand": "Лукойл",
+    "address": "г. Вологда, улица Маршала Конева, 12",
+    "city": "Вологда",
+    "regionId": "RU-VLG",
+    "coordinates": [
+      59.1840398,
+      39.8984986
+    ],
+    "distanceKm": 3.6,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-197702205",
+    "name": "Teboil АЗС №2",
+    "brand": "Teboil",
+    "address": "г. Вологда, Пошехонское шоссе, 38А",
+    "city": "Вологда",
+    "regionId": "RU-VLG",
+    "coordinates": [
+      59.1899118,
+      39.8548091
+    ],
+    "distanceKm": 3.9,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-197732606",
+    "name": "Лукойл АЗС №18",
+    "brand": "Лукойл",
+    "address": "г. Вологда, улица Чернышевского",
+    "city": "Вологда",
+    "regionId": "RU-VLG",
+    "coordinates": [
+      59.2525171,
+      39.8959586
+    ],
+    "distanceKm": 4,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-197088937",
+    "name": "Лукойл АЗС №23",
+    "brand": "Лукойл",
+    "address": "г. Вологда, улица Клубова",
+    "city": "Вологда",
+    "regionId": "RU-VLG",
+    "coordinates": [
+      59.2337049,
+      39.8373617
+    ],
+    "distanceKm": 4,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-197726127",
+    "name": "Лукойл АЗС №7",
+    "brand": "Лукойл",
+    "address": "г. Вологда, Пошехонское шоссе",
+    "city": "Вологда",
+    "regionId": "RU-VLG",
+    "coordinates": [
+      59.1879712,
+      39.855816
+    ],
+    "distanceKm": 4.1,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-195721410",
+    "name": "Лукойл АЗС №14",
+    "brand": "Лукойл",
+    "address": "г. Вологда, Московское шоссе, 4А",
+    "city": "Вологда",
+    "regionId": "RU-VLG",
+    "coordinates": [
+      59.1869377,
+      39.9413291
+    ],
+    "distanceKm": 4.1,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-197791799",
+    "name": "Лукойл АЗС №29",
+    "brand": "Лукойл",
+    "address": "г. Вологда, М-8",
+    "city": "Вологда",
+    "regionId": "RU-VLG",
+    "coordinates": [
+      59.1772136,
+      39.8922811
+    ],
+    "distanceKm": 4.4,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-196257904",
+    "name": "Лукойл АЗС №36",
+    "brand": "Лукойл",
+    "address": "г. Вологда, улица Маршала Конева",
+    "city": "Вологда",
+    "regionId": "RU-VLG",
+    "coordinates": [
+      59.1769539,
+      39.8942781
+    ],
+    "distanceKm": 4.4,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-197722602",
+    "name": "Teboil АЗС №3",
+    "brand": "Teboil",
+    "address": "г. Вологда, улица Клубова, 34",
+    "city": "Вологда",
+    "regionId": "RU-VLG",
+    "coordinates": [
+      59.2353979,
+      39.8293134
+    ],
+    "distanceKm": 4.5,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-197668758",
+    "name": "Лукойл АЗС №10",
+    "brand": "Лукойл",
+    "address": "г. Вологда, Ленинградская улица, 154",
+    "city": "Вологда",
+    "regionId": "RU-VLG",
+    "coordinates": [
+      59.2015299,
+      39.8238522
+    ],
+    "distanceKm": 4.6,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-197685793",
+    "name": "Лукойл АЗС №26",
+    "brand": "Лукойл",
+    "address": "г. Вологда, 19-401К-001",
+    "city": "Вологда",
+    "regionId": "RU-VLG",
+    "coordinates": [
+      59.2600356,
+      39.9036842
+    ],
+    "distanceKm": 4.8,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-197672198",
+    "name": "Лукойл АЗС №8",
+    "brand": "Лукойл",
+    "address": "г. Вологда, улица Преображенского",
+    "city": "Вологда",
+    "regionId": "RU-VLG",
+    "coordinates": [
+      59.2165328,
+      39.8134439
+    ],
+    "distanceKm": 4.9,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-195645779",
+    "name": "Лукойл АЗС №11",
+    "brand": "Лукойл",
+    "address": "г. Вологда, М-8",
+    "city": "Вологда",
+    "regionId": "RU-VLG",
+    "coordinates": [
+      59.1724845,
+      39.9055156
+    ],
+    "distanceKm": 4.9,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-197722573",
+    "name": "Лукойл АЗС №12",
+    "brand": "Лукойл",
+    "address": "г. Вологда, Окружное шоссе, 19",
+    "city": "Вологда",
+    "regionId": "RU-VLG",
+    "coordinates": [
+      59.2160882,
+      39.809817
+    ],
+    "distanceKm": 5.1,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-197750912",
+    "name": "Газпромнефть АЗС №17",
+    "brand": "Газпромнефть",
+    "address": "г. Вологда, Окружное шоссе, 11В",
+    "city": "Вологда",
+    "regionId": "RU-VLG",
+    "coordinates": [
+      59.2084263,
+      39.8118351
+    ],
+    "distanceKm": 5.1,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-197672203",
+    "name": "Лукойл АЗС №22",
+    "brand": "Лукойл",
+    "address": "г. Вологда, улица Гагарина, 84",
+    "city": "Вологда",
+    "regionId": "RU-VLG",
+    "coordinates": [
+      59.2016061,
+      39.8159723
+    ],
+    "distanceKm": 5.1,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-197763916",
+    "name": "Лукойл АЗС №34",
+    "brand": "Лукойл",
+    "address": "г. Вологда, Московское шоссе",
+    "city": "Вологда",
+    "regionId": "RU-VLG",
+    "coordinates": [
+      59.1810505,
+      39.9571917
+    ],
+    "distanceKm": 5.1,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-197805943",
+    "name": "Лукойл АЗС №6",
+    "brand": "Лукойл",
+    "address": "г. Вологда, Окружное шоссе, 15",
+    "city": "Вологда",
+    "regionId": "RU-VLG",
+    "coordinates": [
+      59.2144067,
+      39.8076661
+    ],
+    "distanceKm": 5.3,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-197729143",
+    "name": "Лукойл АЗС №27",
+    "brand": "Лукойл",
+    "address": "г. Вологда, улица Александра Клубова",
+    "city": "Вологда",
+    "regionId": "RU-VLG",
+    "coordinates": [
+      59.23094,
+      39.8042661
+    ],
+    "distanceKm": 5.7,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-197721896",
+    "name": "Лукойл АЗС №9",
+    "brand": "Лукойл",
+    "address": "г. Вологда, А-114",
+    "city": "Вологда",
+    "regionId": "RU-VLG",
+    "coordinates": [
+      59.2134879,
+      39.7917731
+    ],
+    "distanceKm": 6.2,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-197771965",
+    "name": "Лукойл АЗС №37",
+    "brand": "Лукойл",
+    "address": "г. Вологда, М-8",
+    "city": "Вологда",
+    "regionId": "RU-VLG",
+    "coordinates": [
+      59.1539998,
+      39.9326914
+    ],
+    "distanceKm": 7.2,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-195778981",
+    "name": "Лукойл АЗС №32",
+    "brand": "Лукойл",
+    "address": "г. Вологда, М-8",
+    "city": "Вологда",
+    "regionId": "RU-VLG",
+    "coordinates": [
+      59.2816632,
+      39.9106481
+    ],
+    "distanceKm": 7.3,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-197673470",
+    "name": "Лукойл АЗС №20",
+    "brand": "Лукойл",
+    "address": "г. Вологда, «Холмогоры»",
+    "city": "Вологда",
+    "regionId": "RU-VLG",
+    "coordinates": [
+      59.273705,
+      39.8076623
+    ],
+    "distanceKm": 8.2,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-195741469",
+    "name": "Лукойл АЗС №40",
+    "brand": "Лукойл",
+    "address": "г. Вологда, А-119",
+    "city": "Вологда",
+    "regionId": "RU-VLG",
+    "coordinates": [
+      59.2541504,
+      39.7633758
+    ],
+    "distanceKm": 8.8,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-196560350",
+    "name": "Газпромнефть АЗС №26",
+    "brand": "Газпромнефть",
+    "address": "г. Череповец, Парковая улица",
+    "city": "Череповец",
+    "regionId": "RU-VLG",
+    "coordinates": [
+      59.120388,
+      37.8839994
+    ],
+    "distanceKm": 1,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-196549427",
+    "name": "Лукойл АЗС №35",
+    "brand": "Лукойл",
+    "address": "г. Череповец, Октябрьский проспект",
+    "city": "Череповец",
+    "regionId": "RU-VLG",
+    "coordinates": [
+      59.1005556,
+      37.9106529
+    ],
+    "distanceKm": 1.9,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-196552087",
+    "name": "Teboil АЗС №5",
+    "brand": "Teboil",
+    "address": "г. Череповец, улица Стройиндустрии",
+    "city": "Череповец",
+    "regionId": "RU-VLG",
+    "coordinates": [
+      59.1233288,
+      37.8667924
+    ],
+    "distanceKm": 2,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-198256737",
+    "name": "Лукойл АЗС №33",
+    "brand": "Лукойл",
+    "address": "г. Череповец, проспект Победы",
+    "city": "Череповец",
+    "regionId": "RU-VLG",
+    "coordinates": [
+      59.1353101,
+      37.898998
+    ],
+    "distanceKm": 2.1,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-197197033",
+    "name": "Teboil АЗС №2",
+    "brand": "Teboil",
+    "address": "г. Череповец, Любецкая улица",
+    "city": "Череповец",
+    "regionId": "RU-VLG",
+    "coordinates": [
+      59.0969175,
+      37.901805
+    ],
+    "distanceKm": 2.2,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-196542046",
+    "name": "Лукойл АЗС №23",
+    "brand": "Лукойл",
+    "address": "г. Череповец, улица Бардина",
+    "city": "Череповец",
+    "regionId": "RU-VLG",
+    "coordinates": [
+      59.1326649,
+      37.8761479
+    ],
+    "distanceKm": 2.2,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-196536571",
+    "name": "Татнефть АЗС №29",
+    "brand": "Татнефть",
+    "address": "г. Череповец, улица Строителей",
+    "city": "Череповец",
+    "regionId": "RU-VLG",
+    "coordinates": [
+      59.131044,
+      37.8747879
+    ],
+    "distanceKm": 2.2,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-196545435",
+    "name": "Teboil АЗС №1",
+    "brand": "Teboil",
+    "address": "г. Череповец, улица Маяковского",
+    "city": "Череповец",
+    "regionId": "RU-VLG",
+    "coordinates": [
+      59.1394993,
+      37.9162462
+    ],
+    "distanceKm": 2.7,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-197195841",
+    "name": "Лукойл АЗС №24",
+    "brand": "Лукойл",
+    "address": "г. Череповец, Судостроительная улица",
+    "city": "Череповец",
+    "regionId": "RU-VLG",
+    "coordinates": [
+      59.1243735,
+      37.9493833
+    ],
+    "distanceKm": 2.9,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-198245299",
+    "name": "Лукойл АЗС №31",
+    "brand": "Лукойл",
+    "address": "г. Череповец, Устюженская улица",
+    "city": "Череповец",
+    "regionId": "RU-VLG",
+    "coordinates": [
+      59.1277178,
+      37.8507113
+    ],
+    "distanceKm": 3.1,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-196545271",
+    "name": "ОПТИ АЗС №19",
+    "brand": "ОПТИ",
+    "address": "г. Череповец, Кирилловское шоссе, 18",
+    "city": "Череповец",
+    "regionId": "RU-VLG",
+    "coordinates": [
+      59.1399835,
+      37.9329534
+    ],
+    "distanceKm": 3.2,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-196545806",
+    "name": "Газпромнефть АЗС №40",
+    "brand": "Газпромнефть",
+    "address": "г. Череповец, улица Химиков",
+    "city": "Череповец",
+    "regionId": "RU-VLG",
+    "coordinates": [
+      59.1265313,
+      37.9536532
+    ],
+    "distanceKm": 3.3,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-204674182",
+    "name": "Teboil АЗС №4",
+    "brand": "Teboil",
+    "address": "г. Череповец, проспект Победы, 89А",
+    "city": "Череповец",
+    "regionId": "RU-VLG",
+    "coordinates": [
+      59.1274277,
+      37.9565507
+    ],
+    "distanceKm": 3.4,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-196544815",
+    "name": "Лукойл АЗС №38",
+    "brand": "Лукойл",
+    "address": "г. Череповец, Проезжая улица",
+    "city": "Череповец",
+    "regionId": "RU-VLG",
+    "coordinates": [
+      59.1410994,
+      37.9416658
+    ],
+    "distanceKm": 3.6,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-196545638",
+    "name": "Лукойл АЗС №17",
+    "brand": "Лукойл",
+    "address": "г. Череповец, Кирилловская улица",
+    "city": "Череповец",
+    "regionId": "RU-VLG",
+    "coordinates": [
+      59.1460674,
+      37.9306362
+    ],
+    "distanceKm": 3.7,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-196545674",
+    "name": "Лукойл АЗС №18",
+    "brand": "Лукойл",
+    "address": "г. Череповец, улица Краснодонцев",
+    "city": "Череповец",
+    "regionId": "RU-VLG",
+    "coordinates": [
+      59.1296283,
+      37.9625235
+    ],
+    "distanceKm": 3.8,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-196540657",
+    "name": "Лукойл АЗС №10",
+    "brand": "Лукойл",
+    "address": "г. Череповец, улица Городского Питомника",
+    "city": "Череповец",
+    "regionId": "RU-VLG",
+    "coordinates": [
+      59.1501372,
+      37.9198217
+    ],
+    "distanceKm": 3.9,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-196539697",
+    "name": "Татнефть АЗС №14",
+    "brand": "Татнефть",
+    "address": "г. Череповец, улица Городского Питомника",
+    "city": "Череповец",
+    "regionId": "RU-VLG",
+    "coordinates": [
+      59.1508752,
+      37.9186334
+    ],
+    "distanceKm": 3.9,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-198748809",
+    "name": "Татнефть АЗС №30",
+    "brand": "Татнефть",
+    "address": "г. Череповец, Рыбинская улица",
+    "city": "Череповец",
+    "regionId": "RU-VLG",
+    "coordinates": [
+      59.0861433,
+      37.9321411
+    ],
+    "distanceKm": 3.9,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-198682863",
+    "name": "Лукойл АЗС №9",
+    "brand": "Лукойл",
+    "address": "г. Череповец, Кирилловское шоссе",
+    "city": "Череповец",
+    "regionId": "RU-VLG",
+    "coordinates": [
+      59.1489452,
+      37.9290577
+    ],
+    "distanceKm": 4,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-196549590",
+    "name": "Лукойл АЗС №13",
+    "brand": "Лукойл",
+    "address": "г. Череповец, Рыбинская улица, 68",
+    "city": "Череповец",
+    "regionId": "RU-VLG",
+    "coordinates": [
+      59.0794702,
+      37.9181297
+    ],
+    "distanceKm": 4.3,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-196544332",
+    "name": "Лукойл АЗС №37",
+    "brand": "Лукойл",
+    "address": "г. Череповец, Рыбинская улица, 72",
+    "city": "Череповец",
+    "regionId": "RU-VLG",
+    "coordinates": [
+      59.0791451,
+      37.9168494
+    ],
+    "distanceKm": 4.3,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-196546536",
+    "name": "Лукойл АЗС №22",
+    "brand": "Лукойл",
+    "address": "г. Череповец, улица Краснодонцев",
+    "city": "Череповец",
+    "regionId": "RU-VLG",
+    "coordinates": [
+      59.1318922,
+      37.9721121
+    ],
+    "distanceKm": 4.4,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-196550347",
+    "name": "Лукойл АЗС №36",
+    "brand": "Лукойл",
+    "address": "г. Череповец, Рыбинская улица, 72",
+    "city": "Череповец",
+    "regionId": "RU-VLG",
+    "coordinates": [
+      59.0785306,
+      37.9183262
+    ],
+    "distanceKm": 4.4,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-196590332",
+    "name": "Лукойл АЗС №27",
+    "brand": "Лукойл",
+    "address": "г. Череповец, Северное шоссе, 49/2",
+    "city": "Череповец",
+    "regionId": "RU-VLG",
+    "coordinates": [
+      59.157211,
+      37.9056544
+    ],
+    "distanceKm": 4.5,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-196546980",
+    "name": "Teboil АЗС №6",
+    "brand": "Teboil",
+    "address": "г. Череповец, Архангельская улица, 17",
+    "city": "Череповец",
+    "regionId": "RU-VLG",
+    "coordinates": [
+      59.1227633,
+      37.9797397
+    ],
+    "distanceKm": 4.6,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-198259283",
+    "name": "Лукойл АЗС №28",
+    "brand": "Лукойл",
+    "address": "г. Череповец, Северное шоссе, 41Б",
+    "city": "Череповец",
+    "regionId": "RU-VLG",
+    "coordinates": [
+      59.150526,
+      37.9448078
+    ],
+    "distanceKm": 4.6,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-198247563",
+    "name": "Teboil АЗС №3",
+    "brand": "Teboil",
+    "address": "г. Череповец, Кирилловское шоссе",
+    "city": "Череповец",
+    "regionId": "RU-VLG",
+    "coordinates": [
+      59.1560141,
+      37.9326363
+    ],
+    "distanceKm": 4.8,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-196546684",
+    "name": "Лукойл АЗС №16",
+    "brand": "Лукойл",
+    "address": "г. Череповец, Северное шоссе",
+    "city": "Череповец",
+    "regionId": "RU-VLG",
+    "coordinates": [
+      59.1495924,
+      37.96063
+    ],
+    "distanceKm": 5,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-198683246",
+    "name": "Лукойл АЗС №34",
+    "brand": "Лукойл",
+    "address": "г. Череповец, Северное шоссе, 2А соор1",
+    "city": "Череповец",
+    "regionId": "RU-VLG",
+    "coordinates": [
+      59.1485984,
+      37.9641118
+    ],
+    "distanceKm": 5.1,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-196546222",
+    "name": "Лукойл АЗС №7",
+    "brand": "Лукойл",
+    "address": "г. Череповец, Кирилловское шоссе",
+    "city": "Череповец",
+    "regionId": "RU-VLG",
+    "coordinates": [
+      59.1642252,
+      37.9357149
+    ],
+    "distanceKm": 5.7,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-196537142",
+    "name": "Газпром АЗС №8",
+    "brand": "Газпром",
+    "address": "г. Череповец, Кирилловское шоссе",
+    "city": "Череповец",
+    "regionId": "RU-VLG",
+    "coordinates": [
+      59.1652509,
+      37.9340993
+    ],
+    "distanceKm": 5.7,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-196497464",
+    "name": "Лукойл АЗС №25",
+    "brand": "Лукойл",
+    "address": "г. Череповец, Безымянная улица",
+    "city": "Череповец",
+    "regionId": "RU-VLG",
+    "coordinates": [
+      59.1312584,
+      38.0056422
+    ],
+    "distanceKm": 6.2,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-196496364",
+    "name": "Лукойл АЗС №15",
+    "brand": "Лукойл",
+    "address": "г. Череповец, Олимпийская улица",
+    "city": "Череповец",
+    "regionId": "RU-VLG",
+    "coordinates": [
+      59.1229893,
+      38.0120448
+    ],
+    "distanceKm": 6.4,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-196491237",
+    "name": "Татнефть АЗС №39",
+    "brand": "Татнефть",
+    "address": "г. Череповец, улица Космонавта Беляева",
+    "city": "Череповец",
+    "regionId": "RU-VLG",
+    "coordinates": [
+      59.1221349,
+      38.0137049
+    ],
+    "distanceKm": 6.5,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-196496670",
+    "name": "Газпромнефть АЗС №11",
+    "brand": "Газпромнефть",
+    "address": "г. Череповец, Олимпийская",
+    "city": "Череповец",
+    "regionId": "RU-VLG",
+    "coordinates": [
+      59.1300584,
+      38.0118501
+    ],
+    "distanceKm": 6.6,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-198245006",
+    "name": "Лукойл АЗС №20",
+    "brand": "Лукойл",
+    "address": "г. Череповец, Отвальная улица",
+    "city": "Череповец",
+    "regionId": "RU-VLG",
+    "coordinates": [
+      59.1564295,
+      37.8021664
+    ],
+    "distanceKm": 7.1,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-196590632",
+    "name": "Лукойл АЗС №12",
+    "brand": "Лукойл",
+    "address": "г. Череповец, улица Мелиораторов",
+    "city": "Череповец",
+    "regionId": "RU-VLG",
+    "coordinates": [
+      59.1817299,
+      37.9421727
+    ],
+    "distanceKm": 7.6,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-196546357",
+    "name": "Татнефть АЗС №32",
+    "brand": "Татнефть",
+    "address": "г. Череповец, 19-256К-125",
+    "city": "Череповец",
+    "regionId": "RU-VLG",
+    "coordinates": [
+      59.1828751,
+      37.944952
+    ],
+    "distanceKm": 7.8,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-198465921",
+    "name": "Лукойл АЗС №2",
+    "brand": "Лукойл",
+    "address": "г. Сокол, Советская улица",
+    "city": "Сокол",
+    "regionId": "RU-VLG",
+    "coordinates": [
+      59.4688501,
+      40.1015296
+    ],
+    "distanceKm": 0.9,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-198501213",
+    "name": "Лукойл АЗС №4",
+    "brand": "Лукойл",
+    "address": "г. Сокол, улица Бумажников",
+    "city": "Сокол",
+    "regionId": "RU-VLG",
+    "coordinates": [
+      59.4604312,
+      40.1430485
+    ],
+    "distanceKm": 1.6,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-198621411",
+    "name": "Лукойл АЗС №7",
+    "brand": "Лукойл",
+    "address": "г. Сокол, Овражная улица",
+    "city": "Сокол",
+    "regionId": "RU-VLG",
+    "coordinates": [
+      59.4803281,
+      40.1027044
+    ],
+    "distanceKm": 1.7,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-198843307",
+    "name": "Лукойл АЗС №3",
+    "brand": "Лукойл",
+    "address": "г. Сокол, улица Калинина",
+    "city": "Сокол",
+    "regionId": "RU-VLG",
+    "coordinates": [
+      59.4532896,
+      40.0961855
+    ],
+    "distanceKm": 1.9,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-198427350",
+    "name": "Лукойл АЗС №6",
+    "brand": "Лукойл",
+    "address": "г. Сокол, улица Калинина",
+    "city": "Сокол",
+    "regionId": "RU-VLG",
+    "coordinates": [
+      59.4488822,
+      40.1124886
+    ],
+    "distanceKm": 2,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-198368609",
+    "name": "Teboil АЗС №1",
+    "brand": "Teboil",
+    "address": "г. Сокол, Советская улица",
+    "city": "Сокол",
+    "regionId": "RU-VLG",
+    "coordinates": [
+      59.476482,
+      40.0757114
+    ],
+    "distanceKm": 2.6,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-198503279",
+    "name": "Лукойл АЗС №5",
+    "brand": "Лукойл",
+    "address": "г. Сокол, Станционный переулок",
+    "city": "Сокол",
+    "regionId": "RU-VLG",
+    "coordinates": [
+      59.4471712,
+      40.0892422
+    ],
+    "distanceKm": 2.7,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-198169232",
+    "name": "Лукойл АЗС №1",
+    "brand": "Лукойл",
+    "address": "г. Великий Устюг, улица Виноградова, 110",
+    "city": "Великий Устюг",
+    "regionId": "RU-VLG",
+    "coordinates": [
+      60.778004,
+      46.3213104
+    ],
+    "distanceKm": 2.3,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-197310647",
+    "name": "Лукойл АЗС №4",
+    "brand": "Лукойл",
+    "address": "г. Великий Устюг, Транспортная улица",
+    "city": "Великий Устюг",
+    "regionId": "RU-VLG",
+    "coordinates": [
+      60.7802498,
+      46.3146625
+    ],
+    "distanceKm": 2.4,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-198205133",
+    "name": "Лукойл АЗС №2",
+    "brand": "Лукойл",
+    "address": "г. Великий Устюг, Гледенская улица, 1А",
+    "city": "Великий Устюг",
+    "regionId": "RU-VLG",
+    "coordinates": [
+      60.7778415,
+      46.2587998
+    ],
+    "distanceKm": 3.2,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-198072509",
+    "name": "Татнефть АЗС №3",
+    "brand": "Татнефть",
+    "address": "г. Великий Устюг, А-123",
+    "city": "Великий Устюг",
+    "regionId": "RU-VLG",
+    "coordinates": [
+      60.7581724,
+      46.2427741
+    ],
+    "distanceKm": 3.3,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-198086521",
+    "name": "Лукойл АЗС №5",
+    "brand": "Лукойл",
+    "address": "г. Великий Устюг, А-123",
+    "city": "Великий Устюг",
+    "regionId": "RU-VLG",
+    "coordinates": [
+      60.8006359,
+      46.3178004
+    ],
+    "distanceKm": 4.7,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-198382054",
+    "name": "Лукойл АЗС №1",
+    "brand": "Лукойл",
+    "address": "г. Грязовец, улица Волкова, 24",
+    "city": "Грязовец",
+    "regionId": "RU-VLG",
+    "coordinates": [
+      58.8795974,
+      40.2296441
+    ],
+    "distanceKm": 1.2,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-198546526",
+    "name": "Лукойл АЗС №2",
+    "brand": "Лукойл",
+    "address": "г. Грязовец, 19-224К-006",
+    "city": "Грязовец",
+    "regionId": "RU-VLG",
+    "coordinates": [
+      58.8590364,
+      40.2485998
+    ],
+    "distanceKm": 2.7,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-198371418",
+    "name": "Лукойл АЗС №3",
+    "brand": "Лукойл",
+    "address": "г. Грязовец, «Холмогоры», 1",
+    "city": "Грязовец",
+    "regionId": "RU-VLG",
+    "coordinates": [
+      58.883662,
+      40.191592
+    ],
+    "distanceKm": 3.4,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-197969469",
+    "name": "Лукойл АЗС №1",
+    "brand": "Лукойл",
+    "address": "г. Бабаево, Лентьево — Бабаево — Борисово-Судское",
+    "city": "Бабаево",
+    "regionId": "RU-VLG",
+    "coordinates": [
+      59.3847918,
+      35.9706566
+    ],
+    "distanceKm": 1.2,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-198126060",
+    "name": "Лукойл АЗС №2",
+    "brand": "Лукойл",
+    "address": "г. Бабаево, улица Свердлова, 71",
+    "city": "Бабаево",
+    "regionId": "RU-VLG",
+    "coordinates": [
+      59.4083168,
+      35.9374067
+    ],
+    "distanceKm": 2.9,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-198036500",
+    "name": "Лукойл АЗС №6",
+    "brand": "Лукойл",
+    "address": "г. Вытегра, Архангельский тракт, 35А",
+    "city": "Вытегра",
+    "regionId": "RU-VLG",
+    "coordinates": [
+      60.9958429,
+      36.457616
+    ],
+    "distanceKm": 0.6,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-421522666",
+    "name": "Лукойл АЗС №1",
+    "brand": "Лукойл",
+    "address": "г. Вытегра, Советский проспект",
+    "city": "Вытегра",
+    "regionId": "RU-VLG",
+    "coordinates": [
+      61.0170952,
+      36.4629461
+    ],
+    "distanceKm": 2,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-197957837",
+    "name": "Лукойл АЗС №2",
+    "brand": "Лукойл",
+    "address": "г. Вытегра, Ленинградский тракт",
+    "city": "Вытегра",
+    "regionId": "RU-VLG",
+    "coordinates": [
+      61.0081546,
+      36.4157778
+    ],
+    "distanceKm": 2.1,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-195875573",
+    "name": "Лукойл АЗС №4",
+    "brand": "Лукойл",
+    "address": "г. Вытегра, Ленинградский тракт",
+    "city": "Вытегра",
+    "regionId": "RU-VLG",
+    "coordinates": [
+      61.0053226,
+      36.4082286
+    ],
+    "distanceKm": 2.3,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-197980060",
+    "name": "Лукойл АЗС №3",
+    "brand": "Лукойл",
+    "address": "г. Вытегра, Ленинградский тракт",
+    "city": "Вытегра",
+    "regionId": "RU-VLG",
+    "coordinates": [
+      61.005966,
+      36.4024415
+    ],
+    "distanceKm": 2.6,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-196854543",
+    "name": "Лукойл АЗС №4",
+    "brand": "Лукойл",
+    "address": "г. Тотьма, 19-246К-054",
+    "city": "Тотьма",
+    "regionId": "RU-VLG",
+    "coordinates": [
+      59.9640632,
+      42.7415928
+    ],
+    "distanceKm": 2.6,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-198126904",
+    "name": "Лукойл АЗС №1",
+    "brand": "Лукойл",
+    "address": "г. Тотьма, А-123",
+    "city": "Тотьма",
+    "regionId": "RU-VLG",
+    "coordinates": [
+      59.9873077,
+      42.6972812
+    ],
+    "distanceKm": 3.9,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-198320235",
+    "name": "Лукойл АЗС №3",
+    "brand": "Лукойл",
+    "address": "г. Тотьма, А-123",
+    "city": "Тотьма",
+    "regionId": "RU-VLG",
+    "coordinates": [
+      59.9875222,
+      42.6952081
+    ],
+    "distanceKm": 4,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-197955405",
+    "name": "Лукойл АЗС №2",
+    "brand": "Лукойл",
+    "address": "г. Тотьма, А-123",
+    "city": "Тотьма",
+    "regionId": "RU-VLG",
+    "coordinates": [
+      59.9841409,
+      42.6906264
+    ],
+    "distanceKm": 4.2,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-196063475",
+    "name": "Лукойл АЗС №1",
+    "brand": "Лукойл",
+    "address": "г. Харовск, улица Энергетиков",
+    "city": "Харовск",
+    "regionId": "RU-VLG",
+    "coordinates": [
+      59.9502958,
+      40.2342693
+    ],
+    "distanceKm": 1.9,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-198308027",
+    "name": "Лукойл АЗС №2",
+    "brand": "Лукойл",
+    "address": "г. Харовск, Пустораменская улица",
+    "city": "Харовск",
+    "regionId": "RU-VLG",
+    "coordinates": [
+      59.9542731,
+      40.1585964
+    ],
+    "distanceKm": 2.4,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-198353844",
+    "name": "Лукойл АЗС №1",
+    "brand": "Лукойл",
+    "address": "г. Белозерск, Красноармейская улица",
+    "city": "Белозерск",
+    "regionId": "RU-VLG",
+    "coordinates": [
+      60.020059,
+      37.7736496
+    ],
+    "distanceKm": 1.6,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-198361261",
+    "name": "Лукойл АЗС №4",
+    "brand": "Лукойл",
+    "address": "г. Белозерск, Коммунистическая улица, 2",
+    "city": "Белозерск",
+    "regionId": "RU-VLG",
+    "coordinates": [
+      60.034475,
+      37.8145748
+    ],
+    "distanceKm": 1.7,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-198137758",
+    "name": "Лукойл АЗС №2",
+    "brand": "Лукойл",
+    "address": "г. Белозерск, Белозерск — Карпово — Конец Мондра",
+    "city": "Белозерск",
+    "regionId": "RU-VLG",
+    "coordinates": [
+      60.0337038,
+      37.7466949
+    ],
+    "distanceKm": 2,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-198161895",
+    "name": "Лукойл АЗС №5",
+    "brand": "Лукойл",
+    "address": "г. Белозерск, Череповец - Белозерск - Липин Бор",
+    "city": "Белозерск",
+    "regionId": "RU-VLG",
+    "coordinates": [
+      60.0323736,
+      37.8430723
+    ],
+    "distanceKm": 3.3,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-197147820",
+    "name": "Лукойл АЗС №2",
+    "brand": "Лукойл",
+    "address": "г. Устюжна, Пестовское шоссе",
+    "city": "Устюжна",
+    "regionId": "RU-VLG",
+    "coordinates": [
+      58.8343858,
+      36.4119248
+    ],
+    "distanceKm": 1.2,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-197167257",
+    "name": "Лукойл АЗС №1",
+    "brand": "Лукойл",
+    "address": "г. Устюжна, А-122",
+    "city": "Устюжна",
+    "regionId": "RU-VLG",
+    "coordinates": [
+      58.8517811,
+      36.4277254
+    ],
+    "distanceKm": 2.1,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-198368698",
+    "name": "Лукойл АЗС №1",
+    "brand": "Лукойл",
+    "address": "г. Никольск, улица Кузнецова, 46",
+    "city": "Никольск",
+    "regionId": "RU-VLG",
+    "coordinates": [
+      59.540166,
+      45.4471924
+    ],
+    "distanceKm": 0.8,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-198302248",
+    "name": "Лукойл АЗС №2",
+    "brand": "Лукойл",
+    "address": "г. Никольск, 19-234Н-039",
+    "city": "Никольск",
+    "regionId": "RU-VLG",
+    "coordinates": [
+      59.5277631,
+      45.4812889
+    ],
+    "distanceKm": 1.9,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-198171746",
+    "name": "Лукойл АЗС №3",
+    "brand": "Лукойл",
+    "address": "г. Никольск, улица Леонова",
+    "city": "Никольск",
+    "regionId": "RU-VLG",
+    "coordinates": [
+      59.5438542,
+      45.4809968
+    ],
+    "distanceKm": 2.1,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-198499185",
+    "name": "Лукойл АЗС №1",
+    "brand": "Лукойл",
+    "address": "г. Кириллов, 19-228Н-020",
+    "city": "Кириллов",
+    "regionId": "RU-VLG",
+    "coordinates": [
+      59.8603857,
+      38.3968225
+    ],
+    "distanceKm": 1,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-198055559",
+    "name": "Лукойл АЗС №2",
+    "brand": "Лукойл",
+    "address": "г. Кириллов, 19-228Н-035",
+    "city": "Кириллов",
+    "regionId": "RU-VLG",
+    "coordinates": [
+      59.8677784,
+      38.4047751
+    ],
+    "distanceKm": 1.2,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-198136613",
+    "name": "Лукойл АЗС №1",
+    "brand": "Лукойл",
+    "address": "г. Красавино, Набережная улица",
+    "city": "Красавино",
+    "regionId": "RU-VLG",
+    "coordinates": [
+      60.9544497,
+      46.4922878
+    ],
+    "distanceKm": 1.4,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-198108054",
+    "name": "Лукойл АЗС №2",
+    "brand": "Лукойл",
+    "address": "г. Красавино, А-123",
+    "city": "Красавино",
+    "regionId": "RU-VLG",
+    "coordinates": [
+      60.9614683,
+      46.4418975
+    ],
+    "distanceKm": 2.3,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-196961627",
+    "name": "Лукойл АЗС №1",
+    "brand": "Лукойл",
+    "address": "г. Кадников, «Холмогоры»",
+    "city": "Кадников",
+    "regionId": "RU-VLG",
+    "coordinates": [
+      59.4866981,
+      40.3066381
+    ],
+    "distanceKm": 2.1,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-196959672",
+    "name": "Лукойл АЗС №2",
+    "brand": "Лукойл",
+    "address": "г. Кадников, «Холмогоры»",
+    "city": "Кадников",
+    "regionId": "RU-VLG",
+    "coordinates": [
+      59.5097009,
+      40.3684102
+    ],
+    "distanceKm": 2.3,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  }
+]

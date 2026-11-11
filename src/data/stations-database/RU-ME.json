@@ -1,0 +1,994 @@
+[
+  {
+    "id": "nom-198688994",
+    "name": "Teboil АЗС №1",
+    "brand": "Teboil",
+    "address": "г. Йошкар-Ола, улица Карла Маркса, 107",
+    "city": "Йошкар-Ола",
+    "regionId": "RU-ME",
+    "coordinates": [
+      56.6237213,
+      47.8913314
+    ],
+    "distanceKm": 1,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-198090243",
+    "name": "Лукойл АЗС №22",
+    "brand": "Лукойл",
+    "address": "г. Йошкар-Ола, улица Карла Маркса, 132",
+    "city": "Йошкар-Ола",
+    "regionId": "RU-ME",
+    "coordinates": [
+      56.6225981,
+      47.8880817
+    ],
+    "distanceKm": 1.2,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-198681865",
+    "name": "Лукойл АЗС №31",
+    "brand": "Лукойл",
+    "address": "г. Йошкар-Ола, Ленинский проспект, 11Д",
+    "city": "Йошкар-Ола",
+    "regionId": "RU-ME",
+    "coordinates": [
+      56.6263424,
+      47.912877
+    ],
+    "distanceKm": 1.3,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-198709987",
+    "name": "Лукойл АЗС №15",
+    "brand": "Лукойл",
+    "address": "г. Йошкар-Ола, улица Суворова, 3",
+    "city": "Йошкар-Ола",
+    "regionId": "RU-ME",
+    "coordinates": [
+      56.6294197,
+      47.8733342
+    ],
+    "distanceKm": 1.4,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-198736897",
+    "name": "Лукойл АЗС №13",
+    "brand": "Лукойл",
+    "address": "г. Йошкар-Ола, Красноармейская слобода, 56",
+    "city": "Йошкар-Ола",
+    "regionId": "RU-ME",
+    "coordinates": [
+      56.6432062,
+      47.9174008
+    ],
+    "distanceKm": 1.8,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-198852957",
+    "name": "Лукойл АЗС №12",
+    "brand": "Лукойл",
+    "address": "г. Йошкар-Ола, улица Кирова, 2А",
+    "city": "Йошкар-Ола",
+    "regionId": "RU-ME",
+    "coordinates": [
+      56.6277305,
+      47.9281683
+    ],
+    "distanceKm": 2.1,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-198946602",
+    "name": "Teboil АЗС №3",
+    "brand": "Teboil",
+    "address": "г. Йошкар-Ола, улица Карла Маркса",
+    "city": "Йошкар-Ола",
+    "regionId": "RU-ME",
+    "coordinates": [
+      56.6138084,
+      47.8812554
+    ],
+    "distanceKm": 2.3,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-198712880",
+    "name": "IRBIS АЗС №4",
+    "brand": "IRBIS",
+    "address": "г. Йошкар-Ола, Сернурский тракт, 23",
+    "city": "Йошкар-Ола",
+    "regionId": "RU-ME",
+    "coordinates": [
+      56.6433173,
+      47.9276758
+    ],
+    "distanceKm": 2.3,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-198706267",
+    "name": "Татнефть АЗС №14",
+    "brand": "Татнефть",
+    "address": "г. Йошкар-Ола, Ленинский проспект",
+    "city": "Йошкар-Ола",
+    "regionId": "RU-ME",
+    "coordinates": [
+      56.6243448,
+      47.9313554
+    ],
+    "distanceKm": 2.4,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-198652054",
+    "name": "Татнефть АЗС №16",
+    "brand": "Татнефть",
+    "address": "г. Йошкар-Ола, улица Суворова, 19",
+    "city": "Йошкар-Ола",
+    "regionId": "RU-ME",
+    "coordinates": [
+      56.6401706,
+      47.8582316
+    ],
+    "distanceKm": 2.4,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-196658986",
+    "name": "Лукойл АЗС №5",
+    "brand": "Лукойл",
+    "address": "г. Йошкар-Ола, улица Карла Либкнехта, 110",
+    "city": "Йошкар-Ола",
+    "regionId": "RU-ME",
+    "coordinates": [
+      56.6248284,
+      47.9335985
+    ],
+    "distanceKm": 2.5,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-198802411",
+    "name": "Татнефть АЗС №35",
+    "brand": "Татнефть",
+    "address": "г. Йошкар-Ола, «Вятка»",
+    "city": "Йошкар-Ола",
+    "regionId": "RU-ME",
+    "coordinates": [
+      56.6549554,
+      47.8997434
+    ],
+    "distanceKm": 2.5,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-196757679",
+    "name": "Лукойл АЗС №10",
+    "brand": "Лукойл",
+    "address": "г. Йошкар-Ола, улица Малое Чигашево",
+    "city": "Йошкар-Ола",
+    "regionId": "RU-ME",
+    "coordinates": [
+      56.6156526,
+      47.8658674
+    ],
+    "distanceKm": 2.6,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-198676494",
+    "name": "Лукойл АЗС №42",
+    "brand": "Лукойл",
+    "address": "г. Йошкар-Ола, улица Ползунова",
+    "city": "Йошкар-Ола",
+    "regionId": "RU-ME",
+    "coordinates": [
+      56.6428537,
+      47.857686
+    ],
+    "distanceKm": 2.6,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-198725662",
+    "name": "Татнефть АЗС №20",
+    "brand": "Татнефть",
+    "address": "г. Йошкар-Ола, улица Крылова",
+    "city": "Йошкар-Ола",
+    "regionId": "RU-ME",
+    "coordinates": [
+      56.6227545,
+      47.8561379
+    ],
+    "distanceKm": 2.7,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-198517641",
+    "name": "Октан АЗС №23",
+    "brand": "Октан",
+    "address": "г. Йошкар-Ола, улица Дружбы",
+    "city": "Йошкар-Ола",
+    "regionId": "RU-ME",
+    "coordinates": [
+      56.6535071,
+      47.8722308
+    ],
+    "distanceKm": 2.7,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-197238234",
+    "name": "Татнефть АЗС №29",
+    "brand": "Татнефть",
+    "address": "г. Йошкар-Ола, улица Строителей, 105А",
+    "city": "Йошкар-Ола",
+    "regionId": "RU-ME",
+    "coordinates": [
+      56.6106616,
+      47.8781476
+    ],
+    "distanceKm": 2.7,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-198708568",
+    "name": "Лукойл АЗС №6",
+    "brand": "Лукойл",
+    "address": "г. Йошкар-Ола, улица Строителей",
+    "city": "Йошкар-Ола",
+    "regionId": "RU-ME",
+    "coordinates": [
+      56.6245131,
+      47.8532871
+    ],
+    "distanceKm": 2.8,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-198708882",
+    "name": "Татнефть АЗС №8",
+    "brand": "Татнефть",
+    "address": "г. Йошкар-Ола, улица Строителей",
+    "city": "Йошкар-Ола",
+    "regionId": "RU-ME",
+    "coordinates": [
+      56.6207975,
+      47.8564467
+    ],
+    "distanceKm": 2.8,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-198671318",
+    "name": "Татнефть АЗС №33",
+    "brand": "Татнефть",
+    "address": "г. Йошкар-Ола, улица Дружбы",
+    "city": "Йошкар-Ола",
+    "regionId": "RU-ME",
+    "coordinates": [
+      56.6547293,
+      47.8745499
+    ],
+    "distanceKm": 2.8,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-197404005",
+    "name": "Лукойл АЗС №11",
+    "brand": "Лукойл",
+    "address": "г. Йошкар-Ола, Сернурский тракт, 17А",
+    "city": "Йошкар-Ола",
+    "regionId": "RU-ME",
+    "coordinates": [
+      56.6453893,
+      47.9370622
+    ],
+    "distanceKm": 2.9,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-197397986",
+    "name": "Татнефть АЗС №27",
+    "brand": "Татнефть",
+    "address": "г. Йошкар-Ола, улица Дружбы, 79",
+    "city": "Йошкар-Ола",
+    "regionId": "RU-ME",
+    "coordinates": [
+      56.6524908,
+      47.8555776
+    ],
+    "distanceKm": 3.3,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-198927964",
+    "name": "Лукойл АЗС №28",
+    "brand": "Лукойл",
+    "address": "г. Йошкар-Ола, улица Строителей",
+    "city": "Йошкар-Ола",
+    "regionId": "RU-ME",
+    "coordinates": [
+      56.6319556,
+      47.8406795
+    ],
+    "distanceKm": 3.4,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-198716940",
+    "name": "IRBIS АЗС №9",
+    "brand": "IRBIS",
+    "address": "г. Йошкар-Ола, улица Прохорова",
+    "city": "Йошкар-Ола",
+    "regionId": "RU-ME",
+    "coordinates": [
+      56.6331501,
+      47.8381387
+    ],
+    "distanceKm": 3.5,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-198732430",
+    "name": "Лукойл АЗС №7",
+    "brand": "Лукойл",
+    "address": "г. Йошкар-Ола, Кокшайский проезд",
+    "city": "Йошкар-Ола",
+    "regionId": "RU-ME",
+    "coordinates": [
+      56.6004751,
+      47.8835467
+    ],
+    "distanceKm": 3.7,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-196741765",
+    "name": "Лукойл АЗС №41",
+    "brand": "Лукойл",
+    "address": "г. Йошкар-Ола, улица Машиностроителей",
+    "city": "Йошкар-Ола",
+    "regionId": "RU-ME",
+    "coordinates": [
+      56.6258793,
+      47.8370652
+    ],
+    "distanceKm": 3.7,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-198800088",
+    "name": "Лукойл АЗС №17",
+    "brand": "Лукойл",
+    "address": "г. Йошкар-Ола, улица Прохорова",
+    "city": "Йошкар-Ола",
+    "regionId": "RU-ME",
+    "coordinates": [
+      56.6310252,
+      47.8335763
+    ],
+    "distanceKm": 3.8,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-198692461",
+    "name": "Лукойл АЗС №43",
+    "brand": "Лукойл",
+    "address": "г. Йошкар-Ола, улица Крылова",
+    "city": "Йошкар-Ола",
+    "regionId": "RU-ME",
+    "coordinates": [
+      56.6178354,
+      47.8391594
+    ],
+    "distanceKm": 3.8,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-198857453",
+    "name": "Лукойл АЗС №38",
+    "brand": "Лукойл",
+    "address": "г. Йошкар-Ола, Фестивальная улица, 70Б",
+    "city": "Йошкар-Ола",
+    "regionId": "RU-ME",
+    "coordinates": [
+      56.6424886,
+      47.8321478
+    ],
+    "distanceKm": 4,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-198798434",
+    "name": "Лукойл АЗС №37",
+    "brand": "Лукойл",
+    "address": "г. Йошкар-Ола, Западная улица",
+    "city": "Йошкар-Ола",
+    "regionId": "RU-ME",
+    "coordinates": [
+      56.6433696,
+      47.8322819
+    ],
+    "distanceKm": 4.1,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-198728813",
+    "name": "Лукойл АЗС №19",
+    "brand": "Лукойл",
+    "address": "г. Йошкар-Ола, улица Нолька",
+    "city": "Йошкар-Ола",
+    "regionId": "RU-ME",
+    "coordinates": [
+      56.5950251,
+      47.8887731
+    ],
+    "distanceKm": 4.2,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-196607279",
+    "name": "Лукойл АЗС №2",
+    "brand": "Лукойл",
+    "address": "г. Йошкар-Ола, улица Дружбы, 2А",
+    "city": "Йошкар-Ола",
+    "regionId": "RU-ME",
+    "coordinates": [
+      56.6548506,
+      47.8382206
+    ],
+    "distanceKm": 4.3,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-198809518",
+    "name": "Татнефть АЗС №18",
+    "brand": "Татнефть",
+    "address": "г. Йошкар-Ола, Сернурский тракт, 2Б",
+    "city": "Йошкар-Ола",
+    "regionId": "RU-ME",
+    "coordinates": [
+      56.653277,
+      47.9549525
+    ],
+    "distanceKm": 4.3,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-198656350",
+    "name": "Татнефть АЗС №30",
+    "brand": "Татнефть",
+    "address": "г. Йошкар-Ола, улица Машиностроителей",
+    "city": "Йошкар-Ола",
+    "regionId": "RU-ME",
+    "coordinates": [
+      56.6266373,
+      47.8260553
+    ],
+    "distanceKm": 4.3,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-198859368",
+    "name": "Татнефть АЗС №32",
+    "brand": "Татнефть",
+    "address": "г. Йошкар-Ола, улица Тукая, 1А",
+    "city": "Йошкар-Ола",
+    "regionId": "RU-ME",
+    "coordinates": [
+      56.6129255,
+      47.9623402
+    ],
+    "distanceKm": 4.6,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-196604356",
+    "name": "Лукойл АЗС №25",
+    "brand": "Лукойл",
+    "address": "г. Йошкар-Ола, «Вятка»",
+    "city": "Йошкар-Ола",
+    "regionId": "RU-ME",
+    "coordinates": [
+      56.6746023,
+      47.9000741
+    ],
+    "distanceKm": 4.7,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-198666085",
+    "name": "Татнефть АЗС №26",
+    "brand": "Татнефть",
+    "address": "г. Йошкар-Ола, улица Йывана Кырли, 41",
+    "city": "Йошкар-Ола",
+    "regionId": "RU-ME",
+    "coordinates": [
+      56.6401341,
+      47.8134217
+    ],
+    "distanceKm": 5.1,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-198688951",
+    "name": "Лукойл АЗС №36",
+    "brand": "Лукойл",
+    "address": "г. Йошкар-Ола, А-295, 1",
+    "city": "Йошкар-Ола",
+    "regionId": "RU-ME",
+    "coordinates": [
+      56.5962613,
+      47.9741775
+    ],
+    "distanceKm": 6.3,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-198715493",
+    "name": "Лукойл АЗС №24",
+    "brand": "Лукойл",
+    "address": "г. Йошкар-Ола, улица Чехова",
+    "city": "Йошкар-Ола",
+    "regionId": "RU-ME",
+    "coordinates": [
+      56.638319,
+      47.7896427
+    ],
+    "distanceKm": 6.5,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-198530443",
+    "name": "Лукойл АЗС №39",
+    "brand": "Лукойл",
+    "address": "г. Йошкар-Ола, «Вятка», 1",
+    "city": "Йошкар-Ола",
+    "regionId": "RU-ME",
+    "coordinates": [
+      56.5842515,
+      47.9712947
+    ],
+    "distanceKm": 7.1,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-198951892",
+    "name": "Татнефть АЗС №40",
+    "brand": "Татнефть",
+    "address": "г. Йошкар-Ола, «Вятка»",
+    "city": "Йошкар-Ола",
+    "regionId": "RU-ME",
+    "coordinates": [
+      56.5700524,
+      47.8651821
+    ],
+    "distanceKm": 7.2,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-198798491",
+    "name": "Лукойл АЗС №21",
+    "brand": "Лукойл",
+    "address": "г. Йошкар-Ола, улица Чехова",
+    "city": "Йошкар-Ола",
+    "regionId": "RU-ME",
+    "coordinates": [
+      56.6382324,
+      47.7673365
+    ],
+    "distanceKm": 7.9,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-198926891",
+    "name": "Лукойл АЗС №34",
+    "brand": "Лукойл",
+    "address": "г. Йошкар-Ола, Ипподромная улица",
+    "city": "Йошкар-Ола",
+    "regionId": "RU-ME",
+    "coordinates": [
+      56.6384504,
+      47.7626162
+    ],
+    "distanceKm": 8.2,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-201438075",
+    "name": "Лукойл АЗС №10",
+    "brand": "Лукойл",
+    "address": "г. Волжск, улица Ленина, 68/1",
+    "city": "Волжск",
+    "regionId": "RU-ME",
+    "coordinates": [
+      55.8682925,
+      48.3492352
+    ],
+    "distanceKm": 0.2,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-201815176",
+    "name": "Лукойл АЗС №8",
+    "brand": "Лукойл",
+    "address": "г. Волжск, улица Карла Либкнехта",
+    "city": "Волжск",
+    "regionId": "RU-ME",
+    "coordinates": [
+      55.8779519,
+      48.3501234
+    ],
+    "distanceKm": 1.3,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-201617015",
+    "name": "Лукойл АЗС №1",
+    "brand": "Лукойл",
+    "address": "г. Волжск, улица Гагарина, 19",
+    "city": "Волжск",
+    "regionId": "RU-ME",
+    "coordinates": [
+      55.8637364,
+      48.3717677
+    ],
+    "distanceKm": 1.4,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-202718782",
+    "name": "Татнефть АЗС №4",
+    "brand": "Татнефть",
+    "address": "г. Волжск, улица Карла Маркса, 1/1",
+    "city": "Волжск",
+    "regionId": "RU-ME",
+    "coordinates": [
+      55.8590705,
+      48.3714201
+    ],
+    "distanceKm": 1.6,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-201430190",
+    "name": "Лукойл АЗС №9",
+    "brand": "Лукойл",
+    "address": "г. Волжск, Йошкар-Олинское шоссе, 10 к1",
+    "city": "Волжск",
+    "regionId": "RU-ME",
+    "coordinates": [
+      55.8799499,
+      48.3601227
+    ],
+    "distanceKm": 1.6,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-201679189",
+    "name": "Лукойл АЗС №3",
+    "brand": "Лукойл",
+    "address": "г. Волжск, улица Орлова, 73",
+    "city": "Волжск",
+    "regionId": "RU-ME",
+    "coordinates": [
+      55.8768926,
+      48.3307686
+    ],
+    "distanceKm": 1.7,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-201416301",
+    "name": "Татнефть АЗС №5",
+    "brand": "Татнефть",
+    "address": "г. Волжск, улица 107-й Бригады",
+    "city": "Волжск",
+    "regionId": "RU-ME",
+    "coordinates": [
+      55.8840491,
+      48.374916
+    ],
+    "distanceKm": 2.5,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-201415555",
+    "name": "Лукойл АЗС №13",
+    "brand": "Лукойл",
+    "address": "г. Волжск, Йошкар-Олинское шоссе, 12А",
+    "city": "Волжск",
+    "regionId": "RU-ME",
+    "coordinates": [
+      55.889454,
+      48.3588054
+    ],
+    "distanceKm": 2.6,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-201770267",
+    "name": "Teboil АЗС №2",
+    "brand": "Teboil",
+    "address": "г. Волжск, улица Кошкина, 21В",
+    "city": "Волжск",
+    "regionId": "RU-ME",
+    "coordinates": [
+      55.8457527,
+      48.4046249
+    ],
+    "distanceKm": 4.1,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-201523170",
+    "name": "Лукойл АЗС №6",
+    "brand": "Лукойл",
+    "address": "г. Волжск, улица Кошкина, 38А",
+    "city": "Волжск",
+    "regionId": "RU-ME",
+    "coordinates": [
+      55.8452377,
+      48.4043236
+    ],
+    "distanceKm": 4.1,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-201555427",
+    "name": "Лукойл АЗС №7",
+    "brand": "Лукойл",
+    "address": "г. Волжск, 2-я Промышленная улица",
+    "city": "Волжск",
+    "regionId": "RU-ME",
+    "coordinates": [
+      55.914607,
+      48.3519011
+    ],
+    "distanceKm": 5.3,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-201847839",
+    "name": "Татнефть АЗС №12",
+    "brand": "Татнефть",
+    "address": "г. Волжск, Центральная улица, 1/1",
+    "city": "Волжск",
+    "regionId": "RU-ME",
+    "coordinates": [
+      55.9163796,
+      48.3707454
+    ],
+    "distanceKm": 5.7,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-199264701",
+    "name": "Лукойл АЗС №4",
+    "brand": "Лукойл",
+    "address": "г. Козьмодемьянск, Промышленная улица",
+    "city": "Козьмодемьянск",
+    "regionId": "RU-ME",
+    "coordinates": [
+      56.3243053,
+      46.5684366
+    ],
+    "distanceKm": 1,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-199220841",
+    "name": "Татнефть АЗС №5",
+    "brand": "Татнефть",
+    "address": "г. Козьмодемьянск, Коммунальная улица",
+    "city": "Козьмодемьянск",
+    "regionId": "RU-ME",
+    "coordinates": [
+      56.3205339,
+      46.5561099
+    ],
+    "distanceKm": 1.6,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-199221449",
+    "name": "Лукойл АЗС №2",
+    "brand": "Лукойл",
+    "address": "г. Козьмодемьянск, Учебная улица",
+    "city": "Козьмодемьянск",
+    "regionId": "RU-ME",
+    "coordinates": [
+      56.3252849,
+      46.5367042
+    ],
+    "distanceKm": 2.1,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-199212396",
+    "name": "Лукойл АЗС №1",
+    "brand": "Лукойл",
+    "address": "г. Козьмодемьянск, 18-й квартал",
+    "city": "Козьмодемьянск",
+    "regionId": "RU-ME",
+    "coordinates": [
+      56.3181299,
+      46.5410704
+    ],
+    "distanceKm": 2.3,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-199211605",
+    "name": "Лукойл АЗС №3",
+    "brand": "Лукойл",
+    "address": "г. Козьмодемьянск, Промышленная улица",
+    "city": "Козьмодемьянск",
+    "regionId": "RU-ME",
+    "coordinates": [
+      56.3139826,
+      46.5416168
+    ],
+    "distanceKm": 2.6,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-201848389",
+    "name": "Лукойл АЗС №1",
+    "brand": "Лукойл",
+    "address": "г. Звенигово, улица Охотина, 2А",
+    "city": "Звенигово",
+    "regionId": "RU-ME",
+    "coordinates": [
+      55.9813723,
+      48.0128428
+    ],
+    "distanceKm": 1.7,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-202007798",
+    "name": "Лукойл АЗС №2",
+    "brand": "Лукойл",
+    "address": "г. Звенигово, 88К-012",
+    "city": "Звенигово",
+    "regionId": "RU-ME",
+    "coordinates": [
+      55.9893135,
+      48.0089092
+    ],
+    "distanceKm": 2.6,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  }
+]

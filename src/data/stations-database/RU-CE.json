@@ -1,0 +1,1090 @@
+[
+  {
+    "id": "nom-205861500",
+    "name": "Роснефть АЗС №14",
+    "brand": "Роснефть",
+    "address": "г. Грозный, Краснофлотская улица",
+    "city": "Грозный",
+    "regionId": "RU-CE",
+    "coordinates": [
+      43.3157487,
+      45.716461
+    ],
+    "distanceKm": 1.3,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-207369489",
+    "name": "Роснефть АЗС №31",
+    "brand": "Роснефть",
+    "address": "г. Грозный, Краснофлотская улица",
+    "city": "Грозный",
+    "regionId": "RU-CE",
+    "coordinates": [
+      43.3120794,
+      45.7151656
+    ],
+    "distanceKm": 1.3,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-207293112",
+    "name": "Роснефть АЗС №34",
+    "brand": "Роснефть",
+    "address": "г. Грозный, Краснофлотская улица",
+    "city": "Грозный",
+    "regionId": "RU-CE",
+    "coordinates": [
+      43.3143367,
+      45.7164699
+    ],
+    "distanceKm": 1.4,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-207459318",
+    "name": "Роснефть АЗС №7",
+    "brand": "Роснефть",
+    "address": "г. Грозный, улица Ризвана Исаевича Гайдабаева",
+    "city": "Грозный",
+    "regionId": "RU-CE",
+    "coordinates": [
+      43.3287366,
+      45.7078502
+    ],
+    "distanceKm": 1.5,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-206323842",
+    "name": "Роснефть АЗС №3",
+    "brand": "Роснефть",
+    "address": "г. Грозный, бульвар Дудаева",
+    "city": "Грозный",
+    "regionId": "RU-CE",
+    "coordinates": [
+      43.320558,
+      45.7230568
+    ],
+    "distanceKm": 1.9,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-207431915",
+    "name": "Роснефть АЗС №5",
+    "brand": "Роснефть",
+    "address": "г. Грозный, улица Жуковского",
+    "city": "Грозный",
+    "regionId": "RU-CE",
+    "coordinates": [
+      43.3313062,
+      45.7125415
+    ],
+    "distanceKm": 1.9,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-207200479",
+    "name": "Роснефть АЗС №24",
+    "brand": "Роснефть",
+    "address": "г. Грозный, улица Жуковского",
+    "city": "Грозный",
+    "regionId": "RU-CE",
+    "coordinates": [
+      43.3247195,
+      45.7206774
+    ],
+    "distanceKm": 1.9,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-207393451",
+    "name": "Роснефть АЗС №11",
+    "brand": "Роснефть",
+    "address": "г. Грозный, улица Жуковского",
+    "city": "Грозный",
+    "regionId": "RU-CE",
+    "coordinates": [
+      43.3346892,
+      45.7084027
+    ],
+    "distanceKm": 2.1,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-205159796",
+    "name": "Роснефть АЗС №17",
+    "brand": "Роснефть",
+    "address": "г. Грозный, улица Спиридона Ивановича Путина",
+    "city": "Грозный",
+    "regionId": "RU-CE",
+    "coordinates": [
+      43.3213795,
+      45.675374
+    ],
+    "distanceKm": 2.1,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-207433206",
+    "name": "Роснефть АЗС №39",
+    "brand": "Роснефть",
+    "address": "г. Грозный, улица Мухади",
+    "city": "Грозный",
+    "regionId": "RU-CE",
+    "coordinates": [
+      43.3383276,
+      45.6944507
+    ],
+    "distanceKm": 2.4,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-205927060",
+    "name": "Роснефть АЗС №16",
+    "brand": "Роснефть",
+    "address": "г. Грозный, проспект Мохаммеда Али",
+    "city": "Грозный",
+    "regionId": "RU-CE",
+    "coordinates": [
+      43.3186021,
+      45.7309118
+    ],
+    "distanceKm": 2.5,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-207431809",
+    "name": "Роснефть АЗС №25",
+    "brand": "Роснефть",
+    "address": "г. Грозный, улица Иоанисиани",
+    "city": "Грозный",
+    "regionId": "RU-CE",
+    "coordinates": [
+      43.3170686,
+      45.7312211
+    ],
+    "distanceKm": 2.5,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-207554919",
+    "name": "Роснефть АЗС №37",
+    "brand": "Роснефть",
+    "address": "г. Грозный, улица Мохаммеда Бен Зайед Аль Нахайяна",
+    "city": "Грозный",
+    "regionId": "RU-CE",
+    "coordinates": [
+      43.3148926,
+      45.6693873
+    ],
+    "distanceKm": 2.5,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-206809263",
+    "name": "Роснефть АЗС №41",
+    "brand": "Роснефть",
+    "address": "г. Грозный, улица Назарбаева",
+    "city": "Грозный",
+    "regionId": "RU-CE",
+    "coordinates": [
+      43.3392532,
+      45.7028554
+    ],
+    "distanceKm": 2.5,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-207433904",
+    "name": "Роснефть АЗС №12",
+    "brand": "Роснефть",
+    "address": "г. Грозный, улица Даудова",
+    "city": "Грозный",
+    "regionId": "RU-CE",
+    "coordinates": [
+      43.3256504,
+      45.7293608
+    ],
+    "distanceKm": 2.6,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-207586383",
+    "name": "Роснефть АЗС №32",
+    "brand": "Роснефть",
+    "address": "г. Грозный, Батумская улица",
+    "city": "Грозный",
+    "regionId": "RU-CE",
+    "coordinates": [
+      43.2962722,
+      45.6847444
+    ],
+    "distanceKm": 2.6,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-207461082",
+    "name": "Роснефть АЗС №22",
+    "brand": "Роснефть",
+    "address": "г. Грозный, улица Узуева",
+    "city": "Грозный",
+    "regionId": "RU-CE",
+    "coordinates": [
+      43.2963292,
+      45.7190941
+    ],
+    "distanceKm": 2.7,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-207379832",
+    "name": "Роснефть АЗС №2",
+    "brand": "Роснефть",
+    "address": "г. Грозный, улица Иоанисиани",
+    "city": "Грозный",
+    "regionId": "RU-CE",
+    "coordinates": [
+      43.3120737,
+      45.7346504
+    ],
+    "distanceKm": 2.8,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-206809301",
+    "name": "Роснефть АЗС №10",
+    "brand": "Роснефть",
+    "address": "г. Грозный, Петропавловское шоссе",
+    "city": "Грозный",
+    "regionId": "RU-CE",
+    "coordinates": [
+      43.3420843,
+      45.7033947
+    ],
+    "distanceKm": 2.8,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-205159587",
+    "name": "Роснефть АЗС №30",
+    "brand": "Роснефть",
+    "address": "г. Грозный, улица Исмаилова, 26",
+    "city": "Грозный",
+    "regionId": "RU-CE",
+    "coordinates": [
+      43.3337578,
+      45.6730749
+    ],
+    "distanceKm": 2.9,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-207371996",
+    "name": "Роснефть АЗС №26",
+    "brand": "Роснефть",
+    "address": "г. Грозный, улица Вахи Алиева",
+    "city": "Грозный",
+    "regionId": "RU-CE",
+    "coordinates": [
+      43.3359274,
+      45.6710943
+    ],
+    "distanceKm": 3.2,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-207345119",
+    "name": "Роснефть АЗС №21",
+    "brand": "Роснефть",
+    "address": "г. Грозный, улица Сайханова",
+    "city": "Грозный",
+    "regionId": "RU-CE",
+    "coordinates": [
+      43.2899639,
+      45.6795336
+    ],
+    "distanceKm": 3.4,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-207405617",
+    "name": "Роснефть АЗС №15",
+    "brand": "Роснефть",
+    "address": "г. Грозный, проспект Кунта-Хаджи Кишиева",
+    "city": "Грозный",
+    "regionId": "RU-CE",
+    "coordinates": [
+      43.2938754,
+      45.7338742
+    ],
+    "distanceKm": 3.7,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-207400121",
+    "name": "Роснефть АЗС №23",
+    "brand": "Роснефть",
+    "address": "г. Грозный, Алтайская улица",
+    "city": "Грозный",
+    "regionId": "RU-CE",
+    "coordinates": [
+      43.3425853,
+      45.6711096
+    ],
+    "distanceKm": 3.7,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-207387114",
+    "name": "Роснефть АЗС №36",
+    "brand": "Роснефть",
+    "address": "г. Грозный, улица Вахи Алиева",
+    "city": "Грозный",
+    "regionId": "RU-CE",
+    "coordinates": [
+      43.3397958,
+      45.6638929
+    ],
+    "distanceKm": 3.9,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-207557034",
+    "name": "Роснефть АЗС №8",
+    "brand": "Роснефть",
+    "address": "г. Грозный, улица Абдаллы 2 Бен Аль-Хусейна",
+    "city": "Грозный",
+    "regionId": "RU-CE",
+    "coordinates": [
+      43.2797439,
+      45.6981568
+    ],
+    "distanceKm": 4.1,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-207616143",
+    "name": "Роснефть АЗС №13",
+    "brand": "Роснефть",
+    "address": "г. Грозный, проспект Кунта-Хаджи Кишиева",
+    "city": "Грозный",
+    "regionId": "RU-CE",
+    "coordinates": [
+      43.2932716,
+      45.7423502
+    ],
+    "distanceKm": 4.3,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-207296276",
+    "name": "Роснефть АЗС №35",
+    "brand": "Роснефть",
+    "address": "г. Грозный, улица Сайханова",
+    "city": "Грозный",
+    "regionId": "RU-CE",
+    "coordinates": [
+      43.2860204,
+      45.6685654
+    ],
+    "distanceKm": 4.3,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-205296044",
+    "name": "Роснефть АЗС №4",
+    "brand": "Роснефть",
+    "address": "г. Грозный, Мурманская улица",
+    "city": "Грозный",
+    "regionId": "RU-CE",
+    "coordinates": [
+      43.2771719,
+      45.6978796
+    ],
+    "distanceKm": 4.4,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-205972772",
+    "name": "Роснефть АЗС №9",
+    "brand": "Роснефть",
+    "address": "г. Грозный, улица Сайханова",
+    "city": "Грозный",
+    "regionId": "RU-CE",
+    "coordinates": [
+      43.276052,
+      45.6610853
+    ],
+    "distanceKm": 5.5,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-207352917",
+    "name": "Роснефть АЗС №20",
+    "brand": "Роснефть",
+    "address": "г. Грозный, улица Вахи Алиева",
+    "city": "Грозный",
+    "regionId": "RU-CE",
+    "coordinates": [
+      43.3491985,
+      45.644029
+    ],
+    "distanceKm": 5.8,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-205866029",
+    "name": "Роснефть АЗС №28",
+    "brand": "Роснефть",
+    "address": "г. Грозный, улица Мохаммеда Бен Зайед Аль Нахайяна",
+    "city": "Грозный",
+    "regionId": "RU-CE",
+    "coordinates": [
+      43.2965736,
+      45.6302946
+    ],
+    "distanceKm": 6.1,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-207610449",
+    "name": "Роснефть АЗС №40",
+    "brand": "Роснефть",
+    "address": "г. Грозный, улица Вахи Алиева",
+    "city": "Грозный",
+    "regionId": "RU-CE",
+    "coordinates": [
+      43.3513885,
+      45.6397317
+    ],
+    "distanceKm": 6.2,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-207385125",
+    "name": "Роснефть АЗС №1",
+    "brand": "Роснефть",
+    "address": "г. Грозный, улица Вахи Алиева",
+    "city": "Грозный",
+    "regionId": "RU-CE",
+    "coordinates": [
+      43.3529577,
+      45.6370422
+    ],
+    "distanceKm": 6.5,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-207400011",
+    "name": "Роснефть АЗС №19",
+    "brand": "Роснефть",
+    "address": "г. Грозный, 96К-005",
+    "city": "Грозный",
+    "regionId": "RU-CE",
+    "coordinates": [
+      43.2841387,
+      45.7667245
+    ],
+    "distanceKm": 6.5,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-207359134",
+    "name": "Роснефть АЗС №6",
+    "brand": "Роснефть",
+    "address": "г. Грозный, улица Мамсурова",
+    "city": "Грозный",
+    "regionId": "RU-CE",
+    "coordinates": [
+      43.2562733,
+      45.6637508
+    ],
+    "distanceKm": 7.3,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-207673900",
+    "name": "Роснефть АЗС №5",
+    "brand": "Роснефть",
+    "address": "г. Гудермес, «Кавказ»",
+    "city": "Гудермес",
+    "regionId": "RU-CE",
+    "coordinates": [
+      43.3429937,
+      46.0949638
+    ],
+    "distanceKm": 0.6,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-207558136",
+    "name": "Роснефть АЗС №4",
+    "brand": "Роснефть",
+    "address": "г. Гудермес, «Кавказ»",
+    "city": "Гудермес",
+    "regionId": "RU-CE",
+    "coordinates": [
+      43.3470004,
+      46.0710773
+    ],
+    "distanceKm": 2,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-207676166",
+    "name": "Роснефть АЗС №2",
+    "brand": "Роснефть",
+    "address": "г. Гудермес, проспект Ахмата Кадырова",
+    "city": "Гудермес",
+    "regionId": "RU-CE",
+    "coordinates": [
+      43.3439781,
+      46.1210168
+    ],
+    "distanceKm": 2.1,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-205292173",
+    "name": "Роснефть АЗС №3",
+    "brand": "Роснефть",
+    "address": "г. Гудермес, проспект Терешковой",
+    "city": "Гудермес",
+    "regionId": "RU-CE",
+    "coordinates": [
+      43.3654899,
+      46.1084341
+    ],
+    "distanceKm": 2.1,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-207499495",
+    "name": "Роснефть АЗС №1",
+    "brand": "Роснефть",
+    "address": "г. Гудермес, Жигулёвская улица",
+    "city": "Гудермес",
+    "regionId": "RU-CE",
+    "coordinates": [
+      43.3359651,
+      46.1273843
+    ],
+    "distanceKm": 2.9,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-207243859",
+    "name": "Роснефть АЗС №6",
+    "brand": "Роснефть",
+    "address": "г. Гудермес, проспект Терешковой",
+    "city": "Гудермес",
+    "regionId": "RU-CE",
+    "coordinates": [
+      43.3873738,
+      46.1202732
+    ],
+    "distanceKm": 4.7,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-207913238",
+    "name": "Роснефть АЗС №9",
+    "brand": "Роснефть",
+    "address": "г. Урус-Мартан, улица С. Бадуева",
+    "city": "Урус-Мартан",
+    "regionId": "RU-CE",
+    "coordinates": [
+      43.1259284,
+      45.5446433
+    ],
+    "distanceKm": 0.4,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-431096797",
+    "name": "Роснефть АЗС №1",
+    "brand": "Роснефть",
+    "address": "г. Урус-Мартан, Ингушски урам",
+    "city": "Урус-Мартан",
+    "regionId": "RU-CE",
+    "coordinates": [
+      43.1277176,
+      45.5586617
+    ],
+    "distanceKm": 1.4,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-207805290",
+    "name": "Роснефть АЗС №10",
+    "brand": "Роснефть",
+    "address": "г. Урус-Мартан, улица Нурдина Усамова",
+    "city": "Урус-Мартан",
+    "regionId": "RU-CE",
+    "coordinates": [
+      43.1349023,
+      45.559901
+    ],
+    "distanceKm": 1.6,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-426007601",
+    "name": "Роснефть АЗС №4",
+    "brand": "Роснефть",
+    "address": "г. Урус-Мартан, улица С. Бадуева",
+    "city": "Урус-Мартан",
+    "regionId": "RU-CE",
+    "coordinates": [
+      43.1197952,
+      45.5604485
+    ],
+    "distanceKm": 1.8,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-207678801",
+    "name": "Роснефть АЗС №8",
+    "brand": "Роснефть",
+    "address": "г. Урус-Мартан, улица Нурдина Усамова",
+    "city": "Урус-Мартан",
+    "regionId": "RU-CE",
+    "coordinates": [
+      43.1376952,
+      45.5604541
+    ],
+    "distanceKm": 1.8,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-431720223",
+    "name": "Роснефть АЗС №3",
+    "brand": "Роснефть",
+    "address": "г. Урус-Мартан, улица Ахмата Кадырова",
+    "city": "Урус-Мартан",
+    "regionId": "RU-CE",
+    "coordinates": [
+      43.149987,
+      45.5502182
+    ],
+    "distanceKm": 2.4,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-429173412",
+    "name": "Роснефть АЗС №2",
+    "brand": "Роснефть",
+    "address": "г. Урус-Мартан, улица Шейха Солса-Хаджи Яндарова",
+    "city": "Урус-Мартан",
+    "regionId": "RU-CE",
+    "coordinates": [
+      43.0935786,
+      45.5533844
+    ],
+    "distanceKm": 4.1,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-431720220",
+    "name": "Роснефть АЗС №6",
+    "brand": "Роснефть",
+    "address": "г. Урус-Мартан, Iалхан-Юрта боьду некъ",
+    "city": "Урус-Мартан",
+    "regionId": "RU-CE",
+    "coordinates": [
+      43.1711653,
+      45.5543504
+    ],
+    "distanceKm": 4.8,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-419179357",
+    "name": "Роснефть АЗС №7",
+    "brand": "Роснефть",
+    "address": "г. Урус-Мартан, Темерханов Юсуфан цlарах урам",
+    "city": "Урус-Мартан",
+    "regionId": "RU-CE",
+    "coordinates": [
+      43.0852335,
+      45.5139872
+    ],
+    "distanceKm": 5.4,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-208159282",
+    "name": "Роснефть АЗС №1",
+    "brand": "Роснефть",
+    "address": "г. Шали, улица Б. Таймиева",
+    "city": "Шали",
+    "regionId": "RU-CE",
+    "coordinates": [
+      43.1365605,
+      45.9341582
+    ],
+    "distanceKm": 2.6,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-207580438",
+    "name": "Роснефть АЗС №2",
+    "brand": "Роснефть",
+    "address": "г. Шали, трасса Шали - Ведено",
+    "city": "Шали",
+    "regionId": "RU-CE",
+    "coordinates": [
+      43.1707607,
+      45.9109667
+    ],
+    "distanceKm": 2.9,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-207622234",
+    "name": "Роснефть АЗС №13",
+    "brand": "Роснефть",
+    "address": "г. Аргун, улица А.А. Кадырова (южная сторона)",
+    "city": "Аргун",
+    "regionId": "RU-CE",
+    "coordinates": [
+      43.292112,
+      45.883712
+    ],
+    "distanceKm": 0.6,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-207668623",
+    "name": "Роснефть АЗС №3",
+    "brand": "Роснефть",
+    "address": "г. Аргун, Шоссейная улица",
+    "city": "Аргун",
+    "regionId": "RU-CE",
+    "coordinates": [
+      43.2813137,
+      45.872542
+    ],
+    "distanceKm": 1.2,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-207870335",
+    "name": "Роснефть АЗС №5",
+    "brand": "Роснефть",
+    "address": "г. Аргун, Берёзовая улица",
+    "city": "Аргун",
+    "regionId": "RU-CE",
+    "coordinates": [
+      43.282404,
+      45.8827884
+    ],
+    "distanceKm": 1.2,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-208017456",
+    "name": "Роснефть АЗС №11",
+    "brand": "Роснефть",
+    "address": "г. Аргун, улица С. Аксактемирова",
+    "city": "Аргун",
+    "regionId": "RU-CE",
+    "coordinates": [
+      43.2756673,
+      45.8853954
+    ],
+    "distanceKm": 2,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-207957649",
+    "name": "Роснефть АЗС №4",
+    "brand": "Роснефть",
+    "address": "г. Аргун, улица Объездная",
+    "city": "Аргун",
+    "regionId": "RU-CE",
+    "coordinates": [
+      43.2730418,
+      45.8758926
+    ],
+    "distanceKm": 2.1,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-207911779",
+    "name": "Роснефть АЗС №10",
+    "brand": "Роснефть",
+    "address": "г. Аргун, Шоссейная улица",
+    "city": "Аргун",
+    "regionId": "RU-CE",
+    "coordinates": [
+      43.2701871,
+      45.8771403
+    ],
+    "distanceKm": 2.4,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-207732194",
+    "name": "Роснефть АЗС №2",
+    "brand": "Роснефть",
+    "address": "г. Аргун, 96К-005",
+    "city": "Аргун",
+    "regionId": "RU-CE",
+    "coordinates": [
+      43.2982605,
+      45.8372812
+    ],
+    "distanceKm": 3.3,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-207654884",
+    "name": "Роснефть АЗС №1",
+    "brand": "Роснефть",
+    "address": "г. Аргун, 96К-005",
+    "city": "Аргун",
+    "regionId": "RU-CE",
+    "coordinates": [
+      43.2963434,
+      45.8325174
+    ],
+    "distanceKm": 3.6,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-207857294",
+    "name": "Роснефть АЗС №6",
+    "brand": "Роснефть",
+    "address": "г. Аргун, 96К-005",
+    "city": "Аргун",
+    "regionId": "RU-CE",
+    "coordinates": [
+      43.2599752,
+      45.8836477
+    ],
+    "distanceKm": 3.6,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-207820333",
+    "name": "Роснефть АЗС №8",
+    "brand": "Роснефть",
+    "address": "г. Аргун, 96К-005",
+    "city": "Аргун",
+    "regionId": "RU-CE",
+    "coordinates": [
+      43.2572804,
+      45.8850026
+    ],
+    "distanceKm": 3.9,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-207745555",
+    "name": "Роснефть АЗС №7",
+    "brand": "Роснефть",
+    "address": "г. Аргун, 96К-005",
+    "city": "Аргун",
+    "regionId": "RU-CE",
+    "coordinates": [
+      43.2514189,
+      45.8875048
+    ],
+    "distanceKm": 4.6,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-208146876",
+    "name": "Роснефть АЗС №1",
+    "brand": "Роснефть",
+    "address": "г. Ачхой-Мартан, улица Лорсанова",
+    "city": "Ачхой-Мартан",
+    "regionId": "RU-CE",
+    "coordinates": [
+      43.1831138,
+      45.3041875
+    ],
+    "distanceKm": 1.7,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-207276872",
+    "name": "Роснефть АЗС №3",
+    "brand": "Роснефть",
+    "address": "г. Курчалой, улица Асланбека Шерипова",
+    "city": "Курчалой",
+    "regionId": "RU-CE",
+    "coordinates": [
+      43.2135097,
+      46.0913606
+    ],
+    "distanceKm": 1,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-206955556",
+    "name": "Роснефть АЗС №1",
+    "brand": "Роснефть",
+    "address": "г. Курчалой, проспект Ахмата Кадырова, 1А",
+    "city": "Курчалой",
+    "regionId": "RU-CE",
+    "coordinates": [
+      43.208889,
+      46.0754741
+    ],
+    "distanceKm": 1.1,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-207208729",
+    "name": "Роснефть АЗС №2",
+    "brand": "Роснефть",
+    "address": "г. Курчалой, улица Берса Шейха",
+    "city": "Курчалой",
+    "regionId": "RU-CE",
+    "coordinates": [
+      43.221515,
+      46.0961721
+    ],
+    "distanceKm": 2,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  }
+]

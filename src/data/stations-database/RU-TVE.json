@@ -1,0 +1,2450 @@
+[
+  {
+    "id": "nom-197171572",
+    "name": "Татнефть АЗС №33",
+    "brand": "Татнефть",
+    "address": "г. Тверь, улица Терещенко",
+    "city": "Тверь",
+    "regionId": "RU-TVE",
+    "coordinates": [
+      56.8468168,
+      35.9260014
+    ],
+    "distanceKm": 1.2,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-431188815",
+    "name": "Сургутнефтегаз АЗС №1",
+    "brand": "Сургутнефтегаз",
+    "address": "г. Тверь, улица Маяковского",
+    "city": "Тверь",
+    "regionId": "RU-TVE",
+    "coordinates": [
+      56.8619553,
+      35.9453834
+    ],
+    "distanceKm": 1.5,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-431242628",
+    "name": "Роснефть АЗС №21",
+    "brand": "Роснефть",
+    "address": "г. Тверь, улица Ерофеева",
+    "city": "Тверь",
+    "regionId": "RU-TVE",
+    "coordinates": [
+      56.8458786,
+      35.9067568
+    ],
+    "distanceKm": 1.6,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-431188762",
+    "name": "Роснефть АЗС №11",
+    "brand": "Роснефть",
+    "address": "г. Тверь, набережная реки Лазури, 13А",
+    "city": "Тверь",
+    "regionId": "RU-TVE",
+    "coordinates": [
+      56.8466518,
+      35.9402025
+    ],
+    "distanceKm": 1.7,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-431188801",
+    "name": "Роснефть АЗС №25",
+    "brand": "Роснефть",
+    "address": "г. Тверь, набережная реки Лазури, 15Б",
+    "city": "Тверь",
+    "regionId": "RU-TVE",
+    "coordinates": [
+      56.8444651,
+      35.9422549
+    ],
+    "distanceKm": 1.9,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-197199399",
+    "name": "Сургутнефтегаз АЗС №43",
+    "brand": "Сургутнефтегаз",
+    "address": "г. Тверь, улица Спартака",
+    "city": "Тверь",
+    "regionId": "RU-TVE",
+    "coordinates": [
+      56.8490914,
+      35.8911981
+    ],
+    "distanceKm": 2.1,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-430760918",
+    "name": "Роснефть АЗС №10",
+    "brand": "Роснефть",
+    "address": "г. Тверь, Московское шоссе",
+    "city": "Тверь",
+    "regionId": "RU-TVE",
+    "coordinates": [
+      56.8447074,
+      35.9481821
+    ],
+    "distanceKm": 2.2,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-431188776",
+    "name": "Сургутнефтегаз АЗС №12",
+    "brand": "Сургутнефтегаз",
+    "address": "г. Тверь, Третьяковский переулок, 53",
+    "city": "Тверь",
+    "regionId": "RU-TVE",
+    "coordinates": [
+      56.874957,
+      35.9411059
+    ],
+    "distanceKm": 2.2,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-431338173",
+    "name": "Сургутнефтегаз АЗС №22",
+    "brand": "Сургутнефтегаз",
+    "address": "г. Тверь, Савватьевское шоссе",
+    "city": "Тверь",
+    "regionId": "RU-TVE",
+    "coordinates": [
+      56.8606098,
+      35.9618471
+    ],
+    "distanceKm": 2.4,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-431188805",
+    "name": "Сургутнефтегаз АЗС №5",
+    "brand": "Сургутнефтегаз",
+    "address": "г. Тверь, Московское шоссе, 22",
+    "city": "Тверь",
+    "regionId": "RU-TVE",
+    "coordinates": [
+      56.8411148,
+      35.9530087
+    ],
+    "distanceKm": 2.7,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-431261705",
+    "name": "Сургутнефтегаз АЗС №18",
+    "brand": "Сургутнефтегаз",
+    "address": "г. Тверь, Сахаровское шоссе, 2А",
+    "city": "Тверь",
+    "regionId": "RU-TVE",
+    "coordinates": [
+      56.8640518,
+      35.9644799
+    ],
+    "distanceKm": 2.7,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-430590230",
+    "name": "Сургутнефтегаз АЗС №23",
+    "brand": "Сургутнефтегаз",
+    "address": "г. Тверь, Петербургское шоссе",
+    "city": "Тверь",
+    "regionId": "RU-TVE",
+    "coordinates": [
+      56.8700508,
+      35.8790144
+    ],
+    "distanceKm": 2.9,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-197158356",
+    "name": "Сургутнефтегаз АЗС №28",
+    "brand": "Сургутнефтегаз",
+    "address": "г. Тверь, АЗС №28",
+    "city": "Тверь",
+    "regionId": "RU-TVE",
+    "coordinates": [
+      56.8394788,
+      35.8872258
+    ],
+    "distanceKm": 2.9,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-197220048",
+    "name": "Сургутнефтегаз АЗС №30",
+    "brand": "Сургутнефтегаз",
+    "address": "г. Тверь, 2-я улица Шмидта",
+    "city": "Тверь",
+    "regionId": "RU-TVE",
+    "coordinates": [
+      56.8756028,
+      35.8865248
+    ],
+    "distanceKm": 2.9,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-195181808",
+    "name": "Сургутнефтегаз АЗС №37",
+    "brand": "Сургутнефтегаз",
+    "address": "г. Тверь, улица Коминтерна, 38В",
+    "city": "Тверь",
+    "regionId": "RU-TVE",
+    "coordinates": [
+      56.8301016,
+      35.910083
+    ],
+    "distanceKm": 3.2,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-197151881",
+    "name": "Роснефть АЗС №2",
+    "brand": "Роснефть",
+    "address": "г. Тверь, улица Королёва",
+    "city": "Тверь",
+    "regionId": "RU-TVE",
+    "coordinates": [
+      56.8296678,
+      35.9007293
+    ],
+    "distanceKm": 3.4,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-430663967",
+    "name": "Сургутнефтегаз АЗС №13",
+    "brand": "Сургутнефтегаз",
+    "address": "г. Тверь, Хрустальная улица, 6",
+    "city": "Тверь",
+    "regionId": "RU-TVE",
+    "coordinates": [
+      56.8866953,
+      35.9035215
+    ],
+    "distanceKm": 3.4,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-431012714",
+    "name": "Сургутнефтегаз АЗС №24",
+    "brand": "Сургутнефтегаз",
+    "address": "г. Тверь, улица Шишкова, 94Б",
+    "city": "Тверь",
+    "regionId": "RU-TVE",
+    "coordinates": [
+      56.8889914,
+      35.9298701
+    ],
+    "distanceKm": 3.5,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-430746919",
+    "name": "Сургутнефтегаз АЗС №7",
+    "brand": "Сургутнефтегаз",
+    "address": "г. Тверь, Октябрьский проспект",
+    "city": "Тверь",
+    "regionId": "RU-TVE",
+    "coordinates": [
+      56.8288001,
+      35.8962413
+    ],
+    "distanceKm": 3.6,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-431103966",
+    "name": "Роснефть АЗС №15",
+    "brand": "Роснефть",
+    "address": "г. Тверь, улица Коминтерна",
+    "city": "Тверь",
+    "regionId": "RU-TVE",
+    "coordinates": [
+      56.8257096,
+      35.9201786
+    ],
+    "distanceKm": 3.6,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-431030556",
+    "name": "Сургутнефтегаз АЗС №26",
+    "brand": "Сургутнефтегаз",
+    "address": "г. Тверь, Шоссейная улица",
+    "city": "Тверь",
+    "regionId": "RU-TVE",
+    "coordinates": [
+      56.829463,
+      35.8936201
+    ],
+    "distanceKm": 3.6,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-432560084",
+    "name": "Сургутнефтегаз АЗС №27",
+    "brand": "Сургутнефтегаз",
+    "address": "г. Тверь, улица Шишкова",
+    "city": "Тверь",
+    "regionId": "RU-TVE",
+    "coordinates": [
+      56.8919,
+      35.9288681
+    ],
+    "distanceKm": 3.8,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-197126341",
+    "name": "Сургутнефтегаз АЗС №38",
+    "brand": "Сургутнефтегаз",
+    "address": "г. Тверь, улица Склизкова",
+    "city": "Тверь",
+    "regionId": "RU-TVE",
+    "coordinates": [
+      56.826882,
+      35.9491866
+    ],
+    "distanceKm": 3.8,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-431088475",
+    "name": "Сургутнефтегаз АЗС №19",
+    "brand": "Сургутнефтегаз",
+    "address": "г. Тверь, Московское шоссе, 24",
+    "city": "Тверь",
+    "regionId": "RU-TVE",
+    "coordinates": [
+      56.8305598,
+      35.9679229
+    ],
+    "distanceKm": 4.1,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-431030493",
+    "name": "Сургутнефтегаз АЗС №4",
+    "brand": "Сургутнефтегаз",
+    "address": "г. Тверь, 1-я улица за линией Октябрьской ж/д",
+    "city": "Тверь",
+    "regionId": "RU-TVE",
+    "coordinates": [
+      56.849757,
+      35.8548157
+    ],
+    "distanceKm": 4.2,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-431088476",
+    "name": "Сургутнефтегаз АЗС №14",
+    "brand": "Сургутнефтегаз",
+    "address": "г. Тверь, Московское шоссе",
+    "city": "Тверь",
+    "regionId": "RU-TVE",
+    "coordinates": [
+      56.8306227,
+      35.9703452
+    ],
+    "distanceKm": 4.2,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-197010312",
+    "name": "Сургутнефтегаз АЗС №36",
+    "brand": "Сургутнефтегаз",
+    "address": "г. Тверь, 7-я улица Красной Слободы, 7А",
+    "city": "Тверь",
+    "regionId": "RU-TVE",
+    "coordinates": [
+      56.8570328,
+      35.8526688
+    ],
+    "distanceKm": 4.2,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-431250292",
+    "name": "ОПТИ АЗС №3",
+    "brand": "ОПТИ",
+    "address": "г. Тверь, Волоколамское шоссе, 51А",
+    "city": "Тверь",
+    "regionId": "RU-TVE",
+    "coordinates": [
+      56.8245221,
+      35.8787397
+    ],
+    "distanceKm": 4.5,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-197188754",
+    "name": "Сургутнефтегаз АЗС №29",
+    "brand": "Сургутнефтегаз",
+    "address": "г. Тверь, Волоколамское шоссе, 82А",
+    "city": "Тверь",
+    "regionId": "RU-TVE",
+    "coordinates": [
+      56.8223276,
+      35.8787927
+    ],
+    "distanceKm": 4.7,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-197157357",
+    "name": "Роснефть АЗС №34",
+    "brand": "Роснефть",
+    "address": "г. Тверь, Оснабрюкская улица",
+    "city": "Тверь",
+    "regionId": "RU-TVE",
+    "coordinates": [
+      56.8242647,
+      35.8707367
+    ],
+    "distanceKm": 4.9,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-195211241",
+    "name": "Сургутнефтегаз АЗС №35",
+    "brand": "Сургутнефтегаз",
+    "address": "г. Тверь, Сердюковская улица",
+    "city": "Тверь",
+    "regionId": "RU-TVE",
+    "coordinates": [
+      56.8099286,
+      35.9772796
+    ],
+    "distanceKm": 6.3,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-430587558",
+    "name": "Роснефть АЗС №17",
+    "brand": "Роснефть",
+    "address": "г. Тверь, Петербургское шоссе",
+    "city": "Тверь",
+    "regionId": "RU-TVE",
+    "coordinates": [
+      56.8785088,
+      35.8234822
+    ],
+    "distanceKm": 6.4,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-197237138",
+    "name": "Сургутнефтегаз АЗС №6",
+    "brand": "Сургутнефтегаз",
+    "address": "г. Тверь, улица Борихино Поле, 22",
+    "city": "Тверь",
+    "regionId": "RU-TVE",
+    "coordinates": [
+      56.8391958,
+      35.8213316
+    ],
+    "distanceKm": 6.5,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-430580541",
+    "name": "Газпромнефть АЗС №47",
+    "brand": "Газпромнефть",
+    "address": "г. Тверь, Октябрьский проспект",
+    "city": "Тверь",
+    "regionId": "RU-TVE",
+    "coordinates": [
+      56.8061373,
+      35.8708875
+    ],
+    "distanceKm": 6.5,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-430580536",
+    "name": "Роснефть АЗС №48",
+    "brand": "Роснефть",
+    "address": "г. Тверь, Октябрьский проспект",
+    "city": "Тверь",
+    "regionId": "RU-TVE",
+    "coordinates": [
+      56.8066546,
+      35.8694843
+    ],
+    "distanceKm": 6.5,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-431017889",
+    "name": "ОПТИ АЗС №9",
+    "brand": "ОПТИ",
+    "address": "г. Тверь, проспект Николая Корыткова",
+    "city": "Тверь",
+    "regionId": "RU-TVE",
+    "coordinates": [
+      56.8463549,
+      35.8159043
+    ],
+    "distanceKm": 6.6,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-431168917",
+    "name": "Сургутнефтегаз АЗС №16",
+    "brand": "Сургутнефтегаз",
+    "address": "г. Тверь, Старицкое шоссе",
+    "city": "Тверь",
+    "regionId": "RU-TVE",
+    "coordinates": [
+      56.8386657,
+      35.8082454
+    ],
+    "distanceKm": 7.2,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-195064356",
+    "name": "Роснефть АЗС №44",
+    "brand": "Роснефть",
+    "address": "г. Тверь, «Россия»",
+    "city": "Тверь",
+    "regionId": "RU-TVE",
+    "coordinates": [
+      56.8152419,
+      35.8308527
+    ],
+    "distanceKm": 7.3,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-195097149",
+    "name": "Роснефть АЗС №41",
+    "brand": "Роснефть",
+    "address": "г. Тверь, «Россия»",
+    "city": "Тверь",
+    "regionId": "RU-TVE",
+    "coordinates": [
+      56.7914234,
+      35.8957203
+    ],
+    "distanceKm": 7.6,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-197261508",
+    "name": "Сургутнефтегаз АЗС №39",
+    "brand": "Сургутнефтегаз",
+    "address": "г. Тверь, Старицкое шоссе",
+    "city": "Тверь",
+    "regionId": "RU-TVE",
+    "coordinates": [
+      56.8366473,
+      35.8021943
+    ],
+    "distanceKm": 7.7,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-197235577",
+    "name": "Сургутнефтегаз АЗС №46",
+    "brand": "Сургутнефтегаз",
+    "address": "г. Тверь, Кривичская улица",
+    "city": "Тверь",
+    "regionId": "RU-TVE",
+    "coordinates": [
+      56.8575222,
+      35.7897234
+    ],
+    "distanceKm": 8,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-197189954",
+    "name": "Газпромнефть АЗС №45",
+    "brand": "Газпромнефть",
+    "address": "г. Тверь, «Россия»",
+    "city": "Тверь",
+    "regionId": "RU-TVE",
+    "coordinates": [
+      56.8573536,
+      35.7880004
+    ],
+    "distanceKm": 8.1,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-197240726",
+    "name": "Татнефть АЗС №31",
+    "brand": "Татнефть",
+    "address": "г. Тверь, улица Игоря Баталова",
+    "city": "Тверь",
+    "regionId": "RU-TVE",
+    "coordinates": [
+      56.8436139,
+      35.7839269
+    ],
+    "distanceKm": 8.5,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-197107516",
+    "name": "Сургутнефтегаз АЗС №32",
+    "brand": "Сургутнефтегаз",
+    "address": "г. Тверь, улица Громова",
+    "city": "Тверь",
+    "regionId": "RU-TVE",
+    "coordinates": [
+      56.8393395,
+      35.7662103
+    ],
+    "distanceKm": 9.7,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-196034328",
+    "name": "Роснефть АЗС №50",
+    "brand": "Роснефть",
+    "address": "г. Тверь, «Россия»",
+    "city": "Тверь",
+    "regionId": "RU-TVE",
+    "coordinates": [
+      56.7827788,
+      36.0589367
+    ],
+    "distanceKm": 11.8,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-197120419",
+    "name": "Сургутнефтегаз АЗС №9",
+    "brand": "Сургутнефтегаз",
+    "address": "г. Ржев, Первомайская улица",
+    "city": "Ржев",
+    "regionId": "RU-TVE",
+    "coordinates": [
+      56.2716747,
+      34.3266018
+    ],
+    "distanceKm": 0.7,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-196705543",
+    "name": "Сургутнефтегаз АЗС №3",
+    "brand": "Сургутнефтегаз",
+    "address": "г. Ржев, Ленинградское шоссе",
+    "city": "Ржев",
+    "regionId": "RU-TVE",
+    "coordinates": [
+      56.2721242,
+      34.3053231
+    ],
+    "distanceKm": 1.6,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-196770238",
+    "name": "Сургутнефтегаз АЗС №7",
+    "brand": "Сургутнефтегаз",
+    "address": "г. Ржев, Старицкое шоссе",
+    "city": "Ржев",
+    "regionId": "RU-TVE",
+    "coordinates": [
+      56.2793527,
+      34.3478859
+    ],
+    "distanceKm": 2,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-196727880",
+    "name": "Сургутнефтегаз АЗС №4",
+    "brand": "Сургутнефтегаз",
+    "address": "г. Ржев, Солнечная улица",
+    "city": "Ржев",
+    "regionId": "RU-TVE",
+    "coordinates": [
+      56.2402927,
+      34.3471133
+    ],
+    "distanceKm": 3.1,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-197488880",
+    "name": "Сургутнефтегаз АЗС №8",
+    "brand": "Сургутнефтегаз",
+    "address": "г. Ржев, Осташковское шоссе",
+    "city": "Ржев",
+    "regionId": "RU-TVE",
+    "coordinates": [
+      56.2862651,
+      34.2858653
+    ],
+    "distanceKm": 3.5,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-196727837",
+    "name": "Роснефть АЗС №2",
+    "brand": "Роснефть",
+    "address": "г. Ржев, «Балтия»",
+    "city": "Ржев",
+    "regionId": "RU-TVE",
+    "coordinates": [
+      56.2210636,
+      34.3409608
+    ],
+    "distanceKm": 5,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-197243750",
+    "name": "Лукойл АЗС №6",
+    "brand": "Лукойл",
+    "address": "г. Ржев, «Балтия»",
+    "city": "Ржев",
+    "regionId": "RU-TVE",
+    "coordinates": [
+      56.2190316,
+      34.3478977
+    ],
+    "distanceKm": 5.3,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-196874772",
+    "name": "Сургутнефтегаз АЗС №11",
+    "brand": "Сургутнефтегаз",
+    "address": "г. Ржев, «Балтия»",
+    "city": "Ржев",
+    "regionId": "RU-TVE",
+    "coordinates": [
+      56.2202494,
+      34.3516905
+    ],
+    "distanceKm": 5.3,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-196720600",
+    "name": "Сургутнефтегаз АЗС №5",
+    "brand": "Сургутнефтегаз",
+    "address": "г. Ржев, «Балтия»",
+    "city": "Ржев",
+    "regionId": "RU-TVE",
+    "coordinates": [
+      56.2184296,
+      34.2850518
+    ],
+    "distanceKm": 5.9,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-197216217",
+    "name": "Сургутнефтегаз АЗС №6",
+    "brand": "Сургутнефтегаз",
+    "address": "г. Вышний Волочёк, Тверецкая набережная",
+    "city": "Вышний Волочёк",
+    "regionId": "RU-TVE",
+    "coordinates": [
+      57.5781622,
+      34.5745563
+    ],
+    "distanceKm": 0.7,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-196247905",
+    "name": "Сургутнефтегаз АЗС №3",
+    "brand": "Сургутнефтегаз",
+    "address": "г. Вышний Волочёк, 1-я Пролетарская улица",
+    "city": "Вышний Волочёк",
+    "regionId": "RU-TVE",
+    "coordinates": [
+      57.5760217,
+      34.5715766
+    ],
+    "distanceKm": 0.9,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-195135853",
+    "name": "Сургутнефтегаз АЗС №11",
+    "brand": "Сургутнефтегаз",
+    "address": "г. Вышний Волочёк, улица Сиверсова",
+    "city": "Вышний Волочёк",
+    "regionId": "RU-TVE",
+    "coordinates": [
+      57.5839996,
+      34.5902824
+    ],
+    "distanceKm": 1.4,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-197324498",
+    "name": "Сургутнефтегаз АЗС №5",
+    "brand": "Сургутнефтегаз",
+    "address": "г. Вышний Волочёк, Ленинградское шоссе",
+    "city": "Вышний Волочёк",
+    "regionId": "RU-TVE",
+    "coordinates": [
+      57.590969,
+      34.5388701
+    ],
+    "distanceKm": 1.9,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-195178052",
+    "name": "Роснефть АЗС №7",
+    "brand": "Роснефть",
+    "address": "г. Вышний Волочёк, Московское шоссе",
+    "city": "Вышний Волочёк",
+    "regionId": "RU-TVE",
+    "coordinates": [
+      57.5645313,
+      34.5715761
+    ],
+    "distanceKm": 2.1,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-199914723",
+    "name": "Сургутнефтегаз АЗС №13",
+    "brand": "Сургутнефтегаз",
+    "address": "г. Вышний Волочёк, 8-я Пролетарская улица",
+    "city": "Вышний Волочёк",
+    "regionId": "RU-TVE",
+    "coordinates": [
+      57.5681279,
+      34.5470176
+    ],
+    "distanceKm": 2.1,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-197074327",
+    "name": "Сургутнефтегаз АЗС №10",
+    "brand": "Сургутнефтегаз",
+    "address": "г. Вышний Волочёк, Газовая улица",
+    "city": "Вышний Волочёк",
+    "regionId": "RU-TVE",
+    "coordinates": [
+      57.5634331,
+      34.5702266
+    ],
+    "distanceKm": 2.2,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-195885104",
+    "name": "Сургутнефтегаз АЗС №8",
+    "brand": "Сургутнефтегаз",
+    "address": "г. Вышний Волочёк, Московское шоссе",
+    "city": "Вышний Волочёк",
+    "regionId": "RU-TVE",
+    "coordinates": [
+      57.5624342,
+      34.5746585
+    ],
+    "distanceKm": 2.4,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-197127840",
+    "name": "Сургутнефтегаз АЗС №1",
+    "brand": "Сургутнефтегаз",
+    "address": "г. Вышний Волочёк, Ржевский тракт",
+    "city": "Вышний Волочёк",
+    "regionId": "RU-TVE",
+    "coordinates": [
+      57.5589274,
+      34.5450085
+    ],
+    "distanceKm": 3,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-197141122",
+    "name": "Сургутнефтегаз АЗС №2",
+    "brand": "Сургутнефтегаз",
+    "address": "г. Вышний Волочёк, Ржевский тракт",
+    "city": "Вышний Волочёк",
+    "regionId": "RU-TVE",
+    "coordinates": [
+      57.5561684,
+      34.5437342
+    ],
+    "distanceKm": 3.3,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-430917359",
+    "name": "Сургутнефтегаз АЗС №4",
+    "brand": "Сургутнефтегаз",
+    "address": "г. Вышний Волочёк, улица Гагарина",
+    "city": "Вышний Волочёк",
+    "regionId": "RU-TVE",
+    "coordinates": [
+      57.6146316,
+      34.5969853
+    ],
+    "distanceKm": 3.9,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-197043374",
+    "name": "Сургутнефтегаз АЗС №9",
+    "brand": "Сургутнефтегаз",
+    "address": "г. Вышний Волочёк, Московское шоссе",
+    "city": "Вышний Волочёк",
+    "regionId": "RU-TVE",
+    "coordinates": [
+      57.5483009,
+      34.5896505
+    ],
+    "distanceKm": 4.1,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-197085198",
+    "name": "Сургутнефтегаз АЗС №12",
+    "brand": "Сургутнефтегаз",
+    "address": "г. Вышний Волочёк, Московское шоссе",
+    "city": "Вышний Волочёк",
+    "regionId": "RU-TVE",
+    "coordinates": [
+      57.5480737,
+      34.588148
+    ],
+    "distanceKm": 4.1,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-197347070",
+    "name": "ОПТИ АЗС №6",
+    "brand": "ОПТИ",
+    "address": "г. Торжок, Старицкая улица",
+    "city": "Торжок",
+    "regionId": "RU-TVE",
+    "coordinates": [
+      57.0239679,
+      34.9636134
+    ],
+    "distanceKm": 1.1,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-197412279",
+    "name": "Сургутнефтегаз АЗС №3",
+    "brand": "Сургутнефтегаз",
+    "address": "г. Торжок, Калининское шоссе",
+    "city": "Торжок",
+    "regionId": "RU-TVE",
+    "coordinates": [
+      57.0338166,
+      34.9867987
+    ],
+    "distanceKm": 1.2,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-197423778",
+    "name": "Сургутнефтегаз АЗС №1",
+    "brand": "Сургутнефтегаз",
+    "address": "г. Торжок, улица Бакунина",
+    "city": "Торжок",
+    "regionId": "RU-TVE",
+    "coordinates": [
+      57.0372575,
+      34.9395511
+    ],
+    "distanceKm": 1.7,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-197337361",
+    "name": "Роснефть АЗС №7",
+    "brand": "Роснефть",
+    "address": "г. Торжок, улица Кожевников",
+    "city": "Торжок",
+    "regionId": "RU-TVE",
+    "coordinates": [
+      57.0374319,
+      34.9269668
+    ],
+    "distanceKm": 2.4,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-197734984",
+    "name": "Сургутнефтегаз АЗС №2",
+    "brand": "Сургутнефтегаз",
+    "address": "г. Торжок, Подольная улица",
+    "city": "Торжок",
+    "regionId": "RU-TVE",
+    "coordinates": [
+      57.0559108,
+      34.9537959
+    ],
+    "distanceKm": 2.6,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-197518854",
+    "name": "Сургутнефтегаз АЗС №8",
+    "brand": "Сургутнефтегаз",
+    "address": "г. Торжок, Калининское шоссе",
+    "city": "Торжок",
+    "regionId": "RU-TVE",
+    "coordinates": [
+      57.0293164,
+      35.009534
+    ],
+    "distanceKm": 2.6,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-197518224",
+    "name": "Сургутнефтегаз АЗС №11",
+    "brand": "Сургутнефтегаз",
+    "address": "г. Торжок, улица Кожевников",
+    "city": "Торжок",
+    "regionId": "RU-TVE",
+    "coordinates": [
+      57.03617,
+      34.9203336
+    ],
+    "distanceKm": 2.8,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-197458335",
+    "name": "Сургутнефтегаз АЗС №9",
+    "brand": "Сургутнефтегаз",
+    "address": "г. Торжок, Ленинградское шоссе",
+    "city": "Торжок",
+    "regionId": "RU-TVE",
+    "coordinates": [
+      57.0599282,
+      34.9837115
+    ],
+    "distanceKm": 3.1,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-197345028",
+    "name": "Сургутнефтегаз АЗС №10",
+    "brand": "Сургутнефтегаз",
+    "address": "г. Торжок, улица Урицкого",
+    "city": "Торжок",
+    "regionId": "RU-TVE",
+    "coordinates": [
+      57.0669577,
+      35.0107378
+    ],
+    "distanceKm": 4.6,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-197550212",
+    "name": "Сургутнефтегаз АЗС №5",
+    "brand": "Сургутнефтегаз",
+    "address": "г. Торжок, «Россия»",
+    "city": "Торжок",
+    "regionId": "RU-TVE",
+    "coordinates": [
+      57.0738888,
+      35.0062321
+    ],
+    "distanceKm": 5.1,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-196881019",
+    "name": "Сургутнефтегаз АЗС №5",
+    "brand": "Сургутнефтегаз",
+    "address": "г. Кимры, улица Орджоникидзе",
+    "city": "Кимры",
+    "regionId": "RU-TVE",
+    "coordinates": [
+      56.8535385,
+      37.346527
+    ],
+    "distanceKm": 1.5,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-196835837",
+    "name": "Сургутнефтегаз АЗС №6",
+    "brand": "Сургутнефтегаз",
+    "address": "г. Кимры, Старозаводская улица",
+    "city": "Кимры",
+    "regionId": "RU-TVE",
+    "coordinates": [
+      56.8664675,
+      37.379487
+    ],
+    "distanceKm": 1.8,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-196949157",
+    "name": "ОПТИ АЗС №8",
+    "brand": "ОПТИ",
+    "address": "г. Кимры, Ильинское шоссе, 7А",
+    "city": "Кимры",
+    "regionId": "RU-TVE",
+    "coordinates": [
+      56.8844473,
+      37.3314865
+    ],
+    "distanceKm": 2.3,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-196829228",
+    "name": "Сургутнефтегаз АЗС №3",
+    "brand": "Сургутнефтегаз",
+    "address": "г. Кимры, Талдомское шоссе",
+    "city": "Кимры",
+    "regionId": "RU-TVE",
+    "coordinates": [
+      56.8632326,
+      37.3942642
+    ],
+    "distanceKm": 2.7,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-196820595",
+    "name": "Лукойл АЗС №10",
+    "brand": "Лукойл",
+    "address": "г. Кимры, улица Кропоткина",
+    "city": "Кимры",
+    "regionId": "RU-TVE",
+    "coordinates": [
+      56.8890367,
+      37.3687356
+    ],
+    "distanceKm": 2.7,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-197182251",
+    "name": "Сургутнефтегаз АЗС №7",
+    "brand": "Сургутнефтегаз",
+    "address": "г. Кимры, Ильинское шоссе, 12А",
+    "city": "Кимры",
+    "regionId": "RU-TVE",
+    "coordinates": [
+      56.8870156,
+      37.3232597
+    ],
+    "distanceKm": 2.8,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-197247706",
+    "name": "Сургутнефтегаз АЗС №9",
+    "brand": "Сургутнефтегаз",
+    "address": "г. Кимры, Ильинское шоссе",
+    "city": "Кимры",
+    "regionId": "RU-TVE",
+    "coordinates": [
+      56.8932639,
+      37.3124899
+    ],
+    "distanceKm": 3.7,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-196833437",
+    "name": "Сургутнефтегаз АЗС №4",
+    "brand": "Сургутнефтегаз",
+    "address": "г. Кимры, улица Мира, 31",
+    "city": "Кимры",
+    "regionId": "RU-TVE",
+    "coordinates": [
+      56.9007282,
+      37.3768239
+    ],
+    "distanceKm": 4.1,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-196838481",
+    "name": "Сургутнефтегаз АЗС №1",
+    "brand": "Сургутнефтегаз",
+    "address": "г. Кимры, Борковское шоссе",
+    "city": "Кимры",
+    "regionId": "RU-TVE",
+    "coordinates": [
+      56.8178703,
+      37.3579194
+    ],
+    "distanceKm": 5.4,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-197635926",
+    "name": "Сургутнефтегаз АЗС №2",
+    "brand": "Сургутнефтегаз",
+    "address": "г. Кимры, 28К-0733",
+    "city": "Кимры",
+    "regionId": "RU-TVE",
+    "coordinates": [
+      56.862092,
+      37.4459931
+    ],
+    "distanceKm": 5.9,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-195195863",
+    "name": "Сургутнефтегаз АЗС №3",
+    "brand": "Сургутнефтегаз",
+    "address": "г. Конаково, улица Восточно-Промышленный район",
+    "city": "Конаково",
+    "regionId": "RU-TVE",
+    "coordinates": [
+      56.7072389,
+      36.7897975
+    ],
+    "distanceKm": 1.6,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-197307636",
+    "name": "Сургутнефтегаз АЗС №2",
+    "brand": "Сургутнефтегаз",
+    "address": "г. Конаково, улица Набережная Волги",
+    "city": "Конаково",
+    "regionId": "RU-TVE",
+    "coordinates": [
+      56.7213127,
+      36.7720365
+    ],
+    "distanceKm": 2.4,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-200083007",
+    "name": "Роснефть АЗС №1",
+    "brand": "Роснефть",
+    "address": "г. Конаково, улица Свободы, 189",
+    "city": "Конаково",
+    "regionId": "RU-TVE",
+    "coordinates": [
+      56.6786338,
+      36.7519662
+    ],
+    "distanceKm": 2.5,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-197383021",
+    "name": "Сургутнефтегаз АЗС №5",
+    "brand": "Сургутнефтегаз",
+    "address": "г. Конаково, улица Свободы",
+    "city": "Конаково",
+    "regionId": "RU-TVE",
+    "coordinates": [
+      56.6790371,
+      36.7510368
+    ],
+    "distanceKm": 2.5,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-195184914",
+    "name": "Сургутнефтегаз АЗС №6",
+    "brand": "Сургутнефтегаз",
+    "address": "г. Конаково, Промышленная улица, 2А",
+    "city": "Конаково",
+    "regionId": "RU-TVE",
+    "coordinates": [
+      56.7198569,
+      36.7848985
+    ],
+    "distanceKm": 2.5,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-195208209",
+    "name": "Сургутнефтегаз АЗС №4",
+    "brand": "Сургутнефтегаз",
+    "address": "г. Конаково, улица Свободы",
+    "city": "Конаково",
+    "regionId": "RU-TVE",
+    "coordinates": [
+      56.6780339,
+      36.7475412
+    ],
+    "distanceKm": 2.7,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-428371645",
+    "name": "Сургутнефтегаз АЗС №4",
+    "brand": "Сургутнефтегаз",
+    "address": "г. Удомля, улица Ленина, 78А",
+    "city": "Удомля",
+    "regionId": "RU-TVE",
+    "coordinates": [
+      57.8801454,
+      35.0260552
+    ],
+    "distanceKm": 0.7,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-430417380",
+    "name": "Сургутнефтегаз АЗС №1",
+    "brand": "Сургутнефтегаз",
+    "address": "г. Удомля, Парковая улица",
+    "city": "Удомля",
+    "regionId": "RU-TVE",
+    "coordinates": [
+      57.8830956,
+      35.0372904
+    ],
+    "distanceKm": 1.2,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-428371656",
+    "name": "Сургутнефтегаз АЗС №2",
+    "brand": "Сургутнефтегаз",
+    "address": "г. Удомля, Тверская улица",
+    "city": "Удомля",
+    "regionId": "RU-TVE",
+    "coordinates": [
+      57.8884944,
+      35.0337457
+    ],
+    "distanceKm": 1.2,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-428371630",
+    "name": "Сургутнефтегаз АЗС №3",
+    "brand": "Сургутнефтегаз",
+    "address": "г. Удомля, Вышневолоцкое шоссе",
+    "city": "Удомля",
+    "regionId": "RU-TVE",
+    "coordinates": [
+      57.855577,
+      35.0183545
+    ],
+    "distanceKm": 3.1,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-196439212",
+    "name": "Сургутнефтегаз АЗС №4",
+    "brand": "Сургутнефтегаз",
+    "address": "г. Бежецк, Рыбинская улица, 60",
+    "city": "Бежецк",
+    "regionId": "RU-TVE",
+    "coordinates": [
+      57.7824861,
+      36.7200259
+    ],
+    "distanceKm": 1.2,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-196448199",
+    "name": "Сургутнефтегаз АЗС №2",
+    "brand": "Сургутнефтегаз",
+    "address": "г. Бежецк, Тверь — Бежецк — Весьегонск — Устюжна",
+    "city": "Бежецк",
+    "regionId": "RU-TVE",
+    "coordinates": [
+      57.7691593,
+      36.666684
+    ],
+    "distanceKm": 2.5,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-196444620",
+    "name": "ОПТИ АЗС №3",
+    "brand": "ОПТИ",
+    "address": "г. Бежецк, Тверь — Бежецк — Весьегонск — Устюжна",
+    "city": "Бежецк",
+    "regionId": "RU-TVE",
+    "coordinates": [
+      57.7686321,
+      36.6652837
+    ],
+    "distanceKm": 2.6,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-196441138",
+    "name": "Сургутнефтегаз АЗС №1",
+    "brand": "Сургутнефтегаз",
+    "address": "г. Бежецк, Краснохолмское шоссе",
+    "city": "Бежецк",
+    "regionId": "RU-TVE",
+    "coordinates": [
+      57.8087373,
+      36.7265585
+    ],
+    "distanceKm": 3.2,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-195934020",
+    "name": "Сургутнефтегаз АЗС №4",
+    "brand": "Сургутнефтегаз",
+    "address": "г. Бологое, улица Куженкинское шоссе, 55",
+    "city": "Бологое",
+    "regionId": "RU-TVE",
+    "coordinates": [
+      57.8631537,
+      34.036914
+    ],
+    "distanceKm": 2.3,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-195921037",
+    "name": "Сургутнефтегаз АЗС №5",
+    "brand": "Сургутнефтегаз",
+    "address": "г. Бологое, улица Куженкинское шоссе, 53",
+    "city": "Бологое",
+    "regionId": "RU-TVE",
+    "coordinates": [
+      57.8621516,
+      34.0377256
+    ],
+    "distanceKm": 2.3,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-196483716",
+    "name": "Сургутнефтегаз АЗС №3",
+    "brand": "Сургутнефтегаз",
+    "address": "г. Бологое, улица Куженкинское шоссе",
+    "city": "Бологое",
+    "regionId": "RU-TVE",
+    "coordinates": [
+      57.863552,
+      34.034912
+    ],
+    "distanceKm": 2.4,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-197652921",
+    "name": "Сургутнефтегаз АЗС №2",
+    "brand": "Сургутнефтегаз",
+    "address": "г. Бологое, Лесная улица, 2",
+    "city": "Бологое",
+    "regionId": "RU-TVE",
+    "coordinates": [
+      57.8816434,
+      34.0369883
+    ],
+    "distanceKm": 2.5,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-197651541",
+    "name": "Роснефть АЗС №1",
+    "brand": "Роснефть",
+    "address": "г. Бологое, улица Мира",
+    "city": "Бологое",
+    "regionId": "RU-TVE",
+    "coordinates": [
+      57.9075082,
+      34.0632444
+    ],
+    "distanceKm": 4.1,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-197207215",
+    "name": "Сургутнефтегаз АЗС №3",
+    "brand": "Сургутнефтегаз",
+    "address": "г. Нелидово, Шахтёрское шоссе",
+    "city": "Нелидово",
+    "regionId": "RU-TVE",
+    "coordinates": [
+      56.2310092,
+      32.7820903
+    ],
+    "distanceKm": 1.6,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-197054946",
+    "name": "Сургутнефтегаз АЗС №2",
+    "brand": "Сургутнефтегаз",
+    "address": "г. Нелидово, улица С.Лазо",
+    "city": "Нелидово",
+    "regionId": "RU-TVE",
+    "coordinates": [
+      56.2397804,
+      32.787502
+    ],
+    "distanceKm": 2.6,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-197132228",
+    "name": "Сургутнефтегаз АЗС №6",
+    "brand": "Сургутнефтегаз",
+    "address": "г. Нелидово, Северное шоссе, 11",
+    "city": "Нелидово",
+    "regionId": "RU-TVE",
+    "coordinates": [
+      56.2405216,
+      32.7785226
+    ],
+    "distanceKm": 2.7,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-197016717",
+    "name": "Сургутнефтегаз АЗС №5",
+    "brand": "Сургутнефтегаз",
+    "address": "г. Нелидово, Северное шоссе",
+    "city": "Нелидово",
+    "regionId": "RU-TVE",
+    "coordinates": [
+      56.2436359,
+      32.7766085
+    ],
+    "distanceKm": 3,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-196493608",
+    "name": "Сургутнефтегаз АЗС №3",
+    "brand": "Сургутнефтегаз",
+    "address": "г. Осташков, Пеновское шоссе",
+    "city": "Осташков",
+    "regionId": "RU-TVE",
+    "coordinates": [
+      57.1331986,
+      33.1026372
+    ],
+    "distanceKm": 1.9,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-199880316",
+    "name": "ОПТИ АЗС №2",
+    "brand": "ОПТИ",
+    "address": "г. Осташков, Пеновское шоссе",
+    "city": "Осташков",
+    "regionId": "RU-TVE",
+    "coordinates": [
+      57.1325061,
+      33.0833505
+    ],
+    "distanceKm": 2.2,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-199883923",
+    "name": "Сургутнефтегаз АЗС №5",
+    "brand": "Сургутнефтегаз",
+    "address": "г. Осташков, Загородная улица, 57Г",
+    "city": "Осташков",
+    "regionId": "RU-TVE",
+    "coordinates": [
+      57.1397243,
+      33.1448395
+    ],
+    "distanceKm": 2.9,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-196355583",
+    "name": "Сургутнефтегаз АЗС №1",
+    "brand": "Сургутнефтегаз",
+    "address": "г. Осташков, Загородная улица, 56Г",
+    "city": "Осташков",
+    "regionId": "RU-TVE",
+    "coordinates": [
+      57.1360298,
+      33.1455931
+    ],
+    "distanceKm": 3.2,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-197117900",
+    "name": "Сургутнефтегаз АЗС №4",
+    "brand": "Сургутнефтегаз",
+    "address": "г. Осташков, Озёрная улица",
+    "city": "Осташков",
+    "regionId": "RU-TVE",
+    "coordinates": [
+      57.138262,
+      33.1607696
+    ],
+    "distanceKm": 3.9,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-197178477",
+    "name": "Сургутнефтегаз АЗС №3",
+    "brand": "Сургутнефтегаз",
+    "address": "г. Кашин, Заводская улица",
+    "city": "Кашин",
+    "regionId": "RU-TVE",
+    "coordinates": [
+      57.345093,
+      37.6124372
+    ],
+    "distanceKm": 0.6,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-197716482",
+    "name": "Сургутнефтегаз АЗС №2",
+    "brand": "Сургутнефтегаз",
+    "address": "г. Кашин, улица Карла Маркса",
+    "city": "Кашин",
+    "regionId": "RU-TVE",
+    "coordinates": [
+      57.3422741,
+      37.6110537
+    ],
+    "distanceKm": 0.9,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-197139887",
+    "name": "Сургутнефтегаз АЗС №5",
+    "brand": "Сургутнефтегаз",
+    "address": "г. Кашин, Калининское шоссе",
+    "city": "Кашин",
+    "regionId": "RU-TVE",
+    "coordinates": [
+      57.3562901,
+      37.5831671
+    ],
+    "distanceKm": 2.1,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-197608456",
+    "name": "Сургутнефтегаз АЗС №6",
+    "brand": "Сургутнефтегаз",
+    "address": "г. Кашин, Калининское шоссе",
+    "city": "Кашин",
+    "regionId": "RU-TVE",
+    "coordinates": [
+      57.3578881,
+      37.5812564
+    ],
+    "distanceKm": 2.3,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-197123872",
+    "name": "Сургутнефтегаз АЗС №4",
+    "brand": "Сургутнефтегаз",
+    "address": "г. Кашин, Калининское шоссе",
+    "city": "Кашин",
+    "regionId": "RU-TVE",
+    "coordinates": [
+      57.3580278,
+      37.5799586
+    ],
+    "distanceKm": 2.4,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-197444080",
+    "name": "Сургутнефтегаз АЗС №1",
+    "brand": "Сургутнефтегаз",
+    "address": "г. Кашин, Западная улица",
+    "city": "Кашин",
+    "regionId": "RU-TVE",
+    "coordinates": [
+      57.3512613,
+      37.5745013
+    ],
+    "distanceKm": 2.5,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-197770753",
+    "name": "Сургутнефтегаз АЗС №2",
+    "brand": "Сургутнефтегаз",
+    "address": "г. Калязин, улица С. Пухальского, 14",
+    "city": "Калязин",
+    "regionId": "RU-TVE",
+    "coordinates": [
+      57.2333684,
+      37.8390886
+    ],
+    "distanceKm": 0.7,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-197122461",
+    "name": "Сургутнефтегаз АЗС №4",
+    "brand": "Сургутнефтегаз",
+    "address": "г. Калязин, Заводская улица",
+    "city": "Калязин",
+    "regionId": "RU-TVE",
+    "coordinates": [
+      57.2222303,
+      37.8615253
+    ],
+    "distanceKm": 1.4,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-197118682",
+    "name": "ОПТИ АЗС №1",
+    "brand": "ОПТИ",
+    "address": "г. Калязин, «Золотое кольцо»",
+    "city": "Калязин",
+    "regionId": "RU-TVE",
+    "coordinates": [
+      57.2284245,
+      37.8270056
+    ],
+    "distanceKm": 1.5,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-197125700",
+    "name": "Сургутнефтегаз АЗС №5",
+    "brand": "Сургутнефтегаз",
+    "address": "г. Калязин, Заводская улица",
+    "city": "Калязин",
+    "regionId": "RU-TVE",
+    "coordinates": [
+      57.2206587,
+      37.863047
+    ],
+    "distanceKm": 1.6,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-197124636",
+    "name": "Сургутнефтегаз АЗС №3",
+    "brand": "Сургутнефтегаз",
+    "address": "г. Калязин, 28К-0579",
+    "city": "Калязин",
+    "regionId": "RU-TVE",
+    "coordinates": [
+      57.1962218,
+      37.8847825
+    ],
+    "distanceKm": 4.6,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-171228685",
+    "name": "Сургутнефтегаз АЗС №1",
+    "brand": "Сургутнефтегаз",
+    "address": "г. Торопец, Завокзальный переулок",
+    "city": "Торопец",
+    "regionId": "RU-TVE",
+    "coordinates": [
+      56.5082379,
+      31.6305548
+    ],
+    "distanceKm": 0.9,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-171133429",
+    "name": "Сургутнефтегаз АЗС №2",
+    "brand": "Сургутнефтегаз",
+    "address": "г. Торопец, улица Мусоргского",
+    "city": "Торопец",
+    "regionId": "RU-TVE",
+    "coordinates": [
+      56.5019685,
+      31.608898
+    ],
+    "distanceKm": 1.5,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-174487023",
+    "name": "Сургутнефтегаз АЗС №6",
+    "brand": "Сургутнефтегаз",
+    "address": "г. Торопец, «Москва — Рига» — Торопец — Плоскошь",
+    "city": "Торопец",
+    "regionId": "RU-TVE",
+    "coordinates": [
+      56.4718488,
+      31.6380014
+    ],
+    "distanceKm": 3.1,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-171881450",
+    "name": "Сургутнефтегаз АЗС №4",
+    "brand": "Сургутнефтегаз",
+    "address": "г. Торопец, Комсомольская улица, 129",
+    "city": "Торопец",
+    "regionId": "RU-TVE",
+    "coordinates": [
+      56.4710334,
+      31.6384189
+    ],
+    "distanceKm": 3.2,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-171213998",
+    "name": "Сургутнефтегаз АЗС №3",
+    "brand": "Сургутнефтегаз",
+    "address": "г. Торопец, «Москва — Рига» — Торопец — Плоскошь",
+    "city": "Торопец",
+    "regionId": "RU-TVE",
+    "coordinates": [
+      56.469759,
+      31.6397739
+    ],
+    "distanceKm": 3.4,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-197631012",
+    "name": "Сургутнефтегаз АЗС №1",
+    "brand": "Сургутнефтегаз",
+    "address": "г. Лихославль, «Москва — Санкт-Петербург» — Лихославль",
+    "city": "Лихославль",
+    "regionId": "RU-TVE",
+    "coordinates": [
+      57.1041087,
+      35.4658885
+    ],
+    "distanceKm": 1.4,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-197575814",
+    "name": "Сургутнефтегаз АЗС №1",
+    "brand": "Сургутнефтегаз",
+    "address": "г. Кувшиново, Торжок — Осташков",
+    "city": "Кувшиново",
+    "regionId": "RU-TVE",
+    "coordinates": [
+      57.0410696,
+      34.185898
+    ],
+    "distanceKm": 1.4,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-197345793",
+    "name": "ОПТИ АЗС №3",
+    "brand": "ОПТИ",
+    "address": "г. Кувшиново, Торжок — Осташков",
+    "city": "Кувшиново",
+    "regionId": "RU-TVE",
+    "coordinates": [
+      57.0414821,
+      34.1896712
+    ],
+    "distanceKm": 1.7,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-203739097",
+    "name": "Сургутнефтегаз АЗС №1",
+    "brand": "Сургутнефтегаз",
+    "address": "г. Западная Двина, Вокзальная улица",
+    "city": "Западная Двина",
+    "regionId": "RU-TVE",
+    "coordinates": [
+      56.2615328,
+      32.080794
+    ],
+    "distanceKm": 0.6,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-197570962",
+    "name": "Сургутнефтегаз АЗС №2",
+    "brand": "Сургутнефтегаз",
+    "address": "г. Западная Двина, Комсомольская улица",
+    "city": "Западная Двина",
+    "regionId": "RU-TVE",
+    "coordinates": [
+      56.270671,
+      32.0980642
+    ],
+    "distanceKm": 1,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-197517662",
+    "name": "Сургутнефтегаз АЗС №3",
+    "brand": "Сургутнефтегаз",
+    "address": "г. Западная Двина, 28К-0385",
+    "city": "Западная Двина",
+    "regionId": "RU-TVE",
+    "coordinates": [
+      56.2722794,
+      32.1041428
+    ],
+    "distanceKm": 1.4,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-424589164",
+    "name": "Сургутнефтегаз АЗС №3",
+    "brand": "Сургутнефтегаз",
+    "address": "г. Андреаполь, улица Авиаторов",
+    "city": "Андреаполь",
+    "regionId": "RU-TVE",
+    "coordinates": [
+      56.6576315,
+      32.2506335
+    ],
+    "distanceKm": 1.3,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-197218827",
+    "name": "Сургутнефтегаз АЗС №2",
+    "brand": "Сургутнефтегаз",
+    "address": "г. Андреаполь, улица Измайлова",
+    "city": "Андреаполь",
+    "regionId": "RU-TVE",
+    "coordinates": [
+      56.6612628,
+      32.2968614
+    ],
+    "distanceKm": 2.2,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-424330380",
+    "name": "Сургутнефтегаз АЗС №1",
+    "brand": "Сургутнефтегаз",
+    "address": "г. Андреаполь, АЗС №1",
+    "city": "Андреаполь",
+    "regionId": "RU-TVE",
+    "coordinates": [
+      56.6246729,
+      32.2735225
+    ],
+    "distanceKm": 2.8,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-199381243",
+    "name": "Сургутнефтегаз АЗС №1",
+    "brand": "Сургутнефтегаз",
+    "address": "г. Старица, Старицкое шоссе",
+    "city": "Старица",
+    "regionId": "RU-TVE",
+    "coordinates": [
+      56.518661,
+      34.9534954
+    ],
+    "distanceKm": 1.3,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-196019141",
+    "name": "Роснефть АЗС №3",
+    "brand": "Роснефть",
+    "address": "г. Старица, Старицкое шоссе",
+    "city": "Старица",
+    "regionId": "RU-TVE",
+    "coordinates": [
+      56.5199471,
+      34.9670645
+    ],
+    "distanceKm": 2.1,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-196068427",
+    "name": "Сургутнефтегаз АЗС №2",
+    "brand": "Сургутнефтегаз",
+    "address": "г. Старица, Ржевское шоссе",
+    "city": "Старица",
+    "regionId": "RU-TVE",
+    "coordinates": [
+      56.4940252,
+      34.9300293
+    ],
+    "distanceKm": 2.5,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-198124870",
+    "name": "Сургутнефтегаз АЗС №1",
+    "brand": "Сургутнефтегаз",
+    "address": "г. Весьегонск, Свободный проезд, 5",
+    "city": "Весьегонск",
+    "regionId": "RU-TVE",
+    "coordinates": [
+      58.6530132,
+      37.2670488
+    ],
+    "distanceKm": 0.3,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-198269331",
+    "name": "Сургутнефтегаз АЗС №2",
+    "brand": "Сургутнефтегаз",
+    "address": "г. Весьегонск, улица Серова",
+    "city": "Весьегонск",
+    "regionId": "RU-TVE",
+    "coordinates": [
+      58.6778618,
+      37.2410332
+    ],
+    "distanceKm": 3.4,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-196023223",
+    "name": "Teboil АЗС №1",
+    "brand": "Teboil",
+    "address": "г. Зубцов, «Балтия»",
+    "city": "Зубцов",
+    "regionId": "RU-TVE",
+    "coordinates": [
+      56.1775393,
+      34.563449
+    ],
+    "distanceKm": 1.7,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-196027361",
+    "name": "Роснефть АЗС №3",
+    "brand": "Роснефть",
+    "address": "г. Зубцов, «Балтия»",
+    "city": "Зубцов",
+    "regionId": "RU-TVE",
+    "coordinates": [
+      56.158531,
+      34.6357771
+    ],
+    "distanceKm": 3.4,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-196019891",
+    "name": "Роснефть АЗС №2",
+    "brand": "Роснефть",
+    "address": "г. Зубцов, «Балтия»",
+    "city": "Зубцов",
+    "regionId": "RU-TVE",
+    "coordinates": [
+      56.1567863,
+      34.6423034
+    ],
+    "distanceKm": 3.8,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-197939573",
+    "name": "Сургутнефтегаз АЗС №1",
+    "brand": "Сургутнефтегаз",
+    "address": "г. Красный Холм, Октябрьская улица",
+    "city": "Красный Холм",
+    "regionId": "RU-TVE",
+    "coordinates": [
+      58.0708866,
+      37.1059433
+    ],
+    "distanceKm": 1.3,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-197200670",
+    "name": "Сургутнефтегаз АЗС №2",
+    "brand": "Сургутнефтегаз",
+    "address": "г. Красный Холм, Широкий переулок",
+    "city": "Красный Холм",
+    "regionId": "RU-TVE",
+    "coordinates": [
+      58.0465907,
+      37.1096833
+    ],
+    "distanceKm": 2,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-197144661",
+    "name": "Сургутнефтегаз АЗС №3",
+    "brand": "Сургутнефтегаз",
+    "address": "г. Красный Холм, Широкий переулок",
+    "city": "Красный Холм",
+    "regionId": "RU-TVE",
+    "coordinates": [
+      58.0455253,
+      37.1097216
+    ],
+    "distanceKm": 2.1,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-195921361",
+    "name": "Сургутнефтегаз АЗС №1",
+    "brand": "Сургутнефтегаз",
+    "address": "г. Белый, Новый переулок",
+    "city": "Белый",
+    "regionId": "RU-TVE",
+    "coordinates": [
+      55.823026,
+      32.9375475
+    ],
+    "distanceKm": 1.2,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-195866664",
+    "name": "Сургутнефтегаз АЗС №2",
+    "brand": "Сургутнефтегаз",
+    "address": "г. Белый, Новый переулок",
+    "city": "Белый",
+    "regionId": "RU-TVE",
+    "coordinates": [
+      55.8213036,
+      32.9343204
+    ],
+    "distanceKm": 1.3,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  }
+]

@@ -1,0 +1,1362 @@
+[
+  {
+    "id": "nom-271988242",
+    "name": "Сибойл АЗС №16",
+    "brand": "Сибойл",
+    "address": "г. Якутск, улица Чернышевского, 1я",
+    "city": "Якутск",
+    "regionId": "RU-SA",
+    "coordinates": [
+      62.0276684,
+      129.749996
+    ],
+    "distanceKm": 0.9,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-271839543",
+    "name": "Сибойл АЗС №23",
+    "brand": "Сибойл",
+    "address": "г. Якутск, Вилюйский тракт, 4/2",
+    "city": "Якутск",
+    "regionId": "RU-SA",
+    "coordinates": [
+      62.0310821,
+      129.6955381
+    ],
+    "distanceKm": 1.9,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-271624718",
+    "name": "Саханефтегазсбыт АЗС №11",
+    "brand": "Саханефтегазсбыт",
+    "address": "г. Якутск, Вилюйский тракт 3 км, 4/4",
+    "city": "Якутск",
+    "regionId": "RU-SA",
+    "coordinates": [
+      62.0316366,
+      129.6935248
+    ],
+    "distanceKm": 2.1,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-428633989",
+    "name": "Саханефтегазсбыт АЗС №37",
+    "brand": "Саханефтегазсбыт",
+    "address": "г. Якутск, улица Чернышевского",
+    "city": "Якутск",
+    "regionId": "RU-SA",
+    "coordinates": [
+      62.0090915,
+      129.7211575
+    ],
+    "distanceKm": 2.1,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-420961315",
+    "name": "Сибойл АЗС №13",
+    "brand": "Сибойл",
+    "address": "г. Якутск, улица Дежнёва, 77А",
+    "city": "Якутск",
+    "regionId": "RU-SA",
+    "coordinates": [
+      62.0140312,
+      129.6995354
+    ],
+    "distanceKm": 2.2,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-271599068",
+    "name": "Сибойл АЗС №3",
+    "brand": "Сибойл",
+    "address": "г. Якутск, улица Петра Алексеева, 72/2А",
+    "city": "Якутск",
+    "regionId": "RU-SA",
+    "coordinates": [
+      62.0491577,
+      129.7123651
+    ],
+    "distanceKm": 2.6,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-271882701",
+    "name": "Саханефтегазсбыт АЗС №14",
+    "brand": "Саханефтегазсбыт",
+    "address": "г. Якутск, улица Дзержинского, 56А",
+    "city": "Якутск",
+    "regionId": "RU-SA",
+    "coordinates": [
+      62.0535265,
+      129.7411251
+    ],
+    "distanceKm": 3,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-271564973",
+    "name": "Саханефтегазсбыт АЗС №10",
+    "brand": "Саханефтегазсбыт",
+    "address": "г. Якутск, улица Чернышевского, 99/2",
+    "city": "Якутск",
+    "regionId": "RU-SA",
+    "coordinates": [
+      61.9990428,
+      129.7123578
+    ],
+    "distanceKm": 3.3,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-271807192",
+    "name": "Саханефтегазсбыт АЗС №20",
+    "brand": "Саханефтегазсбыт",
+    "address": "г. Якутск, Мерзлотная улица",
+    "city": "Якутск",
+    "regionId": "RU-SA",
+    "coordinates": [
+      62.0085916,
+      129.6762017
+    ],
+    "distanceKm": 3.6,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-271973989",
+    "name": "Сибойл АЗС №25",
+    "brand": "Сибойл",
+    "address": "г. Якутск, Покровский тракт",
+    "city": "Якутск",
+    "regionId": "RU-SA",
+    "coordinates": [
+      61.9967816,
+      129.710594
+    ],
+    "distanceKm": 3.6,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-271705978",
+    "name": "Саханефтегазсбыт АЗС №39",
+    "brand": "Саханефтегазсбыт",
+    "address": "г. Якутск, Объездное шоссе",
+    "city": "Якутск",
+    "regionId": "RU-SA",
+    "coordinates": [
+      62.03631,
+      129.6648461
+    ],
+    "distanceKm": 3.6,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-271506218",
+    "name": "Саханефтегазсбыт АЗС №22",
+    "brand": "Саханефтегазсбыт",
+    "address": "г. Якутск, Окружное шоссе, 1",
+    "city": "Якутск",
+    "regionId": "RU-SA",
+    "coordinates": [
+      62.0560599,
+      129.6896799
+    ],
+    "distanceKm": 3.9,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-271574621",
+    "name": "Саханефтегазсбыт АЗС №7",
+    "brand": "Саханефтегазсбыт",
+    "address": "г. Якутск, Покровский тракт 5 км, 1Б",
+    "city": "Якутск",
+    "regionId": "RU-SA",
+    "coordinates": [
+      61.9932952,
+      129.7050644
+    ],
+    "distanceKm": 4,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-271506592",
+    "name": "Сибойл АЗС №28",
+    "brand": "Сибойл",
+    "address": "г. Якутск, улица 50 лет Советской Армии",
+    "city": "Якутск",
+    "regionId": "RU-SA",
+    "coordinates": [
+      62.0557549,
+      129.777149
+    ],
+    "distanceKm": 4,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-271550871",
+    "name": "Саханефтегазсбыт АЗС №34",
+    "brand": "Саханефтегазсбыт",
+    "address": "г. Якутск, улица Труда",
+    "city": "Якутск",
+    "regionId": "RU-SA",
+    "coordinates": [
+      62.0625041,
+      129.7505594
+    ],
+    "distanceKm": 4,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-271616166",
+    "name": "Саханефтегазсбыт АЗС №35",
+    "brand": "Саханефтегазсбыт",
+    "address": "г. Якутск, улица Очиченко",
+    "city": "Якутск",
+    "regionId": "RU-SA",
+    "coordinates": [
+      62.0619592,
+      129.7521642
+    ],
+    "distanceKm": 4,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-271459887",
+    "name": "Саханефтегазсбыт АЗС №38",
+    "brand": "Саханефтегазсбыт",
+    "address": "г. Якутск, проспект Михаила Николаева",
+    "city": "Якутск",
+    "regionId": "RU-SA",
+    "coordinates": [
+      61.9973125,
+      129.6895987
+    ],
+    "distanceKm": 4,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-271800923",
+    "name": "Сибойл АЗС №8",
+    "brand": "Сибойл",
+    "address": "г. Якутск, Объездное шоссе, 1А",
+    "city": "Якутск",
+    "regionId": "RU-SA",
+    "coordinates": [
+      62.0638655,
+      129.7360937
+    ],
+    "distanceKm": 4.1,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-271524994",
+    "name": "Саханефтегазсбыт АЗС №36",
+    "brand": "Саханефтегазсбыт",
+    "address": "г. Якутск, Объездное шоссе",
+    "city": "Якутск",
+    "regionId": "RU-SA",
+    "coordinates": [
+      62.0654336,
+      129.7179124
+    ],
+    "distanceKm": 4.3,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-278276592",
+    "name": "Саханефтегазсбыт АЗС №27",
+    "brand": "Саханефтегазсбыт",
+    "address": "г. Якутск, Хатынг-Юряхское шоссе",
+    "city": "Якутск",
+    "regionId": "RU-SA",
+    "coordinates": [
+      62.066309,
+      129.716134
+    ],
+    "distanceKm": 4.4,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-271813837",
+    "name": "Сибойл АЗС №9",
+    "brand": "Сибойл",
+    "address": "г. Якутск, Хатынг-Юряхское шоссе, 14А",
+    "city": "Якутск",
+    "regionId": "RU-SA",
+    "coordinates": [
+      62.0670543,
+      129.7148572
+    ],
+    "distanceKm": 4.5,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-271482964",
+    "name": "Саханефтегазсбыт АЗС №5",
+    "brand": "Саханефтегазсбыт",
+    "address": "г. Якутск, улица 50 лет Октября",
+    "city": "Якутск",
+    "regionId": "RU-SA",
+    "coordinates": [
+      62.0722707,
+      129.7427949
+    ],
+    "distanceKm": 5,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-271459695",
+    "name": "Саханефтегазсбыт АЗС №12",
+    "brand": "Саханефтегазсбыт",
+    "address": "г. Якутск, проспект Михаила Николаева, 31А",
+    "city": "Якутск",
+    "regionId": "RU-SA",
+    "coordinates": [
+      61.9884517,
+      129.6826517
+    ],
+    "distanceKm": 5,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-272717192",
+    "name": "Саханефтегазсбыт АЗС №1",
+    "brand": "Саханефтегазсбыт",
+    "address": "г. Якутск, Сергеляхское шоссе",
+    "city": "Якутск",
+    "regionId": "RU-SA",
+    "coordinates": [
+      62.0272625,
+      129.6344064
+    ],
+    "distanceKm": 5.1,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-271718482",
+    "name": "Саханефтегазсбыт АЗС №6",
+    "brand": "Саханефтегазсбыт",
+    "address": "г. Якутск, улица 50 лет Октября",
+    "city": "Якутск",
+    "regionId": "RU-SA",
+    "coordinates": [
+      62.0732147,
+      129.7410082
+    ],
+    "distanceKm": 5.1,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-271803614",
+    "name": "Саханефтегазсбыт АЗС №2",
+    "brand": "Саханефтегазсбыт",
+    "address": "г. Якутск, улица Автомобилистов",
+    "city": "Якутск",
+    "regionId": "RU-SA",
+    "coordinates": [
+      61.9888579,
+      129.6764883
+    ],
+    "distanceKm": 5.2,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-271520879",
+    "name": "Саханефтегазсбыт АЗС №4",
+    "brand": "Саханефтегазсбыт",
+    "address": "г. Якутск, улица 50 лет Советской Армии, 49Б",
+    "city": "Якутск",
+    "regionId": "RU-SA",
+    "coordinates": [
+      62.0704395,
+      129.7955047
+    ],
+    "distanceKm": 5.8,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-271556805",
+    "name": "Саханефтегазсбыт АЗС №31",
+    "brand": "Саханефтегазсбыт",
+    "address": "г. Якутск, Покровский тракт, 1А",
+    "city": "Якутск",
+    "regionId": "RU-SA",
+    "coordinates": [
+      61.9798401,
+      129.6818688
+    ],
+    "distanceKm": 5.9,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-271574027",
+    "name": "Саханефтегазсбыт АЗС №15",
+    "brand": "Саханефтегазсбыт",
+    "address": "г. Якутск, проспект Михаила Николаева",
+    "city": "Якутск",
+    "regionId": "RU-SA",
+    "coordinates": [
+      61.9818574,
+      129.6708807
+    ],
+    "distanceKm": 6,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-271803189",
+    "name": "Саханефтегазсбыт АЗС №29",
+    "brand": "Саханефтегазсбыт",
+    "address": "г. Якутск, Покровский тракт, 2/1",
+    "city": "Якутск",
+    "regionId": "RU-SA",
+    "coordinates": [
+      61.9788854,
+      129.6756047
+    ],
+    "distanceKm": 6.1,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-271814514",
+    "name": "Саханефтегазсбыт АЗС №17",
+    "brand": "Саханефтегазсбыт",
+    "address": "г. Якутск, Покровское шоссе 7 км, 2",
+    "city": "Якутск",
+    "regionId": "RU-SA",
+    "coordinates": [
+      61.9777252,
+      129.6702686
+    ],
+    "distanceKm": 6.4,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-271557383",
+    "name": "Саханефтегазсбыт АЗС №33",
+    "brand": "Саханефтегазсбыт",
+    "address": "г. Якутск, улица Можайского",
+    "city": "Якутск",
+    "regionId": "RU-SA",
+    "coordinates": [
+      62.0888436,
+      129.7407109
+    ],
+    "distanceKm": 6.9,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-271554726",
+    "name": "Саханефтегазсбыт АЗС №30",
+    "brand": "Саханефтегазсбыт",
+    "address": "г. Якутск, улица Циолковского, 24/1",
+    "city": "Якутск",
+    "regionId": "RU-SA",
+    "coordinates": [
+      62.0909341,
+      129.7431439
+    ],
+    "distanceKm": 7.1,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-271546987",
+    "name": "ОПТИ АЗС №26",
+    "brand": "ОПТИ",
+    "address": "г. Якутск, Маганский тракт 2 км, 1",
+    "city": "Якутск",
+    "regionId": "RU-SA",
+    "coordinates": [
+      62.0960144,
+      129.7457073
+    ],
+    "distanceKm": 7.7,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-271691662",
+    "name": "Саханефтегазсбыт АЗС №18",
+    "brand": "Саханефтегазсбыт",
+    "address": "г. Якутск, улица Авиаторов, 19/1",
+    "city": "Якутск",
+    "regionId": "RU-SA",
+    "coordinates": [
+      62.0997527,
+      129.7576635
+    ],
+    "distanceKm": 8.2,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-271545947",
+    "name": "Саханефтегазсбыт АЗС №19",
+    "brand": "Саханефтегазсбыт",
+    "address": "г. Якутск, улица Авиаторов",
+    "city": "Якутск",
+    "regionId": "RU-SA",
+    "coordinates": [
+      62.0998809,
+      129.7596722
+    ],
+    "distanceKm": 8.2,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-271508198",
+    "name": "Сибойл АЗС №24",
+    "brand": "Сибойл",
+    "address": "г. Якутск, улица Можайского",
+    "city": "Якутск",
+    "regionId": "RU-SA",
+    "coordinates": [
+      62.1006554,
+      129.752449
+    ],
+    "distanceKm": 8.2,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-218447893",
+    "name": "Саханефтегазсбыт АЗС №1",
+    "brand": "Саханефтегазсбыт",
+    "address": "г. Нерюнгри, Объездная автодорога",
+    "city": "Нерюнгри",
+    "regionId": "RU-SA",
+    "coordinates": [
+      56.6497597,
+      124.7362489
+    ],
+    "distanceKm": 1.2,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-218638944",
+    "name": "Саханефтегазсбыт АЗС №3",
+    "brand": "Саханефтегазсбыт",
+    "address": "г. Нерюнгри, улица Лужников",
+    "city": "Нерюнгри",
+    "regionId": "RU-SA",
+    "coordinates": [
+      56.6630814,
+      124.7450759
+    ],
+    "distanceKm": 1.3,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-218526582",
+    "name": "Саханефтегазсбыт АЗС №14",
+    "brand": "Саханефтегазсбыт",
+    "address": "г. Нерюнгри, проспект Геологов",
+    "city": "Нерюнгри",
+    "regionId": "RU-SA",
+    "coordinates": [
+      56.6664912,
+      124.7105964
+    ],
+    "distanceKm": 1.3,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-218328920",
+    "name": "Саханефтегазсбыт АЗС №2",
+    "brand": "Саханефтегазсбыт",
+    "address": "г. Нерюнгри, Объездная автодорога",
+    "city": "Нерюнгри",
+    "regionId": "RU-SA",
+    "coordinates": [
+      56.6490165,
+      124.7414628
+    ],
+    "distanceKm": 1.4,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-218216718",
+    "name": "Саханефтегазсбыт АЗС №4",
+    "brand": "Саханефтегазсбыт",
+    "address": "г. Нерюнгри, проспект Мира, 2",
+    "city": "Нерюнгри",
+    "regionId": "RU-SA",
+    "coordinates": [
+      56.6519309,
+      124.7018555
+    ],
+    "distanceKm": 1.6,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-218475474",
+    "name": "Саханефтегазсбыт АЗС №10",
+    "brand": "Саханефтегазсбыт",
+    "address": "г. Нерюнгри, улица газеты \"Комсомольская Правда\", 2/1",
+    "city": "Нерюнгри",
+    "regionId": "RU-SA",
+    "coordinates": [
+      56.6582291,
+      124.6944087
+    ],
+    "distanceKm": 1.9,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-218538329",
+    "name": "Саханефтегазсбыт АЗС №15",
+    "brand": "Саханефтегазсбыт",
+    "address": "г. Нерюнгри, Объездная автодорога",
+    "city": "Нерюнгри",
+    "regionId": "RU-SA",
+    "coordinates": [
+      56.6458064,
+      124.7558074
+    ],
+    "distanceKm": 2.3,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-218447383",
+    "name": "Саханефтегазсбыт АЗС №12",
+    "brand": "Саханефтегазсбыт",
+    "address": "г. Нерюнгри, улица Геологов, 2/1",
+    "city": "Нерюнгри",
+    "regionId": "RU-SA",
+    "coordinates": [
+      56.6757513,
+      124.751582
+    ],
+    "distanceKm": 2.5,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-218370854",
+    "name": "Саханефтегазсбыт АЗС №9",
+    "brand": "Саханефтегазсбыт",
+    "address": "г. Нерюнгри, Объездная дорога",
+    "city": "Нерюнгри",
+    "regionId": "RU-SA",
+    "coordinates": [
+      56.659237,
+      124.6768403
+    ],
+    "distanceKm": 2.9,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-216162098",
+    "name": "Саханефтегазсбыт АЗС №6",
+    "brand": "Саханефтегазсбыт",
+    "address": "г. Нерюнгри, Окружная улица",
+    "city": "Нерюнгри",
+    "regionId": "RU-SA",
+    "coordinates": [
+      56.6765686,
+      124.6577757
+    ],
+    "distanceKm": 4.6,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-217807073",
+    "name": "Саханефтегазсбыт АЗС №11",
+    "brand": "Саханефтегазсбыт",
+    "address": "г. Нерюнгри, Промышленная улица",
+    "city": "Нерюнгри",
+    "regionId": "RU-SA",
+    "coordinates": [
+      56.6770592,
+      124.6323063
+    ],
+    "distanceKm": 6,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-218090586",
+    "name": "Саханефтегазсбыт АЗС №7",
+    "brand": "Саханефтегазсбыт",
+    "address": "г. Нерюнгри, Объездная автодорога",
+    "city": "Нерюнгри",
+    "regionId": "RU-SA",
+    "coordinates": [
+      56.6561428,
+      124.8269173
+    ],
+    "distanceKm": 6.2,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-218592255",
+    "name": "ОПТИ АЗС №5",
+    "brand": "ОПТИ",
+    "address": "г. Нерюнгри, Развязка Сер.Бор",
+    "city": "Нерюнгри",
+    "regionId": "RU-SA",
+    "coordinates": [
+      56.6788167,
+      124.8309803
+    ],
+    "distanceKm": 6.9,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-218695601",
+    "name": "Саханефтегазсбыт АЗС №16",
+    "brand": "Саханефтегазсбыт",
+    "address": "г. Нерюнгри, Развязка Сер.Бор",
+    "city": "Нерюнгри",
+    "regionId": "RU-SA",
+    "coordinates": [
+      56.6789009,
+      124.8308645
+    ],
+    "distanceKm": 6.9,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-218614954",
+    "name": "Саханефтегазсбыт АЗС №8",
+    "brand": "Саханефтегазсбыт",
+    "address": "г. Нерюнгри, улица Мусы Джалиля",
+    "city": "Нерюнгри",
+    "regionId": "RU-SA",
+    "coordinates": [
+      56.5795873,
+      124.7644872
+    ],
+    "distanceKm": 9.1,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-216859304",
+    "name": "Саханефтегазсбыт АЗС №13",
+    "brand": "Саханефтегазсбыт",
+    "address": "г. Нерюнгри, улица Мусы Джалиля",
+    "city": "Нерюнгри",
+    "regionId": "RU-SA",
+    "coordinates": [
+      56.5738639,
+      124.7716519
+    ],
+    "distanceKm": 9.8,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-218138439",
+    "name": "Саханефтегазсбыт АЗС №3",
+    "brand": "Саханефтегазсбыт",
+    "address": "г. Мирный, Вилюйская улица",
+    "city": "Мирный",
+    "regionId": "RU-SA",
+    "coordinates": [
+      62.5210953,
+      113.9724684
+    ],
+    "distanceKm": 1.8,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-218052207",
+    "name": "Саханефтегазсбыт АЗС №4",
+    "brand": "Саханефтегазсбыт",
+    "address": "г. Мирный, шоссе Кузакова",
+    "city": "Мирный",
+    "regionId": "RU-SA",
+    "coordinates": [
+      62.539393,
+      114.0028953
+    ],
+    "distanceKm": 2.8,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-218621367",
+    "name": "Саханефтегазсбыт АЗС №5",
+    "brand": "Саханефтегазсбыт",
+    "address": "г. Мирный, Чернышевское шоссе",
+    "city": "Мирный",
+    "regionId": "RU-SA",
+    "coordinates": [
+      62.5546873,
+      113.9901974
+    ],
+    "distanceKm": 3.1,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-218114258",
+    "name": "Саханефтегазсбыт АЗС №2",
+    "brand": "Саханефтегазсбыт",
+    "address": "г. Мирный, Рудовозная дорога",
+    "city": "Мирный",
+    "regionId": "RU-SA",
+    "coordinates": [
+      62.5638068,
+      113.9501189
+    ],
+    "distanceKm": 3.4,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-218007576",
+    "name": "Саханефтегазсбыт АЗС №1",
+    "brand": "Саханефтегазсбыт",
+    "address": "г. Мирный, Мирный — Ленск",
+    "city": "Мирный",
+    "regionId": "RU-SA",
+    "coordinates": [
+      62.5046965,
+      114.0056289
+    ],
+    "distanceKm": 4.3,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-219075254",
+    "name": "Саханефтегазсбыт АЗС №7",
+    "brand": "Саханефтегазсбыт",
+    "address": "г. Алдан, улица 10 лет Якутии",
+    "city": "Алдан",
+    "regionId": "RU-SA",
+    "coordinates": [
+      58.6010137,
+      125.3943977
+    ],
+    "distanceKm": 0.7,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-218658427",
+    "name": "Саханефтегазсбыт АЗС №6",
+    "brand": "Саханефтегазсбыт",
+    "address": "г. Алдан, Заортосалинская улица",
+    "city": "Алдан",
+    "regionId": "RU-SA",
+    "coordinates": [
+      58.6055499,
+      125.3629849
+    ],
+    "distanceKm": 1.3,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-219036994",
+    "name": "Саханефтегазсбыт АЗС №1",
+    "brand": "Саханефтегазсбыт",
+    "address": "г. Алдан, Тихая",
+    "city": "Алдан",
+    "regionId": "RU-SA",
+    "coordinates": [
+      58.5925318,
+      125.4042336
+    ],
+    "distanceKm": 1.5,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-218696020",
+    "name": "Саханефтегазсбыт АЗС №3",
+    "brand": "Саханефтегазсбыт",
+    "address": "г. Алдан, АЗС №3",
+    "city": "Алдан",
+    "regionId": "RU-SA",
+    "coordinates": [
+      58.5855544,
+      125.3789247
+    ],
+    "distanceKm": 1.6,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-219196966",
+    "name": "Саханефтегазсбыт АЗС №5",
+    "brand": "Саханефтегазсбыт",
+    "address": "г. Алдан, «Лена»",
+    "city": "Алдан",
+    "regionId": "RU-SA",
+    "coordinates": [
+      58.5847209,
+      125.3786158
+    ],
+    "distanceKm": 1.7,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-219036022",
+    "name": "Саханефтегазсбыт АЗС №2",
+    "brand": "Саханефтегазсбыт",
+    "address": "г. Алдан, улица 50 лет ВЛКСМ, 91",
+    "city": "Алдан",
+    "regionId": "RU-SA",
+    "coordinates": [
+      58.6280137,
+      125.4027972
+    ],
+    "distanceKm": 3.3,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-218816983",
+    "name": "Саханефтегазсбыт АЗС №8",
+    "brand": "Саханефтегазсбыт",
+    "address": "г. Алдан, «Лена»",
+    "city": "Алдан",
+    "regionId": "RU-SA",
+    "coordinates": [
+      58.6276265,
+      125.4046662
+    ],
+    "distanceKm": 3.3,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-219071246",
+    "name": "Саханефтегазсбыт АЗС №9",
+    "brand": "Саханефтегазсбыт",
+    "address": "г. Алдан, «Лена»",
+    "city": "Алдан",
+    "regionId": "RU-SA",
+    "coordinates": [
+      58.6336704,
+      125.4057611
+    ],
+    "distanceKm": 4,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-218013174",
+    "name": "Саханефтегазсбыт АЗС №1",
+    "brand": "Саханефтегазсбыт",
+    "address": "г. Ленск, Объездная улица",
+    "city": "Ленск",
+    "regionId": "RU-SA",
+    "coordinates": [
+      60.7346728,
+      114.9369879
+    ],
+    "distanceKm": 2.8,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-218109641",
+    "name": "Саханефтегазсбыт АЗС №2",
+    "brand": "Саханефтегазсбыт",
+    "address": "г. Ленск, улица Победы",
+    "city": "Ленск",
+    "regionId": "RU-SA",
+    "coordinates": [
+      60.7250048,
+      114.9698808
+    ],
+    "distanceKm": 3.9,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-217999469",
+    "name": "Саханефтегазсбыт АЗС №3",
+    "brand": "Саханефтегазсбыт",
+    "address": "г. Ленск, На вертолётку",
+    "city": "Ленск",
+    "regionId": "RU-SA",
+    "coordinates": [
+      60.7169908,
+      114.8234844
+    ],
+    "distanceKm": 4.2,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-271633664",
+    "name": "Саханефтегазсбыт АЗС №2",
+    "brand": "Саханефтегазсбыт",
+    "address": "г. Удачный, улица Ленина",
+    "city": "Удачный",
+    "regionId": "RU-SA",
+    "coordinates": [
+      66.4057775,
+      112.3075613
+    ],
+    "distanceKm": 0.7,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-271633131",
+    "name": "Саханефтегазсбыт АЗС №1",
+    "brand": "Саханефтегазсбыт",
+    "address": "г. Удачный, «Анабар»",
+    "city": "Удачный",
+    "regionId": "RU-SA",
+    "coordinates": [
+      66.4135742,
+      112.3179622
+    ],
+    "distanceKm": 1.7,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-270186436",
+    "name": "Туймаада-Нефть АЗС №1",
+    "brand": "Туймаада-Нефть",
+    "address": "г. Покровск, «Умнас»",
+    "city": "Покровск",
+    "regionId": "RU-SA",
+    "coordinates": [
+      61.4905174,
+      129.1368534
+    ],
+    "distanceKm": 1.1,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-268794250",
+    "name": "Сибойл АЗС №2",
+    "brand": "Сибойл",
+    "address": "г. Покровск, «Умнас»",
+    "city": "Покровск",
+    "regionId": "RU-SA",
+    "coordinates": [
+      61.4961086,
+      129.1445639
+    ],
+    "distanceKm": 1.4,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-268715463",
+    "name": "Саханефтегазсбыт АЗС №3",
+    "brand": "Саханефтегазсбыт",
+    "address": "г. Покровск, улица Пшеничная",
+    "city": "Покровск",
+    "regionId": "RU-SA",
+    "coordinates": [
+      61.4960877,
+      129.1637179
+    ],
+    "distanceKm": 1.6,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-218872357",
+    "name": "Саханефтегазсбыт АЗС №2",
+    "brand": "Саханефтегазсбыт",
+    "address": "г. Нюрба, \"Вилюй\"",
+    "city": "Нюрба",
+    "regionId": "RU-SA",
+    "coordinates": [
+      63.278494,
+      118.278723
+    ],
+    "distanceKm": 2.8,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-218909629",
+    "name": "Саханефтегазсбыт АЗС №1",
+    "brand": "Саханефтегазсбыт",
+    "address": "г. Нюрба, «Вилюй»",
+    "city": "Нюрба",
+    "regionId": "RU-SA",
+    "coordinates": [
+      63.2932933,
+      118.4084185
+    ],
+    "distanceKm": 3.9,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-218056228",
+    "name": "Саханефтегазсбыт АЗС №3",
+    "brand": "Саханефтегазсбыт",
+    "address": "г. Вилюйск, «Вилюй»",
+    "city": "Вилюйск",
+    "regionId": "RU-SA",
+    "coordinates": [
+      63.7385457,
+      121.6005221
+    ],
+    "distanceKm": 1.5,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-218086221",
+    "name": "Саханефтегазсбыт АЗС №2",
+    "brand": "Саханефтегазсбыт",
+    "address": "г. Вилюйск, «Вилюй»",
+    "city": "Вилюйск",
+    "regionId": "RU-SA",
+    "coordinates": [
+      63.7556645,
+      121.6571742
+    ],
+    "distanceKm": 2.1,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-218024704",
+    "name": "Саханефтегазсбыт АЗС №1",
+    "brand": "Саханефтегазсбыт",
+    "address": "г. Вилюйск, «Вилюй»",
+    "city": "Вилюйск",
+    "regionId": "RU-SA",
+    "coordinates": [
+      63.7509508,
+      121.6973068
+    ],
+    "distanceKm": 4,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-218978731",
+    "name": "Саханефтегазсбыт АЗС №1",
+    "brand": "Саханефтегазсбыт",
+    "address": "г. Олёкминск, Спасская улица, 81Б",
+    "city": "Олёкминск",
+    "regionId": "RU-SA",
+    "coordinates": [
+      60.3710729,
+      120.4389453
+    ],
+    "distanceKm": 1.4,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-218932858",
+    "name": "ОПТИ АЗС №4",
+    "brand": "ОПТИ",
+    "address": "г. Томмот, «Лена»",
+    "city": "Томмот",
+    "regionId": "RU-SA",
+    "coordinates": [
+      58.9713967,
+      126.2386183
+    ],
+    "distanceKm": 1.7,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-218911306",
+    "name": "Саханефтегазсбыт АЗС №3",
+    "brand": "Саханефтегазсбыт",
+    "address": "г. Томмот, «Лена»",
+    "city": "Томмот",
+    "regionId": "RU-SA",
+    "coordinates": [
+      58.9662516,
+      126.2996918
+    ],
+    "distanceKm": 1.9,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-218989797",
+    "name": "Саханефтегазсбыт АЗС №2",
+    "brand": "Саханефтегазсбыт",
+    "address": "г. Томмот, Якутский переулок",
+    "city": "Томмот",
+    "regionId": "RU-SA",
+    "coordinates": [
+      58.9655263,
+      126.302437
+    ],
+    "distanceKm": 2.1,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-219013904",
+    "name": "Саханефтегазсбыт АЗС №1",
+    "brand": "Саханефтегазсбыт",
+    "address": "г. Томмот, Торговая улица",
+    "city": "Томмот",
+    "regionId": "RU-SA",
+    "coordinates": [
+      58.919474,
+      126.282552
+    ],
+    "distanceKm": 5.3,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-272963011",
+    "name": "Саханефтегазсбыт АЗС №1",
+    "brand": "Саханефтегазсбыт",
+    "address": "г. Среднеколымск, зимник «Арктика», Среднеколымск — Андрюшкино",
+    "city": "Среднеколымск",
+    "regionId": "RU-SA",
+    "coordinates": [
+      67.4803243,
+      153.7190796
+    ],
+    "distanceKm": 2.5,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  }
+]

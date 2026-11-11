@@ -1,0 +1,1314 @@
+[
+  {
+    "id": "nom-218123244",
+    "name": "Роснефть АЗС №41",
+    "brand": "Роснефть",
+    "address": "г. Чита, улица Недорезова",
+    "city": "Чита",
+    "regionId": "RU-ZAB",
+    "coordinates": [
+      52.0314401,
+      113.4847316
+    ],
+    "distanceKm": 1.1,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-220024038",
+    "name": "Роснефть АЗС №3",
+    "brand": "Роснефть",
+    "address": "г. Чита, улица Ленина, 154",
+    "city": "Чита",
+    "regionId": "RU-ZAB",
+    "coordinates": [
+      52.0401421,
+      113.4853333
+    ],
+    "distanceKm": 1.3,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-220040507",
+    "name": "Роснефть АЗС №43",
+    "brand": "Роснефть",
+    "address": "г. Чита, Проезжая улица, 46Б",
+    "city": "Чита",
+    "regionId": "RU-ZAB",
+    "coordinates": [
+      52.0363942,
+      113.5192369
+    ],
+    "distanceKm": 1.4,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-218910380",
+    "name": "БРК АЗС №46",
+    "brand": "БРК",
+    "address": "г. Чита, Малая улица, 8",
+    "city": "Чита",
+    "regionId": "RU-ZAB",
+    "coordinates": [
+      52.0325985,
+      113.4793812
+    ],
+    "distanceKm": 1.4,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-218046176",
+    "name": "Роснефть АЗС №32",
+    "brand": "Роснефть",
+    "address": "г. Чита, улица Недорезова",
+    "city": "Чита",
+    "regionId": "RU-ZAB",
+    "coordinates": [
+      52.0331364,
+      113.4764394
+    ],
+    "distanceKm": 1.6,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-217113653",
+    "name": "Роснефть АЗС №49",
+    "brand": "Роснефть",
+    "address": "г. Чита, улица Богомягкова, 58",
+    "city": "Чита",
+    "regionId": "RU-ZAB",
+    "coordinates": [
+      52.0500659,
+      113.5056814
+    ],
+    "distanceKm": 1.9,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-221137608",
+    "name": "Нефтемаркет АЗС №15",
+    "brand": "Нефтемаркет",
+    "address": "г. Чита, Московский тракт",
+    "city": "Чита",
+    "regionId": "RU-ZAB",
+    "coordinates": [
+      52.0247848,
+      113.4735632
+    ],
+    "distanceKm": 2,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-217090175",
+    "name": "Роснефть АЗС №27",
+    "brand": "Роснефть",
+    "address": "г. Чита, Верхнеудинская улица, 1",
+    "city": "Чита",
+    "regionId": "RU-ZAB",
+    "coordinates": [
+      52.0158745,
+      113.484352
+    ],
+    "distanceKm": 2.2,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-217205763",
+    "name": "БРК АЗС №40",
+    "brand": "БРК",
+    "address": "г. Чита, Московский тракт",
+    "city": "Чита",
+    "regionId": "RU-ZAB",
+    "coordinates": [
+      52.0152286,
+      113.4846121
+    ],
+    "distanceKm": 2.3,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-217586837",
+    "name": "Роснефть АЗС №50",
+    "brand": "Роснефть",
+    "address": "г. Чита, улица Ленина, 3А",
+    "city": "Чита",
+    "regionId": "RU-ZAB",
+    "coordinates": [
+      52.0221266,
+      113.5283671
+    ],
+    "distanceKm": 2.3,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-217081279",
+    "name": "Роснефть АЗС №12",
+    "brand": "Роснефть",
+    "address": "г. Чита, Промышленная улица",
+    "city": "Чита",
+    "regionId": "RU-ZAB",
+    "coordinates": [
+      52.0131372,
+      113.4862619
+    ],
+    "distanceKm": 2.4,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-218928947",
+    "name": "Нефтемаркет АЗС №19",
+    "brand": "Нефтемаркет",
+    "address": "г. Чита, Верхоленская улица, 28",
+    "city": "Чита",
+    "regionId": "RU-ZAB",
+    "coordinates": [
+      52.0344055,
+      113.5390232
+    ],
+    "distanceKm": 2.7,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-218930027",
+    "name": "Роснефть АЗС №29",
+    "brand": "Роснефть",
+    "address": "г. Чита, Украинский бульвар, 17",
+    "city": "Чита",
+    "regionId": "RU-ZAB",
+    "coordinates": [
+      52.0270423,
+      113.5426761
+    ],
+    "distanceKm": 3,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-217101594",
+    "name": "Нефтемаркет АЗС №6",
+    "brand": "Нефтемаркет",
+    "address": "г. Чита, улица Шилова, 96",
+    "city": "Чита",
+    "regionId": "RU-ZAB",
+    "coordinates": [
+      52.0637907,
+      113.4954166
+    ],
+    "distanceKm": 3.4,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-220215684",
+    "name": "Роснефть АЗС №16",
+    "brand": "Роснефть",
+    "address": "г. Чита, улица Сухая падь",
+    "city": "Чита",
+    "regionId": "RU-ZAB",
+    "coordinates": [
+      52.0648788,
+      113.5002503
+    ],
+    "distanceKm": 3.5,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-217228013",
+    "name": "Роснефть АЗС №21",
+    "brand": "Роснефть",
+    "address": "г. Чита, Агинский тракт, 3",
+    "city": "Чита",
+    "regionId": "RU-ZAB",
+    "coordinates": [
+      52.0182485,
+      113.5483499
+    ],
+    "distanceKm": 3.7,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-217100763",
+    "name": "Роснефть АЗС №42",
+    "brand": "Роснефть",
+    "address": "г. Чита, Агинский тракт",
+    "city": "Чита",
+    "regionId": "RU-ZAB",
+    "coordinates": [
+      52.0168942,
+      113.5473703
+    ],
+    "distanceKm": 3.7,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-219952572",
+    "name": "Роснефть АЗС №47",
+    "brand": "Роснефть",
+    "address": "г. Чита, Обход г.Чита, 34",
+    "city": "Чита",
+    "regionId": "RU-ZAB",
+    "coordinates": [
+      52.0656779,
+      113.5115955
+    ],
+    "distanceKm": 3.7,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-217099693",
+    "name": "Роснефть АЗС №30",
+    "brand": "Роснефть",
+    "address": "г. Чита, Авиационная улица, 4",
+    "city": "Чита",
+    "regionId": "RU-ZAB",
+    "coordinates": [
+      52.0479405,
+      113.4462515
+    ],
+    "distanceKm": 4,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-217101313",
+    "name": "БРК АЗС №44",
+    "brand": "БРК",
+    "address": "г. Чита, Инструментальная улица",
+    "city": "Чита",
+    "regionId": "RU-ZAB",
+    "coordinates": [
+      52.0674187,
+      113.4803509
+    ],
+    "distanceKm": 4,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-217087007",
+    "name": "БРК АЗС №35",
+    "brand": "БРК",
+    "address": "г. Чита, Кирпично-Заводская улица, 44",
+    "city": "Чита",
+    "regionId": "RU-ZAB",
+    "coordinates": [
+      52.0350417,
+      113.4337603
+    ],
+    "distanceKm": 4.5,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-217564198",
+    "name": "Роснефть АЗС №1",
+    "brand": "Роснефть",
+    "address": "г. Чита, Магистральная улица, 3Б",
+    "city": "Чита",
+    "regionId": "RU-ZAB",
+    "coordinates": [
+      52.0279775,
+      113.4329763
+    ],
+    "distanceKm": 4.6,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-220460459",
+    "name": "Нефтемаркет АЗС №18",
+    "brand": "Нефтемаркет",
+    "address": "г. Чита, Агинский тракт, 6",
+    "city": "Чита",
+    "regionId": "RU-ZAB",
+    "coordinates": [
+      52.0104678,
+      113.5556842
+    ],
+    "distanceKm": 4.6,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-220445651",
+    "name": "БРК АЗС №22",
+    "brand": "БРК",
+    "address": "г. Чита, Авиационная улица, 17",
+    "city": "Чита",
+    "regionId": "RU-ZAB",
+    "coordinates": [
+      52.046547,
+      113.4368087
+    ],
+    "distanceKm": 4.6,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-218928638",
+    "name": "Роснефть АЗС №23",
+    "brand": "Роснефть",
+    "address": "г. Чита, улица Красной Звезды, 60",
+    "city": "Чита",
+    "regionId": "RU-ZAB",
+    "coordinates": [
+      52.0755681,
+      113.4821825
+    ],
+    "distanceKm": 4.9,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-221145462",
+    "name": "Роснефть АЗС №48",
+    "brand": "Роснефть",
+    "address": "г. Чита, Ковыльная улица, 41",
+    "city": "Чита",
+    "regionId": "RU-ZAB",
+    "coordinates": [
+      52.0776726,
+      113.4798064
+    ],
+    "distanceKm": 5.1,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-217104359",
+    "name": "БРК АЗС №17",
+    "brand": "БРК",
+    "address": "г. Чита, Трактовая улица, 56",
+    "city": "Чита",
+    "regionId": "RU-ZAB",
+    "coordinates": [
+      52.0696296,
+      113.4512949
+    ],
+    "distanceKm": 5.2,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-217094816",
+    "name": "Нефтемаркет АЗС №13",
+    "brand": "Нефтемаркет",
+    "address": "г. Чита, Проектная улица",
+    "city": "Чита",
+    "regionId": "RU-ZAB",
+    "coordinates": [
+      52.0435913,
+      113.4248993
+    ],
+    "distanceKm": 5.3,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-217109230",
+    "name": "БРК АЗС №28",
+    "brand": "БРК",
+    "address": "г. Чита, Агинский тракт, 12",
+    "city": "Чита",
+    "regionId": "RU-ZAB",
+    "coordinates": [
+      52.006036,
+      113.564184
+    ],
+    "distanceKm": 5.3,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-218128609",
+    "name": "БРК АЗС №5",
+    "brand": "БРК",
+    "address": "г. Чита, улица Шилова, 76",
+    "city": "Чита",
+    "regionId": "RU-ZAB",
+    "coordinates": [
+      52.0802788,
+      113.4820799
+    ],
+    "distanceKm": 5.4,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-227443889",
+    "name": "Роснефть АЗС №2",
+    "brand": "Роснефть",
+    "address": "г. Чита, Магистральная улица, 78",
+    "city": "Чита",
+    "regionId": "RU-ZAB",
+    "coordinates": [
+      52.0281619,
+      113.4181333
+    ],
+    "distanceKm": 5.6,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-217096430",
+    "name": "Нефтемаркет АЗС №10",
+    "brand": "Нефтемаркет",
+    "address": "г. Чита, Магистральная улица, 80",
+    "city": "Чита",
+    "regionId": "RU-ZAB",
+    "coordinates": [
+      52.0280187,
+      113.4170297
+    ],
+    "distanceKm": 5.7,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-217096149",
+    "name": "Роснефть АЗС №20",
+    "brand": "Роснефть",
+    "address": "г. Чита, Ковыльная улица",
+    "city": "Чита",
+    "regionId": "RU-ZAB",
+    "coordinates": [
+      52.0816211,
+      113.4621412
+    ],
+    "distanceKm": 6,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-217081014",
+    "name": "БРК АЗС №31",
+    "brand": "БРК",
+    "address": "г. Чита, Пограничная улица",
+    "city": "Чита",
+    "regionId": "RU-ZAB",
+    "coordinates": [
+      52.0250393,
+      113.4059753
+    ],
+    "distanceKm": 6.5,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-218917224",
+    "name": "Роснефть АЗС №36",
+    "brand": "Роснефть",
+    "address": "г. Чита, Олимпийская улица",
+    "city": "Чита",
+    "regionId": "RU-ZAB",
+    "coordinates": [
+      52.0878836,
+      113.4460701
+    ],
+    "distanceKm": 7.1,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-221177726",
+    "name": "Нефтемаркет АЗС №4",
+    "brand": "Нефтемаркет",
+    "address": "г. Чита, Агинский тракт, 40",
+    "city": "Чита",
+    "regionId": "RU-ZAB",
+    "coordinates": [
+      51.9859539,
+      113.5920745
+    ],
+    "distanceKm": 8.2,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-217099079",
+    "name": "БРК АЗС №38",
+    "brand": "БРК",
+    "address": "г. Чита, Олимпийская улица",
+    "city": "Чита",
+    "regionId": "RU-ZAB",
+    "coordinates": [
+      52.0827444,
+      113.4119586
+    ],
+    "distanceKm": 8.2,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-218926733",
+    "name": "Нефтемаркет АЗС №39",
+    "brand": "Нефтемаркет",
+    "address": "г. Чита, Угданский проезд",
+    "city": "Чита",
+    "regionId": "RU-ZAB",
+    "coordinates": [
+      52.0758941,
+      113.3973287
+    ],
+    "distanceKm": 8.5,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-220206890",
+    "name": "Роснефть АЗС №45",
+    "brand": "Роснефть",
+    "address": "г. Чита, «Байкал»",
+    "city": "Чита",
+    "regionId": "RU-ZAB",
+    "coordinates": [
+      52.1002512,
+      113.4390936
+    ],
+    "distanceKm": 8.5,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-218913625",
+    "name": "Роснефть АЗС №26",
+    "brand": "Роснефть",
+    "address": "г. Чита, улица маршала Рокоссовского, 3",
+    "city": "Чита",
+    "regionId": "RU-ZAB",
+    "coordinates": [
+      52.0672827,
+      113.3853671
+    ],
+    "distanceKm": 8.7,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-221143469",
+    "name": "Роснефть АЗС №11",
+    "brand": "Роснефть",
+    "address": "г. Чита, проспект Маршала Жукова",
+    "city": "Чита",
+    "regionId": "RU-ZAB",
+    "coordinates": [
+      52.065897,
+      113.38319
+    ],
+    "distanceKm": 8.8,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-218914574",
+    "name": "Роснефть АЗС №25",
+    "brand": "Роснефть",
+    "address": "г. Чита, улица Космонавтов",
+    "city": "Чита",
+    "regionId": "RU-ZAB",
+    "coordinates": [
+      52.0832073,
+      113.3826887
+    ],
+    "distanceKm": 9.8,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-218929739",
+    "name": "Роснефть АЗС №33",
+    "brand": "Роснефть",
+    "address": "г. Чита, улица Космонавтов, 17",
+    "city": "Чита",
+    "regionId": "RU-ZAB",
+    "coordinates": [
+      52.0827367,
+      113.3813974
+    ],
+    "distanceKm": 9.8,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-217104358",
+    "name": "Роснефть АЗС №24",
+    "brand": "Роснефть",
+    "address": "г. Чита, улица Строителей, 1А",
+    "city": "Чита",
+    "regionId": "RU-ZAB",
+    "coordinates": [
+      52.071152,
+      113.3560887
+    ],
+    "distanceKm": 10.7,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-217107544",
+    "name": "Роснефть АЗС №34",
+    "brand": "Роснефть",
+    "address": "г. Чита, Раздольный проезд",
+    "city": "Чита",
+    "regionId": "RU-ZAB",
+    "coordinates": [
+      52.0724843,
+      113.3574575
+    ],
+    "distanceKm": 10.7,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-218941786",
+    "name": "Роснефть АЗС №14",
+    "brand": "Роснефть",
+    "address": "г. Чита, «Амур»",
+    "city": "Чита",
+    "regionId": "RU-ZAB",
+    "coordinates": [
+      52.0307495,
+      113.6639965
+    ],
+    "distanceKm": 11.2,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-220193689",
+    "name": "БРК АЗС №9",
+    "brand": "БРК",
+    "address": "г. Чита, улица Гайдара, 11А",
+    "city": "Чита",
+    "regionId": "RU-ZAB",
+    "coordinates": [
+      52.0066041,
+      113.3373782
+    ],
+    "distanceKm": 11.5,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-218140829",
+    "name": "Роснефть АЗС №2",
+    "brand": "Роснефть",
+    "address": "г. Краснокаменск, проспект им. Покровского С.С.",
+    "city": "Краснокаменск",
+    "regionId": "RU-ZAB",
+    "coordinates": [
+      50.1073277,
+      118.0272259
+    ],
+    "distanceKm": 0.9,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-218513906",
+    "name": "Роснефть АЗС №4",
+    "brand": "Роснефть",
+    "address": "г. Краснокаменск, проспект Строителей",
+    "city": "Краснокаменск",
+    "regionId": "RU-ZAB",
+    "coordinates": [
+      50.1000231,
+      118.0555513
+    ],
+    "distanceKm": 1.6,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-218161861",
+    "name": "Роснефть АЗС №3",
+    "brand": "Роснефть",
+    "address": "г. Краснокаменск, Больничная улица",
+    "city": "Краснокаменск",
+    "regionId": "RU-ZAB",
+    "coordinates": [
+      50.087192,
+      118.019461
+    ],
+    "distanceKm": 1.7,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-218147086",
+    "name": "Роснефть АЗС №5",
+    "brand": "Роснефть",
+    "address": "г. Краснокаменск, Краснокаменск-Кайластуй",
+    "city": "Краснокаменск",
+    "regionId": "RU-ZAB",
+    "coordinates": [
+      50.1053055,
+      118.0555011
+    ],
+    "distanceKm": 1.7,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-218718897",
+    "name": "Роснефть АЗС №6",
+    "brand": "Роснефть",
+    "address": "г. Краснокаменск, проспект Геологов",
+    "city": "Краснокаменск",
+    "regionId": "RU-ZAB",
+    "coordinates": [
+      50.0849307,
+      118.0506742
+    ],
+    "distanceKm": 2.1,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-218510888",
+    "name": "Роснефть АЗС №1",
+    "brand": "Роснефть",
+    "address": "г. Краснокаменск, проспект Геологов",
+    "city": "Краснокаменск",
+    "regionId": "RU-ZAB",
+    "coordinates": [
+      50.08282,
+      118.0514179
+    ],
+    "distanceKm": 2.3,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-219034485",
+    "name": "Нефтемаркет АЗС №1",
+    "brand": "Нефтемаркет",
+    "address": "г. Борзя, улица Ломоносова",
+    "city": "Борзя",
+    "regionId": "RU-ZAB",
+    "coordinates": [
+      50.3817093,
+      116.5359708
+    ],
+    "distanceKm": 0.3,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-218614877",
+    "name": "Роснефть АЗС №4",
+    "brand": "Роснефть",
+    "address": "г. Борзя, Нерчинский Завод-Александровский Завод-Борзя-Соловьевск",
+    "city": "Борзя",
+    "regionId": "RU-ZAB",
+    "coordinates": [
+      50.3720817,
+      116.5475916
+    ],
+    "distanceKm": 1.6,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-218950203",
+    "name": "Роснефть АЗС №5",
+    "brand": "Роснефть",
+    "address": "г. Борзя, улица Лазо",
+    "city": "Борзя",
+    "regionId": "RU-ZAB",
+    "coordinates": [
+      50.4025927,
+      116.5165537
+    ],
+    "distanceKm": 2.4,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-218989660",
+    "name": "Роснефть АЗС №3",
+    "brand": "Роснефть",
+    "address": "г. Борзя, Ивановка — Александровский Завод — Борзя",
+    "city": "Борзя",
+    "regionId": "RU-ZAB",
+    "coordinates": [
+      50.4029563,
+      116.5646338
+    ],
+    "distanceKm": 3.1,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-218749103",
+    "name": "Нефтемаркет АЗС №2",
+    "brand": "Нефтемаркет",
+    "address": "г. Борзя, Чита — Забайкальск",
+    "city": "Борзя",
+    "regionId": "RU-ZAB",
+    "coordinates": [
+      50.4167408,
+      116.5030222
+    ],
+    "distanceKm": 4.3,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-218186695",
+    "name": "Нефтемаркет АЗС №4",
+    "brand": "Нефтемаркет",
+    "address": "г. Нерчинск, Первомайская улица",
+    "city": "Нерчинск",
+    "regionId": "RU-ZAB",
+    "coordinates": [
+      51.9891513,
+      116.5718638
+    ],
+    "distanceKm": 1,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-218220445",
+    "name": "Роснефть АЗС №1",
+    "brand": "Роснефть",
+    "address": "г. Нерчинск, Октябрьская улица, 77Б",
+    "city": "Нерчинск",
+    "regionId": "RU-ZAB",
+    "coordinates": [
+      51.9955796,
+      116.5548066
+    ],
+    "distanceKm": 2.4,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-218241208",
+    "name": "Роснефть АЗС №2",
+    "brand": "Роснефть",
+    "address": "г. Нерчинск, улица КЭЧ",
+    "city": "Нерчинск",
+    "regionId": "RU-ZAB",
+    "coordinates": [
+      51.9987617,
+      116.5545924
+    ],
+    "distanceKm": 2.6,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-218110803",
+    "name": "Роснефть АЗС №3",
+    "brand": "Роснефть",
+    "address": "г. Нерчинск, улица КЭЧ",
+    "city": "Нерчинск",
+    "regionId": "RU-ZAB",
+    "coordinates": [
+      51.9973499,
+      116.5520336
+    ],
+    "distanceKm": 2.7,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-217693965",
+    "name": "Нефтемаркет АЗС №4",
+    "brand": "Нефтемаркет",
+    "address": "г. Петровск-Забайкальский, Тракторная улица",
+    "city": "Петровск-Забайкальский",
+    "regionId": "RU-ZAB",
+    "coordinates": [
+      51.2911562,
+      108.8664496
+    ],
+    "distanceKm": 2.5,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-217655749",
+    "name": "Роснефть АЗС №3",
+    "brand": "Роснефть",
+    "address": "г. Петровск-Забайкальский, улица Металлургов",
+    "city": "Петровск-Забайкальский",
+    "regionId": "RU-ZAB",
+    "coordinates": [
+      51.261809,
+      108.8489464
+    ],
+    "distanceKm": 2.6,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-217643043",
+    "name": "Нефтемаркет АЗС №2",
+    "brand": "Нефтемаркет",
+    "address": "г. Петровск-Забайкальский, улица Металлургов",
+    "city": "Петровск-Забайкальский",
+    "regionId": "RU-ZAB",
+    "coordinates": [
+      51.2602553,
+      108.8493821
+    ],
+    "distanceKm": 2.8,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-217767460",
+    "name": "Роснефть АЗС №1",
+    "brand": "Роснефть",
+    "address": "г. Петровск-Забайкальский, улица Лазо",
+    "city": "Петровск-Забайкальский",
+    "regionId": "RU-ZAB",
+    "coordinates": [
+      51.2381054,
+      108.8484551
+    ],
+    "distanceKm": 5.1,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-218004316",
+    "name": "Роснефть АЗС №5",
+    "brand": "Роснефть",
+    "address": "г. Петровск-Забайкальский, «Байкал»",
+    "city": "Петровск-Забайкальский",
+    "regionId": "RU-ZAB",
+    "coordinates": [
+      51.2800805,
+      108.7552817
+    ],
+    "distanceKm": 5.4,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-218132695",
+    "name": "Роснефть АЗС №1",
+    "brand": "Роснефть",
+    "address": "г. Могоча, Комсомольская улица",
+    "city": "Могоча",
+    "regionId": "RU-ZAB",
+    "coordinates": [
+      53.7409756,
+      119.7559877
+    ],
+    "distanceKm": 1.1,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-218161691",
+    "name": "Роснефть АЗС №3",
+    "brand": "Роснефть",
+    "address": "г. Могоча, Стадионная улица",
+    "city": "Могоча",
+    "regionId": "RU-ZAB",
+    "coordinates": [
+      53.727799,
+      119.7866071
+    ],
+    "distanceKm": 1.4,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-218507456",
+    "name": "Роснефть АЗС №2",
+    "brand": "Роснефть",
+    "address": "г. Могоча, Подъезд к Могоче",
+    "city": "Могоча",
+    "regionId": "RU-ZAB",
+    "coordinates": [
+      53.7194647,
+      119.7626696
+    ],
+    "distanceKm": 1.6,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-221576260",
+    "name": "Роснефть АЗС №1",
+    "brand": "Роснефть",
+    "address": "г. Шилка, улица Балябина",
+    "city": "Шилка",
+    "regionId": "RU-ZAB",
+    "coordinates": [
+      51.8584283,
+      116.0503152
+    ],
+    "distanceKm": 1.5,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-218157540",
+    "name": "Роснефть АЗС №2",
+    "brand": "Роснефть",
+    "address": "г. Шилка, Могойтуй — Сретенск — Олочи",
+    "city": "Шилка",
+    "regionId": "RU-ZAB",
+    "coordinates": [
+      51.8682346,
+      116.0661639
+    ],
+    "distanceKm": 3,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-218164083",
+    "name": "Роснефть АЗС №3",
+    "brand": "Роснефть",
+    "address": "г. Шилка, улица Толстого, 131",
+    "city": "Шилка",
+    "regionId": "RU-ZAB",
+    "coordinates": [
+      51.8731619,
+      115.9989672
+    ],
+    "distanceKm": 3.5,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-218179060",
+    "name": "Нефтемаркет АЗС №4",
+    "brand": "Нефтемаркет",
+    "address": "г. Шилка, Могойтуй — Сретенск — Олочи",
+    "city": "Шилка",
+    "regionId": "RU-ZAB",
+    "coordinates": [
+      51.8793038,
+      115.9969987
+    ],
+    "distanceKm": 4.1,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-218787009",
+    "name": "Роснефть АЗС №3",
+    "brand": "Роснефть",
+    "address": "г. Балей, Советская улица",
+    "city": "Балей",
+    "regionId": "RU-ZAB",
+    "coordinates": [
+      51.5757164,
+      116.6510608
+    ],
+    "distanceKm": 0.2,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-218657778",
+    "name": "Нефтемаркет АЗС №2",
+    "brand": "Нефтемаркет",
+    "address": "г. Балей, Советская улица",
+    "city": "Балей",
+    "regionId": "RU-ZAB",
+    "coordinates": [
+      51.5742364,
+      116.653196
+    ],
+    "distanceKm": 0.4,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-218640127",
+    "name": "Нефтемаркет АЗС №1",
+    "brand": "Нефтемаркет",
+    "address": "г. Балей, Октябрьская улица",
+    "city": "Балей",
+    "regionId": "RU-ZAB",
+    "coordinates": [
+      51.5887324,
+      116.6650669
+    ],
+    "distanceKm": 1.7,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-217674239",
+    "name": "Роснефть АЗС №1",
+    "brand": "Роснефть",
+    "address": "г. Хилок, Ямаровская улица, 47",
+    "city": "Хилок",
+    "regionId": "RU-ZAB",
+    "coordinates": [
+      51.3527466,
+      110.4735273
+    ],
+    "distanceKm": 1.7,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-217729673",
+    "name": "Роснефть АЗС №2",
+    "brand": "Роснефть",
+    "address": "г. Хилок, «Байкал»",
+    "city": "Хилок",
+    "regionId": "RU-ZAB",
+    "coordinates": [
+      51.3350756,
+      110.4538341
+    ],
+    "distanceKm": 1.7,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-222577961",
+    "name": "Роснефть АЗС №3",
+    "brand": "Роснефть",
+    "address": "г. Хилок, «Байкал»",
+    "city": "Хилок",
+    "regionId": "RU-ZAB",
+    "coordinates": [
+      51.344934,
+      110.5132633
+    ],
+    "distanceKm": 4.4,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-218586132",
+    "name": "Роснефть АЗС №2",
+    "brand": "Роснефть",
+    "address": "г. Сретенск, улица Попова",
+    "city": "Сретенск",
+    "regionId": "RU-ZAB",
+    "coordinates": [
+      52.2468124,
+      117.7077328
+    ],
+    "distanceKm": 0.7,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-218555903",
+    "name": "Роснефть АЗС №1",
+    "brand": "Роснефть",
+    "address": "г. Сретенск, улица Ефремова",
+    "city": "Сретенск",
+    "regionId": "RU-ZAB",
+    "coordinates": [
+      52.2172824,
+      117.6781822
+    ],
+    "distanceKm": 4.5,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  }
+]

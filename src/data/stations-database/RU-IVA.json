@@ -1,0 +1,1938 @@
+[
+  {
+    "id": "nom-198463834",
+    "name": "ОПТИ АЗС №13",
+    "brand": "ОПТИ",
+    "address": "г. Иваново, Набережная улица, 4",
+    "city": "Иваново",
+    "regionId": "RU-IVA",
+    "coordinates": [
+      57.0056082,
+      40.9935689
+    ],
+    "distanceKm": 1.2,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-198469720",
+    "name": "Лукойл АЗС №21",
+    "brand": "Лукойл",
+    "address": "г. Иваново, Комсомольская улица",
+    "city": "Иваново",
+    "regionId": "RU-IVA",
+    "coordinates": [
+      57.0075393,
+      40.9705614
+    ],
+    "distanceKm": 1.4,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-198645426",
+    "name": "ОПТИ АЗС №35",
+    "brand": "ОПТИ",
+    "address": "г. Иваново, 2-я Южная улица",
+    "city": "Иваново",
+    "regionId": "RU-IVA",
+    "coordinates": [
+      56.9809916,
+      40.9801247
+    ],
+    "distanceKm": 1.7,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-198853730",
+    "name": "Роснефть АЗС №4",
+    "brand": "Роснефть",
+    "address": "г. Иваново, улица Громобоя",
+    "city": "Иваново",
+    "regionId": "RU-IVA",
+    "coordinates": [
+      57.0108459,
+      40.9665152
+    ],
+    "distanceKm": 1.8,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-198798475",
+    "name": "ОПТИ АЗС №8",
+    "brand": "ОПТИ",
+    "address": "г. Иваново, Слесарный переулок, 9",
+    "city": "Иваново",
+    "regionId": "RU-IVA",
+    "coordinates": [
+      57.0092855,
+      40.9604978
+    ],
+    "distanceKm": 1.9,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-198761444",
+    "name": "Лукойл АЗС №39",
+    "brand": "Лукойл",
+    "address": "г. Иваново, Большая Воробьёвская улица",
+    "city": "Иваново",
+    "regionId": "RU-IVA",
+    "coordinates": [
+      56.9887174,
+      40.9535816
+    ],
+    "distanceKm": 1.9,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-198941687",
+    "name": "Роснефть АЗС №34",
+    "brand": "Роснефть",
+    "address": "г. Иваново, улица Суворова",
+    "city": "Иваново",
+    "regionId": "RU-IVA",
+    "coordinates": [
+      56.9948012,
+      41.0140516
+    ],
+    "distanceKm": 2,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-198488304",
+    "name": "Роснефть АЗС №12",
+    "brand": "Роснефть",
+    "address": "г. Иваново, улица Сарментовой, 11",
+    "city": "Иваново",
+    "regionId": "RU-IVA",
+    "coordinates": [
+      57.0126295,
+      41.0015561
+    ],
+    "distanceKm": 2.1,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-198485640",
+    "name": "Газпромнефть АЗС №19",
+    "brand": "Газпромнефть",
+    "address": "г. Иваново, Рабфаковская улица, 11",
+    "city": "Иваново",
+    "regionId": "RU-IVA",
+    "coordinates": [
+      57.0063008,
+      40.9501925
+    ],
+    "distanceKm": 2.2,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-198483669",
+    "name": "ОПТИ АЗС №29",
+    "brand": "ОПТИ",
+    "address": "г. Иваново, Шереметевский проспект, 2",
+    "city": "Иваново",
+    "regionId": "RU-IVA",
+    "coordinates": [
+      57.0164418,
+      40.9845501
+    ],
+    "distanceKm": 2.2,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-198573432",
+    "name": "Роснефть АЗС №18",
+    "brand": "Роснефть",
+    "address": "г. Иваново, улица Куконковых",
+    "city": "Иваново",
+    "regionId": "RU-IVA",
+    "coordinates": [
+      56.9791749,
+      41.0013313
+    ],
+    "distanceKm": 2.3,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-198729383",
+    "name": "Роснефть АЗС №2",
+    "brand": "Роснефть",
+    "address": "г. Иваново, улица Смирнова",
+    "city": "Иваново",
+    "regionId": "RU-IVA",
+    "coordinates": [
+      56.9842964,
+      41.0142007
+    ],
+    "distanceKm": 2.4,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-198554651",
+    "name": "Роснефть АЗС №14",
+    "brand": "Роснефть",
+    "address": "г. Иваново, Поселковая улица, 8",
+    "city": "Иваново",
+    "regionId": "RU-IVA",
+    "coordinates": [
+      56.9967069,
+      40.9417736
+    ],
+    "distanceKm": 2.4,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-198484124",
+    "name": "Газпромнефть АЗС №28",
+    "brand": "Газпромнефть",
+    "address": "г. Иваново, 2-я Завокзальная улица",
+    "city": "Иваново",
+    "regionId": "RU-IVA",
+    "coordinates": [
+      57.018492,
+      40.989445
+    ],
+    "distanceKm": 2.5,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-198479172",
+    "name": "Газпромнефть АЗС №32",
+    "brand": "Газпромнефть",
+    "address": "г. Иваново, улица Тимирязева",
+    "city": "Иваново",
+    "regionId": "RU-IVA",
+    "coordinates": [
+      57.0147754,
+      40.9560292
+    ],
+    "distanceKm": 2.6,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-198477524",
+    "name": "Лукойл АЗС №40",
+    "brand": "Лукойл",
+    "address": "г. Иваново, улица Тимирязева",
+    "city": "Иваново",
+    "regionId": "RU-IVA",
+    "coordinates": [
+      57.0155849,
+      40.9558099
+    ],
+    "distanceKm": 2.6,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-198610851",
+    "name": "Газпромнефть АЗС №25",
+    "brand": "Газпромнефть",
+    "address": "г. Иваново, 3-й Овражный переулок",
+    "city": "Иваново",
+    "regionId": "RU-IVA",
+    "coordinates": [
+      56.975561,
+      41.0082133
+    ],
+    "distanceKm": 2.8,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-198618894",
+    "name": "Роснефть АЗС №41",
+    "brand": "Роснефть",
+    "address": "г. Иваново, улица Лебедева-Кумача",
+    "city": "Иваново",
+    "regionId": "RU-IVA",
+    "coordinates": [
+      57.0013954,
+      40.9312205
+    ],
+    "distanceKm": 3.1,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-198558255",
+    "name": "Роснефть АЗС №15",
+    "brand": "Роснефть",
+    "address": "г. Иваново, улица Парижской Коммуны",
+    "city": "Иваново",
+    "regionId": "RU-IVA",
+    "coordinates": [
+      56.999915,
+      40.9268026
+    ],
+    "distanceKm": 3.4,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-198528139",
+    "name": "Лукойл АЗС №23",
+    "brand": "Лукойл",
+    "address": "г. Иваново, улица Тимирязева, 60",
+    "city": "Иваново",
+    "regionId": "RU-IVA",
+    "coordinates": [
+      57.0264146,
+      40.9658736
+    ],
+    "distanceKm": 3.4,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-198678966",
+    "name": "Газпромнефть АЗС №3",
+    "brand": "Газпромнефть",
+    "address": "г. Иваново, проспект Строителей, 23",
+    "city": "Иваново",
+    "regionId": "RU-IVA",
+    "coordinates": [
+      56.9643265,
+      40.9876307
+    ],
+    "distanceKm": 3.6,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-198611002",
+    "name": "Роснефть АЗС №6",
+    "brand": "Роснефть",
+    "address": "г. Иваново, улица Станкостроителей",
+    "city": "Иваново",
+    "regionId": "RU-IVA",
+    "coordinates": [
+      56.9644798,
+      40.9657534
+    ],
+    "distanceKm": 3.7,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-198799242",
+    "name": "Роснефть АЗС №1",
+    "brand": "Роснефть",
+    "address": "г. Иваново, улица Станкостроителей",
+    "city": "Иваново",
+    "regionId": "RU-IVA",
+    "coordinates": [
+      56.9646958,
+      40.9617692
+    ],
+    "distanceKm": 3.8,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-198643441",
+    "name": "ОПТИ АЗС №17",
+    "brand": "ОПТИ",
+    "address": "г. Иваново, Лежневская улица",
+    "city": "Иваново",
+    "regionId": "RU-IVA",
+    "coordinates": [
+      56.963183,
+      40.974445
+    ],
+    "distanceKm": 3.8,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-198555942",
+    "name": "Роснефть АЗС №7",
+    "brand": "Роснефть",
+    "address": "г. Иваново, Лежневская улица",
+    "city": "Иваново",
+    "regionId": "RU-IVA",
+    "coordinates": [
+      56.9610146,
+      40.9729775
+    ],
+    "distanceKm": 4,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-198591277",
+    "name": "Лукойл АЗС №11",
+    "brand": "Лукойл",
+    "address": "г. Иваново, улица Кузнецова",
+    "city": "Иваново",
+    "regionId": "RU-IVA",
+    "coordinates": [
+      57.0174538,
+      40.926567
+    ],
+    "distanceKm": 4.1,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-198621144",
+    "name": "Газпромнефть АЗС №24",
+    "brand": "Газпромнефть",
+    "address": "г. Иваново, Минская улица",
+    "city": "Иваново",
+    "regionId": "RU-IVA",
+    "coordinates": [
+      57.0304733,
+      40.9465312
+    ],
+    "distanceKm": 4.3,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-198537622",
+    "name": "Газпромнефть АЗС №36",
+    "brand": "Газпромнефть",
+    "address": "г. Иваново, проспект Текстильщиков",
+    "city": "Иваново",
+    "regionId": "RU-IVA",
+    "coordinates": [
+      56.9577749,
+      40.9798985
+    ],
+    "distanceKm": 4.3,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-198541395",
+    "name": "Роснефть АЗС №5",
+    "brand": "Роснефть",
+    "address": "г. Иваново, улица Станкостроителей, 41",
+    "city": "Иваново",
+    "regionId": "RU-IVA",
+    "coordinates": [
+      56.971432,
+      40.9198489
+    ],
+    "distanceKm": 4.7,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-199052938",
+    "name": "Роснефть АЗС №9",
+    "brand": "Роснефть",
+    "address": "г. Иваново, улица Любимова",
+    "city": "Иваново",
+    "regionId": "RU-IVA",
+    "coordinates": [
+      56.9560172,
+      41.0149544
+    ],
+    "distanceKm": 4.9,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-198532150",
+    "name": "Лукойл АЗС №38",
+    "brand": "Лукойл",
+    "address": "г. Иваново, улица Павла Большевикова",
+    "city": "Иваново",
+    "regionId": "RU-IVA",
+    "coordinates": [
+      56.9632296,
+      41.0345909
+    ],
+    "distanceKm": 4.9,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-198679211",
+    "name": "Роснефть АЗС №22",
+    "brand": "Роснефть",
+    "address": "г. Иваново, 5-я Коляновская улица",
+    "city": "Иваново",
+    "regionId": "RU-IVA",
+    "coordinates": [
+      56.9520479,
+      40.9944077
+    ],
+    "distanceKm": 5,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-198529949",
+    "name": "ОПТИ АЗС №26",
+    "brand": "ОПТИ",
+    "address": "г. Иваново, улица Павла Большевикова",
+    "city": "Иваново",
+    "regionId": "RU-IVA",
+    "coordinates": [
+      56.9680954,
+      41.0480266
+    ],
+    "distanceKm": 5.1,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-199135657",
+    "name": "Роснефть АЗС №37",
+    "brand": "Роснефть",
+    "address": "г. Иваново, улица Павла Большевикова",
+    "city": "Иваново",
+    "regionId": "RU-IVA",
+    "coordinates": [
+      56.9680611,
+      41.0480916
+    ],
+    "distanceKm": 5.1,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-198968479",
+    "name": "Роснефть АЗС №10",
+    "brand": "Роснефть",
+    "address": "г. Иваново, улица Домостроителей, 5",
+    "city": "Иваново",
+    "regionId": "RU-IVA",
+    "coordinates": [
+      56.9576598,
+      41.0425181
+    ],
+    "distanceKm": 5.7,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-198757880",
+    "name": "Газпромнефть АЗС №31",
+    "brand": "Газпромнефть",
+    "address": "г. Иваново, улица Фрунзе, 89Д",
+    "city": "Иваново",
+    "regionId": "RU-IVA",
+    "coordinates": [
+      57.0483583,
+      40.964752
+    ],
+    "distanceKm": 5.8,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-198569032",
+    "name": "Газпромнефть АЗС №20",
+    "brand": "Газпромнефть",
+    "address": "г. Иваново, Загородное шоссе",
+    "city": "Иваново",
+    "regionId": "RU-IVA",
+    "coordinates": [
+      56.9648676,
+      41.0595681
+    ],
+    "distanceKm": 5.9,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-198657536",
+    "name": "Газпромнефть АЗС №49",
+    "brand": "Газпромнефть",
+    "address": "г. Иваново, 1-я Балинская улица",
+    "city": "Иваново",
+    "regionId": "RU-IVA",
+    "coordinates": [
+      57.0042481,
+      40.8860506
+    ],
+    "distanceKm": 5.9,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-198886417",
+    "name": "Роснефть АЗС №16",
+    "brand": "Роснефть",
+    "address": "г. Иваново, Кохомское шоссе, 7Б",
+    "city": "Иваново",
+    "regionId": "RU-IVA",
+    "coordinates": [
+      56.953268,
+      41.044921
+    ],
+    "distanceKm": 6.2,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-198609540",
+    "name": "Роснефть АЗС №30",
+    "brand": "Роснефть",
+    "address": "г. Иваново, улица Фрунзе",
+    "city": "Иваново",
+    "regionId": "RU-IVA",
+    "coordinates": [
+      57.0523893,
+      40.9640054
+    ],
+    "distanceKm": 6.3,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-198638846",
+    "name": "Лукойл АЗС №27",
+    "brand": "Лукойл",
+    "address": "г. Иваново, шоссе Энергетиков",
+    "city": "Иваново",
+    "regionId": "RU-IVA",
+    "coordinates": [
+      56.971534,
+      41.0775069
+    ],
+    "distanceKm": 6.4,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-198840103",
+    "name": "ОПТИ АЗС №48",
+    "brand": "ОПТИ",
+    "address": "г. Иваново, Р152",
+    "city": "Иваново",
+    "regionId": "RU-IVA",
+    "coordinates": [
+      57.0060865,
+      40.8691326
+    ],
+    "distanceKm": 6.9,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-198544954",
+    "name": "Газпромнефть АЗС №45",
+    "brand": "Газпромнефть",
+    "address": "г. Иваново, Ивановская улица",
+    "city": "Иваново",
+    "regionId": "RU-IVA",
+    "coordinates": [
+      56.9456687,
+      41.0570928
+    ],
+    "distanceKm": 7.3,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-198728677",
+    "name": "Роснефть АЗС №42",
+    "brand": "Роснефть",
+    "address": "г. Иваново, Ивановская улица",
+    "city": "Иваново",
+    "regionId": "RU-IVA",
+    "coordinates": [
+      56.9436105,
+      41.0572256
+    ],
+    "distanceKm": 7.5,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-198493371",
+    "name": "Лукойл АЗС №47",
+    "brand": "Лукойл",
+    "address": "г. Иваново, Р152",
+    "city": "Иваново",
+    "regionId": "RU-IVA",
+    "coordinates": [
+      57.0071611,
+      40.8521451
+    ],
+    "distanceKm": 7.9,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-199440281",
+    "name": "Роснефть АЗС №50",
+    "brand": "Роснефть",
+    "address": "г. Иваново, «Золотое кольцо»",
+    "city": "Иваново",
+    "regionId": "RU-IVA",
+    "coordinates": [
+      56.9252818,
+      40.9611707
+    ],
+    "distanceKm": 8,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-198403752",
+    "name": "Лукойл АЗС №6",
+    "brand": "Лукойл",
+    "address": "г. Кинешма, улица Маршала Василевского",
+    "city": "Кинешма",
+    "regionId": "RU-IVA",
+    "coordinates": [
+      57.4501589,
+      42.1466091
+    ],
+    "distanceKm": 0.2,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-198851853",
+    "name": "Роснефть АЗС №5",
+    "brand": "Роснефть",
+    "address": "г. Кинешма, Лесозаводская улица",
+    "city": "Кинешма",
+    "regionId": "RU-IVA",
+    "coordinates": [
+      57.4546733,
+      42.1275113
+    ],
+    "distanceKm": 1.4,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-199043163",
+    "name": "Лукойл АЗС №13",
+    "brand": "Лукойл",
+    "address": "г. Кинешма, Подгорная улица",
+    "city": "Кинешма",
+    "regionId": "RU-IVA",
+    "coordinates": [
+      57.4368592,
+      42.1610922
+    ],
+    "distanceKm": 1.6,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-199007910",
+    "name": "Лукойл АЗС №2",
+    "brand": "Лукойл",
+    "address": "г. Кинешма, Подгорная улица, 7",
+    "city": "Кинешма",
+    "regionId": "RU-IVA",
+    "coordinates": [
+      57.4406943,
+      42.1800191
+    ],
+    "distanceKm": 2.1,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-198991035",
+    "name": "Газпромнефть АЗС №8",
+    "brand": "Газпромнефть",
+    "address": "г. Кинешма, Вичугская улица, 136Б",
+    "city": "Кинешма",
+    "regionId": "RU-IVA",
+    "coordinates": [
+      57.4355607,
+      42.1190329
+    ],
+    "distanceKm": 2.5,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-198435321",
+    "name": "Роснефть АЗС №4",
+    "brand": "Роснефть",
+    "address": "г. Кинешма, улица Ивана Виноградова, 7/1",
+    "city": "Кинешма",
+    "regionId": "RU-IVA",
+    "coordinates": [
+      57.4328403,
+      42.1205274
+    ],
+    "distanceKm": 2.6,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-198525038",
+    "name": "Роснефть АЗС №12",
+    "brand": "Роснефть",
+    "address": "г. Кинешма, Вичугская улица",
+    "city": "Кинешма",
+    "regionId": "RU-IVA",
+    "coordinates": [
+      57.435103,
+      42.1140548
+    ],
+    "distanceKm": 2.7,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-198666807",
+    "name": "Роснефть АЗС №3",
+    "brand": "Роснефть",
+    "address": "г. Кинешма, 2-я Шуйская улица",
+    "city": "Кинешма",
+    "regionId": "RU-IVA",
+    "coordinates": [
+      57.4441001,
+      42.1030313
+    ],
+    "distanceKm": 2.9,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-198853997",
+    "name": "Роснефть АЗС №1",
+    "brand": "Роснефть",
+    "address": "г. Кинешма, Вичугская улица",
+    "city": "Кинешма",
+    "regionId": "RU-IVA",
+    "coordinates": [
+      57.433286,
+      42.11053
+    ],
+    "distanceKm": 3,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-198523044",
+    "name": "Роснефть АЗС №9",
+    "brand": "Роснефть",
+    "address": "г. Кинешма, улица Губкина",
+    "city": "Кинешма",
+    "regionId": "RU-IVA",
+    "coordinates": [
+      57.4289576,
+      42.1963356
+    ],
+    "distanceKm": 3.6,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-198474829",
+    "name": "Роснефть АЗС №11",
+    "brand": "Роснефть",
+    "address": "г. Кинешма, Р71",
+    "city": "Кинешма",
+    "regionId": "RU-IVA",
+    "coordinates": [
+      57.4291396,
+      42.0808965
+    ],
+    "distanceKm": 4.7,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-199041186",
+    "name": "Газпромнефть АЗС №10",
+    "brand": "Газпромнефть",
+    "address": "г. Кинешма, Юрьевецкая улица, 230",
+    "city": "Кинешма",
+    "regionId": "RU-IVA",
+    "coordinates": [
+      57.4227083,
+      42.2138916
+    ],
+    "distanceKm": 4.9,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-198423814",
+    "name": "Газпромнефть АЗС №7",
+    "brand": "Газпромнефть",
+    "address": "г. Кинешма, Заволжск — Островское",
+    "city": "Кинешма",
+    "regionId": "RU-IVA",
+    "coordinates": [
+      57.4997253,
+      42.1169964
+    ],
+    "distanceKm": 5.9,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-201090702",
+    "name": "Газпромнефть АЗС №9",
+    "brand": "Газпромнефть",
+    "address": "г. Шуя, 1-я Железнодорожная улица",
+    "city": "Шуя",
+    "regionId": "RU-IVA",
+    "coordinates": [
+      56.8541468,
+      41.3536231
+    ],
+    "distanceKm": 0.9,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-198308651",
+    "name": "Роснефть АЗС №1",
+    "brand": "Роснефть",
+    "address": "г. Шуя, 2-я Дубковская улица",
+    "city": "Шуя",
+    "regionId": "RU-IVA",
+    "coordinates": [
+      56.8568507,
+      41.3498277
+    ],
+    "distanceKm": 1.3,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-198348864",
+    "name": "Роснефть АЗС №5",
+    "brand": "Роснефть",
+    "address": "г. Шуя, Кооперативная улица",
+    "city": "Шуя",
+    "regionId": "RU-IVA",
+    "coordinates": [
+      56.8352298,
+      41.3763023
+    ],
+    "distanceKm": 1.7,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-198305198",
+    "name": "Роснефть АЗС №8",
+    "brand": "Роснефть",
+    "address": "г. Шуя, Кооперативная улица",
+    "city": "Шуя",
+    "regionId": "RU-IVA",
+    "coordinates": [
+      56.8348518,
+      41.3746244
+    ],
+    "distanceKm": 1.8,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-198370304",
+    "name": "Роснефть АЗС №7",
+    "brand": "Роснефть",
+    "address": "г. Шуя, 2-я Южная улица",
+    "city": "Шуя",
+    "regionId": "RU-IVA",
+    "coordinates": [
+      56.8385438,
+      41.3999446
+    ],
+    "distanceKm": 2.4,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-198173005",
+    "name": "Газпромнефть АЗС №10",
+    "brand": "Газпромнефть",
+    "address": "г. Шуя, Южное шоссе",
+    "city": "Шуя",
+    "regionId": "RU-IVA",
+    "coordinates": [
+      56.8298622,
+      41.3835617
+    ],
+    "distanceKm": 2.5,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-198554558",
+    "name": "Роснефть АЗС №2",
+    "brand": "Роснефть",
+    "address": "г. Шуя, Фабричная улица",
+    "city": "Шуя",
+    "regionId": "RU-IVA",
+    "coordinates": [
+      56.8250098,
+      41.3515644
+    ],
+    "distanceKm": 2.9,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-198276535",
+    "name": "Роснефть АЗС №3",
+    "brand": "Роснефть",
+    "address": "г. Шуя, 2-я Гридкинская улица",
+    "city": "Шуя",
+    "regionId": "RU-IVA",
+    "coordinates": [
+      56.8611969,
+      41.3242364
+    ],
+    "distanceKm": 2.9,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-196213051",
+    "name": "Роснефть АЗС №6",
+    "brand": "Роснефть",
+    "address": "г. Шуя, 24К-172",
+    "city": "Шуя",
+    "regionId": "RU-IVA",
+    "coordinates": [
+      56.8186947,
+      41.3973125
+    ],
+    "distanceKm": 3.9,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-198152432",
+    "name": "Роснефть АЗС №4",
+    "brand": "Роснефть",
+    "address": "г. Шуя, Обход г. Шуя",
+    "city": "Шуя",
+    "regionId": "RU-IVA",
+    "coordinates": [
+      56.8304885,
+      41.3121698
+    ],
+    "distanceKm": 4,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-198399591",
+    "name": "Роснефть АЗС №11",
+    "brand": "Роснефть",
+    "address": "г. Шуя, улица Васильевский Тракт",
+    "city": "Шуя",
+    "regionId": "RU-IVA",
+    "coordinates": [
+      56.8580478,
+      41.4376992
+    ],
+    "distanceKm": 4.4,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-198361851",
+    "name": "Роснефть АЗС №1",
+    "brand": "Роснефть",
+    "address": "г. Тейково, Светлая улица, 8",
+    "city": "Тейково",
+    "regionId": "RU-IVA",
+    "coordinates": [
+      56.8420243,
+      40.5327596
+    ],
+    "distanceKm": 1.4,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-198570349",
+    "name": "Роснефть АЗС №3",
+    "brand": "Роснефть",
+    "address": "г. Тейково, 24К-260",
+    "city": "Тейково",
+    "regionId": "RU-IVA",
+    "coordinates": [
+      56.8647116,
+      40.5657233
+    ],
+    "distanceKm": 1.9,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-201114827",
+    "name": "Газпромнефть АЗС №2",
+    "brand": "Газпромнефть",
+    "address": "г. Тейково, 24К-260",
+    "city": "Тейково",
+    "regionId": "RU-IVA",
+    "coordinates": [
+      56.8758248,
+      40.582306
+    ],
+    "distanceKm": 3.5,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-197127903",
+    "name": "ОПТИ АЗС №16",
+    "brand": "ОПТИ",
+    "address": "г. Кохма, Ивановская улица",
+    "city": "Кохма",
+    "regionId": "RU-IVA",
+    "coordinates": [
+      56.9286276,
+      41.0867194
+    ],
+    "distanceKm": 0.6,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-197171118",
+    "name": "Роснефть АЗС №15",
+    "brand": "Роснефть",
+    "address": "г. Кохма, Ивановская улица",
+    "city": "Кохма",
+    "regionId": "RU-IVA",
+    "coordinates": [
+      56.9253352,
+      41.107514
+    ],
+    "distanceKm": 1.7,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-197127579",
+    "name": "Роснефть АЗС №17",
+    "brand": "Роснефть",
+    "address": "г. Кохма, Ивановская улица",
+    "city": "Кохма",
+    "regionId": "RU-IVA",
+    "coordinates": [
+      56.9438347,
+      41.0595549
+    ],
+    "distanceKm": 1.9,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-199351174",
+    "name": "Роснефть АЗС №14",
+    "brand": "Роснефть",
+    "address": "г. Кохма, Ивановская улица",
+    "city": "Кохма",
+    "regionId": "RU-IVA",
+    "coordinates": [
+      56.9436105,
+      41.0572256
+    ],
+    "distanceKm": 2,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-197721260",
+    "name": "Лукойл АЗС №18",
+    "brand": "Лукойл",
+    "address": "г. Кохма, шоссе Энергетиков",
+    "city": "Кохма",
+    "regionId": "RU-IVA",
+    "coordinates": [
+      56.9434542,
+      41.1131048
+    ],
+    "distanceKm": 2.1,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-197131935",
+    "name": "Газпромнефть АЗС №20",
+    "brand": "Газпромнефть",
+    "address": "г. Кохма, Ивановская улица",
+    "city": "Кохма",
+    "regionId": "RU-IVA",
+    "coordinates": [
+      56.9456687,
+      41.0570928
+    ],
+    "distanceKm": 2.1,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-198839496",
+    "name": "Роснефть АЗС №19",
+    "brand": "Роснефть",
+    "address": "г. Кохма, 24К-260",
+    "city": "Кохма",
+    "regionId": "RU-IVA",
+    "coordinates": [
+      56.9185546,
+      41.1264216
+    ],
+    "distanceKm": 3.1,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-197719768",
+    "name": "Роснефть АЗС №4",
+    "brand": "Роснефть",
+    "address": "г. Кохма, Кохомское шоссе, 7Б",
+    "city": "Кохма",
+    "regionId": "RU-IVA",
+    "coordinates": [
+      56.953268,
+      41.044921
+    ],
+    "distanceKm": 3.2,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-198843206",
+    "name": "Роснефть АЗС №2",
+    "brand": "Роснефть",
+    "address": "г. Кохма, улица Домостроителей, 5",
+    "city": "Кохма",
+    "regionId": "RU-IVA",
+    "coordinates": [
+      56.9576598,
+      41.0425181
+    ],
+    "distanceKm": 3.7,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-197122323",
+    "name": "Газпромнефть АЗС №9",
+    "brand": "Газпромнефть",
+    "address": "г. Кохма, Загородное шоссе",
+    "city": "Кохма",
+    "regionId": "RU-IVA",
+    "coordinates": [
+      56.9648676,
+      41.0595681
+    ],
+    "distanceKm": 3.8,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-197129988",
+    "name": "Роснефть АЗС №21",
+    "brand": "Роснефть",
+    "address": "г. Кохма, 24К-260",
+    "city": "Кохма",
+    "regionId": "RU-IVA",
+    "coordinates": [
+      56.9150887,
+      41.1375
+    ],
+    "distanceKm": 3.9,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-200470651",
+    "name": "Роснефть АЗС №3",
+    "brand": "Роснефть",
+    "address": "г. Кохма, Загородное шоссе",
+    "city": "Кохма",
+    "regionId": "RU-IVA",
+    "coordinates": [
+      56.9706779,
+      41.075127
+    ],
+    "distanceKm": 4.2,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-197128966",
+    "name": "Лукойл АЗС №13",
+    "brand": "Лукойл",
+    "address": "г. Кохма, шоссе Энергетиков",
+    "city": "Кохма",
+    "regionId": "RU-IVA",
+    "coordinates": [
+      56.971534,
+      41.0775069
+    ],
+    "distanceKm": 4.3,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-198843290",
+    "name": "Лукойл АЗС №8",
+    "brand": "Лукойл",
+    "address": "г. Кохма, улица Павла Большевикова",
+    "city": "Кохма",
+    "regionId": "RU-IVA",
+    "coordinates": [
+      56.9632296,
+      41.0345909
+    ],
+    "distanceKm": 4.4,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-197778698",
+    "name": "Роснефть АЗС №10",
+    "brand": "Роснефть",
+    "address": "г. Кохма, улица Павла Большевикова",
+    "city": "Кохма",
+    "regionId": "RU-IVA",
+    "coordinates": [
+      56.9680611,
+      41.0480916
+    ],
+    "distanceKm": 4.4,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-197128649",
+    "name": "ОПТИ АЗС №12",
+    "brand": "ОПТИ",
+    "address": "г. Кохма, улица Павла Большевикова",
+    "city": "Кохма",
+    "regionId": "RU-IVA",
+    "coordinates": [
+      56.9680954,
+      41.0480266
+    ],
+    "distanceKm": 4.4,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-200468144",
+    "name": "Роснефть АЗС №1",
+    "brand": "Роснефть",
+    "address": "г. Кохма, улица Любимова",
+    "city": "Кохма",
+    "regionId": "RU-IVA",
+    "coordinates": [
+      56.9560172,
+      41.0149544
+    ],
+    "distanceKm": 4.9,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-198784732",
+    "name": "Роснефть АЗС №1",
+    "brand": "Роснефть",
+    "address": "г. Вичуга, Ленинградская улица",
+    "city": "Вичуга",
+    "regionId": "RU-IVA",
+    "coordinates": [
+      57.2120727,
+      41.9183681
+    ],
+    "distanceKm": 1.3,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-198779077",
+    "name": "Роснефть АЗС №2",
+    "brand": "Роснефть",
+    "address": "г. Вичуга, 24К-111",
+    "city": "Вичуга",
+    "regionId": "RU-IVA",
+    "coordinates": [
+      57.1760073,
+      41.875034
+    ],
+    "distanceKm": 3.7,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-198777578",
+    "name": "Лукойл АЗС №4",
+    "brand": "Лукойл",
+    "address": "г. Вичуга, 24К-111",
+    "city": "Вичуга",
+    "regionId": "RU-IVA",
+    "coordinates": [
+      57.1768433,
+      41.873
+    ],
+    "distanceKm": 3.7,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-198768970",
+    "name": "Лукойл АЗС №3",
+    "brand": "Лукойл",
+    "address": "г. Вичуга, Кинешемская улица",
+    "city": "Вичуга",
+    "regionId": "RU-IVA",
+    "coordinates": [
+      57.2338712,
+      41.9115888
+    ],
+    "distanceKm": 3.8,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-198313206",
+    "name": "Роснефть АЗС №1",
+    "brand": "Роснефть",
+    "address": "г. Фурманов, улица Демьяна Бедного",
+    "city": "Фурманов",
+    "regionId": "RU-IVA",
+    "coordinates": [
+      57.260293,
+      41.1265108
+    ],
+    "distanceKm": 2,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-198263602",
+    "name": "Газпромнефть АЗС №3",
+    "brand": "Газпромнефть",
+    "address": "г. Фурманов, «Золотое кольцо»",
+    "city": "Фурманов",
+    "regionId": "RU-IVA",
+    "coordinates": [
+      57.2334624,
+      41.1390467
+    ],
+    "distanceKm": 3,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-198291661",
+    "name": "Роснефть АЗС №2",
+    "brand": "Роснефть",
+    "address": "г. Фурманов, «Золотое кольцо»",
+    "city": "Фурманов",
+    "regionId": "RU-IVA",
+    "coordinates": [
+      57.283345,
+      41.1594734
+    ],
+    "distanceKm": 5.2,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-198262356",
+    "name": "Роснефть АЗС №1",
+    "brand": "Роснефть",
+    "address": "г. Родники, 24К-111",
+    "city": "Родники",
+    "regionId": "RU-IVA",
+    "coordinates": [
+      57.0882742,
+      41.7248869
+    ],
+    "distanceKm": 1.4,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-198310911",
+    "name": "Газпромнефть АЗС №2",
+    "brand": "Газпромнефть",
+    "address": "г. Родники, 24К-090",
+    "city": "Родники",
+    "regionId": "RU-IVA",
+    "coordinates": [
+      57.0874857,
+      41.7174413
+    ],
+    "distanceKm": 1.7,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-205247176",
+    "name": "Газпромнефть АЗС №2",
+    "brand": "Газпромнефть",
+    "address": "г. Приволжск, улица Фурманова, 26",
+    "city": "Приволжск",
+    "regionId": "RU-IVA",
+    "coordinates": [
+      57.3670973,
+      41.2719321
+    ],
+    "distanceKm": 1.9,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-198568552",
+    "name": "Роснефть АЗС №1",
+    "brand": "Роснефть",
+    "address": "г. Южа, улица Механизаторов, 8А",
+    "city": "Южа",
+    "regionId": "RU-IVA",
+    "coordinates": [
+      56.5763218,
+      41.9858967
+    ],
+    "distanceKm": 2,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-198865863",
+    "name": "Роснефть АЗС №2",
+    "brand": "Роснефть",
+    "address": "г. Южа, Палех — Южа",
+    "city": "Южа",
+    "regionId": "RU-IVA",
+    "coordinates": [
+      56.582839,
+      41.9841053
+    ],
+    "distanceKm": 2,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-198423814",
+    "name": "Газпромнефть АЗС №7",
+    "brand": "Газпромнефть",
+    "address": "г. Заволжск, Заволжск — Островское",
+    "city": "Заволжск",
+    "regionId": "RU-IVA",
+    "coordinates": [
+      57.4997253,
+      42.1169964
+    ],
+    "distanceKm": 2.1,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-198851853",
+    "name": "Роснефть АЗС №5",
+    "brand": "Роснефть",
+    "address": "г. Заволжск, Лесозаводская улица",
+    "city": "Заволжск",
+    "regionId": "RU-IVA",
+    "coordinates": [
+      57.4546733,
+      42.1275113
+    ],
+    "distanceKm": 3.2,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-198403752",
+    "name": "Лукойл АЗС №6",
+    "brand": "Лукойл",
+    "address": "г. Заволжск, улица Маршала Василевского",
+    "city": "Заволжск",
+    "regionId": "RU-IVA",
+    "coordinates": [
+      57.4501589,
+      42.1466091
+    ],
+    "distanceKm": 3.8,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-198499844",
+    "name": "Роснефть АЗС №14",
+    "brand": "Роснефть",
+    "address": "г. Заволжск, Заволжск — Островское",
+    "city": "Заволжск",
+    "regionId": "RU-IVA",
+    "coordinates": [
+      57.5081708,
+      42.0884177
+    ],
+    "distanceKm": 3.9,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-198666807",
+    "name": "Роснефть АЗС №3",
+    "brand": "Роснефть",
+    "address": "г. Заволжск, 2-я Шуйская улица",
+    "city": "Заволжск",
+    "regionId": "RU-IVA",
+    "coordinates": [
+      57.4441001,
+      42.1030313
+    ],
+    "distanceKm": 4.7,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-198991035",
+    "name": "Газпромнефть АЗС №8",
+    "brand": "Газпромнефть",
+    "address": "г. Заволжск, Вичугская улица, 136Б",
+    "city": "Заволжск",
+    "regionId": "RU-IVA",
+    "coordinates": [
+      57.4355607,
+      42.1190329
+    ],
+    "distanceKm": 5.4,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-199043163",
+    "name": "Лукойл АЗС №13",
+    "brand": "Лукойл",
+    "address": "г. Заволжск, Подгорная улица",
+    "city": "Заволжск",
+    "regionId": "RU-IVA",
+    "coordinates": [
+      57.4368592,
+      42.1610922
+    ],
+    "distanceKm": 5.4,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-199007910",
+    "name": "Лукойл АЗС №2",
+    "brand": "Лукойл",
+    "address": "г. Заволжск, Подгорная улица, 7",
+    "city": "Заволжск",
+    "regionId": "RU-IVA",
+    "coordinates": [
+      57.4406943,
+      42.1800191
+    ],
+    "distanceKm": 5.5,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-198525038",
+    "name": "Роснефть АЗС №12",
+    "brand": "Роснефть",
+    "address": "г. Заволжск, Вичугская улица",
+    "city": "Заволжск",
+    "regionId": "RU-IVA",
+    "coordinates": [
+      57.435103,
+      42.1140548
+    ],
+    "distanceKm": 5.5,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-198853997",
+    "name": "Роснефть АЗС №1",
+    "brand": "Роснефть",
+    "address": "г. Заволжск, Вичугская улица",
+    "city": "Заволжск",
+    "regionId": "RU-IVA",
+    "coordinates": [
+      57.433286,
+      42.11053
+    ],
+    "distanceKm": 5.7,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-198435321",
+    "name": "Роснефть АЗС №4",
+    "brand": "Роснефть",
+    "address": "г. Заволжск, улица Ивана Виноградова, 7/1",
+    "city": "Заволжск",
+    "regionId": "RU-IVA",
+    "coordinates": [
+      57.4328403,
+      42.1205274
+    ],
+    "distanceKm": 5.7,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-198474829",
+    "name": "Роснефть АЗС №10",
+    "brand": "Роснефть",
+    "address": "г. Заволжск, Р71",
+    "city": "Заволжск",
+    "regionId": "RU-IVA",
+    "coordinates": [
+      57.4291396,
+      42.0808965
+    ],
+    "distanceKm": 6.8,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-198455958",
+    "name": "Газпромнефть АЗС №1",
+    "brand": "Газпромнефть",
+    "address": "г. Комсомольск, улица Колганова",
+    "city": "Комсомольск",
+    "regionId": "RU-IVA",
+    "coordinates": [
+      57.0351393,
+      40.3711399
+    ],
+    "distanceKm": 0.8,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-196868953",
+    "name": "Роснефть АЗС №2",
+    "brand": "Роснефть",
+    "address": "г. Юрьевец, 24К-108",
+    "city": "Юрьевец",
+    "regionId": "RU-IVA",
+    "coordinates": [
+      57.2998257,
+      43.0915783
+    ],
+    "distanceKm": 1.9,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-198372766",
+    "name": "ОПТИ АЗС №1",
+    "brand": "ОПТИ",
+    "address": "г. Юрьевец, 24К-108",
+    "city": "Юрьевец",
+    "regionId": "RU-IVA",
+    "coordinates": [
+      57.2919921,
+      43.088781
+    ],
+    "distanceKm": 2.8,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-197249202",
+    "name": "Роснефть АЗС №1",
+    "brand": "Роснефть",
+    "address": "г. Пучеж, Революционная улица, 26",
+    "city": "Пучеж",
+    "regionId": "RU-IVA",
+    "coordinates": [
+      56.9878448,
+      43.1695131
+    ],
+    "distanceKm": 0.5,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-198532981",
+    "name": "Газпромнефть АЗС №1",
+    "brand": "Газпромнефть",
+    "address": "г. Гаврилов Посад, Базарная площадь",
+    "city": "Гаврилов Посад",
+    "regionId": "RU-IVA",
+    "coordinates": [
+      56.5650712,
+      40.1165177
+    ],
+    "distanceKm": 0.2,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-198757569",
+    "name": "Роснефть АЗС №1",
+    "brand": "Роснефть",
+    "address": "г. Плёс, улица Корнилова",
+    "city": "Плёс",
+    "regionId": "RU-IVA",
+    "coordinates": [
+      57.4492011,
+      41.4966587
+    ],
+    "distanceKm": 0.2,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-198544961",
+    "name": "Роснефть АЗС №2",
+    "brand": "Роснефть",
+    "address": "г. Плёс, улица Луначарского",
+    "city": "Плёс",
+    "regionId": "RU-IVA",
+    "coordinates": [
+      57.4575491,
+      41.5395933
+    ],
+    "distanceKm": 2.5,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  }
+]

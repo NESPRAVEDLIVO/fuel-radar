@@ -1,0 +1,834 @@
+[
+  {
+    "id": "osm-570709558",
+    "name": "Лукойл АЗС №09184",
+    "brand": "Лукойл",
+    "address": "г. Черкесск, улица Ставропольская",
+    "city": "Черкесск",
+    "regionId": "RU-KC",
+    "coordinates": [
+      44.2154736,
+      42.0358215
+    ],
+    "distanceKm": 0.7,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-293636500",
+    "name": "Лукойл АЗС №09117",
+    "brand": "Лукойл",
+    "address": "г. Черкесск, улица Доватора",
+    "city": "Черкесск",
+    "regionId": "RU-KC",
+    "coordinates": [
+      44.2050684,
+      42.0592635
+    ],
+    "distanceKm": 1.5,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-11062107499",
+    "name": "Роснефть АЗС №7",
+    "brand": "Роснефть",
+    "address": "г. Черкесск, улица Победы",
+    "city": "Черкесск",
+    "regionId": "RU-KC",
+    "coordinates": [
+      44.2174899,
+      42.0251165
+    ],
+    "distanceKm": 1.6,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-1033566569",
+    "name": "Лукойл АЗС №09114",
+    "brand": "Лукойл",
+    "address": "г. Черкесск, 91Н-052",
+    "city": "Черкесск",
+    "regionId": "RU-KC",
+    "coordinates": [
+      44.2181345,
+      42.0191776
+    ],
+    "distanceKm": 2.1,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-150340132",
+    "name": "Роснефть АЗС №26",
+    "brand": "Роснефть",
+    "address": "г. Черкесск, Октябрьская улица",
+    "city": "Черкесск",
+    "regionId": "RU-KC",
+    "coordinates": [
+      44.1966745,
+      42.0550316
+    ],
+    "distanceKm": 2.1,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-1103404611",
+    "name": "Башнефть АЗС №28",
+    "brand": "Башнефть",
+    "address": "г. Черкесск, улица Доватора, 94",
+    "city": "Черкесск",
+    "regionId": "RU-KC",
+    "coordinates": [
+      44.2025764,
+      42.0655553
+    ],
+    "distanceKm": 2.1,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-3250604363",
+    "name": "Лукойл АЗС №10",
+    "brand": "Лукойл",
+    "address": "г. Черкесск, Кавказская улица, 74А",
+    "city": "Черкесск",
+    "regionId": "RU-KC",
+    "coordinates": [
+      44.231387,
+      42.0584055
+    ],
+    "distanceKm": 2.2,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-6925825464",
+    "name": "Роснефть АЗС №6",
+    "brand": "Роснефть",
+    "address": "г. Черкесск, АЗС №6",
+    "city": "Черкесск",
+    "regionId": "RU-KC",
+    "coordinates": [
+      44.2181523,
+      42.0156787
+    ],
+    "distanceKm": 2.3,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-5990045887",
+    "name": "Роснефть АЗС №9",
+    "brand": "Роснефть",
+    "address": "г. Черкесск, Октябрьская улица",
+    "city": "Черкесск",
+    "regionId": "RU-KC",
+    "coordinates": [
+      44.1939725,
+      42.0493994
+    ],
+    "distanceKm": 2.3,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-293082358",
+    "name": "Лукойл АЗС №09185",
+    "brand": "Лукойл",
+    "address": "г. Черкесск, Октябрьская улица, 87",
+    "city": "Черкесск",
+    "regionId": "RU-KC",
+    "coordinates": [
+      44.2292355,
+      42.063759
+    ],
+    "distanceKm": 2.3,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-966623901",
+    "name": "Роснефть АЗС №3",
+    "brand": "Роснефть",
+    "address": "г. Черкесск, Октябрьская улица",
+    "city": "Черкесск",
+    "regionId": "RU-KC",
+    "coordinates": [
+      44.1915316,
+      42.036665
+    ],
+    "distanceKm": 2.6,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-385047723",
+    "name": "Роснефть АЗС №14",
+    "brand": "Роснефть",
+    "address": "г. Черкесск, Шоссейная улица",
+    "city": "Черкесск",
+    "regionId": "RU-KC",
+    "coordinates": [
+      44.2188695,
+      42.0762355
+    ],
+    "distanceKm": 2.6,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-1238288742",
+    "name": "Роснефть АЗС №8",
+    "brand": "Роснефть",
+    "address": "г. Черкесск, Международная улица",
+    "city": "Черкесск",
+    "regionId": "RU-KC",
+    "coordinates": [
+      44.2382164,
+      42.0442924
+    ],
+    "distanceKm": 2.7,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-315346827",
+    "name": "Роснефть АЗС №22",
+    "brand": "Роснефть",
+    "address": "г. Черкесск, АЗС №22",
+    "city": "Черкесск",
+    "regionId": "RU-KC",
+    "coordinates": [
+      44.190606,
+      42.0338877
+    ],
+    "distanceKm": 2.7,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-966624004",
+    "name": "Роснефть АЗС №2",
+    "brand": "Роснефть",
+    "address": "г. Черкесск, АЗС №2",
+    "city": "Черкесск",
+    "regionId": "RU-KC",
+    "coordinates": [
+      44.1895394,
+      42.0341594
+    ],
+    "distanceKm": 2.8,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-6015024187",
+    "name": "Роснефть АЗС №11",
+    "brand": "Роснефть",
+    "address": "г. Черкесск, Привокзальная улица",
+    "city": "Черкесск",
+    "regionId": "RU-KC",
+    "coordinates": [
+      44.2306708,
+      42.0697837
+    ],
+    "distanceKm": 2.8,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-385047724",
+    "name": "Роснефть АЗС №15",
+    "brand": "Роснефть",
+    "address": "г. Черкесск, Шоссейная улица",
+    "city": "Черкесск",
+    "regionId": "RU-KC",
+    "coordinates": [
+      44.222246,
+      42.0802255
+    ],
+    "distanceKm": 3,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-1012131247",
+    "name": "Роснефть АЗС №13",
+    "brand": "Роснефть",
+    "address": "г. Черкесск, АЗС №13",
+    "city": "Черкесск",
+    "regionId": "RU-KC",
+    "coordinates": [
+      44.2364404,
+      42.067923
+    ],
+    "distanceKm": 3.1,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-970045337",
+    "name": "Роснефть АЗС №12",
+    "brand": "Роснефть",
+    "address": "г. Черкесск, АЗС №12",
+    "city": "Черкесск",
+    "regionId": "RU-KC",
+    "coordinates": [
+      44.2393914,
+      42.0619769
+    ],
+    "distanceKm": 3.2,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-11428896229",
+    "name": "Роснефть АЗС №4",
+    "brand": "Роснефть",
+    "address": "г. Черкесск, АЗС №4",
+    "city": "Черкесск",
+    "regionId": "RU-KC",
+    "coordinates": [
+      44.2190483,
+      42.0014083
+    ],
+    "distanceKm": 3.5,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-150680293",
+    "name": "Роснефть АЗС №21",
+    "brand": "Роснефть",
+    "address": "г. Черкесск, АЗС №21",
+    "city": "Черкесск",
+    "regionId": "RU-KC",
+    "coordinates": [
+      44.1830971,
+      42.0330347
+    ],
+    "distanceKm": 3.5,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-968805637",
+    "name": "Роснефть АЗС №16",
+    "brand": "Роснефть",
+    "address": "г. Черкесск, АЗС №16",
+    "city": "Черкесск",
+    "regionId": "RU-KC",
+    "coordinates": [
+      44.2322044,
+      42.0847409
+    ],
+    "distanceKm": 3.8,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-292802508",
+    "name": "Роснефть АЗС №30",
+    "brand": "Роснефть",
+    "address": "г. Черкесск, АЗС №30",
+    "city": "Черкесск",
+    "regionId": "RU-KC",
+    "coordinates": [
+      44.2486743,
+      42.050432
+    ],
+    "distanceKm": 3.9,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-293637713",
+    "name": "Лукойл АЗС №09094",
+    "brand": "Лукойл",
+    "address": "г. Черкесск, АЗС №09094",
+    "city": "Черкесск",
+    "regionId": "RU-KC",
+    "coordinates": [
+      44.2489983,
+      42.056284
+    ],
+    "distanceKm": 4,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-385047726",
+    "name": "Роснефть АЗС №17",
+    "brand": "Роснефть",
+    "address": "г. Черкесск, АЗС №17",
+    "city": "Черкесск",
+    "regionId": "RU-KC",
+    "coordinates": [
+      44.2417516,
+      42.0852164
+    ],
+    "distanceKm": 4.5,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-1240786901",
+    "name": "Роснефть АЗС №25",
+    "brand": "Роснефть",
+    "address": "г. Черкесск, АЗС №25",
+    "city": "Черкесск",
+    "regionId": "RU-KC",
+    "coordinates": [
+      44.253941,
+      42.0472741
+    ],
+    "distanceKm": 4.5,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-385047727",
+    "name": "Роснефть АЗС №18",
+    "brand": "Роснефть",
+    "address": "г. Черкесск, АЗС №18",
+    "city": "Черкесск",
+    "regionId": "RU-KC",
+    "coordinates": [
+      44.24679,
+      42.087202
+    ],
+    "distanceKm": 5,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-330399872",
+    "name": "Роснефть АЗС №33",
+    "brand": "Роснефть",
+    "address": "г. Черкесск, АЗС №33",
+    "city": "Черкесск",
+    "regionId": "RU-KC",
+    "coordinates": [
+      44.2550569,
+      42.0692849
+    ],
+    "distanceKm": 5,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-1549619814",
+    "name": "Роснефть АЗС №24",
+    "brand": "Роснефть",
+    "address": "г. Черкесск, АЗС №24",
+    "city": "Черкесск",
+    "regionId": "RU-KC",
+    "coordinates": [
+      44.2558241,
+      42.0167479
+    ],
+    "distanceKm": 5.2,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-968077367",
+    "name": "Роснефть АЗС №19",
+    "brand": "Роснефть",
+    "address": "г. Черкесск, АЗС №19",
+    "city": "Черкесск",
+    "regionId": "RU-KC",
+    "coordinates": [
+      44.2519827,
+      42.0847528
+    ],
+    "distanceKm": 5.3,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-987901144",
+    "name": "Башнефть АЗС №20",
+    "brand": "Башнефть",
+    "address": "г. Черкесск, АЗС №20",
+    "city": "Черкесск",
+    "regionId": "RU-KC",
+    "coordinates": [
+      44.2510147,
+      42.0877884
+    ],
+    "distanceKm": 5.4,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-966638538",
+    "name": "Роснефть АЗС №1",
+    "brand": "Роснефть",
+    "address": "г. Черкесск, АЗС №1",
+    "city": "Черкесск",
+    "regionId": "RU-KC",
+    "coordinates": [
+      44.1649026,
+      42.0245234
+    ],
+    "distanceKm": 5.7,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-330399868",
+    "name": "Роснефть АЗС №32",
+    "brand": "Роснефть",
+    "address": "г. Черкесск, АЗС №32",
+    "city": "Черкесск",
+    "regionId": "RU-KC",
+    "coordinates": [
+      44.2640319,
+      42.0574272
+    ],
+    "distanceKm": 5.7,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-1010784593",
+    "name": "Роснефть АЗС №3",
+    "brand": "Роснефть",
+    "address": "г. Усть-Джегута, Курортная улица, 196",
+    "city": "Усть-Джегута",
+    "regionId": "RU-KC",
+    "coordinates": [
+      44.0837643,
+      41.9760829
+    ],
+    "distanceKm": 0.4,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-6797141566",
+    "name": "Роснефть АЗС №5",
+    "brand": "Роснефть",
+    "address": "г. Усть-Джегута, Курортная улица",
+    "city": "Усть-Джегута",
+    "regionId": "RU-KC",
+    "coordinates": [
+      44.0913529,
+      41.9804744
+    ],
+    "distanceKm": 0.9,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-1010784597",
+    "name": "Роснефть АЗС №4",
+    "brand": "Роснефть",
+    "address": "г. Усть-Джегута, Железнодорожная улица",
+    "city": "Усть-Джегута",
+    "regionId": "RU-KC",
+    "coordinates": [
+      44.0948919,
+      41.9811469
+    ],
+    "distanceKm": 1.2,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-428780151",
+    "name": "Роснефть АЗС №8",
+    "brand": "Роснефть",
+    "address": "г. Усть-Джегута, Железнодорожная улица, 146",
+    "city": "Усть-Джегута",
+    "regionId": "RU-KC",
+    "coordinates": [
+      44.07601,
+      41.9791728
+    ],
+    "distanceKm": 1.3,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-6797010108",
+    "name": "Роснефть АЗС №2",
+    "brand": "Роснефть",
+    "address": "г. Усть-Джегута, Курортная улица",
+    "city": "Усть-Джегута",
+    "regionId": "RU-KC",
+    "coordinates": [
+      44.0723145,
+      41.9702162
+    ],
+    "distanceKm": 1.5,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-385047731",
+    "name": "Роснефть АЗС №1",
+    "brand": "Роснефть",
+    "address": "г. Усть-Джегута, Мостовая улица",
+    "city": "Усть-Джегута",
+    "regionId": "RU-KC",
+    "coordinates": [
+      44.0685303,
+      41.9691643
+    ],
+    "distanceKm": 2,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-966623989",
+    "name": "Роснефть АЗС №6",
+    "brand": "Роснефть",
+    "address": "г. Усть-Джегута, Курортная улица, 396А",
+    "city": "Усть-Джегута",
+    "regionId": "RU-KC",
+    "coordinates": [
+      44.1116553,
+      41.9901465
+    ],
+    "distanceKm": 3.2,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-416785943",
+    "name": "Роснефть АЗС №7",
+    "brand": "Роснефть",
+    "address": "г. Усть-Джегута, Курортная улица, 373А",
+    "city": "Усть-Джегута",
+    "regionId": "RU-KC",
+    "coordinates": [
+      44.0550911,
+      41.9676377
+    ],
+    "distanceKm": 3.5,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-968037566",
+    "name": "Роснефть АЗС №2",
+    "brand": "Роснефть",
+    "address": "г. Карачаевск, улица Чкалова",
+    "city": "Карачаевск",
+    "regionId": "RU-KC",
+    "coordinates": [
+      43.7576075,
+      41.9106119
+    ],
+    "distanceKm": 1.3,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-385047742",
+    "name": "Роснефть АЗС №3",
+    "brand": "Роснефть",
+    "address": "г. Карачаевск, улица Крымшамхалова",
+    "city": "Карачаевск",
+    "regionId": "RU-KC",
+    "coordinates": [
+      43.7812611,
+      41.9117481
+    ],
+    "distanceKm": 1.3,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-385047741",
+    "name": "Роснефть АЗС №6",
+    "brand": "Роснефть",
+    "address": "г. Карачаевск, улица Крымшамхалова",
+    "city": "Карачаевск",
+    "regionId": "RU-KC",
+    "coordinates": [
+      43.7826022,
+      41.9118758
+    ],
+    "distanceKm": 1.4,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-4345684699",
+    "name": "Роснефть АЗС №1",
+    "brand": "Роснефть",
+    "address": "г. Карачаевск, улица Ленина",
+    "city": "Карачаевск",
+    "regionId": "RU-KC",
+    "coordinates": [
+      43.7626614,
+      41.8950255
+    ],
+    "distanceKm": 1.5,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-385047740",
+    "name": "Роснефть АЗС №5",
+    "brand": "Роснефть",
+    "address": "г. Карачаевск, улица Крымшамхалова",
+    "city": "Карачаевск",
+    "regionId": "RU-KC",
+    "coordinates": [
+      43.7834569,
+      41.9119093
+    ],
+    "distanceKm": 1.5,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-385047739",
+    "name": "Роснефть АЗС №4",
+    "brand": "Роснефть",
+    "address": "г. Карачаевск, улица Крымшамхалова",
+    "city": "Карачаевск",
+    "regionId": "RU-KC",
+    "coordinates": [
+      43.7858212,
+      41.9115655
+    ],
+    "distanceKm": 1.8,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-539837454",
+    "name": "Лукойл АЗС №09197",
+    "brand": "Лукойл",
+    "address": "г. Карачаевск, улица Крымшамхалова, 21А",
+    "city": "Карачаевск",
+    "regionId": "RU-KC",
+    "coordinates": [
+      43.7867528,
+      41.9115017
+    ],
+    "distanceKm": 1.9,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-4338762189",
+    "name": "Роснефть АЗС №7",
+    "brand": "Роснефть",
+    "address": "г. Карачаевск, АЗС №7",
+    "city": "Карачаевск",
+    "regionId": "RU-KC",
+    "coordinates": [
+      43.7930664,
+      41.9132353
+    ],
+    "distanceKm": 2.6,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-968062696",
+    "name": "Роснефть АЗС №2",
+    "brand": "Роснефть",
+    "address": "г. Теберда, Карачаевская улица",
+    "city": "Теберда",
+    "regionId": "RU-KC",
+    "coordinates": [
+      43.4477534,
+      41.7409037
+    ],
+    "distanceKm": 0.3,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-968065525",
+    "name": "Башнефть АЗС №1",
+    "brand": "Башнефть",
+    "address": "г. Теберда, улица Кирова",
+    "city": "Теберда",
+    "regionId": "RU-KC",
+    "coordinates": [
+      43.4272382,
+      41.74174
+    ],
+    "distanceKm": 2.5,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-968062707",
+    "name": "Роснефть АЗС №3",
+    "brand": "Роснефть",
+    "address": "г. Теберда, Карачаевская улица",
+    "city": "Теберда",
+    "regionId": "RU-KC",
+    "coordinates": [
+      43.4768204,
+      41.7419117
+    ],
+    "distanceKm": 3,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  }
+]

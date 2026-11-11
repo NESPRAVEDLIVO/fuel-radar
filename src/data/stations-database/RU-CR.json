@@ -1,0 +1,2962 @@
+[
+  {
+    "id": "nom-204437313",
+    "name": "ATAN АЗС №6",
+    "brand": "ATAN",
+    "address": "г. Симферополь, Караимская улица, 25Б",
+    "city": "Симферополь",
+    "regionId": "RU-CR",
+    "coordinates": [
+      44.9411258,
+      34.0975127
+    ],
+    "distanceKm": 0.9,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-204438014",
+    "name": "ТЭС АЗС №27",
+    "brand": "ТЭС",
+    "address": "г. Симферополь, улица Воровского, 19А",
+    "city": "Симферополь",
+    "regionId": "RU-CR",
+    "coordinates": [
+      44.9490016,
+      34.1154158
+    ],
+    "distanceKm": 0.9,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-204436718",
+    "name": "ATAN АЗС №41",
+    "brand": "ATAN",
+    "address": "г. Симферополь, улица Толстого",
+    "city": "Симферополь",
+    "regionId": "RU-CR",
+    "coordinates": [
+      44.9604749,
+      34.0990932
+    ],
+    "distanceKm": 1.4,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-204451398",
+    "name": "ATAN АЗС №21",
+    "brand": "ATAN",
+    "address": "г. Симферополь, Объездная улица, 11",
+    "city": "Симферополь",
+    "regionId": "RU-CR",
+    "coordinates": [
+      44.9420459,
+      34.0875267
+    ],
+    "distanceKm": 1.5,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-204447578",
+    "name": "ATAN АЗС №23",
+    "brand": "ATAN",
+    "address": "г. Симферополь, Киевская улица",
+    "city": "Симферополь",
+    "regionId": "RU-CR",
+    "coordinates": [
+      44.9681619,
+      34.1020814
+    ],
+    "distanceKm": 2.2,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-207906963",
+    "name": "ТЭС АЗС №49",
+    "brand": "ТЭС",
+    "address": "г. Симферополь, Севастопольская улица",
+    "city": "Симферополь",
+    "regionId": "RU-CR",
+    "coordinates": [
+      44.9307735,
+      34.086575
+    ],
+    "distanceKm": 2.4,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-204445231",
+    "name": "ATAN АЗС №42",
+    "brand": "ATAN",
+    "address": "г. Симферополь, Луговая улица",
+    "city": "Симферополь",
+    "regionId": "RU-CR",
+    "coordinates": [
+      44.9648539,
+      34.1261221
+    ],
+    "distanceKm": 2.5,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-204435840",
+    "name": "ATAN АЗС №31",
+    "brand": "ATAN",
+    "address": "г. Симферополь, Балаклавская улица",
+    "city": "Симферополь",
+    "regionId": "RU-CR",
+    "coordinates": [
+      44.9233723,
+      34.1021796
+    ],
+    "distanceKm": 2.7,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-206097180",
+    "name": "ATAN АЗС №16",
+    "brand": "ATAN",
+    "address": "г. Симферополь, улица Генерала Васильева, 36",
+    "city": "Симферополь",
+    "regionId": "RU-CR",
+    "coordinates": [
+      44.9336146,
+      34.0729577
+    ],
+    "distanceKm": 2.9,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-207905673",
+    "name": "ТЭС АЗС №17",
+    "brand": "ТЭС",
+    "address": "г. Симферополь, Русская улица",
+    "city": "Симферополь",
+    "regionId": "RU-CR",
+    "coordinates": [
+      44.9222192,
+      34.0953767
+    ],
+    "distanceKm": 3,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-206097164",
+    "name": "ATAN АЗС №26",
+    "brand": "ATAN",
+    "address": "г. Симферополь, улица Генерала Васильева, 43А",
+    "city": "Симферополь",
+    "regionId": "RU-CR",
+    "coordinates": [
+      44.9320973,
+      34.071994
+    ],
+    "distanceKm": 3.1,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-204453432",
+    "name": "Formula АЗС №2",
+    "brand": "Formula",
+    "address": "г. Симферополь, проспект Вернадского",
+    "city": "Симферополь",
+    "regionId": "RU-CR",
+    "coordinates": [
+      44.9314928,
+      34.1367792
+    ],
+    "distanceKm": 3.2,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-204450907",
+    "name": "ATAN АЗС №8",
+    "brand": "ATAN",
+    "address": "г. Симферополь, 35К-023",
+    "city": "Симферополь",
+    "regionId": "RU-CR",
+    "coordinates": [
+      44.9315815,
+      34.1369295
+    ],
+    "distanceKm": 3.2,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-204426009",
+    "name": "ATAN АЗС №15",
+    "brand": "ATAN",
+    "address": "г. Симферополь, Зеркальный проезд",
+    "city": "Симферополь",
+    "regionId": "RU-CR",
+    "coordinates": [
+      44.9244021,
+      34.0819346
+    ],
+    "distanceKm": 3.2,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-206959895",
+    "name": "ATAN АЗС №24",
+    "brand": "ATAN",
+    "address": "г. Симферополь, Кечкеметская улица, 184Б",
+    "city": "Симферополь",
+    "regionId": "RU-CR",
+    "coordinates": [
+      44.9743078,
+      34.1276576
+    ],
+    "distanceKm": 3.5,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-207909123",
+    "name": "ТЭС АЗС №30",
+    "brand": "ТЭС",
+    "address": "г. Симферополь, улица Героев Сталинграда, 65",
+    "city": "Симферополь",
+    "regionId": "RU-CR",
+    "coordinates": [
+      44.9377313,
+      34.0619109
+    ],
+    "distanceKm": 3.5,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-207919499",
+    "name": "ATAN АЗС №32",
+    "brand": "ATAN",
+    "address": "г. Симферополь, улица Крылова, 147",
+    "city": "Симферополь",
+    "regionId": "RU-CR",
+    "coordinates": [
+      44.9175284,
+      34.1162433
+    ],
+    "distanceKm": 3.5,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-204441695",
+    "name": "ТЭС АЗС №45",
+    "brand": "ТЭС",
+    "address": "г. Симферополь, Ялтинское шоссе, 167",
+    "city": "Симферополь",
+    "regionId": "RU-CR",
+    "coordinates": [
+      44.9258606,
+      34.1383225
+    ],
+    "distanceKm": 3.6,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-204458060",
+    "name": "ATAN АЗС №29",
+    "brand": "ATAN",
+    "address": "г. Симферополь, улица Беспалова",
+    "city": "Симферополь",
+    "regionId": "RU-CR",
+    "coordinates": [
+      44.9257739,
+      34.1383953
+    ],
+    "distanceKm": 3.7,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-206103104",
+    "name": "ATAN АЗС №46",
+    "brand": "ATAN",
+    "address": "г. Симферополь, 35К-023",
+    "city": "Симферополь",
+    "regionId": "RU-CR",
+    "coordinates": [
+      44.970885,
+      34.1389764
+    ],
+    "distanceKm": 3.7,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-204439743",
+    "name": "ATAN АЗС №18",
+    "brand": "ATAN",
+    "address": "г. Симферополь, Евпаторийское шоссе, 20",
+    "city": "Симферополь",
+    "regionId": "RU-CR",
+    "coordinates": [
+      44.9771775,
+      34.0753625
+    ],
+    "distanceKm": 4,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-213565877",
+    "name": "ATAN АЗС №48",
+    "brand": "ATAN",
+    "address": "г. Симферополь, проспект Победы",
+    "city": "Симферополь",
+    "regionId": "RU-CR",
+    "coordinates": [
+      44.9757165,
+      34.1370526
+    ],
+    "distanceKm": 4,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-204716284",
+    "name": "ТЭС АЗС №20",
+    "brand": "ТЭС",
+    "address": "г. Симферополь, улица Куйбышева, 227",
+    "city": "Симферополь",
+    "regionId": "RU-CR",
+    "coordinates": [
+      44.9852032,
+      34.1043967
+    ],
+    "distanceKm": 4.1,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-204430877",
+    "name": "ATAN АЗС №12",
+    "brand": "ATAN",
+    "address": "г. Симферополь, Киевская улица",
+    "city": "Симферополь",
+    "regionId": "RU-CR",
+    "coordinates": [
+      44.9834626,
+      34.0868988
+    ],
+    "distanceKm": 4.2,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-204432340",
+    "name": "ТЭС АЗС №22",
+    "brand": "ТЭС",
+    "address": "г. Симферополь, Киевская улица, 156",
+    "city": "Симферополь",
+    "regionId": "RU-CR",
+    "coordinates": [
+      44.983752,
+      34.0844092
+    ],
+    "distanceKm": 4.3,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-207939239",
+    "name": "ATAN АЗС №25",
+    "brand": "ATAN",
+    "address": "г. Симферополь, 35К-023",
+    "city": "Симферополь",
+    "regionId": "RU-CR",
+    "coordinates": [
+      44.9811431,
+      34.1316475
+    ],
+    "distanceKm": 4.3,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-206946881",
+    "name": "ATAN АЗС №3",
+    "brand": "ATAN",
+    "address": "г. Симферополь, Улица Николая Багрова",
+    "city": "Симферополь",
+    "regionId": "RU-CR",
+    "coordinates": [
+      44.9895218,
+      34.0974616
+    ],
+    "distanceKm": 4.6,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-207317868",
+    "name": "ATAN АЗС №34",
+    "brand": "ATAN",
+    "address": "г. Симферополь, 35К-023",
+    "city": "Симферополь",
+    "regionId": "RU-CR",
+    "coordinates": [
+      44.9881746,
+      34.1194234
+    ],
+    "distanceKm": 4.6,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-207912632",
+    "name": "ТЭС АЗС №1",
+    "brand": "ТЭС",
+    "address": "г. Симферополь, Киевская улица, 191",
+    "city": "Симферополь",
+    "regionId": "RU-CR",
+    "coordinates": [
+      44.9881755,
+      34.0872025
+    ],
+    "distanceKm": 4.7,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-213555898",
+    "name": "ATAN АЗС №33",
+    "brand": "ATAN",
+    "address": "г. Симферополь, 35К-023",
+    "city": "Симферополь",
+    "regionId": "RU-CR",
+    "coordinates": [
+      44.9888408,
+      34.0864659
+    ],
+    "distanceKm": 4.7,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-207938396",
+    "name": "ATAN АЗС №36",
+    "brand": "ATAN",
+    "address": "г. Симферополь, Кубанский переулок",
+    "city": "Симферополь",
+    "regionId": "RU-CR",
+    "coordinates": [
+      44.9729894,
+      34.1528475
+    ],
+    "distanceKm": 4.7,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-213552739",
+    "name": "ТЭС АЗС №39",
+    "brand": "ТЭС",
+    "address": "г. Симферополь, Ровный переулок",
+    "city": "Симферополь",
+    "regionId": "RU-CR",
+    "coordinates": [
+      44.9372465,
+      34.047061
+    ],
+    "distanceKm": 4.7,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-204433143",
+    "name": "Татнефть АЗС №44",
+    "brand": "Татнефть",
+    "address": "г. Симферополь, 35К-023",
+    "city": "Симферополь",
+    "regionId": "RU-CR",
+    "coordinates": [
+      44.9903023,
+      34.1065794
+    ],
+    "distanceKm": 4.7,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-204441333",
+    "name": "Formula АЗС №5",
+    "brand": "Formula",
+    "address": "г. Симферополь, 35А-002;М-18",
+    "city": "Симферополь",
+    "regionId": "RU-CR",
+    "coordinates": [
+      44.9883337,
+      34.0809828
+    ],
+    "distanceKm": 4.8,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-213550809",
+    "name": "ATAN АЗС №13",
+    "brand": "ATAN",
+    "address": "г. Симферополь, Севастопольская улица",
+    "city": "Симферополь",
+    "regionId": "RU-CR",
+    "coordinates": [
+      44.9104961,
+      34.0656877
+    ],
+    "distanceKm": 5.2,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-206104988",
+    "name": "ATAN АЗС №43",
+    "brand": "ATAN",
+    "address": "г. Симферополь, Джерельная улица",
+    "city": "Симферополь",
+    "regionId": "RU-CR",
+    "coordinates": [
+      44.9141114,
+      34.1511081
+    ],
+    "distanceKm": 5.3,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-204442921",
+    "name": "ATAN АЗС №14",
+    "brand": "ATAN",
+    "address": "г. Симферополь, Севастопольская улица, 260",
+    "city": "Симферополь",
+    "regionId": "RU-CR",
+    "coordinates": [
+      44.9078186,
+      34.0634274
+    ],
+    "distanceKm": 5.5,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-204456197",
+    "name": "ATAN АЗС №38",
+    "brand": "ATAN",
+    "address": "г. Симферополь, проспект Победы, 279",
+    "city": "Симферополь",
+    "regionId": "RU-CR",
+    "coordinates": [
+      44.9856796,
+      34.1536473
+    ],
+    "distanceKm": 5.7,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-204436061",
+    "name": "ТЭС АЗС №9",
+    "brand": "ТЭС",
+    "address": "г. Симферополь, Севастопольская улица, 261",
+    "city": "Симферополь",
+    "regionId": "RU-CR",
+    "coordinates": [
+      44.905486,
+      34.0596111
+    ],
+    "distanceKm": 5.9,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-204454550",
+    "name": "ATAN АЗС №28",
+    "brand": "ATAN",
+    "address": "г. Симферополь, 35А-002;М-18",
+    "city": "Симферополь",
+    "regionId": "RU-CR",
+    "coordinates": [
+      44.8922905,
+      34.184143
+    ],
+    "distanceKm": 8.8,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-204318974",
+    "name": "ATAN АЗС №10",
+    "brand": "ATAN",
+    "address": "г. Симферополь, «Таврида»",
+    "city": "Симферополь",
+    "regionId": "RU-CR",
+    "coordinates": [
+      45.0159254,
+      34.1645394
+    ],
+    "distanceKm": 8.9,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-207197416",
+    "name": "ATAN АЗС №11",
+    "brand": "ATAN",
+    "address": "г. Симферополь, «Таврида»",
+    "city": "Симферополь",
+    "regionId": "RU-CR",
+    "coordinates": [
+      45.0152344,
+      34.1688605
+    ],
+    "distanceKm": 9,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-431604968",
+    "name": "ATAN АЗС №40",
+    "brand": "ATAN",
+    "address": "г. Симферополь, 35Р-001",
+    "city": "Симферополь",
+    "regionId": "RU-CR",
+    "coordinates": [
+      44.8731218,
+      34.0338391
+    ],
+    "distanceKm": 10,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-204441217",
+    "name": "ТЭС АЗС №47",
+    "brand": "ТЭС",
+    "address": "г. Симферополь, «Таврида»",
+    "city": "Симферополь",
+    "regionId": "RU-CR",
+    "coordinates": [
+      44.8857502,
+      34.0131201
+    ],
+    "distanceKm": 10,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-204333490",
+    "name": "ATAN АЗС №37",
+    "brand": "ATAN",
+    "address": "г. Симферополь, Мальченко улица",
+    "city": "Симферополь",
+    "regionId": "RU-CR",
+    "coordinates": [
+      45.0175431,
+      34.0012801
+    ],
+    "distanceKm": 11.2,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-205479559",
+    "name": "ATAN АЗС №2",
+    "brand": "ATAN",
+    "address": "г. Керчь, Камыш-Бурунское шоссе",
+    "city": "Керчь",
+    "regionId": "RU-CR",
+    "coordinates": [
+      45.3407027,
+      36.4583914
+    ],
+    "distanceKm": 0.8,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-205947675",
+    "name": "ТЭС АЗС №8",
+    "brand": "ТЭС",
+    "address": "г. Керчь, улица Свердлова, 49В",
+    "city": "Керчь",
+    "regionId": "RU-CR",
+    "coordinates": [
+      45.3384549,
+      36.457222
+    ],
+    "distanceKm": 0.8,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-205704376",
+    "name": "ATAN АЗС №18",
+    "brand": "ATAN",
+    "address": "г. Керчь, шоссе Героев Сталинграда",
+    "city": "Керчь",
+    "regionId": "RU-CR",
+    "coordinates": [
+      45.3336066,
+      36.4545502
+    ],
+    "distanceKm": 1.2,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-203729907",
+    "name": "ТЭС АЗС №3",
+    "brand": "ТЭС",
+    "address": "г. Керчь, улица Маршала Ерёменко",
+    "city": "Керчь",
+    "regionId": "RU-CR",
+    "coordinates": [
+      45.3621639,
+      36.4717852
+    ],
+    "distanceKm": 2.6,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-205770772",
+    "name": "ATAN АЗС №15",
+    "brand": "ATAN",
+    "address": "г. Керчь, шоссе Героев Сталинграда, 1",
+    "city": "Керчь",
+    "regionId": "RU-CR",
+    "coordinates": [
+      45.3203087,
+      36.4466039
+    ],
+    "distanceKm": 2.6,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-205803472",
+    "name": "ННК АЗС №16",
+    "brand": "ННК",
+    "address": "г. Керчь, улица Чкалова, 158А",
+    "city": "Керчь",
+    "regionId": "RU-CR",
+    "coordinates": [
+      45.3492778,
+      36.437207
+    ],
+    "distanceKm": 2.7,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-205734155",
+    "name": "ATAN АЗС №10",
+    "brand": "ATAN",
+    "address": "г. Керчь, Полевая улица, 4А",
+    "city": "Керчь",
+    "regionId": "RU-CR",
+    "coordinates": [
+      45.3636006,
+      36.4662531
+    ],
+    "distanceKm": 2.8,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-205732267",
+    "name": "ATAN АЗС №11",
+    "brand": "ATAN",
+    "address": "г. Керчь, улица Дмитрия Глухова",
+    "city": "Керчь",
+    "regionId": "RU-CR",
+    "coordinates": [
+      45.362517,
+      36.4579761
+    ],
+    "distanceKm": 2.8,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-205746088",
+    "name": "ATAN АЗС №12",
+    "brand": "ATAN",
+    "address": "г. Керчь, 35А-001;М-17",
+    "city": "Керчь",
+    "regionId": "RU-CR",
+    "coordinates": [
+      45.3476433,
+      36.434076
+    ],
+    "distanceKm": 2.8,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-205775119",
+    "name": "ATAN АЗС №4",
+    "brand": "ATAN",
+    "address": "г. Керчь, улица Шевякова, 10",
+    "city": "Керчь",
+    "regionId": "RU-CR",
+    "coordinates": [
+      45.3650629,
+      36.4756396
+    ],
+    "distanceKm": 3,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-205756282",
+    "name": "ATAN АЗС №9",
+    "brand": "ATAN",
+    "address": "г. Керчь, 35А-001;М-17",
+    "city": "Керчь",
+    "regionId": "RU-CR",
+    "coordinates": [
+      45.3460541,
+      36.4279201
+    ],
+    "distanceKm": 3.2,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-205947902",
+    "name": "ATAN АЗС №1",
+    "brand": "ATAN",
+    "address": "г. Керчь, шоссе Героев Сталинграда",
+    "city": "Керчь",
+    "regionId": "RU-CR",
+    "coordinates": [
+      45.3103549,
+      36.4387197
+    ],
+    "distanceKm": 3.9,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-205753310",
+    "name": "ATAN АЗС №13",
+    "brand": "ATAN",
+    "address": "г. Керчь, шоссе Героев Сталинграда",
+    "city": "Керчь",
+    "regionId": "RU-CR",
+    "coordinates": [
+      45.3078648,
+      36.4361248
+    ],
+    "distanceKm": 4.2,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-205714536",
+    "name": "ATAN АЗС №14",
+    "brand": "ATAN",
+    "address": "г. Керчь, улица Генерала Петрова, 37А",
+    "city": "Керчь",
+    "regionId": "RU-CR",
+    "coordinates": [
+      45.3665007,
+      36.5077801
+    ],
+    "distanceKm": 4.4,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-205794394",
+    "name": "ATAN АЗС №5",
+    "brand": "ATAN",
+    "address": "г. Керчь, 35А-001;М-17",
+    "city": "Керчь",
+    "regionId": "RU-CR",
+    "coordinates": [
+      45.3397564,
+      36.4044171
+    ],
+    "distanceKm": 5,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-205670212",
+    "name": "RedPetrol АЗС №17",
+    "brand": "RedPetrol",
+    "address": "г. Керчь, улица Войкова",
+    "city": "Керчь",
+    "regionId": "RU-CR",
+    "coordinates": [
+      45.355281,
+      36.5373727
+    ],
+    "distanceKm": 5.7,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-205887940",
+    "name": "ATAN АЗС №2",
+    "brand": "ATAN",
+    "address": "г. Евпатория, улица Сытникова",
+    "city": "Евпатория",
+    "regionId": "RU-CR",
+    "coordinates": [
+      45.1967199,
+      33.3474218
+    ],
+    "distanceKm": 0.9,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-206295635",
+    "name": "ATAN АЗС №11",
+    "brand": "ATAN",
+    "address": "г. Евпатория, Интернациональная улица",
+    "city": "Евпатория",
+    "regionId": "RU-CR",
+    "coordinates": [
+      45.2010229,
+      33.3703447
+    ],
+    "distanceKm": 0.9,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-206253819",
+    "name": "ATAN АЗС №14",
+    "brand": "ATAN",
+    "address": "г. Евпатория, улица Чапаева",
+    "city": "Евпатория",
+    "regionId": "RU-CR",
+    "coordinates": [
+      45.2098184,
+      33.3510656
+    ],
+    "distanceKm": 1.2,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-205849320",
+    "name": "ATAN АЗС №18",
+    "brand": "ATAN",
+    "address": "г. Евпатория, 2-й Гвардейской Армии улица",
+    "city": "Евпатория",
+    "regionId": "RU-CR",
+    "coordinates": [
+      45.2112452,
+      33.3634425
+    ],
+    "distanceKm": 1.3,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-205900160",
+    "name": "ATAN АЗС №6",
+    "brand": "ATAN",
+    "address": "г. Евпатория, 2-й Гвардейской Армии улица, 12",
+    "city": "Евпатория",
+    "regionId": "RU-CR",
+    "coordinates": [
+      45.2111034,
+      33.3692816
+    ],
+    "distanceKm": 1.5,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-205721285",
+    "name": "ATAN АЗС №9",
+    "brand": "ATAN",
+    "address": "г. Евпатория, Черноморское шоссе",
+    "city": "Евпатория",
+    "regionId": "RU-CR",
+    "coordinates": [
+      45.2142592,
+      33.3584942
+    ],
+    "distanceKm": 1.6,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-206034450",
+    "name": "ТЭС АЗС №20",
+    "brand": "ТЭС",
+    "address": "г. Евпатория, улица Чапаева",
+    "city": "Евпатория",
+    "regionId": "RU-CR",
+    "coordinates": [
+      45.2093865,
+      33.3421151
+    ],
+    "distanceKm": 1.6,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-205862198",
+    "name": "ATAN АЗС №5",
+    "brand": "ATAN",
+    "address": "г. Евпатория, Велодорожка",
+    "city": "Евпатория",
+    "regionId": "RU-CR",
+    "coordinates": [
+      45.1991015,
+      33.3370932
+    ],
+    "distanceKm": 1.7,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-206226341",
+    "name": "ATAN АЗС №13",
+    "brand": "ATAN",
+    "address": "г. Евпатория, 2-й Гвардейской Армии улица, 10",
+    "city": "Евпатория",
+    "regionId": "RU-CR",
+    "coordinates": [
+      45.2113372,
+      33.3723106
+    ],
+    "distanceKm": 1.7,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-205866305",
+    "name": "ATAN АЗС №12",
+    "brand": "ATAN",
+    "address": "г. Евпатория, Товарная улица",
+    "city": "Евпатория",
+    "regionId": "RU-CR",
+    "coordinates": [
+      45.2160543,
+      33.3611628
+    ],
+    "distanceKm": 1.8,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-206003557",
+    "name": "ATAN АЗС №3",
+    "brand": "ATAN",
+    "address": "г. Евпатория, Эскадронная улица, 25",
+    "city": "Евпатория",
+    "regionId": "RU-CR",
+    "coordinates": [
+      45.2069149,
+      33.3840457
+    ],
+    "distanceKm": 2.2,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-206234013",
+    "name": "ATAN АЗС №7",
+    "brand": "ATAN",
+    "address": "г. Евпатория, Эскадронная улица, 24",
+    "city": "Евпатория",
+    "regionId": "RU-CR",
+    "coordinates": [
+      45.206121,
+      33.3860746
+    ],
+    "distanceKm": 2.3,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-206033493",
+    "name": "ATAN АЗС №8",
+    "brand": "ATAN",
+    "address": "г. Евпатория, Западная улица",
+    "city": "Евпатория",
+    "regionId": "RU-CR",
+    "coordinates": [
+      45.1986166,
+      33.3278299
+    ],
+    "distanceKm": 2.4,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-205764918",
+    "name": "ATAN АЗС №16",
+    "brand": "ATAN",
+    "address": "г. Евпатория, Эскадронная улица",
+    "city": "Евпатория",
+    "regionId": "RU-CR",
+    "coordinates": [
+      45.2114993,
+      33.386616
+    ],
+    "distanceKm": 2.6,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-206308682",
+    "name": "ATAN АЗС №21",
+    "brand": "ATAN",
+    "address": "г. Евпатория, Черноморское шоссе",
+    "city": "Евпатория",
+    "regionId": "RU-CR",
+    "coordinates": [
+      45.22369,
+      33.3506431
+    ],
+    "distanceKm": 2.7,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-206555391",
+    "name": "ATAN АЗС №22",
+    "brand": "ATAN",
+    "address": "г. Евпатория, 35А-004",
+    "city": "Евпатория",
+    "regionId": "RU-CR",
+    "coordinates": [
+      45.2095785,
+      33.3264595
+    ],
+    "distanceKm": 2.7,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-206019045",
+    "name": "ATAN АЗС №4",
+    "brand": "ATAN",
+    "address": "г. Евпатория, Новосёловское шоссе, 4",
+    "city": "Евпатория",
+    "regionId": "RU-CR",
+    "coordinates": [
+      45.2082868,
+      33.3945798
+    ],
+    "distanceKm": 3,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-205676565",
+    "name": "ТЭС АЗС №15",
+    "brand": "ТЭС",
+    "address": "г. Евпатория, улица 51-й Армии",
+    "city": "Евпатория",
+    "regionId": "RU-CR",
+    "coordinates": [
+      45.2282946,
+      33.3596852
+    ],
+    "distanceKm": 3.1,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-206090402",
+    "name": "ATAN АЗС №1",
+    "brand": "ATAN",
+    "address": "г. Евпатория, 35К-004;Р-25",
+    "city": "Евпатория",
+    "regionId": "RU-CR",
+    "coordinates": [
+      45.2094626,
+      33.396343
+    ],
+    "distanceKm": 3.2,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-206086131",
+    "name": "ATAN АЗС №19",
+    "brand": "ATAN",
+    "address": "г. Евпатория, 35К-004;Р-25",
+    "city": "Евпатория",
+    "regionId": "RU-CR",
+    "coordinates": [
+      45.2075969,
+      33.4014958
+    ],
+    "distanceKm": 3.5,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-205915332",
+    "name": "ATAN АЗС №17",
+    "brand": "ATAN",
+    "address": "г. Евпатория, Лесное шоссе",
+    "city": "Евпатория",
+    "regionId": "RU-CR",
+    "coordinates": [
+      45.2328971,
+      33.388831
+    ],
+    "distanceKm": 4.4,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-203558057",
+    "name": "ATAN АЗС №3",
+    "brand": "ATAN",
+    "address": "г. Ялта, Южнобережное шоссе, 44",
+    "city": "Ялта",
+    "regionId": "RU-CR",
+    "coordinates": [
+      44.5006861,
+      34.1451778
+    ],
+    "distanceKm": 0.8,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-205691815",
+    "name": "ATAN АЗС №6",
+    "brand": "ATAN",
+    "address": "г. Ялта, Южнобережное шоссе",
+    "city": "Ялта",
+    "regionId": "RU-CR",
+    "coordinates": [
+      44.5149667,
+      34.1536475
+    ],
+    "distanceKm": 1.7,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-205406771",
+    "name": "ТЭС АЗС №4",
+    "brand": "ТЭС",
+    "address": "г. Ялта, Южнобережное шоссе, 27Б",
+    "city": "Ялта",
+    "regionId": "RU-CR",
+    "coordinates": [
+      44.5150124,
+      34.1621011
+    ],
+    "distanceKm": 1.8,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-205613504",
+    "name": "ATAN АЗС №11",
+    "brand": "ATAN",
+    "address": "г. Ялта, Южнобережное шоссе",
+    "city": "Ялта",
+    "regionId": "RU-CR",
+    "coordinates": [
+      44.5152731,
+      34.1578938
+    ],
+    "distanceKm": 1.8,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-205644053",
+    "name": "Formula АЗС №1",
+    "brand": "Formula",
+    "address": "г. Ялта, Южнобережное шоссе",
+    "city": "Ялта",
+    "regionId": "RU-CR",
+    "coordinates": [
+      44.5157799,
+      34.1609096
+    ],
+    "distanceKm": 1.9,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-205526383",
+    "name": "ATAN АЗС №5",
+    "brand": "ATAN",
+    "address": "г. Ялта, Южнобережное шоссе",
+    "city": "Ялта",
+    "regionId": "RU-CR",
+    "coordinates": [
+      44.5152738,
+      34.1649939
+    ],
+    "distanceKm": 1.9,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-204357229",
+    "name": "ATAN АЗС №8",
+    "brand": "ATAN",
+    "address": "г. Ялта, Южнобережное шоссе, 20",
+    "city": "Ялта",
+    "regionId": "RU-CR",
+    "coordinates": [
+      44.513765,
+      34.1703476
+    ],
+    "distanceKm": 2,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-205768470",
+    "name": "ATAN АЗС №10",
+    "brand": "ATAN",
+    "address": "г. Ялта, Южнобережное шоссе",
+    "city": "Ялта",
+    "regionId": "RU-CR",
+    "coordinates": [
+      44.4948319,
+      34.1291346
+    ],
+    "distanceKm": 2.1,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-205771937",
+    "name": "ATAN АЗС №2",
+    "brand": "ATAN",
+    "address": "г. Ялта, улица Мухина, 13А",
+    "city": "Ялта",
+    "regionId": "RU-CR",
+    "coordinates": [
+      44.5058529,
+      34.1818401
+    ],
+    "distanceKm": 2.2,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-205610250",
+    "name": "Татнефть АЗС №7",
+    "brand": "Татнефть",
+    "address": "г. Ялта, Южнобережное шоссе",
+    "city": "Ялта",
+    "regionId": "RU-CR",
+    "coordinates": [
+      44.4841476,
+      34.1303694
+    ],
+    "distanceKm": 2.6,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-204986197",
+    "name": "ATAN АЗС №9",
+    "brand": "ATAN",
+    "address": "г. Ялта, Южнобережное шоссе",
+    "city": "Ялта",
+    "regionId": "RU-CR",
+    "coordinates": [
+      44.485135,
+      34.1296345
+    ],
+    "distanceKm": 2.6,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-203555085",
+    "name": "ТЭС АЗС №12",
+    "brand": "ТЭС",
+    "address": "г. Ялта, Севастопольское шоссе, 26",
+    "city": "Ялта",
+    "regionId": "RU-CR",
+    "coordinates": [
+      44.4782767,
+      34.1426557
+    ],
+    "distanceKm": 2.6,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-205644790",
+    "name": "ATAN АЗС №14",
+    "brand": "ATAN",
+    "address": "г. Ялта, Южнобережное шоссе",
+    "city": "Ялта",
+    "regionId": "RU-CR",
+    "coordinates": [
+      44.5103858,
+      34.1915048
+    ],
+    "distanceKm": 3.1,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-205622311",
+    "name": "ATAN АЗС №13",
+    "brand": "ATAN",
+    "address": "г. Ялта, Южнобережное шоссе, 87",
+    "city": "Ялта",
+    "regionId": "RU-CR",
+    "coordinates": [
+      44.5176173,
+      34.2247772
+    ],
+    "distanceKm": 5.9,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-205800675",
+    "name": "ATAN АЗС №3",
+    "brand": "ATAN",
+    "address": "г. Феодосия, улица Чкалова, 138",
+    "city": "Феодосия",
+    "regionId": "RU-CR",
+    "coordinates": [
+      45.059626,
+      35.3758874
+    ],
+    "distanceKm": 1.2,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-206053069",
+    "name": "ATAN АЗС №4",
+    "brand": "ATAN",
+    "address": "г. Феодосия, Симферопольское шоссе, 25",
+    "city": "Феодосия",
+    "regionId": "RU-CR",
+    "coordinates": [
+      45.0410215,
+      35.367141
+    ],
+    "distanceKm": 1.3,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-205745261",
+    "name": "ATAN АЗС №8",
+    "brand": "ATAN",
+    "address": "г. Феодосия, Керченское шоссе, 18Б",
+    "city": "Феодосия",
+    "regionId": "RU-CR",
+    "coordinates": [
+      45.0586353,
+      35.3697274
+    ],
+    "distanceKm": 1.3,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-205818252",
+    "name": "ATAN АЗС №13",
+    "brand": "ATAN",
+    "address": "г. Феодосия, Керченское шоссе",
+    "city": "Феодосия",
+    "regionId": "RU-CR",
+    "coordinates": [
+      45.0547262,
+      35.3629412
+    ],
+    "distanceKm": 1.4,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-205771700",
+    "name": "ATAN АЗС №5",
+    "brand": "ATAN",
+    "address": "г. Феодосия, Керченское шоссе",
+    "city": "Феодосия",
+    "regionId": "RU-CR",
+    "coordinates": [
+      45.061874,
+      35.3742467
+    ],
+    "distanceKm": 1.5,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-205776787",
+    "name": "ATAN АЗС №10",
+    "brand": "ATAN",
+    "address": "г. Феодосия, улица Володарского",
+    "city": "Феодосия",
+    "regionId": "RU-CR",
+    "coordinates": [
+      45.037558,
+      35.367601
+    ],
+    "distanceKm": 1.6,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-206515791",
+    "name": "ТЭС АЗС №1",
+    "brand": "ТЭС",
+    "address": "г. Феодосия, улица Челнокова, 2А",
+    "city": "Феодосия",
+    "regionId": "RU-CR",
+    "coordinates": [
+      45.0322936,
+      35.3683624
+    ],
+    "distanceKm": 2,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-205965784",
+    "name": "ТЭС АЗС №15",
+    "brand": "ТЭС",
+    "address": "г. Феодосия, 35К-003;Р-23",
+    "city": "Феодосия",
+    "regionId": "RU-CR",
+    "coordinates": [
+      45.0503894,
+      35.3520532
+    ],
+    "distanceKm": 2.1,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-206186634",
+    "name": "ATAN АЗС №12",
+    "brand": "ATAN",
+    "address": "г. Феодосия, 35А-001;М-17",
+    "city": "Феодосия",
+    "regionId": "RU-CR",
+    "coordinates": [
+      45.0710118,
+      35.3841687
+    ],
+    "distanceKm": 2.5,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-205680923",
+    "name": "ATAN АЗС №2",
+    "brand": "ATAN",
+    "address": "г. Феодосия, улица Челнокова, 71",
+    "city": "Феодосия",
+    "regionId": "RU-CR",
+    "coordinates": [
+      45.0332484,
+      35.3502955
+    ],
+    "distanceKm": 2.9,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-206142030",
+    "name": "ATAN АЗС №11",
+    "brand": "ATAN",
+    "address": "г. Феодосия, Керченское шоссе",
+    "city": "Феодосия",
+    "regionId": "RU-CR",
+    "coordinates": [
+      45.0719125,
+      35.4004218
+    ],
+    "distanceKm": 3.1,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-206290686",
+    "name": "ATAN АЗС №6",
+    "brand": "ATAN",
+    "address": "г. Феодосия, Симферопольское шоссе",
+    "city": "Феодосия",
+    "regionId": "RU-CR",
+    "coordinates": [
+      45.0508346,
+      35.337734
+    ],
+    "distanceKm": 3.3,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-205679189",
+    "name": "ATAN АЗС №9",
+    "brand": "ATAN",
+    "address": "г. Феодосия, Симферопольское шоссе",
+    "city": "Феодосия",
+    "regionId": "RU-CR",
+    "coordinates": [
+      45.0503058,
+      35.3348561
+    ],
+    "distanceKm": 3.5,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-207805236",
+    "name": "ATAN АЗС №4",
+    "brand": "ATAN",
+    "address": "г. Джанкой, «Новороссия»",
+    "city": "Джанкой",
+    "regionId": "RU-CR",
+    "coordinates": [
+      45.6992895,
+      34.4010189
+    ],
+    "distanceKm": 1.2,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-206839942",
+    "name": "ATAN АЗС №2",
+    "brand": "ATAN",
+    "address": "г. Джанкой, улица Беляева",
+    "city": "Джанкой",
+    "regionId": "RU-CR",
+    "coordinates": [
+      45.7058555,
+      34.3770191
+    ],
+    "distanceKm": 1.3,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-206012307",
+    "name": "ATAN АЗС №10",
+    "brand": "ATAN",
+    "address": "г. Джанкой, «Новороссия»",
+    "city": "Джанкой",
+    "regionId": "RU-CR",
+    "coordinates": [
+      45.6958897,
+      34.3973726
+    ],
+    "distanceKm": 1.4,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-204329476",
+    "name": "ATAN АЗС №12",
+    "brand": "ATAN",
+    "address": "г. Джанкой, Джанкойская улица, 3А",
+    "city": "Джанкой",
+    "regionId": "RU-CR",
+    "coordinates": [
+      45.6960674,
+      34.3917971
+    ],
+    "distanceKm": 1.4,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-205096061",
+    "name": "Лукойл АЗС №5",
+    "brand": "Лукойл",
+    "address": "г. Джанкой, 35А-001;М-17",
+    "city": "Джанкой",
+    "regionId": "RU-CR",
+    "coordinates": [
+      45.710911,
+      34.4125402
+    ],
+    "distanceKm": 1.5,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-204326160",
+    "name": "ATAN АЗС №1",
+    "brand": "ATAN",
+    "address": "г. Джанкой, 35А-001",
+    "city": "Джанкой",
+    "regionId": "RU-CR",
+    "coordinates": [
+      45.7198092,
+      34.3724113
+    ],
+    "distanceKm": 2,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-206582827",
+    "name": "ATAN АЗС №3",
+    "brand": "ATAN",
+    "address": "г. Джанкой, Объездная улица",
+    "city": "Джанкой",
+    "regionId": "RU-CR",
+    "coordinates": [
+      45.7243503,
+      34.4045899
+    ],
+    "distanceKm": 2,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-204327345",
+    "name": "ATAN АЗС №9",
+    "brand": "ATAN",
+    "address": "г. Джанкой, Объездная улица",
+    "city": "Джанкой",
+    "regionId": "RU-CR",
+    "coordinates": [
+      45.7262108,
+      34.4005874
+    ],
+    "distanceKm": 2,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-204321141",
+    "name": "ATAN АЗС №13",
+    "brand": "ATAN",
+    "address": "г. Джанкой, «Новороссия»",
+    "city": "Джанкой",
+    "regionId": "RU-CR",
+    "coordinates": [
+      45.7194632,
+      34.4207878
+    ],
+    "distanceKm": 2.4,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-204325351",
+    "name": "ATAN АЗС №14",
+    "brand": "ATAN",
+    "address": "г. Джанкой, «Новороссия»",
+    "city": "Джанкой",
+    "regionId": "RU-CR",
+    "coordinates": [
+      45.6851728,
+      34.38582
+    ],
+    "distanceKm": 2.7,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-204331065",
+    "name": "ATAN АЗС №7",
+    "brand": "ATAN",
+    "address": "г. Джанкой, «Новороссия»",
+    "city": "Джанкой",
+    "regionId": "RU-CR",
+    "coordinates": [
+      45.7268055,
+      34.4246585
+    ],
+    "distanceKm": 3.2,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-206013885",
+    "name": "ATAN АЗС №8",
+    "brand": "ATAN",
+    "address": "г. Джанкой, Изумрудненская улица, 2А",
+    "city": "Джанкой",
+    "regionId": "RU-CR",
+    "coordinates": [
+      45.7280103,
+      34.4233897
+    ],
+    "distanceKm": 3.2,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-204326118",
+    "name": "ATAN АЗС №11",
+    "brand": "ATAN",
+    "address": "г. Джанкой, улица Мелиораторов",
+    "city": "Джанкой",
+    "regionId": "RU-CR",
+    "coordinates": [
+      45.7118679,
+      34.4421896
+    ],
+    "distanceKm": 3.8,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-204338410",
+    "name": "ATAN АЗС №6",
+    "brand": "ATAN",
+    "address": "г. Джанкой, «Новороссия»",
+    "city": "Джанкой",
+    "regionId": "RU-CR",
+    "coordinates": [
+      45.663239,
+      34.380995
+    ],
+    "distanceKm": 5.1,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-206207935",
+    "name": "ATAN АЗС №5",
+    "brand": "ATAN",
+    "address": "г. Алушта, Виноградная улица, 3",
+    "city": "Алушта",
+    "regionId": "RU-CR",
+    "coordinates": [
+      44.6737234,
+      34.3937613
+    ],
+    "distanceKm": 0.8,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-206135548",
+    "name": "ТЭС АЗС №1",
+    "brand": "ТЭС",
+    "address": "г. Алушта, Симферопольская улица, 11",
+    "city": "Алушта",
+    "regionId": "RU-CR",
+    "coordinates": [
+      44.6766679,
+      34.3974627
+    ],
+    "distanceKm": 1.1,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-206172921",
+    "name": "ATAN АЗС №3",
+    "brand": "ATAN",
+    "address": "г. Алушта, 35К-005",
+    "city": "Алушта",
+    "regionId": "RU-CR",
+    "coordinates": [
+      44.6877713,
+      34.403283
+    ],
+    "distanceKm": 2.3,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-206110013",
+    "name": "ТЭС АЗС №6",
+    "brand": "ТЭС",
+    "address": "г. Алушта, Судакская улица",
+    "city": "Алушта",
+    "regionId": "RU-CR",
+    "coordinates": [
+      44.6882672,
+      34.413954
+    ],
+    "distanceKm": 2.7,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-206051533",
+    "name": "ATAN АЗС №2",
+    "brand": "ATAN",
+    "address": "г. Алушта, 35А-002;М-18, 4",
+    "city": "Алушта",
+    "regionId": "RU-CR",
+    "coordinates": [
+      44.6978986,
+      34.3953274
+    ],
+    "distanceKm": 3.4,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-206168299",
+    "name": "ТЭС АЗС №4",
+    "brand": "ТЭС",
+    "address": "г. Алушта, 35А-002;М-18",
+    "city": "Алушта",
+    "regionId": "RU-CR",
+    "coordinates": [
+      44.6341624,
+      34.3643867
+    ],
+    "distanceKm": 4.5,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-205644190",
+    "name": "ATAN АЗС №3",
+    "brand": "ATAN",
+    "address": "г. Бахчисарай, Симферопольская улица",
+    "city": "Бахчисарай",
+    "regionId": "RU-CR",
+    "coordinates": [
+      44.7615264,
+      33.8678131
+    ],
+    "distanceKm": 1.1,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-205075314",
+    "name": "ATAN АЗС №5",
+    "brand": "ATAN",
+    "address": "г. Бахчисарай, Кооперативная улица, 7А",
+    "city": "Бахчисарай",
+    "regionId": "RU-CR",
+    "coordinates": [
+      44.7450051,
+      33.8525588
+    ],
+    "distanceKm": 1.1,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-205077021",
+    "name": "ATAN АЗС №1",
+    "brand": "ATAN",
+    "address": "г. Бахчисарай, Симферопольская улица",
+    "city": "Бахчисарай",
+    "regionId": "RU-CR",
+    "coordinates": [
+      44.761763,
+      33.8694883
+    ],
+    "distanceKm": 1.2,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-205323832",
+    "name": "ТЭС АЗС №6",
+    "brand": "ТЭС",
+    "address": "г. Бахчисарай, Симферопольская улица, 46",
+    "city": "Бахчисарай",
+    "regionId": "RU-CR",
+    "coordinates": [
+      44.7648494,
+      33.8711183
+    ],
+    "distanceKm": 1.6,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-205113148",
+    "name": "ATAN АЗС №7",
+    "brand": "ATAN",
+    "address": "г. Бахчисарай, Симферопольская улица, 47А",
+    "city": "Бахчисарай",
+    "regionId": "RU-CR",
+    "coordinates": [
+      44.7647369,
+      33.8717241
+    ],
+    "distanceKm": 1.6,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-205096957",
+    "name": "ATAN АЗС №9",
+    "brand": "ATAN",
+    "address": "г. Бахчисарай, «Таврида»",
+    "city": "Бахчисарай",
+    "regionId": "RU-CR",
+    "coordinates": [
+      44.7604494,
+      33.8401206
+    ],
+    "distanceKm": 1.8,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-205148126",
+    "name": "ATAN АЗС №2",
+    "brand": "ATAN",
+    "address": "г. Бахчисарай, «Таврида»",
+    "city": "Бахчисарай",
+    "regionId": "RU-CR",
+    "coordinates": [
+      44.7596589,
+      33.8371521
+    ],
+    "distanceKm": 2,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-205130053",
+    "name": "ATAN АЗС №4",
+    "brand": "ATAN",
+    "address": "г. Бахчисарай, улица Мира",
+    "city": "Бахчисарай",
+    "regionId": "RU-CR",
+    "coordinates": [
+      44.7371699,
+      33.8378368
+    ],
+    "distanceKm": 2.5,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-206011751",
+    "name": "ATAN АЗС №1",
+    "brand": "ATAN",
+    "address": "г. Красноперекопск, Таврическая улица, 18",
+    "city": "Красноперекопск",
+    "regionId": "RU-CR",
+    "coordinates": [
+      45.9494696,
+      33.7963574
+    ],
+    "distanceKm": 0.7,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-207799317",
+    "name": "ATAN АЗС №4",
+    "brand": "ATAN",
+    "address": "г. Красноперекопск, Таврическая улица",
+    "city": "Красноперекопск",
+    "regionId": "RU-CR",
+    "coordinates": [
+      45.9598668,
+      33.7832267
+    ],
+    "distanceKm": 1,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-205105706",
+    "name": "ATAN АЗС №6",
+    "brand": "ATAN",
+    "address": "г. Красноперекопск, Таврическая улица, 20",
+    "city": "Красноперекопск",
+    "regionId": "RU-CR",
+    "coordinates": [
+      45.9441912,
+      33.8028632
+    ],
+    "distanceKm": 1.4,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-204333689",
+    "name": "Formula АЗС №2",
+    "brand": "Formula",
+    "address": "г. Красноперекопск, Таврическая улица, 7Г",
+    "city": "Красноперекопск",
+    "regionId": "RU-CR",
+    "coordinates": [
+      45.9628829,
+      33.7785763
+    ],
+    "distanceKm": 1.5,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-204338752",
+    "name": "ATAN АЗС №3",
+    "brand": "ATAN",
+    "address": "г. Красноперекопск, Таврическая улица, 2В",
+    "city": "Красноперекопск",
+    "regionId": "RU-CR",
+    "coordinates": [
+      45.9634054,
+      33.7795167
+    ],
+    "distanceKm": 1.5,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-204615002",
+    "name": "ATAN АЗС №5",
+    "brand": "ATAN",
+    "address": "г. Красноперекопск, Таврическая улица",
+    "city": "Красноперекопск",
+    "regionId": "RU-CR",
+    "coordinates": [
+      45.9388324,
+      33.8104869
+    ],
+    "distanceKm": 2.2,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-204349729",
+    "name": "ATAN АЗС №4",
+    "brand": "ATAN",
+    "address": "г. Саки, 35К-004;Р-25",
+    "city": "Саки",
+    "regionId": "RU-CR",
+    "coordinates": [
+      45.1424151,
+      33.5822006
+    ],
+    "distanceKm": 1.1,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-204359365",
+    "name": "ATAN АЗС №6",
+    "brand": "ATAN",
+    "address": "г. Саки, Строительная улица",
+    "city": "Саки",
+    "regionId": "RU-CR",
+    "coordinates": [
+      45.1379015,
+      33.5960146
+    ],
+    "distanceKm": 1.5,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-204352657",
+    "name": "ATAN АЗС №1",
+    "brand": "ATAN",
+    "address": "г. Саки, Евпаторийское шоссе, 80Б",
+    "city": "Саки",
+    "regionId": "RU-CR",
+    "coordinates": [
+      45.1365036,
+      33.6059606
+    ],
+    "distanceKm": 2.3,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-206037437",
+    "name": "ATAN АЗС №2",
+    "brand": "ATAN",
+    "address": "г. Саки, Евпаторийское шоссе, 79Б",
+    "city": "Саки",
+    "regionId": "RU-CR",
+    "coordinates": [
+      45.1350861,
+      33.6069547
+    ],
+    "distanceKm": 2.3,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-204357494",
+    "name": "ATAN АЗС №3",
+    "brand": "ATAN",
+    "address": "г. Саки, Промышленная улица",
+    "city": "Саки",
+    "regionId": "RU-CR",
+    "coordinates": [
+      45.1351893,
+      33.6101291
+    ],
+    "distanceKm": 2.6,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-204347910",
+    "name": "ATAN АЗС №5",
+    "brand": "ATAN",
+    "address": "г. Саки, Евпаторийское шоссе, 94А",
+    "city": "Саки",
+    "regionId": "RU-CR",
+    "coordinates": [
+      45.132832,
+      33.6137783
+    ],
+    "distanceKm": 2.9,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-206029278",
+    "name": "ATAN АЗС №13",
+    "brand": "ATAN",
+    "address": "г. Саки, Школьная улица",
+    "city": "Саки",
+    "regionId": "RU-CR",
+    "coordinates": [
+      45.1480668,
+      33.6082602
+    ],
+    "distanceKm": 2.9,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-204362557",
+    "name": "ATAN АЗС №8",
+    "brand": "ATAN",
+    "address": "г. Саки, Михайловское шоссе",
+    "city": "Саки",
+    "regionId": "RU-CR",
+    "coordinates": [
+      45.11367,
+      33.6043331
+    ],
+    "distanceKm": 3.1,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-204365084",
+    "name": "ATAN АЗС №10",
+    "brand": "ATAN",
+    "address": "г. Саки, Михайловское шоссе",
+    "city": "Саки",
+    "regionId": "RU-CR",
+    "coordinates": [
+      45.1005035,
+      33.5766404
+    ],
+    "distanceKm": 3.7,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-204362795",
+    "name": "RedPetrol АЗС №11",
+    "brand": "RedPetrol",
+    "address": "г. Саки, Михайловское шоссе",
+    "city": "Саки",
+    "regionId": "RU-CR",
+    "coordinates": [
+      45.100102,
+      33.5764026
+    ],
+    "distanceKm": 3.7,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-204357124",
+    "name": "ATAN АЗС №7",
+    "brand": "ATAN",
+    "address": "г. Саки, 35К-004;Р-25",
+    "city": "Саки",
+    "regionId": "RU-CR",
+    "coordinates": [
+      45.1281683,
+      33.6250596
+    ],
+    "distanceKm": 3.8,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-206036940",
+    "name": "ATAN АЗС №14",
+    "brand": "ATAN",
+    "address": "г. Саки, Садовая улица",
+    "city": "Саки",
+    "regionId": "RU-CR",
+    "coordinates": [
+      45.1511972,
+      33.6238661
+    ],
+    "distanceKm": 4.1,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-204359190",
+    "name": "ATAN АЗС №9",
+    "brand": "ATAN",
+    "address": "г. Саки, 35К-004;Р-25",
+    "city": "Саки",
+    "regionId": "RU-CR",
+    "coordinates": [
+      45.1241543,
+      33.6388819
+    ],
+    "distanceKm": 5,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-206074333",
+    "name": "ATAN АЗС №4",
+    "brand": "ATAN",
+    "address": "г. Армянск, Симферопольская улица",
+    "city": "Армянск",
+    "regionId": "RU-CR",
+    "coordinates": [
+      46.1132489,
+      33.6904161
+    ],
+    "distanceKm": 0.7,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-206067633",
+    "name": "ТЭС АЗС №2",
+    "brand": "ТЭС",
+    "address": "г. Армянск, Симферопольская улица, 14",
+    "city": "Армянск",
+    "regionId": "RU-CR",
+    "coordinates": [
+      46.1157444,
+      33.6898683
+    ],
+    "distanceKm": 1,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-205835261",
+    "name": "ATAN АЗС №3",
+    "brand": "ATAN",
+    "address": "г. Армянск, Симферопольская улица, 14",
+    "city": "Армянск",
+    "regionId": "RU-CR",
+    "coordinates": [
+      46.0977411,
+      33.6947605
+    ],
+    "distanceKm": 1,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-205752350",
+    "name": "ATAN АЗС №7",
+    "brand": "ATAN",
+    "address": "г. Армянск, Садовая улица",
+    "city": "Армянск",
+    "regionId": "RU-CR",
+    "coordinates": [
+      46.1002556,
+      33.7037614
+    ],
+    "distanceKm": 1.1,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-205623158",
+    "name": "ATAN АЗС №5",
+    "brand": "ATAN",
+    "address": "г. Армянск, Херсонское шоссе, 1",
+    "city": "Армянск",
+    "regionId": "RU-CR",
+    "coordinates": [
+      46.1166271,
+      33.6866118
+    ],
+    "distanceKm": 1.2,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-205855433",
+    "name": "ATAN АЗС №1",
+    "brand": "ATAN",
+    "address": "г. Армянск, 35А-003;Т-22-02",
+    "city": "Армянск",
+    "regionId": "RU-CR",
+    "coordinates": [
+      46.1276512,
+      33.6893043
+    ],
+    "distanceKm": 2.3,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-205980815",
+    "name": "ATAN АЗС №6",
+    "brand": "ATAN",
+    "address": "г. Армянск, 35А-003;Т-22-02",
+    "city": "Армянск",
+    "regionId": "RU-CR",
+    "coordinates": [
+      46.1559083,
+      33.6819034
+    ],
+    "distanceKm": 5.5,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-205934142",
+    "name": "ATAN АЗС №2",
+    "brand": "ATAN",
+    "address": "г. Судак, 35Н-597;С-011515",
+    "city": "Судак",
+    "regionId": "RU-CR",
+    "coordinates": [
+      44.8642285,
+      34.98621
+    ],
+    "distanceKm": 1.8,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-206119381",
+    "name": "ATAN АЗС №1",
+    "brand": "ATAN",
+    "address": "г. Судак, Восточное шоссе",
+    "city": "Судак",
+    "regionId": "RU-CR",
+    "coordinates": [
+      44.8635498,
+      34.9889874
+    ],
+    "distanceKm": 1.9,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-206177051",
+    "name": "ATAN АЗС №3",
+    "brand": "ATAN",
+    "address": "г. Судак, улица Феодосийское Шоссе",
+    "city": "Судак",
+    "regionId": "RU-CR",
+    "coordinates": [
+      44.8670212,
+      34.9868798
+    ],
+    "distanceKm": 2.1,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-206058547",
+    "name": "ATAN АЗС №6",
+    "brand": "ATAN",
+    "address": "г. Белогорск, улица Николая Бойко",
+    "city": "Белогорск",
+    "regionId": "RU-CR",
+    "coordinates": [
+      45.0494307,
+      34.5992084
+    ],
+    "distanceKm": 0.6,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-205727989",
+    "name": "ATAN АЗС №1",
+    "brand": "ATAN",
+    "address": "г. Белогорск, 35К-003;Р-23",
+    "city": "Белогорск",
+    "regionId": "RU-CR",
+    "coordinates": [
+      45.0479921,
+      34.6167079
+    ],
+    "distanceKm": 1.3,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-205810204",
+    "name": "ATAN АЗС №3",
+    "brand": "ATAN",
+    "address": "г. Белогорск, улица Николая Бойко",
+    "city": "Белогорск",
+    "regionId": "RU-CR",
+    "coordinates": [
+      45.0503309,
+      34.5872263
+    ],
+    "distanceKm": 1.3,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-205843514",
+    "name": "ATAN АЗС №4",
+    "brand": "ATAN",
+    "address": "г. Белогорск, улица Николая Бойко",
+    "city": "Белогорск",
+    "regionId": "RU-CR",
+    "coordinates": [
+      45.0511692,
+      34.5855898
+    ],
+    "distanceKm": 1.4,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-205858600",
+    "name": "RedPetrol АЗС №2",
+    "brand": "RedPetrol",
+    "address": "г. Белогорск, улица Николая Бойко",
+    "city": "Белогорск",
+    "regionId": "RU-CR",
+    "coordinates": [
+      45.0536303,
+      34.5832604
+    ],
+    "distanceKm": 1.5,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-205874294",
+    "name": "ATAN АЗС №5",
+    "brand": "ATAN",
+    "address": "г. Белогорск, улица Луначарского",
+    "city": "Белогорск",
+    "regionId": "RU-CR",
+    "coordinates": [
+      45.0608998,
+      34.5773578
+    ],
+    "distanceKm": 2.1,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-205732783",
+    "name": "ATAN АЗС №7",
+    "brand": "ATAN",
+    "address": "г. Белогорск, улица Ат-Чапар",
+    "city": "Белогорск",
+    "regionId": "RU-CR",
+    "coordinates": [
+      45.0615012,
+      34.574689
+    ],
+    "distanceKm": 2.3,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-206060331",
+    "name": "ATAN АЗС №11",
+    "brand": "ATAN",
+    "address": "г. Белогорск, улица Ат-Чапар",
+    "city": "Белогорск",
+    "regionId": "RU-CR",
+    "coordinates": [
+      45.0617061,
+      34.5603697
+    ],
+    "distanceKm": 3.4,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-205782307",
+    "name": "ATAN АЗС №10",
+    "brand": "ATAN",
+    "address": "г. Белогорск, 35К-003;Р-23",
+    "city": "Белогорск",
+    "regionId": "RU-CR",
+    "coordinates": [
+      45.0450957,
+      34.6477199
+    ],
+    "distanceKm": 3.7,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-206157253",
+    "name": "ТЭС АЗС №9",
+    "brand": "ТЭС",
+    "address": "г. Белогорск, «Таврида»",
+    "city": "Белогорск",
+    "regionId": "RU-CR",
+    "coordinates": [
+      45.0837603,
+      34.6432808
+    ],
+    "distanceKm": 4.6,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-204308821",
+    "name": "ATAN АЗС №3",
+    "brand": "ATAN",
+    "address": "г. Старый Крым, улица Чапаева",
+    "city": "Старый Крым",
+    "regionId": "RU-CR",
+    "coordinates": [
+      45.03103,
+      35.0826222
+    ],
+    "distanceKm": 0.5,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-204306848",
+    "name": "ATAN АЗС №2",
+    "brand": "ATAN",
+    "address": "г. Старый Крым, улица Чапаева",
+    "city": "Старый Крым",
+    "regionId": "RU-CR",
+    "coordinates": [
+      45.0302411,
+      35.0791471
+    ],
+    "distanceKm": 0.8,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-204306338",
+    "name": "ATAN АЗС №1",
+    "brand": "ATAN",
+    "address": "г. Старый Крым, улица Чапаева",
+    "city": "Старый Крым",
+    "regionId": "RU-CR",
+    "coordinates": [
+      45.0395687,
+      35.1105558
+    ],
+    "distanceKm": 2.1,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-204281602",
+    "name": "ATAN АЗС №1",
+    "brand": "ATAN",
+    "address": "г. Щёлкино, 35Н-025О-010802",
+    "city": "Щёлкино",
+    "regionId": "RU-CR",
+    "coordinates": [
+      45.4185162,
+      35.8018862
+    ],
+    "distanceKm": 1.4,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-206421516",
+    "name": "ATAN АЗС №2",
+    "brand": "ATAN",
+    "address": "г. Алупка, Южнобережное шоссе",
+    "city": "Алупка",
+    "regionId": "RU-CR",
+    "coordinates": [
+      44.4165132,
+      34.0334291
+    ],
+    "distanceKm": 0.8,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-205928451",
+    "name": "ATAN АЗС №1",
+    "brand": "ATAN",
+    "address": "г. Алупка, Южнобережное шоссе",
+    "city": "Алупка",
+    "regionId": "RU-CR",
+    "coordinates": [
+      44.4149907,
+      34.0305023
+    ],
+    "distanceKm": 1.1,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-206141742",
+    "name": "ATAN АЗС №6",
+    "brand": "ATAN",
+    "address": "г. Алупка, Южнобережное шоссе, 38",
+    "city": "Алупка",
+    "regionId": "RU-CR",
+    "coordinates": [
+      44.4281937,
+      34.0559775
+    ],
+    "distanceKm": 1.4,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-205993492",
+    "name": "ATAN АЗС №3",
+    "brand": "ATAN",
+    "address": "г. Алупка, Южнобережное шоссе",
+    "city": "Алупка",
+    "regionId": "RU-CR",
+    "coordinates": [
+      44.4124134,
+      34.0134668
+    ],
+    "distanceKm": 2.5,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-209426328",
+    "name": "ATAN АЗС №5",
+    "brand": "ATAN",
+    "address": "г. Алупка, Южнобережное шоссе",
+    "city": "Алупка",
+    "regionId": "RU-CR",
+    "coordinates": [
+      44.4389662,
+      34.083476
+    ],
+    "distanceKm": 3.9,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  }
+]

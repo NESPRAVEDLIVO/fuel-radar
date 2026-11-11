@@ -1,0 +1,578 @@
+[
+  {
+    "id": "osm-865068332",
+    "name": "Роснефть АЗС №11",
+    "brand": "Роснефть",
+    "address": "г. Элиста, АЗС №11",
+    "city": "Элиста",
+    "regionId": "RU-KL",
+    "coordinates": [
+      46.3181514,
+      44.2644254
+    ],
+    "distanceKm": 0.2,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-756601119",
+    "name": "Роснефть АЗС №10",
+    "brand": "Роснефть",
+    "address": "г. Элиста, АЗС №10",
+    "city": "Элиста",
+    "regionId": "RU-KL",
+    "coordinates": [
+      46.3201557,
+      44.2503213
+    ],
+    "distanceKm": 1.3,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-610938218",
+    "name": "Лукойл АЗС №08541",
+    "brand": "Лукойл",
+    "address": "г. Элиста, улица Ленина, 199",
+    "city": "Элиста",
+    "regionId": "RU-KL",
+    "coordinates": [
+      46.3092749,
+      44.2485565
+    ],
+    "distanceKm": 1.6,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-275055981",
+    "name": "Роснефть АЗС №28",
+    "brand": "Роснефть",
+    "address": "г. Элиста, «Каспий»",
+    "city": "Элиста",
+    "regionId": "RU-KL",
+    "coordinates": [
+      46.3337034,
+      44.2629223
+    ],
+    "distanceKm": 1.9,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-6468611516",
+    "name": "Роснефть АЗС №13",
+    "brand": "Роснефть",
+    "address": "г. Элиста, АЗС №13",
+    "city": "Элиста",
+    "regionId": "RU-KL",
+    "coordinates": [
+      46.3348418,
+      44.2609149
+    ],
+    "distanceKm": 2.1,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-9609415366",
+    "name": "Роснефть АЗС №14",
+    "brand": "Роснефть",
+    "address": "г. Элиста, «Каспий»",
+    "city": "Элиста",
+    "regionId": "RU-KL",
+    "coordinates": [
+      46.3351844,
+      44.258158
+    ],
+    "distanceKm": 2.2,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-87885764",
+    "name": "Лукойл АЗС №08540",
+    "brand": "Лукойл",
+    "address": "г. Элиста, улица Ленина, 270",
+    "city": "Элиста",
+    "regionId": "RU-KL",
+    "coordinates": [
+      46.3116218,
+      44.2937198
+    ],
+    "distanceKm": 2.2,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-598109648",
+    "name": "Лукойл АЗС №08542",
+    "brand": "Лукойл",
+    "address": "г. Элиста, «Каспий»",
+    "city": "Элиста",
+    "regionId": "RU-KL",
+    "coordinates": [
+      46.3372049,
+      44.2599015
+    ],
+    "distanceKm": 2.3,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-730115728",
+    "name": "Роснефть АЗС №26",
+    "brand": "Роснефть",
+    "address": "г. Элиста, улица С. Кирова",
+    "city": "Элиста",
+    "regionId": "RU-KL",
+    "coordinates": [
+      46.2969571,
+      44.2737853
+    ],
+    "distanceKm": 2.3,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-1044375543",
+    "name": "Роснефть АЗС №7",
+    "brand": "Роснефть",
+    "address": "г. Элиста, проезд Лермонтова",
+    "city": "Элиста",
+    "regionId": "RU-KL",
+    "coordinates": [
+      46.2975999,
+      44.287852
+    ],
+    "distanceKm": 2.7,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-597883097",
+    "name": "Газпромнефть АЗС №15",
+    "brand": "Газпромнефть",
+    "address": "г. Элиста, улица Ленина",
+    "city": "Элиста",
+    "regionId": "RU-KL",
+    "coordinates": [
+      46.3139467,
+      44.3015777
+    ],
+    "distanceKm": 2.7,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-91300409",
+    "name": "Роснефть АЗС №30",
+    "brand": "Роснефть",
+    "address": "г. Элиста, улица Ленина",
+    "city": "Элиста",
+    "regionId": "RU-KL",
+    "coordinates": [
+      46.3140743,
+      44.301663
+    ],
+    "distanceKm": 2.7,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-1036295945",
+    "name": "Роснефть АЗС №17",
+    "brand": "Роснефть",
+    "address": "г. Элиста, улица Ленина",
+    "city": "Элиста",
+    "regionId": "RU-KL",
+    "coordinates": [
+      46.3126165,
+      44.3037221
+    ],
+    "distanceKm": 2.9,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-89182972",
+    "name": "Роснефть АЗС №24",
+    "brand": "Роснефть",
+    "address": "г. Элиста, Ипподромная улица",
+    "city": "Элиста",
+    "regionId": "RU-KL",
+    "coordinates": [
+      46.321334,
+      44.2294333
+    ],
+    "distanceKm": 2.9,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-729528826",
+    "name": "Роснефть АЗС №9",
+    "brand": "Роснефть",
+    "address": "г. Элиста, проспект Петра Анацкого",
+    "city": "Элиста",
+    "regionId": "RU-KL",
+    "coordinates": [
+      46.3097052,
+      44.3074805
+    ],
+    "distanceKm": 3.2,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-474070897",
+    "name": "Роснефть АЗС №25",
+    "brand": "Роснефть",
+    "address": "г. Элиста, АЗС №25",
+    "city": "Элиста",
+    "regionId": "RU-KL",
+    "coordinates": [
+      46.2878668,
+      44.2709882
+    ],
+    "distanceKm": 3.2,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-2292083696",
+    "name": "Роснефть АЗС №8",
+    "brand": "Роснефть",
+    "address": "г. Элиста, улица им. Н.С.Хрущева",
+    "city": "Элиста",
+    "regionId": "RU-KL",
+    "coordinates": [
+      46.3029879,
+      44.3081005
+    ],
+    "distanceKm": 3.5,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-6448950185",
+    "name": "Лукойл АЗС №08546",
+    "brand": "Лукойл",
+    "address": "г. Элиста, АЗС №08546",
+    "city": "Элиста",
+    "regionId": "RU-KL",
+    "coordinates": [
+      46.284735,
+      44.2488721
+    ],
+    "distanceKm": 3.8,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-884831664",
+    "name": "Роснефть АЗС №31",
+    "brand": "Роснефть",
+    "address": "г. Элиста, АЗС №31",
+    "city": "Элиста",
+    "regionId": "RU-KL",
+    "coordinates": [
+      46.3267459,
+      44.313417
+    ],
+    "distanceKm": 3.8,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-1044514485",
+    "name": "Роснефть АЗС №4",
+    "brand": "Роснефть",
+    "address": "г. Элиста, АЗС №4",
+    "city": "Элиста",
+    "regionId": "RU-KL",
+    "coordinates": [
+      46.2870994,
+      44.2383607
+    ],
+    "distanceKm": 3.9,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-1388024670",
+    "name": "Роснефть АЗС №6",
+    "brand": "Роснефть",
+    "address": "г. Элиста, АЗС №6",
+    "city": "Элиста",
+    "regionId": "RU-KL",
+    "coordinates": [
+      46.3129906,
+      44.2163115
+    ],
+    "distanceKm": 3.9,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-729671954",
+    "name": "Роснефть АЗС №3",
+    "brand": "Роснефть",
+    "address": "г. Элиста, АЗС №3",
+    "city": "Элиста",
+    "regionId": "RU-KL",
+    "coordinates": [
+      46.291245,
+      44.2292236
+    ],
+    "distanceKm": 4,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-1080264004",
+    "name": "Роснефть АЗС №16",
+    "brand": "Роснефть",
+    "address": "г. Элиста, АЗС №16",
+    "city": "Элиста",
+    "regionId": "RU-KL",
+    "coordinates": [
+      46.3549178,
+      44.2611905
+    ],
+    "distanceKm": 4.3,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-13297049016",
+    "name": "Газпром АЗС №18",
+    "brand": "Газпром",
+    "address": "г. Элиста, АЗС №18",
+    "city": "Элиста",
+    "regionId": "RU-KL",
+    "coordinates": [
+      46.3173393,
+      44.334831
+    ],
+    "distanceKm": 5.2,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-598059765",
+    "name": "Роснефть АЗС №19",
+    "brand": "Роснефть",
+    "address": "г. Элиста, АЗС №19",
+    "city": "Элиста",
+    "regionId": "RU-KL",
+    "coordinates": [
+      46.3212709,
+      44.335642
+    ],
+    "distanceKm": 5.3,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-885063315",
+    "name": "Роснефть АЗС №27",
+    "brand": "Роснефть",
+    "address": "г. Элиста, АЗС №27",
+    "city": "Элиста",
+    "regionId": "RU-KL",
+    "coordinates": [
+      46.2795767,
+      44.3109566
+    ],
+    "distanceKm": 5.3,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-971896941",
+    "name": "Роснефть АЗС №20",
+    "brand": "Роснефть",
+    "address": "г. Элиста, АЗС №20",
+    "city": "Элиста",
+    "regionId": "RU-KL",
+    "coordinates": [
+      46.3196487,
+      44.3381778
+    ],
+    "distanceKm": 5.5,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-5636185385",
+    "name": "Роснефть АЗС №1",
+    "brand": "Роснефть",
+    "address": "г. Элиста, АЗС №1",
+    "city": "Элиста",
+    "regionId": "RU-KL",
+    "coordinates": [
+      46.3043721,
+      44.1914142
+    ],
+    "distanceKm": 5.9,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-944453212",
+    "name": "Газпромнефть АЗС №22",
+    "brand": "Газпромнефть",
+    "address": "г. Элиста, АЗС №22",
+    "city": "Элиста",
+    "regionId": "RU-KL",
+    "coordinates": [
+      46.3721434,
+      44.2656292
+    ],
+    "distanceKm": 6.2,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-884831654",
+    "name": "Роснефть АЗС №32",
+    "brand": "Роснефть",
+    "address": "г. Элиста, АЗС №32",
+    "city": "Элиста",
+    "regionId": "RU-KL",
+    "coordinates": [
+      46.3171892,
+      44.3476452
+    ],
+    "distanceKm": 6.2,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-9309461586",
+    "name": "Роснефть АЗС №21",
+    "brand": "Роснефть",
+    "address": "г. Элиста, АЗС №21",
+    "city": "Элиста",
+    "regionId": "RU-KL",
+    "coordinates": [
+      46.317047,
+      44.3490057
+    ],
+    "distanceKm": 6.3,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-2986320884",
+    "name": "Роснефть АЗС №23",
+    "brand": "Роснефть",
+    "address": "г. Элиста, АЗС №23",
+    "city": "Элиста",
+    "regionId": "RU-KL",
+    "coordinates": [
+      46.3734774,
+      44.2634377
+    ],
+    "distanceKm": 6.3,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-1617973312",
+    "name": "Роснефть АЗС №2",
+    "brand": "Роснефть",
+    "address": "г. Городовиковск, АЗС №2",
+    "city": "Городовиковск",
+    "regionId": "RU-KL",
+    "coordinates": [
+      46.076918,
+      41.9289204
+    ],
+    "distanceKm": 0.8,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-747540833",
+    "name": "Роснефть АЗС №4",
+    "brand": "Роснефть",
+    "address": "г. Городовиковск, Западный переулок, 48",
+    "city": "Городовиковск",
+    "regionId": "RU-KL",
+    "coordinates": [
+      46.0950065,
+      41.925444
+    ],
+    "distanceKm": 1.4,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-1617973307",
+    "name": "Роснефть АЗС №1",
+    "brand": "Роснефть",
+    "address": "г. Городовиковск, Интернациональная улица, 1",
+    "city": "Городовиковск",
+    "regionId": "RU-KL",
+    "coordinates": [
+      46.0672236,
+      41.9251293
+    ],
+    "distanceKm": 1.9,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-1234700854",
+    "name": "Роснефть АЗС №3",
+    "brand": "Роснефть",
+    "address": "г. Городовиковск, Городовиковск — Сальск",
+    "city": "Городовиковск",
+    "regionId": "RU-KL",
+    "coordinates": [
+      46.1009089,
+      41.9256552
+    ],
+    "distanceKm": 2,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  }
+]

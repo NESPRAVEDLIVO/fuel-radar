@@ -1,0 +1,1298 @@
+[
+  {
+    "id": "nom-216033471",
+    "name": "Роснефть АЗС №6",
+    "brand": "Роснефть",
+    "address": "г. Абакан, Тувинская улица, 2",
+    "city": "Абакан",
+    "regionId": "RU-KK",
+    "coordinates": [
+      53.7159846,
+      91.401057
+    ],
+    "distanceKm": 1,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-216798302",
+    "name": "Роснефть АЗС №11",
+    "brand": "Роснефть",
+    "address": "г. Абакан, улица Кирова",
+    "city": "Абакан",
+    "regionId": "RU-KK",
+    "coordinates": [
+      53.7261396,
+      91.4213285
+    ],
+    "distanceKm": 1.1,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-216538229",
+    "name": "Роснефть АЗС №45",
+    "brand": "Роснефть",
+    "address": "г. Абакан, улица Итыгина",
+    "city": "Абакан",
+    "regionId": "RU-KK",
+    "coordinates": [
+      53.7252321,
+      91.4023412
+    ],
+    "distanceKm": 1.3,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-217128844",
+    "name": "Роснефть АЗС №35",
+    "brand": "Роснефть",
+    "address": "г. Абакан, улица Ленинского Комсомола, 75",
+    "city": "Абакан",
+    "regionId": "RU-KK",
+    "coordinates": [
+      53.7270653,
+      91.4282793
+    ],
+    "distanceKm": 1.4,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-216951702",
+    "name": "Роснефть АЗС №23",
+    "brand": "Роснефть",
+    "address": "г. Абакан, улица Итыгина, 23",
+    "city": "Абакан",
+    "regionId": "RU-KK",
+    "coordinates": [
+      53.7269169,
+      91.4014961
+    ],
+    "distanceKm": 1.5,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-216933132",
+    "name": "Роснефть АЗС №25",
+    "brand": "Роснефть",
+    "address": "г. Абакан, Пирятинская улица",
+    "city": "Абакан",
+    "regionId": "RU-KK",
+    "coordinates": [
+      53.7043785,
+      91.4070376
+    ],
+    "distanceKm": 1.5,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-219771510",
+    "name": "Роснефть АЗС №29",
+    "brand": "Роснефть",
+    "address": "г. Абакан, улица Крылова, 121",
+    "city": "Абакан",
+    "regionId": "RU-KK",
+    "coordinates": [
+      53.731617,
+      91.4127155
+    ],
+    "distanceKm": 1.7,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-214609278",
+    "name": "Газпромнефть АЗС №33",
+    "brand": "Газпромнефть",
+    "address": "г. Абакан, улица Крылова, 130",
+    "city": "Абакан",
+    "regionId": "RU-KK",
+    "coordinates": [
+      53.732165,
+      91.4130682
+    ],
+    "distanceKm": 1.7,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-216979668",
+    "name": "Роснефть АЗС №24",
+    "brand": "Роснефть",
+    "address": "г. Абакан, улица Тельмана",
+    "city": "Абакан",
+    "regionId": "RU-KK",
+    "coordinates": [
+      53.7306946,
+      91.4327631
+    ],
+    "distanceKm": 1.9,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-216934456",
+    "name": "Роснефть АЗС №39",
+    "brand": "Роснефть",
+    "address": "г. Абакан, «Енисей»",
+    "city": "Абакан",
+    "regionId": "RU-KK",
+    "coordinates": [
+      53.7325921,
+      91.4056325
+    ],
+    "distanceKm": 1.9,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-215944692",
+    "name": "Роснефть АЗС №8",
+    "brand": "Роснефть",
+    "address": "г. Абакан, улица Торосова",
+    "city": "Абакан",
+    "regionId": "RU-KK",
+    "coordinates": [
+      53.7342093,
+      91.4157641
+    ],
+    "distanceKm": 2,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-216954602",
+    "name": "Роснефть АЗС №41",
+    "brand": "Роснефть",
+    "address": "г. Абакан, «Енисей»",
+    "city": "Абакан",
+    "regionId": "RU-KK",
+    "coordinates": [
+      53.730163,
+      91.3959023
+    ],
+    "distanceKm": 2,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-216946781",
+    "name": "Роснефть АЗС №26",
+    "brand": "Роснефть",
+    "address": "г. Абакан, Аскизская улица",
+    "city": "Абакан",
+    "regionId": "RU-KK",
+    "coordinates": [
+      53.6982293,
+      91.4152291
+    ],
+    "distanceKm": 2.1,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-219766976",
+    "name": "Роснефть АЗС №31",
+    "brand": "Роснефть",
+    "address": "г. Абакан, улица Крылова",
+    "city": "Абакан",
+    "regionId": "RU-KK",
+    "coordinates": [
+      53.7335586,
+      91.4319576
+    ],
+    "distanceKm": 2.1,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-215689576",
+    "name": "Роснефть АЗС №43",
+    "brand": "Роснефть",
+    "address": "г. Абакан, Железнодорожная улица",
+    "city": "Абакан",
+    "regionId": "RU-KK",
+    "coordinates": [
+      53.7093289,
+      91.4473395
+    ],
+    "distanceKm": 2.2,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-216972085",
+    "name": "Роснефть АЗС №30",
+    "brand": "Роснефть",
+    "address": "г. Абакан, улица Комарова",
+    "city": "Абакан",
+    "regionId": "RU-KK",
+    "coordinates": [
+      53.7374279,
+      91.440328
+    ],
+    "distanceKm": 2.8,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-216913554",
+    "name": "Роснефть АЗС №13",
+    "brand": "Роснефть",
+    "address": "г. Абакан, улица Кати Перекрещенко, 9",
+    "city": "Абакан",
+    "regionId": "RU-KK",
+    "coordinates": [
+      53.7409091,
+      91.4324114
+    ],
+    "distanceKm": 2.9,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-217064099",
+    "name": "Роснефть АЗС №14",
+    "brand": "Роснефть",
+    "address": "г. Абакан, улица Литвинова",
+    "city": "Абакан",
+    "regionId": "RU-KK",
+    "coordinates": [
+      53.6915395,
+      91.4329913
+    ],
+    "distanceKm": 3,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-216946192",
+    "name": "Роснефть АЗС №17",
+    "brand": "Роснефть",
+    "address": "г. Абакан, Озёрная улица",
+    "city": "Абакан",
+    "regionId": "RU-KK",
+    "coordinates": [
+      53.7363241,
+      91.4497043
+    ],
+    "distanceKm": 3.1,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-216977775",
+    "name": "Роснефть АЗС №28",
+    "brand": "Роснефть",
+    "address": "г. Абакан, проспект Дружбы Народов",
+    "city": "Абакан",
+    "regionId": "RU-KK",
+    "coordinates": [
+      53.7464018,
+      91.4159867
+    ],
+    "distanceKm": 3.3,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-216928289",
+    "name": "Роснефть АЗС №34",
+    "brand": "Роснефть",
+    "address": "г. Абакан, проспект Дружбы Народов",
+    "city": "Абакан",
+    "regionId": "RU-KK",
+    "coordinates": [
+      53.7462019,
+      91.413654
+    ],
+    "distanceKm": 3.3,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-216969806",
+    "name": "Роснефть АЗС №15",
+    "brand": "Роснефть",
+    "address": "г. Абакан, переулок Октябрьский",
+    "city": "Абакан",
+    "regionId": "RU-KK",
+    "coordinates": [
+      53.7269759,
+      91.467866
+    ],
+    "distanceKm": 3.6,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-215691615",
+    "name": "Роснефть АЗС №19",
+    "brand": "Роснефть",
+    "address": "г. Абакан, Аскизская улица",
+    "city": "Абакан",
+    "regionId": "RU-KK",
+    "coordinates": [
+      53.6880714,
+      91.3895551
+    ],
+    "distanceKm": 3.6,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-214601960",
+    "name": "Роснефть АЗС №9",
+    "brand": "Роснефть",
+    "address": "г. Абакан, «Енисей»",
+    "city": "Абакан",
+    "regionId": "RU-KK",
+    "coordinates": [
+      53.7114162,
+      91.3600964
+    ],
+    "distanceKm": 3.8,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-217063917",
+    "name": "Роснефть АЗС №36",
+    "brand": "Роснефть",
+    "address": "г. Абакан, Аскизская улица",
+    "city": "Абакан",
+    "regionId": "RU-KK",
+    "coordinates": [
+      53.6872883,
+      91.3871754
+    ],
+    "distanceKm": 3.8,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-216864296",
+    "name": "Роснефть АЗС №2",
+    "brand": "Роснефть",
+    "address": "г. Абакан, Молодёжная улица",
+    "city": "Абакан",
+    "regionId": "RU-KK",
+    "coordinates": [
+      53.7284051,
+      91.360397
+    ],
+    "distanceKm": 3.9,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-215293134",
+    "name": "Роснефть АЗС №3",
+    "brand": "Роснефть",
+    "address": "г. Абакан, «Енисей»",
+    "city": "Абакан",
+    "regionId": "RU-KK",
+    "coordinates": [
+      53.6869737,
+      91.3799962
+    ],
+    "distanceKm": 4.1,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-214594171",
+    "name": "Роснефть АЗС №18",
+    "brand": "Роснефть",
+    "address": "г. Абакан, Фабричная улица, 23В",
+    "city": "Абакан",
+    "regionId": "RU-KK",
+    "coordinates": [
+      53.7357335,
+      91.4693227
+    ],
+    "distanceKm": 4.1,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-216794455",
+    "name": "Роснефть АЗС №5",
+    "brand": "Роснефть",
+    "address": "г. Абакан, Набережная улица, 6",
+    "city": "Абакан",
+    "regionId": "RU-KK",
+    "coordinates": [
+      53.712437,
+      91.486834
+    ],
+    "distanceKm": 4.6,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-217134057",
+    "name": "Роснефть АЗС №16",
+    "brand": "Роснефть",
+    "address": "г. Абакан, Абакан — Ак-Довурак",
+    "city": "Абакан",
+    "regionId": "RU-KK",
+    "coordinates": [
+      53.6792804,
+      91.3667357
+    ],
+    "distanceKm": 5.3,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-216790650",
+    "name": "Роснефть АЗС №1",
+    "brand": "Роснефть",
+    "address": "г. Абакан, Набережная",
+    "city": "Абакан",
+    "regionId": "RU-KK",
+    "coordinates": [
+      53.700155,
+      91.5041783
+    ],
+    "distanceKm": 6,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-216965502",
+    "name": "Роснефть АЗС №40",
+    "brand": "Роснефть",
+    "address": "г. Абакан, «Енисей»",
+    "city": "Абакан",
+    "regionId": "RU-KK",
+    "coordinates": [
+      53.7693741,
+      91.3954252
+    ],
+    "distanceKm": 6,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-217123434",
+    "name": "Роснефть АЗС №4",
+    "brand": "Роснефть",
+    "address": "г. Абакан, Центральная улица",
+    "city": "Абакан",
+    "regionId": "RU-KK",
+    "coordinates": [
+      53.6986541,
+      91.5052581
+    ],
+    "distanceKm": 6.2,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-216910676",
+    "name": "Роснефть АЗС №27",
+    "brand": "Роснефть",
+    "address": "г. Абакан, «Енисей»",
+    "city": "Абакан",
+    "regionId": "RU-KK",
+    "coordinates": [
+      53.7710025,
+      91.3934517
+    ],
+    "distanceKm": 6.2,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-214646105",
+    "name": "Роснефть АЗС №10",
+    "brand": "Роснефть",
+    "address": "г. Абакан, 95Н-011",
+    "city": "Абакан",
+    "regionId": "RU-KK",
+    "coordinates": [
+      53.6918215,
+      91.5068447
+    ],
+    "distanceKm": 6.5,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-216180673",
+    "name": "Роснефть АЗС №42",
+    "brand": "Роснефть",
+    "address": "г. Абакан, 95Н-011",
+    "city": "Абакан",
+    "regionId": "RU-KK",
+    "coordinates": [
+      53.6879635,
+      91.5080914
+    ],
+    "distanceKm": 6.8,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-217120384",
+    "name": "Роснефть АЗС №7",
+    "brand": "Роснефть",
+    "address": "г. Абакан, Садовая улица, 3",
+    "city": "Абакан",
+    "regionId": "RU-KK",
+    "coordinates": [
+      53.693068,
+      91.5161789
+    ],
+    "distanceKm": 7.1,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-216529670",
+    "name": "Роснефть АЗС №37",
+    "brand": "Роснефть",
+    "address": "г. Черногорск, Советская улица",
+    "city": "Черногорск",
+    "regionId": "RU-KK",
+    "coordinates": [
+      53.8157842,
+      91.265485
+    ],
+    "distanceKm": 1.2,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-221282837",
+    "name": "Роснефть АЗС №13",
+    "brand": "Роснефть",
+    "address": "г. Черногорск, улица Бограда",
+    "city": "Черногорск",
+    "regionId": "RU-KK",
+    "coordinates": [
+      53.8039868,
+      91.300048
+    ],
+    "distanceKm": 1.8,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-216717255",
+    "name": "Роснефть АЗС №31",
+    "brand": "Роснефть",
+    "address": "г. Черногорск, улица Мира, 13А",
+    "city": "Черногорск",
+    "regionId": "RU-KK",
+    "coordinates": [
+      53.8204177,
+      91.3118226
+    ],
+    "distanceKm": 1.9,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-216556871",
+    "name": "Роснефть АЗС №34",
+    "brand": "Роснефть",
+    "address": "г. Черногорск, улица Бограда, 170",
+    "city": "Черногорск",
+    "regionId": "RU-KK",
+    "coordinates": [
+      53.834556,
+      91.2794827
+    ],
+    "distanceKm": 2,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-216879636",
+    "name": "Роснефть АЗС №3",
+    "brand": "Роснефть",
+    "address": "г. Черногорск, улица Мира, 034А",
+    "city": "Черногорск",
+    "regionId": "RU-KK",
+    "coordinates": [
+      53.8141252,
+      91.3202194
+    ],
+    "distanceKm": 2.4,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-216546496",
+    "name": "Роснефть АЗС №8",
+    "brand": "Роснефть",
+    "address": "г. Черногорск, улица Бограда",
+    "city": "Черногорск",
+    "regionId": "RU-KK",
+    "coordinates": [
+      53.7984937,
+      91.3028948
+    ],
+    "distanceKm": 2.4,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-216530372",
+    "name": "Роснефть АЗС №30",
+    "brand": "Роснефть",
+    "address": "г. Черногорск, Октябрьская улица, 07",
+    "city": "Черногорск",
+    "regionId": "RU-KK",
+    "coordinates": [
+      53.8167139,
+      91.246718
+    ],
+    "distanceKm": 2.4,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-216463389",
+    "name": "Роснефть АЗС №35",
+    "brand": "Роснефть",
+    "address": "г. Черногорск, улица 40 лет Победы",
+    "city": "Черногорск",
+    "regionId": "RU-KK",
+    "coordinates": [
+      53.8238501,
+      91.2475495
+    ],
+    "distanceKm": 2.5,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-216780071",
+    "name": "Роснефть АЗС №7",
+    "brand": "Роснефть",
+    "address": "г. Черногорск, улица Бограда, 07",
+    "city": "Черногорск",
+    "regionId": "RU-KK",
+    "coordinates": [
+      53.7962409,
+      91.3036521
+    ],
+    "distanceKm": 2.6,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-226477694",
+    "name": "Роснефть АЗС №27",
+    "brand": "Роснефть",
+    "address": "г. Черногорск, Октябрьская улица, 05",
+    "city": "Черногорск",
+    "regionId": "RU-KK",
+    "coordinates": [
+      53.8165601,
+      91.2427497
+    ],
+    "distanceKm": 2.7,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-216533223",
+    "name": "Роснефть АЗС №32",
+    "brand": "Роснефть",
+    "address": "г. Черногорск, проспект Космонавтов, 36В",
+    "city": "Черногорск",
+    "regionId": "RU-KK",
+    "coordinates": [
+      53.8348476,
+      91.3183204
+    ],
+    "distanceKm": 3.1,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-216888270",
+    "name": "Роснефть АЗС №2",
+    "brand": "Роснефть",
+    "address": "г. Черногорск, улица Чапаева",
+    "city": "Черногорск",
+    "regionId": "RU-KK",
+    "coordinates": [
+      53.8198737,
+      91.3317852
+    ],
+    "distanceKm": 3.2,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-216503655",
+    "name": "Роснефть АЗС №38",
+    "brand": "Роснефть",
+    "address": "г. Черногорск, Инициативная улица, 160",
+    "city": "Черногорск",
+    "regionId": "RU-KK",
+    "coordinates": [
+      53.8393377,
+      91.3122447
+    ],
+    "distanceKm": 3.2,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-216532407",
+    "name": "Роснефть АЗС №4",
+    "brand": "Роснефть",
+    "address": "г. Черногорск, улица Мира, 016",
+    "city": "Черногорск",
+    "regionId": "RU-KK",
+    "coordinates": [
+      53.8064908,
+      91.3324209
+    ],
+    "distanceKm": 3.4,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-216506477",
+    "name": "Роснефть АЗС №25",
+    "brand": "Роснефть",
+    "address": "г. Черногорск, Промышленная улица",
+    "city": "Черногорск",
+    "regionId": "RU-KK",
+    "coordinates": [
+      53.8177854,
+      91.3381707
+    ],
+    "distanceKm": 3.6,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-216511894",
+    "name": "Роснефть АЗС №33",
+    "brand": "Роснефть",
+    "address": "г. Черногорск, улица Калинина",
+    "city": "Черногорск",
+    "regionId": "RU-KK",
+    "coordinates": [
+      53.8358431,
+      91.3268443
+    ],
+    "distanceKm": 3.6,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-431167946",
+    "name": "Роснефть АЗС №1",
+    "brand": "Роснефть",
+    "address": "г. Черногорск, Линейная улица",
+    "city": "Черногорск",
+    "regionId": "RU-KK",
+    "coordinates": [
+      53.8230967,
+      91.3406987
+    ],
+    "distanceKm": 3.8,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-216538103",
+    "name": "Роснефть АЗС №28",
+    "brand": "Роснефть",
+    "address": "г. Черногорск, улица Генерала Тихонова",
+    "city": "Черногорск",
+    "regionId": "RU-KK",
+    "coordinates": [
+      53.8381574,
+      91.3304302
+    ],
+    "distanceKm": 3.9,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-216540555",
+    "name": "Роснефть АЗС №12",
+    "brand": "Роснефть",
+    "address": "г. Черногорск, улица Генерала Тихонова, 10",
+    "city": "Черногорск",
+    "regionId": "RU-KK",
+    "coordinates": [
+      53.8303569,
+      91.3396615
+    ],
+    "distanceKm": 4,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-216519621",
+    "name": "Роснефть АЗС №5",
+    "brand": "Роснефть",
+    "address": "г. Черногорск, Линейная улица",
+    "city": "Черногорск",
+    "regionId": "RU-KK",
+    "coordinates": [
+      53.8252235,
+      91.3443079
+    ],
+    "distanceKm": 4.1,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-216498948",
+    "name": "Газпромнефть АЗС №36",
+    "brand": "Газпромнефть",
+    "address": "г. Черногорск, «Енисей»",
+    "city": "Черногорск",
+    "regionId": "RU-KK",
+    "coordinates": [
+      53.8462234,
+      91.3230902
+    ],
+    "distanceKm": 4.2,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-216696409",
+    "name": "Роснефть АЗС №11",
+    "brand": "Роснефть",
+    "address": "г. Черногорск, улица Энергетиков",
+    "city": "Черногорск",
+    "regionId": "RU-KK",
+    "coordinates": [
+      53.8125834,
+      91.348964
+    ],
+    "distanceKm": 4.3,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-216466264",
+    "name": "Роснефть АЗС №14",
+    "brand": "Роснефть",
+    "address": "г. Черногорск, Кленовая улица, 9",
+    "city": "Черногорск",
+    "regionId": "RU-KK",
+    "coordinates": [
+      53.7810018,
+      91.3086642
+    ],
+    "distanceKm": 4.3,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-216710988",
+    "name": "Роснефть АЗС №15",
+    "brand": "Роснефть",
+    "address": "г. Черногорск, улица Генерала Тихонова, 1",
+    "city": "Черногорск",
+    "regionId": "RU-KK",
+    "coordinates": [
+      53.8183379,
+      91.3484355
+    ],
+    "distanceKm": 4.3,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-216706526",
+    "name": "Роснефть АЗС №24",
+    "brand": "Роснефть",
+    "address": "г. Черногорск, улица Мира, 006",
+    "city": "Черногорск",
+    "regionId": "RU-KK",
+    "coordinates": [
+      53.8017726,
+      91.34477
+    ],
+    "distanceKm": 4.4,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-216533680",
+    "name": "Роснефть АЗС №26",
+    "brand": "Роснефть",
+    "address": "г. Черногорск, «Енисей»",
+    "city": "Черногорск",
+    "regionId": "RU-KK",
+    "coordinates": [
+      53.8400075,
+      91.3384348
+    ],
+    "distanceKm": 4.5,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-431167945",
+    "name": "Роснефть АЗС №6",
+    "brand": "Роснефть",
+    "address": "г. Черногорск, улица Энергетиков",
+    "city": "Черногорск",
+    "regionId": "RU-KK",
+    "coordinates": [
+      53.8183669,
+      91.3542565
+    ],
+    "distanceKm": 4.7,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-216499958",
+    "name": "Роснефть АЗС №22",
+    "brand": "Роснефть",
+    "address": "г. Черногорск, улица Мира",
+    "city": "Черногорск",
+    "regionId": "RU-KK",
+    "coordinates": [
+      53.7991166,
+      91.3506334
+    ],
+    "distanceKm": 4.8,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-216538405",
+    "name": "Роснефть АЗС №23",
+    "brand": "Роснефть",
+    "address": "г. Черногорск, Красноярский тракт",
+    "city": "Черногорск",
+    "regionId": "RU-KK",
+    "coordinates": [
+      53.841436,
+      91.3423707
+    ],
+    "distanceKm": 4.8,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-216681182",
+    "name": "Лукойл АЗС №18",
+    "brand": "Лукойл",
+    "address": "г. Черногорск, Усть-Абакан — Расцвет",
+    "city": "Черногорск",
+    "regionId": "RU-KK",
+    "coordinates": [
+      53.795041,
+      91.3545042
+    ],
+    "distanceKm": 5.3,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-216498575",
+    "name": "Роснефть АЗС №29",
+    "brand": "Роснефть",
+    "address": "г. Черногорск, Октябрьская улица",
+    "city": "Черногорск",
+    "regionId": "RU-KK",
+    "coordinates": [
+      53.8154876,
+      91.2018185
+    ],
+    "distanceKm": 5.4,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-216460762",
+    "name": "Газпромнефть АЗС №19",
+    "brand": "Газпромнефть",
+    "address": "г. Черногорск, «Енисей»",
+    "city": "Черногорск",
+    "regionId": "RU-KK",
+    "coordinates": [
+      53.7865082,
+      91.35794
+    ],
+    "distanceKm": 5.9,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-216925354",
+    "name": "Газпромнефть АЗС №4",
+    "brand": "Газпромнефть",
+    "address": "г. Саяногорск, Индустриальная улица, 5А",
+    "city": "Саяногорск",
+    "regionId": "RU-KK",
+    "coordinates": [
+      53.0931077,
+      91.4025186
+    ],
+    "distanceKm": 0.8,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-214614824",
+    "name": "Роснефть АЗС №5",
+    "brand": "Роснефть",
+    "address": "г. Саяногорск, улица Металлургов",
+    "city": "Саяногорск",
+    "regionId": "RU-KK",
+    "coordinates": [
+      53.1088651,
+      91.3961766
+    ],
+    "distanceKm": 1,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-216681855",
+    "name": "Роснефть АЗС №1",
+    "brand": "Роснефть",
+    "address": "г. Саяногорск, Шушенская улица, 14",
+    "city": "Саяногорск",
+    "regionId": "RU-KK",
+    "coordinates": [
+      53.1109496,
+      91.4045918
+    ],
+    "distanceKm": 1.3,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-216891943",
+    "name": "Роснефть АЗС №2",
+    "brand": "Роснефть",
+    "address": "г. Саяногорск, улица Металлургов",
+    "city": "Саяногорск",
+    "regionId": "RU-KK",
+    "coordinates": [
+      53.1138832,
+      91.3997398
+    ],
+    "distanceKm": 1.5,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-216956083",
+    "name": "Роснефть АЗС №3",
+    "brand": "Роснефть",
+    "address": "г. Саяногорск, 95Н-011",
+    "city": "Саяногорск",
+    "regionId": "RU-KK",
+    "coordinates": [
+      53.1152797,
+      91.4239453
+    ],
+    "distanceKm": 2.3,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-217465342",
+    "name": "Роснефть АЗС №4",
+    "brand": "Роснефть",
+    "address": "г. Абаза, улица ТЭЦ, 11",
+    "city": "Абаза",
+    "regionId": "RU-KK",
+    "coordinates": [
+      52.6493662,
+      90.074739
+    ],
+    "distanceKm": 0.6,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-217406269",
+    "name": "Роснефть АЗС №2",
+    "brand": "Роснефть",
+    "address": "г. Абаза, улица ТЭЦ, 8",
+    "city": "Абаза",
+    "regionId": "RU-KK",
+    "coordinates": [
+      52.6464749,
+      90.0713167
+    ],
+    "distanceKm": 0.9,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-217448966",
+    "name": "Роснефть АЗС №3",
+    "brand": "Роснефть",
+    "address": "г. Абаза, Промышленная улица",
+    "city": "Абаза",
+    "regionId": "RU-KK",
+    "coordinates": [
+      52.6348644,
+      90.0560239
+    ],
+    "distanceKm": 2.5,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-220533492",
+    "name": "Роснефть АЗС №5",
+    "brand": "Роснефть",
+    "address": "г. Абаза, Промышленная улица, 6А",
+    "city": "Абаза",
+    "regionId": "RU-KK",
+    "coordinates": [
+      52.6315054,
+      90.0592841
+    ],
+    "distanceKm": 2.6,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-217354918",
+    "name": "Роснефть АЗС №1",
+    "brand": "Роснефть",
+    "address": "г. Абаза, Промышленная улица, 10",
+    "city": "Абаза",
+    "regionId": "RU-KK",
+    "coordinates": [
+      52.6178251,
+      90.0731466
+    ],
+    "distanceKm": 3.6,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-217195004",
+    "name": "Роснефть АЗС №2",
+    "brand": "Роснефть",
+    "address": "г. Сорск, улица 50 лет Октября",
+    "city": "Сорск",
+    "regionId": "RU-KK",
+    "coordinates": [
+      54.001933,
+      90.2590878
+    ],
+    "distanceKm": 0.6,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-217459797",
+    "name": "Роснефть АЗС №1",
+    "brand": "Роснефть",
+    "address": "г. Сорск, Ербинская — Туманный",
+    "city": "Сорск",
+    "regionId": "RU-KK",
+    "coordinates": [
+      53.9821709,
+      90.2952847
+    ],
+    "distanceKm": 3.6,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  }
+]

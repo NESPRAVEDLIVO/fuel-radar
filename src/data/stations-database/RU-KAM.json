@@ -1,0 +1,562 @@
+[
+  {
+    "id": "nom-272071253",
+    "name": "ННК АЗС №5",
+    "brand": "ННК",
+    "address": "г. Петропавловск-Камчатский, улица Красная Сопка, 41",
+    "city": "Петропавловск-Камчатский",
+    "regionId": "RU-KAM",
+    "coordinates": [
+      53.0021093,
+      158.6597213
+    ],
+    "distanceKm": 1.7,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-419472003",
+    "name": "ННК АЗС №9",
+    "brand": "ННК",
+    "address": "г. Петропавловск-Камчатский, Высотная улица, 2в",
+    "city": "Петропавловск-Камчатский",
+    "regionId": "RU-KAM",
+    "coordinates": [
+      53.0296123,
+      158.6799585
+    ],
+    "distanceKm": 2.5,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-271922401",
+    "name": "ННК АЗС №14",
+    "brand": "ННК",
+    "address": "г. Петропавловск-Камчатский, Артиллерийская улица",
+    "city": "Петропавловск-Камчатский",
+    "regionId": "RU-KAM",
+    "coordinates": [
+      53.0369346,
+      158.6643833
+    ],
+    "distanceKm": 2.5,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-271996411",
+    "name": "Лукойл АЗС №23",
+    "brand": "Лукойл",
+    "address": "г. Петропавловск-Камчатский, Высотная улица, 2в",
+    "city": "Петропавловск-Камчатский",
+    "regionId": "RU-KAM",
+    "coordinates": [
+      53.0296036,
+      158.6799574
+    ],
+    "distanceKm": 2.5,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-271559617",
+    "name": "Роснефть АЗС №22",
+    "brand": "Роснефть",
+    "address": "г. Петропавловск-Камчатский, Пограничная улица",
+    "city": "Петропавловск-Камчатский",
+    "regionId": "RU-KAM",
+    "coordinates": [
+      53.0293145,
+      158.6907731
+    ],
+    "distanceKm": 3.1,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-271919262",
+    "name": "ННК АЗС №11",
+    "brand": "ННК",
+    "address": "г. Петропавловск-Камчатский, Тундровая улица",
+    "city": "Петропавловск-Камчатский",
+    "regionId": "RU-KAM",
+    "coordinates": [
+      53.0463781,
+      158.6640195
+    ],
+    "distanceKm": 3.4,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-271924133",
+    "name": "ННК АЗС №10",
+    "brand": "ННК",
+    "address": "г. Петропавловск-Камчатский, Тундровая улица, 1/1",
+    "city": "Петропавловск-Камчатский",
+    "regionId": "RU-KAM",
+    "coordinates": [
+      53.0481048,
+      158.6632268
+    ],
+    "distanceKm": 3.6,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-271861694",
+    "name": "ННК АЗС №7",
+    "brand": "ННК",
+    "address": "г. Петропавловск-Камчатский, Полевая улица",
+    "city": "Петропавловск-Камчатский",
+    "regionId": "RU-KAM",
+    "coordinates": [
+      53.0220471,
+      158.7145054
+    ],
+    "distanceKm": 4.4,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-271996918",
+    "name": "ННК АЗС №13",
+    "brand": "ННК",
+    "address": "г. Петропавловск-Камчатский, Омская улица",
+    "city": "Петропавловск-Камчатский",
+    "regionId": "RU-KAM",
+    "coordinates": [
+      53.0535294,
+      158.612123
+    ],
+    "distanceKm": 4.8,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-268679622",
+    "name": "ННК АЗС №12",
+    "brand": "ННК",
+    "address": "г. Петропавловск-Камчатский, проспект Рыбаков",
+    "city": "Петропавловск-Камчатский",
+    "regionId": "RU-KAM",
+    "coordinates": [
+      53.0617592,
+      158.6464128
+    ],
+    "distanceKm": 5,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-271914074",
+    "name": "ННК АЗС №3",
+    "brand": "ННК",
+    "address": "г. Петропавловск-Камчатский, Петропавловское шоссе, уч25А",
+    "city": "Петропавловск-Камчатский",
+    "regionId": "RU-KAM",
+    "coordinates": [
+      52.9762488,
+      158.6932724
+    ],
+    "distanceKm": 5.3,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-271516287",
+    "name": "ННК АЗС №21",
+    "brand": "ННК",
+    "address": "г. Петропавловск-Камчатский, улица Бохняка",
+    "city": "Петропавловск-Камчатский",
+    "regionId": "RU-KAM",
+    "coordinates": [
+      53.0627588,
+      158.6271566
+    ],
+    "distanceKm": 5.3,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-271993774",
+    "name": "ННК АЗС №17",
+    "brand": "ННК",
+    "address": "г. Петропавловск-Камчатский, улица Академика Королёва",
+    "city": "Петропавловск-Камчатский",
+    "regionId": "RU-KAM",
+    "coordinates": [
+      53.0651404,
+      158.642486
+    ],
+    "distanceKm": 5.4,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-272152672",
+    "name": "ННК АЗС №2",
+    "brand": "ННК",
+    "address": "г. Петропавловск-Камчатский, проспект Карла Маркса",
+    "city": "Петропавловск-Камчатский",
+    "regionId": "RU-KAM",
+    "coordinates": [
+      53.0679541,
+      158.6215964
+    ],
+    "distanceKm": 6,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-268672409",
+    "name": "ННК АЗС №15",
+    "brand": "ННК",
+    "address": "г. Петропавловск-Камчатский, Северо-Восточное шоссе",
+    "city": "Петропавловск-Камчатский",
+    "regionId": "RU-KAM",
+    "coordinates": [
+      53.0722287,
+      158.64096
+    ],
+    "distanceKm": 6.2,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-271993088",
+    "name": "ННК АЗС №26",
+    "brand": "ННК",
+    "address": "г. Петропавловск-Камчатский, проспект Таранца",
+    "city": "Петропавловск-Камчатский",
+    "regionId": "RU-KAM",
+    "coordinates": [
+      53.0736043,
+      158.6412862
+    ],
+    "distanceKm": 6.4,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-271928478",
+    "name": "ННК АЗС №8",
+    "brand": "ННК",
+    "address": "г. Петропавловск-Камчатский, Кавказская улица, 7А",
+    "city": "Петропавловск-Камчатский",
+    "regionId": "RU-KAM",
+    "coordinates": [
+      53.0750132,
+      158.622874
+    ],
+    "distanceKm": 6.7,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-271963350",
+    "name": "Газпром АЗС №25",
+    "brand": "Газпром",
+    "address": "г. Петропавловск-Камчатский, Вулканная улица",
+    "city": "Петропавловск-Камчатский",
+    "regionId": "RU-KAM",
+    "coordinates": [
+      53.0809353,
+      158.6254191
+    ],
+    "distanceKm": 7.3,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-272068947",
+    "name": "ННК АЗС №24",
+    "brand": "ННК",
+    "address": "г. Петропавловск-Камчатский, Вулканная улица",
+    "city": "Петропавловск-Камчатский",
+    "regionId": "RU-KAM",
+    "coordinates": [
+      53.080229,
+      158.6181169
+    ],
+    "distanceKm": 7.4,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-268677099",
+    "name": "Роснефть АЗС №1",
+    "brand": "Роснефть",
+    "address": "г. Петропавловск-Камчатский, проспект Победы",
+    "city": "Петропавловск-Камчатский",
+    "regionId": "RU-KAM",
+    "coordinates": [
+      53.0728733,
+      158.5871968
+    ],
+    "distanceKm": 7.5,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-272037390",
+    "name": "ННК АЗС №4",
+    "brand": "ННК",
+    "address": "г. Петропавловск-Камчатский, проспект Победы",
+    "city": "Петропавловск-Камчатский",
+    "regionId": "RU-KAM",
+    "coordinates": [
+      53.0752227,
+      158.5836595
+    ],
+    "distanceKm": 7.9,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-268664583",
+    "name": "Роснефть АЗС №19",
+    "brand": "Роснефть",
+    "address": "г. Петропавловск-Камчатский, Северо-Восточное шоссе",
+    "city": "Петропавловск-Камчатский",
+    "regionId": "RU-KAM",
+    "coordinates": [
+      53.090284,
+      158.6305646
+    ],
+    "distanceKm": 8.3,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-271987096",
+    "name": "ННК АЗС №20",
+    "brand": "ННК",
+    "address": "г. Петропавловск-Камчатский, Северо-Восточное шоссе",
+    "city": "Петропавловск-Камчатский",
+    "regionId": "RU-KAM",
+    "coordinates": [
+      53.0923493,
+      158.6290213
+    ],
+    "distanceKm": 8.5,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-271189792",
+    "name": "ННК АЗС №6",
+    "brand": "ННК",
+    "address": "г. Петропавловск-Камчатский, улица Николая Коляды",
+    "city": "Петропавловск-Камчатский",
+    "regionId": "RU-KAM",
+    "coordinates": [
+      53.0856786,
+      158.5618574
+    ],
+    "distanceKm": 9.7,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-273025522",
+    "name": "ННК АЗС №8",
+    "brand": "ННК",
+    "address": "г. Елизово, Гаражная улица",
+    "city": "Елизово",
+    "regionId": "RU-KAM",
+    "coordinates": [
+      53.1830714,
+      158.3908313
+    ],
+    "distanceKm": 0.5,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-272065265",
+    "name": "ННК АЗС №3",
+    "brand": "ННК",
+    "address": "г. Елизово, улица Завойко",
+    "city": "Елизово",
+    "regionId": "RU-KAM",
+    "coordinates": [
+      53.174601,
+      158.3806166
+    ],
+    "distanceKm": 1,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-272938630",
+    "name": "ННК АЗС №1",
+    "brand": "ННК",
+    "address": "г. Елизово, Кольцо 30 км",
+    "city": "Елизово",
+    "regionId": "RU-KAM",
+    "coordinates": [
+      53.178129,
+      158.4039387
+    ],
+    "distanceKm": 1.5,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-272929966",
+    "name": "ННК АЗС №6",
+    "brand": "ННК",
+    "address": "г. Елизово, улица Рябикова",
+    "city": "Елизово",
+    "regionId": "RU-KAM",
+    "coordinates": [
+      53.1993649,
+      158.3812011
+    ],
+    "distanceKm": 1.8,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-272023487",
+    "name": "Роснефть АЗС №4",
+    "brand": "Роснефть",
+    "address": "г. Елизово, Магистральная улица",
+    "city": "Елизово",
+    "regionId": "RU-KAM",
+    "coordinates": [
+      53.1692216,
+      158.4167969
+    ],
+    "distanceKm": 2.7,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-271645449",
+    "name": "Роснефть АЗС №5",
+    "brand": "Роснефть",
+    "address": "г. Елизово, улица Завойко",
+    "city": "Елизово",
+    "regionId": "RU-KAM",
+    "coordinates": [
+      53.1534829,
+      158.372069
+    ],
+    "distanceKm": 3.4,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-272683160",
+    "name": "ННК АЗС №7",
+    "brand": "ННК",
+    "address": "г. Елизово, Облрадиоцентр-Елизово",
+    "city": "Елизово",
+    "regionId": "RU-KAM",
+    "coordinates": [
+      53.2075903,
+      158.4166772
+    ],
+    "distanceKm": 3.5,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-272678396",
+    "name": "ННК АЗС №2",
+    "brand": "ННК",
+    "address": "г. Вилючинск, Спортивная улица",
+    "city": "Вилючинск",
+    "regionId": "RU-KAM",
+    "coordinates": [
+      52.9403038,
+      158.4043318
+    ],
+    "distanceKm": 0.8,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-272616383",
+    "name": "ННК АЗС №3",
+    "brand": "ННК",
+    "address": "г. Вилючинск, Лесная улица",
+    "city": "Вилючинск",
+    "regionId": "RU-KAM",
+    "coordinates": [
+      52.9437247,
+      158.4069845
+    ],
+    "distanceKm": 1.2,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-271500012",
+    "name": "ННК АЗС №4",
+    "brand": "ННК",
+    "address": "г. Вилючинск, Приморская улица",
+    "city": "Вилючинск",
+    "regionId": "RU-KAM",
+    "coordinates": [
+      52.927023,
+      158.4163036
+    ],
+    "distanceKm": 1.3,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-272616328",
+    "name": "ННК АЗС №1",
+    "brand": "ННК",
+    "address": "г. Вилючинск, Вилючинск-КПП \"Паратунка\"",
+    "city": "Вилючинск",
+    "regionId": "RU-KAM",
+    "coordinates": [
+      52.9507723,
+      158.4096539
+    ],
+    "distanceKm": 2,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  }
+]

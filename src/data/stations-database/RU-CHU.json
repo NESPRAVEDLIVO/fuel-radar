@@ -1,0 +1,66 @@
+[
+  {
+    "id": "nom-271603676",
+    "name": "Роснефть АЗС №1",
+    "brand": "Роснефть",
+    "address": "г. Анадырь, улица Рультытегина, 39",
+    "city": "Анадырь",
+    "regionId": "RU-CHU",
+    "coordinates": [
+      64.7255103,
+      177.4842196
+    ],
+    "distanceKm": 1.8,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-272137635",
+    "name": "Роснефть АЗС №1",
+    "brand": "Роснефть",
+    "address": "г. Билибино, Насосная улица",
+    "city": "Билибино",
+    "regionId": "RU-CHU",
+    "coordinates": [
+      68.0580465,
+      166.4309742
+    ],
+    "distanceKm": 1.2,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-274323669",
+    "name": "Роснефть АЗС №2",
+    "brand": "Роснефть",
+    "address": "г. Билибино, 77К-012",
+    "city": "Билибино",
+    "regionId": "RU-CHU",
+    "coordinates": [
+      68.0635379,
+      166.4502979
+    ],
+    "distanceKm": 1.5,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-270137039",
+    "name": "Роснефть АЗС №1",
+    "brand": "Роснефть",
+    "address": "г. Певек, «Певек — Апапельгино — Янранай»",
+    "city": "Певек",
+    "regionId": "RU-CHU",
+    "coordinates": [
+      69.704285,
+      170.3247003
+    ],
+    "distanceKm": 0.6,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  }
+]

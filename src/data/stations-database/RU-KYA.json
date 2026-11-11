@@ -1,0 +1,3794 @@
+[
+  {
+    "id": "nom-217290274",
+    "name": "Лукойл АЗС №38",
+    "brand": "Лукойл",
+    "address": "г. Красноярск, Брянская улица, 4",
+    "city": "Красноярск",
+    "regionId": "RU-KYA",
+    "coordinates": [
+      56.0203854,
+      92.8751239
+    ],
+    "distanceKm": 1,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-424626710",
+    "name": "Роснефть АЗС №15",
+    "brand": "Роснефть",
+    "address": "г. Красноярск, Брянская улица",
+    "city": "Красноярск",
+    "regionId": "RU-KYA",
+    "coordinates": [
+      56.0196923,
+      92.860076
+    ],
+    "distanceKm": 1.1,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-424054491",
+    "name": "Роснефть АЗС №9",
+    "brand": "Роснефть",
+    "address": "г. Красноярск, улица Березина",
+    "city": "Красноярск",
+    "regionId": "RU-KYA",
+    "coordinates": [
+      56.0311262,
+      92.8841856
+    ],
+    "distanceKm": 2.3,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-424856018",
+    "name": "Роснефть АЗС №22",
+    "brand": "Роснефть",
+    "address": "г. Красноярск, улица Дмитрия Мартынова",
+    "city": "Красноярск",
+    "regionId": "RU-KYA",
+    "coordinates": [
+      56.0381741,
+      92.8844477
+    ],
+    "distanceKm": 3,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-217285290",
+    "name": "Газпромнефть АЗС №43",
+    "brand": "Газпромнефть",
+    "address": "г. Красноярск, улица Анатолия Гладкова",
+    "city": "Красноярск",
+    "regionId": "RU-KYA",
+    "coordinates": [
+      55.9840563,
+      92.876904
+    ],
+    "distanceKm": 3.1,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-217221350",
+    "name": "Газпромнефть АЗС №33",
+    "brand": "Газпромнефть",
+    "address": "г. Красноярск, 2-я Брянская улица, 20/1",
+    "city": "Красноярск",
+    "regionId": "RU-KYA",
+    "coordinates": [
+      56.0402933,
+      92.854259
+    ],
+    "distanceKm": 3.3,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-424023711",
+    "name": "Роснефть АЗС №3",
+    "brand": "Роснефть",
+    "address": "г. Красноярск, Караульная улица",
+    "city": "Красноярск",
+    "regionId": "RU-KYA",
+    "coordinates": [
+      56.0412941,
+      92.856675
+    ],
+    "distanceKm": 3.4,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-217235195",
+    "name": "25 Часов АЗС №30",
+    "brand": "25 Часов",
+    "address": "г. Красноярск, Караульная улица, 1",
+    "city": "Красноярск",
+    "regionId": "RU-KYA",
+    "coordinates": [
+      56.0413205,
+      92.8565166
+    ],
+    "distanceKm": 3.4,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-424695566",
+    "name": "Роснефть АЗС №21",
+    "brand": "Роснефть",
+    "address": "г. Красноярск, Свердловская улица",
+    "city": "Красноярск",
+    "regionId": "RU-KYA",
+    "coordinates": [
+      55.9813222,
+      92.8637358
+    ],
+    "distanceKm": 3.5,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-424695564",
+    "name": "Роснефть АЗС №19",
+    "brand": "Роснефть",
+    "address": "г. Красноярск, улица 60 лет Октября",
+    "city": "Красноярск",
+    "regionId": "RU-KYA",
+    "coordinates": [
+      55.9822251,
+      92.8925322
+    ],
+    "distanceKm": 3.6,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-217602245",
+    "name": "25 Часов АЗС №26",
+    "brand": "25 Часов",
+    "address": "г. Красноярск, улица Красной Армии",
+    "city": "Красноярск",
+    "regionId": "RU-KYA",
+    "coordinates": [
+      56.0120887,
+      92.811451
+    ],
+    "distanceKm": 3.7,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-217293196",
+    "name": "Роснефть АЗС №45",
+    "brand": "Роснефть",
+    "address": "г. Красноярск, Затонская улица, 11Д",
+    "city": "Красноярск",
+    "regionId": "RU-KYA",
+    "coordinates": [
+      55.9948055,
+      92.9260631
+    ],
+    "distanceKm": 3.9,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-424643469",
+    "name": "Роснефть АЗС №10",
+    "brand": "Роснефть",
+    "address": "г. Красноярск, Семафорная улица",
+    "city": "Красноярск",
+    "regionId": "RU-KYA",
+    "coordinates": [
+      55.9932471,
+      92.9256053
+    ],
+    "distanceKm": 4,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-217250924",
+    "name": "Роснефть АЗС №36",
+    "brand": "Роснефть",
+    "address": "г. Красноярск, улица Партизана Железняка, 40",
+    "city": "Красноярск",
+    "regionId": "RU-KYA",
+    "coordinates": [
+      56.0346958,
+      92.9243393
+    ],
+    "distanceKm": 4.1,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-217215387",
+    "name": "25 Часов АЗС №42",
+    "brand": "25 Часов",
+    "address": "г. Красноярск, улица 9 Мая, 185",
+    "city": "Красноярск",
+    "regionId": "RU-KYA",
+    "coordinates": [
+      56.0478394,
+      92.8942145
+    ],
+    "distanceKm": 4.2,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-217400294",
+    "name": "Газпромнефть АЗС №39",
+    "brand": "Газпромнефть",
+    "address": "г. Красноярск, Свердловская улица, 65Г",
+    "city": "Красноярск",
+    "regionId": "RU-KYA",
+    "coordinates": [
+      55.9788985,
+      92.8369617
+    ],
+    "distanceKm": 4.3,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-425011663",
+    "name": "Роснефть АЗС №13",
+    "brand": "Роснефть",
+    "address": "г. Красноярск, Свободный проспект",
+    "city": "Красноярск",
+    "regionId": "RU-KYA",
+    "coordinates": [
+      56.0237696,
+      92.8032912
+    ],
+    "distanceKm": 4.4,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-424119897",
+    "name": "Роснефть АЗС №6",
+    "brand": "Роснефть",
+    "address": "г. Красноярск, улица Партизана Железняка",
+    "city": "Красноярск",
+    "regionId": "RU-KYA",
+    "coordinates": [
+      56.0385904,
+      92.932714
+    ],
+    "distanceKm": 4.8,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-217429128",
+    "name": "Газпромнефть АЗС №47",
+    "brand": "Газпромнефть",
+    "address": "г. Красноярск, Затонская улица, 36А/1",
+    "city": "Красноярск",
+    "regionId": "RU-KYA",
+    "coordinates": [
+      55.9846503,
+      92.9316028
+    ],
+    "distanceKm": 4.8,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-424023695",
+    "name": "Роснефть АЗС №2",
+    "brand": "Роснефть",
+    "address": "г. Красноярск, улица Петра Подзолкова",
+    "city": "Красноярск",
+    "regionId": "RU-KYA",
+    "coordinates": [
+      56.0552565,
+      92.8840389
+    ],
+    "distanceKm": 4.9,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-424126840",
+    "name": "Роснефть АЗС №5",
+    "brand": "Роснефть",
+    "address": "г. Красноярск, улица Авиаторов",
+    "city": "Красноярск",
+    "regionId": "RU-KYA",
+    "coordinates": [
+      56.0472338,
+      92.9185062
+    ],
+    "distanceKm": 4.9,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-425759386",
+    "name": "Роснефть АЗС №12",
+    "brand": "Роснефть",
+    "address": "г. Красноярск, Сибирский переулок",
+    "city": "Красноярск",
+    "regionId": "RU-KYA",
+    "coordinates": [
+      56.0145002,
+      92.9531426
+    ],
+    "distanceKm": 5.1,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-424757747",
+    "name": "Роснефть АЗС №16",
+    "brand": "Роснефть",
+    "address": "г. Красноярск, улица Академика Киренского",
+    "city": "Красноярск",
+    "regionId": "RU-KYA",
+    "coordinates": [
+      55.9967657,
+      92.7932318
+    ],
+    "distanceKm": 5.1,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-217198026",
+    "name": "25 Часов АЗС №23",
+    "brand": "25 Часов",
+    "address": "г. Красноярск, Высотная улица",
+    "city": "Красноярск",
+    "regionId": "RU-KYA",
+    "coordinates": [
+      56.0221406,
+      92.7888622
+    ],
+    "distanceKm": 5.2,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-424780699",
+    "name": "Роснефть АЗС №17",
+    "brand": "Роснефть",
+    "address": "г. Красноярск, Телевизорный переулок",
+    "city": "Красноярск",
+    "regionId": "RU-KYA",
+    "coordinates": [
+      56.0248286,
+      92.787754
+    ],
+    "distanceKm": 5.4,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-217254344",
+    "name": "ОПТИ АЗС №41",
+    "brand": "ОПТИ",
+    "address": "г. Красноярск, Телевизорный переулок",
+    "city": "Красноярск",
+    "regionId": "RU-KYA",
+    "coordinates": [
+      56.0247351,
+      92.7879077
+    ],
+    "distanceKm": 5.4,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-424983922",
+    "name": "Роснефть АЗС №8",
+    "brand": "Роснефть",
+    "address": "г. Красноярск, улица Академика Павлова",
+    "city": "Красноярск",
+    "regionId": "RU-KYA",
+    "coordinates": [
+      55.9995285,
+      92.9703051
+    ],
+    "distanceKm": 6.3,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-217227632",
+    "name": "Газпромнефть АЗС №11",
+    "brand": "Газпромнефть",
+    "address": "г. Красноярск, улица Гусарова",
+    "city": "Красноярск",
+    "regionId": "RU-KYA",
+    "coordinates": [
+      56.0272293,
+      92.7659151
+    ],
+    "distanceKm": 6.8,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-423276080",
+    "name": "Роснефть АЗС №14",
+    "brand": "Роснефть",
+    "address": "г. Красноярск, Грунтовая улица",
+    "city": "Красноярск",
+    "regionId": "RU-KYA",
+    "coordinates": [
+      55.9882421,
+      92.9740109
+    ],
+    "distanceKm": 6.9,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-217436454",
+    "name": "Октан АЗС №40",
+    "brand": "Октан",
+    "address": "г. Красноярск, Академгородок",
+    "city": "Красноярск",
+    "regionId": "RU-KYA",
+    "coordinates": [
+      55.9879115,
+      92.7691308
+    ],
+    "distanceKm": 6.9,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-424998888",
+    "name": "Роснефть АЗС №20",
+    "brand": "Роснефть",
+    "address": "г. Красноярск, Волжская улица",
+    "city": "Красноярск",
+    "regionId": "RU-KYA",
+    "coordinates": [
+      55.9885565,
+      92.9781516
+    ],
+    "distanceKm": 7.1,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-217283482",
+    "name": "Роснефть АЗС №28",
+    "brand": "Роснефть",
+    "address": "г. Красноярск, Северное шоссе, 25Д",
+    "city": "Красноярск",
+    "regionId": "RU-KYA",
+    "coordinates": [
+      56.0715389,
+      92.9108337
+    ],
+    "distanceKm": 7.1,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-217277103",
+    "name": "Роснефть АЗС №34",
+    "brand": "Роснефть",
+    "address": "г. Красноярск, улица Мичурина, 75А/5",
+    "city": "Красноярск",
+    "regionId": "RU-KYA",
+    "coordinates": [
+      55.9869918,
+      92.9763895
+    ],
+    "distanceKm": 7.1,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-423026869",
+    "name": "Роснефть АЗС №24",
+    "brand": "Роснефть",
+    "address": "г. Красноярск, улица Гусарова",
+    "city": "Красноярск",
+    "regionId": "RU-KYA",
+    "coordinates": [
+      56.0312448,
+      92.7547674
+    ],
+    "distanceKm": 7.5,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-217344708",
+    "name": "Роснефть АЗС №32",
+    "brand": "Роснефть",
+    "address": "г. Красноярск, Северное шоссе, 17Ж",
+    "city": "Красноярск",
+    "regionId": "RU-KYA",
+    "coordinates": [
+      56.0751526,
+      92.9219025
+    ],
+    "distanceKm": 7.7,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-425310222",
+    "name": "Роснефть АЗС №4",
+    "brand": "Роснефть",
+    "address": "г. Красноярск, улица Калинина",
+    "city": "Красноярск",
+    "regionId": "RU-KYA",
+    "coordinates": [
+      56.0498602,
+      92.76045
+    ],
+    "distanceKm": 8.1,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-217302600",
+    "name": "Роснефть АЗС №48",
+    "brand": "Роснефть",
+    "address": "г. Красноярск, Волжская улица",
+    "city": "Красноярск",
+    "regionId": "RU-KYA",
+    "coordinates": [
+      55.9927579,
+      92.9984551
+    ],
+    "distanceKm": 8.2,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-217376348",
+    "name": "Газпромнефть АЗС №29",
+    "brand": "Газпромнефть",
+    "address": "г. Красноярск, Енисейский тракт",
+    "city": "Красноярск",
+    "regionId": "RU-KYA",
+    "coordinates": [
+      56.0795044,
+      92.9340699
+    ],
+    "distanceKm": 8.5,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-424150241",
+    "name": "Роснефть АЗС №25",
+    "brand": "Роснефть",
+    "address": "г. Красноярск, Ястынская улица",
+    "city": "Красноярск",
+    "regionId": "RU-KYA",
+    "coordinates": [
+      56.073174,
+      92.9764194
+    ],
+    "distanceKm": 9.4,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-424345766",
+    "name": "Роснефть АЗС №7",
+    "brand": "Роснефть",
+    "address": "г. Красноярск, проспект Металлургов",
+    "city": "Красноярск",
+    "regionId": "RU-KYA",
+    "coordinates": [
+      56.0693101,
+      92.9876572
+    ],
+    "distanceKm": 9.6,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-220660336",
+    "name": "ОПТИ АЗС №35",
+    "brand": "ОПТИ",
+    "address": "г. Красноярск, улица 26 Бакинских Комиссаров, 14",
+    "city": "Красноярск",
+    "regionId": "RU-KYA",
+    "coordinates": [
+      56.0311176,
+      93.0224398
+    ],
+    "distanceKm": 9.6,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-217387627",
+    "name": "Роснефть АЗС №37",
+    "brand": "Роснефть",
+    "address": "г. Красноярск, Туристская улица, 116",
+    "city": "Красноярск",
+    "regionId": "RU-KYA",
+    "coordinates": [
+      55.9678485,
+      92.7343278
+    ],
+    "distanceKm": 9.8,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-425759264",
+    "name": "Роснефть АЗС №18",
+    "brand": "Роснефть",
+    "address": "г. Красноярск, улица Глинки",
+    "city": "Красноярск",
+    "regionId": "RU-KYA",
+    "coordinates": [
+      56.0194242,
+      93.0334623
+    ],
+    "distanceKm": 10.1,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-217312487",
+    "name": "Роснефть АЗС №50",
+    "brand": "Роснефть",
+    "address": "г. Красноярск, проспект 60 лет Образования СССР",
+    "city": "Красноярск",
+    "regionId": "RU-KYA",
+    "coordinates": [
+      56.100403,
+      92.9137058
+    ],
+    "distanceKm": 10.2,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-217369755",
+    "name": "Роснефть АЗС №49",
+    "brand": "Роснефть",
+    "address": "г. Красноярск, 04Н-150",
+    "city": "Красноярск",
+    "regionId": "RU-KYA",
+    "coordinates": [
+      55.9586547,
+      93.0098024
+    ],
+    "distanceKm": 10.5,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-220640468",
+    "name": "Роснефть АЗС №31",
+    "brand": "Роснефть",
+    "address": "г. Красноярск, Садовая улица",
+    "city": "Красноярск",
+    "regionId": "RU-KYA",
+    "coordinates": [
+      56.0851505,
+      92.7564062
+    ],
+    "distanceKm": 10.8,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-424377781",
+    "name": "Роснефть АЗС №1",
+    "brand": "Роснефть",
+    "address": "г. Красноярск, улица Пограничников",
+    "city": "Красноярск",
+    "regionId": "RU-KYA",
+    "coordinates": [
+      56.0907212,
+      93.0326655
+    ],
+    "distanceKm": 13.3,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-217404743",
+    "name": "Роснефть АЗС №27",
+    "brand": "Роснефть",
+    "address": "г. Красноярск, Кразовская улица",
+    "city": "Красноярск",
+    "regionId": "RU-KYA",
+    "coordinates": [
+      56.0915945,
+      93.0328452
+    ],
+    "distanceKm": 13.4,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-272912798",
+    "name": "Роснефть АЗС №7",
+    "brand": "Роснефть",
+    "address": "г. Норильск, Энергетическая улица, 16",
+    "city": "Норильск",
+    "regionId": "RU-KYA",
+    "coordinates": [
+      69.3318812,
+      88.2238824
+    ],
+    "distanceKm": 0.3,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-272817516",
+    "name": "Роснефть АЗС №6",
+    "brand": "Роснефть",
+    "address": "г. Норильск, улица Ветеранов",
+    "city": "Норильск",
+    "regionId": "RU-KYA",
+    "coordinates": [
+      69.3444373,
+      88.226978
+    ],
+    "distanceKm": 1.3,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-272872193",
+    "name": "Роснефть АЗС №5",
+    "brand": "Роснефть",
+    "address": "г. Норильск, Горная улица",
+    "city": "Норильск",
+    "regionId": "RU-KYA",
+    "coordinates": [
+      69.3300449,
+      88.1700368
+    ],
+    "distanceKm": 1.9,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-272208498",
+    "name": "Роснефть АЗС №4",
+    "brand": "Роснефть",
+    "address": "г. Норильск, улица Набережная Урванцева",
+    "city": "Норильск",
+    "regionId": "RU-KYA",
+    "coordinates": [
+      69.3467839,
+      88.1830202
+    ],
+    "distanceKm": 2,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-272479519",
+    "name": "Роснефть АЗС №9",
+    "brand": "Роснефть",
+    "address": "г. Норильск, Вальковское шоссе",
+    "city": "Норильск",
+    "regionId": "RU-KYA",
+    "coordinates": [
+      69.3476661,
+      88.2675518
+    ],
+    "distanceKm": 2.6,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-272973433",
+    "name": "Роснефть АЗС №2",
+    "brand": "Роснефть",
+    "address": "г. Норильск, Вальковское шоссе",
+    "city": "Норильск",
+    "regionId": "RU-KYA",
+    "coordinates": [
+      69.3542674,
+      88.2694974
+    ],
+    "distanceKm": 3.1,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-272836268",
+    "name": "Роснефть АЗС №8",
+    "brand": "Роснефть",
+    "address": "г. Норильск, Хантайская улица",
+    "city": "Норильск",
+    "regionId": "RU-KYA",
+    "coordinates": [
+      69.3648389,
+      88.1928131
+    ],
+    "distanceKm": 3.6,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-272822495",
+    "name": "Роснефть АЗС №1",
+    "brand": "Роснефть",
+    "address": "г. Норильск, Вокзальная улица",
+    "city": "Норильск",
+    "regionId": "RU-KYA",
+    "coordinates": [
+      69.3640195,
+      88.1519599
+    ],
+    "distanceKm": 4.3,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-272987596",
+    "name": "Роснефть АЗС №3",
+    "brand": "Роснефть",
+    "address": "г. Норильск, Вокзальная улица",
+    "city": "Норильск",
+    "regionId": "RU-KYA",
+    "coordinates": [
+      69.3624963,
+      88.1026199
+    ],
+    "distanceKm": 5.5,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-217246950",
+    "name": "Роснефть АЗС №7",
+    "brand": "Роснефть",
+    "address": "г. Ачинск, 2-я Кирпичная улица, 15",
+    "city": "Ачинск",
+    "regionId": "RU-KYA",
+    "coordinates": [
+      56.2644172,
+      90.5053012
+    ],
+    "distanceKm": 0.4,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-217266251",
+    "name": "Роснефть АЗС №4",
+    "brand": "Роснефть",
+    "address": "г. Ачинск, улица Зверева, 91Б/3",
+    "city": "Ачинск",
+    "regionId": "RU-KYA",
+    "coordinates": [
+      56.2602529,
+      90.5030392
+    ],
+    "distanceKm": 0.7,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-217233799",
+    "name": "Роснефть АЗС №29",
+    "brand": "Роснефть",
+    "address": "г. Ачинск, улица Дзержинского",
+    "city": "Ачинск",
+    "regionId": "RU-KYA",
+    "coordinates": [
+      56.2706233,
+      90.5188023
+    ],
+    "distanceKm": 1.2,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-217450701",
+    "name": "Роснефть АЗС №11",
+    "brand": "Роснефть",
+    "address": "г. Ачинск, Профсоюзная улица, 45В",
+    "city": "Ачинск",
+    "regionId": "RU-KYA",
+    "coordinates": [
+      56.2555359,
+      90.5106274
+    ],
+    "distanceKm": 1.4,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-217244100",
+    "name": "Роснефть АЗС №27",
+    "brand": "Роснефть",
+    "address": "г. Ачинск, улица Дзержинского, 32А",
+    "city": "Ачинск",
+    "regionId": "RU-KYA",
+    "coordinates": [
+      56.2723568,
+      90.5210737
+    ],
+    "distanceKm": 1.4,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-217235757",
+    "name": "Роснефть АЗС №2",
+    "brand": "Роснефть",
+    "address": "г. Ачинск, улица Дзержинского",
+    "city": "Ачинск",
+    "regionId": "RU-KYA",
+    "coordinates": [
+      56.2728999,
+      90.5334263
+    ],
+    "distanceKm": 2.2,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-216842083",
+    "name": "Роснефть АЗС №6",
+    "brand": "Роснефть",
+    "address": "г. Ачинск, улица Кравченко",
+    "city": "Ачинск",
+    "regionId": "RU-KYA",
+    "coordinates": [
+      56.2532471,
+      90.4645666
+    ],
+    "distanceKm": 2.6,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-217059740",
+    "name": "Роснефть АЗС №12",
+    "brand": "Роснефть",
+    "address": "г. Ачинск, Восточное шоссе, 3",
+    "city": "Ачинск",
+    "regionId": "RU-KYA",
+    "coordinates": [
+      56.2595884,
+      90.5395931
+    ],
+    "distanceKm": 2.6,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-217083129",
+    "name": "Роснефть АЗС №18",
+    "brand": "Роснефть",
+    "address": "г. Ачинск, шоссе Нефтяников, 5",
+    "city": "Ачинск",
+    "regionId": "RU-KYA",
+    "coordinates": [
+      56.2764471,
+      90.542237
+    ],
+    "distanceKm": 2.8,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-217154104",
+    "name": "ОПТИ АЗС №33",
+    "brand": "ОПТИ",
+    "address": "г. Ачинск, проспект имени И.А. Лапенкова",
+    "city": "Ачинск",
+    "regionId": "RU-KYA",
+    "coordinates": [
+      56.2432739,
+      90.4816845
+    ],
+    "distanceKm": 2.8,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-217376546",
+    "name": "Роснефть АЗС №9",
+    "brand": "Роснефть",
+    "address": "г. Ачинск, улица 5 Июля, 3",
+    "city": "Ачинск",
+    "regionId": "RU-KYA",
+    "coordinates": [
+      56.2410398,
+      90.489642
+    ],
+    "distanceKm": 2.9,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-217143371",
+    "name": "ОПТИ АЗС №17",
+    "brand": "ОПТИ",
+    "address": "г. Ачинск, улица Льва Толстого, 51А",
+    "city": "Ачинск",
+    "regionId": "RU-KYA",
+    "coordinates": [
+      56.2929197,
+      90.5020528
+    ],
+    "distanceKm": 2.9,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-217137371",
+    "name": "Роснефть АЗС №25",
+    "brand": "Роснефть",
+    "address": "г. Ачинск, Красноярское шоссе, 4",
+    "city": "Ачинск",
+    "regionId": "RU-KYA",
+    "coordinates": [
+      56.2747435,
+      90.5454173
+    ],
+    "distanceKm": 2.9,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-217249023",
+    "name": "Роснефть АЗС №32",
+    "brand": "Роснефть",
+    "address": "г. Ачинск, проспект имени И.А. Лапенкова",
+    "city": "Ачинск",
+    "regionId": "RU-KYA",
+    "coordinates": [
+      56.243366,
+      90.4805923
+    ],
+    "distanceKm": 2.9,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-216885198",
+    "name": "Роснефть АЗС №14",
+    "brand": "Роснефть",
+    "address": "г. Ачинск, Профсоюзная улица, 72",
+    "city": "Ачинск",
+    "regionId": "RU-KYA",
+    "coordinates": [
+      56.2407852,
+      90.5119858
+    ],
+    "distanceKm": 3,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-217289928",
+    "name": "ОПТИ АЗС №22",
+    "brand": "ОПТИ",
+    "address": "г. Ачинск, улица 5 Июля",
+    "city": "Ачинск",
+    "regionId": "RU-KYA",
+    "coordinates": [
+      56.240196,
+      90.494605
+    ],
+    "distanceKm": 3,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-217138594",
+    "name": "Роснефть АЗС №15",
+    "brand": "Роснефть",
+    "address": "г. Ачинск, шоссе Нефтяников",
+    "city": "Ачинск",
+    "regionId": "RU-KYA",
+    "coordinates": [
+      56.2821974,
+      90.5414632
+    ],
+    "distanceKm": 3.1,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-216932788",
+    "name": "Роснефть АЗС №26",
+    "brand": "Роснефть",
+    "address": "г. Ачинск, Восточное шоссе",
+    "city": "Ачинск",
+    "regionId": "RU-KYA",
+    "coordinates": [
+      56.2473732,
+      90.5362132
+    ],
+    "distanceKm": 3.1,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-217032630",
+    "name": "Роснефть АЗС №8",
+    "brand": "Роснефть",
+    "address": "г. Ачинск, улица 5 Июля, 3Г",
+    "city": "Ачинск",
+    "regionId": "RU-KYA",
+    "coordinates": [
+      56.2408505,
+      90.4786265
+    ],
+    "distanceKm": 3.2,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-217362443",
+    "name": "Роснефть АЗС №5",
+    "brand": "Роснефть",
+    "address": "г. Ачинск, улица Льва Толстого",
+    "city": "Ачинск",
+    "regionId": "RU-KYA",
+    "coordinates": [
+      56.2963655,
+      90.50066
+    ],
+    "distanceKm": 3.3,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-217152902",
+    "name": "Роснефть АЗС №13",
+    "brand": "Роснефть",
+    "address": "г. Ачинск, Пригородная улица, 1",
+    "city": "Ачинск",
+    "regionId": "RU-KYA",
+    "coordinates": [
+      56.2403009,
+      90.5290037
+    ],
+    "distanceKm": 3.4,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-217084021",
+    "name": "Роснефть АЗС №30",
+    "brand": "Роснефть",
+    "address": "г. Ачинск, Кедровая улица",
+    "city": "Ачинск",
+    "regionId": "RU-KYA",
+    "coordinates": [
+      56.2934526,
+      90.5278221
+    ],
+    "distanceKm": 3.4,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-216936137",
+    "name": "Газпромнефть АЗС №36",
+    "brand": "Газпромнефть",
+    "address": "г. Ачинск, Красноярское шоссе, с12",
+    "city": "Ачинск",
+    "regionId": "RU-KYA",
+    "coordinates": [
+      56.2723718,
+      90.5595114
+    ],
+    "distanceKm": 3.7,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-217466346",
+    "name": "Роснефть АЗС №37",
+    "brand": "Роснефть",
+    "address": "г. Ачинск, Красноярское шоссе, 5",
+    "city": "Ачинск",
+    "regionId": "RU-KYA",
+    "coordinates": [
+      56.2740645,
+      90.558576
+    ],
+    "distanceKm": 3.7,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-217314333",
+    "name": "Роснефть АЗС №1",
+    "brand": "Роснефть",
+    "address": "г. Ачинск, улица Кирова",
+    "city": "Ачинск",
+    "regionId": "RU-KYA",
+    "coordinates": [
+      56.2999826,
+      90.5100043
+    ],
+    "distanceKm": 3.8,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-217226349",
+    "name": "Роснефть АЗС №21",
+    "brand": "Роснефть",
+    "address": "г. Ачинск, Ачинск — Ужур — Троицкое",
+    "city": "Ачинск",
+    "regionId": "RU-KYA",
+    "coordinates": [
+      56.2328275,
+      90.4831994
+    ],
+    "distanceKm": 3.9,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-217239805",
+    "name": "Роснефть АЗС №3",
+    "brand": "Роснефть",
+    "address": "г. Ачинск, шоссе Байкал",
+    "city": "Ачинск",
+    "regionId": "RU-KYA",
+    "coordinates": [
+      56.2449889,
+      90.4488265
+    ],
+    "distanceKm": 4,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-217350904",
+    "name": "Роснефть АЗС №24",
+    "brand": "Роснефть",
+    "address": "г. Ачинск, шоссе Байкал",
+    "city": "Ачинск",
+    "regionId": "RU-KYA",
+    "coordinates": [
+      56.2470278,
+      90.4455599
+    ],
+    "distanceKm": 4,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-217176421",
+    "name": "Роснефть АЗС №10",
+    "brand": "Роснефть",
+    "address": "г. Ачинск, Ачинск — Ужур — Троицкое",
+    "city": "Ачинск",
+    "regionId": "RU-KYA",
+    "coordinates": [
+      56.2312272,
+      90.4806611
+    ],
+    "distanceKm": 4.1,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-217261298",
+    "name": "Роснефть АЗС №23",
+    "brand": "Роснефть",
+    "address": "г. Ачинск, улица 5 Июля",
+    "city": "Ачинск",
+    "regionId": "RU-KYA",
+    "coordinates": [
+      56.2406794,
+      90.4534112
+    ],
+    "distanceKm": 4.1,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-217126372",
+    "name": "Роснефть АЗС №38",
+    "brand": "Роснефть",
+    "address": "г. Ачинск, «Сибирь»",
+    "city": "Ачинск",
+    "regionId": "RU-KYA",
+    "coordinates": [
+      56.2728093,
+      90.5646554
+    ],
+    "distanceKm": 4.1,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-217149930",
+    "name": "Газпромнефть АЗС №40",
+    "brand": "Газпромнефть",
+    "address": "г. Ачинск, АЗС №40",
+    "city": "Ачинск",
+    "regionId": "RU-KYA",
+    "coordinates": [
+      56.2529485,
+      90.4337229
+    ],
+    "distanceKm": 4.4,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-217096262",
+    "name": "Роснефть АЗС №39",
+    "brand": "Роснефть",
+    "address": "г. Ачинск, «Сибирь»",
+    "city": "Ачинск",
+    "regionId": "RU-KYA",
+    "coordinates": [
+      56.253183,
+      90.4316432
+    ],
+    "distanceKm": 4.5,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-217306212",
+    "name": "Роснефть АЗС №16",
+    "brand": "Роснефть",
+    "address": "г. Ачинск, Парковая улица",
+    "city": "Ачинск",
+    "regionId": "RU-KYA",
+    "coordinates": [
+      56.3045493,
+      90.5338005
+    ],
+    "distanceKm": 4.7,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-217231397",
+    "name": "Роснефть АЗС №20",
+    "brand": "Роснефть",
+    "address": "г. Ачинск, Ачинск — Ужур — Троицкое",
+    "city": "Ачинск",
+    "regionId": "RU-KYA",
+    "coordinates": [
+      56.218125,
+      90.4880088
+    ],
+    "distanceKm": 5.4,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-217402695",
+    "name": "Роснефть АЗС №35",
+    "brand": "Роснефть",
+    "address": "г. Ачинск, шоссе Нефтяников, 1",
+    "city": "Ачинск",
+    "regionId": "RU-KYA",
+    "coordinates": [
+      56.3160595,
+      90.5248222
+    ],
+    "distanceKm": 5.7,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-217327241",
+    "name": "Роснефть АЗС №28",
+    "brand": "Роснефть",
+    "address": "г. Ачинск, Ачинск — Ужур — Троицкое",
+    "city": "Ачинск",
+    "regionId": "RU-KYA",
+    "coordinates": [
+      56.2154637,
+      90.4829998
+    ],
+    "distanceKm": 5.8,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-217213301",
+    "name": "Роснефть АЗС №34",
+    "brand": "Роснефть",
+    "address": "г. Ачинск, шоссе Нефтяников",
+    "city": "Ачинск",
+    "regionId": "RU-KYA",
+    "coordinates": [
+      56.3176569,
+      90.5263996
+    ],
+    "distanceKm": 5.9,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-215417592",
+    "name": "ОПТИ АЗС №12",
+    "brand": "ОПТИ",
+    "address": "г. Канск, улица им. газеты Власть Советов",
+    "city": "Канск",
+    "regionId": "RU-KYA",
+    "coordinates": [
+      56.2002135,
+      95.7033048
+    ],
+    "distanceKm": 0.2,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-215424203",
+    "name": "Роснефть АЗС №10",
+    "brand": "Роснефть",
+    "address": "г. Канск, Комсомольская улица",
+    "city": "Канск",
+    "regionId": "RU-KYA",
+    "coordinates": [
+      56.1981949,
+      95.7195966
+    ],
+    "distanceKm": 1.2,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-215417453",
+    "name": "Роснефть АЗС №1",
+    "brand": "Роснефть",
+    "address": "г. Канск, Тарайский переулок",
+    "city": "Канск",
+    "regionId": "RU-KYA",
+    "coordinates": [
+      56.193743,
+      95.7202403
+    ],
+    "distanceKm": 1.4,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-215425040",
+    "name": "Роснефть АЗС №18",
+    "brand": "Роснефть",
+    "address": "г. Канск, улица Красной Армии",
+    "city": "Канск",
+    "regionId": "RU-KYA",
+    "coordinates": [
+      56.2136568,
+      95.6853658
+    ],
+    "distanceKm": 1.8,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-225565500",
+    "name": "Газпромнефть АЗС №21",
+    "brand": "Газпромнефть",
+    "address": "г. Канск, Проточная улица, 10А",
+    "city": "Канск",
+    "regionId": "RU-KYA",
+    "coordinates": [
+      56.2143642,
+      95.7137676
+    ],
+    "distanceKm": 1.8,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-216315038",
+    "name": "Роснефть АЗС №7",
+    "brand": "Роснефть",
+    "address": "г. Канск, Окружная улица, 72В",
+    "city": "Канск",
+    "regionId": "RU-KYA",
+    "coordinates": [
+      56.1811147,
+      95.7086053
+    ],
+    "distanceKm": 2.2,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-215417060",
+    "name": "Роснефть АЗС №9",
+    "brand": "Роснефть",
+    "address": "г. Канск, Окружная улица, 2",
+    "city": "Канск",
+    "regionId": "RU-KYA",
+    "coordinates": [
+      56.1806209,
+      95.7269095
+    ],
+    "distanceKm": 2.7,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-215418751",
+    "name": "Роснефть АЗС №6",
+    "brand": "Роснефть",
+    "address": "г. Канск, Р-255",
+    "city": "Канск",
+    "regionId": "RU-KYA",
+    "coordinates": [
+      56.1812991,
+      95.72961
+    ],
+    "distanceKm": 2.8,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-215415830",
+    "name": "Роснефть АЗС №14",
+    "brand": "Роснефть",
+    "address": "г. Канск, Дальняя улица",
+    "city": "Канск",
+    "regionId": "RU-KYA",
+    "coordinates": [
+      56.2009124,
+      95.6553297
+    ],
+    "distanceKm": 2.8,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-215415283",
+    "name": "Роснефть АЗС №2",
+    "brand": "Роснефть",
+    "address": "г. Канск, Магистральная улица, 173",
+    "city": "Канск",
+    "regionId": "RU-KYA",
+    "coordinates": [
+      56.2225947,
+      95.744307
+    ],
+    "distanceKm": 3.7,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-215414081",
+    "name": "ОПТИ АЗС №5",
+    "brand": "ОПТИ",
+    "address": "г. Канск, «Сибирь»",
+    "city": "Канск",
+    "regionId": "RU-KYA",
+    "coordinates": [
+      56.2236082,
+      95.7444893
+    ],
+    "distanceKm": 3.8,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-218080511",
+    "name": "Роснефть АЗС №11",
+    "brand": "Роснефть",
+    "address": "г. Канск, «Сибирь»",
+    "city": "Канск",
+    "regionId": "RU-KYA",
+    "coordinates": [
+      56.1598757,
+      95.6712467
+    ],
+    "distanceKm": 4.8,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-219247063",
+    "name": "Роснефть АЗС №8",
+    "brand": "Роснефть",
+    "address": "г. Канск, улица Кирова, 25",
+    "city": "Канск",
+    "regionId": "RU-KYA",
+    "coordinates": [
+      56.2287772,
+      95.7671416
+    ],
+    "distanceKm": 5.2,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-431366654",
+    "name": "Роснефть АЗС №13",
+    "brand": "Роснефть",
+    "address": "г. Канск, улица 40 лет Октября, 90",
+    "city": "Канск",
+    "regionId": "RU-KYA",
+    "coordinates": [
+      56.246011,
+      95.6794168
+    ],
+    "distanceKm": 5.3,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-217116712",
+    "name": "Роснефть АЗС №4",
+    "brand": "Роснефть",
+    "address": "г. Канск, улица Герцена",
+    "city": "Канск",
+    "regionId": "RU-KYA",
+    "coordinates": [
+      56.2505862,
+      95.7045781
+    ],
+    "distanceKm": 5.6,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-215416962",
+    "name": "Роснефть АЗС №15",
+    "brand": "Роснефть",
+    "address": "г. Канск, «Сибирь»",
+    "city": "Канск",
+    "regionId": "RU-KYA",
+    "coordinates": [
+      56.1533064,
+      95.6673972
+    ],
+    "distanceKm": 5.6,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-215412000",
+    "name": "Роснефть АЗС №3",
+    "brand": "Роснефть",
+    "address": "г. Канск, улица 40 лет Октября",
+    "city": "Канск",
+    "regionId": "RU-KYA",
+    "coordinates": [
+      56.2532542,
+      95.6845111
+    ],
+    "distanceKm": 6,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-216820656",
+    "name": "Роснефть АЗС №3",
+    "brand": "Роснефть",
+    "address": "г. Железногорск, улица Решетнева",
+    "city": "Железногорск",
+    "regionId": "RU-KYA",
+    "coordinates": [
+      56.2617328,
+      93.5261614
+    ],
+    "distanceKm": 1.4,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-216417607",
+    "name": "ОПТИ АЗС №15",
+    "brand": "ОПТИ",
+    "address": "г. Железногорск, Северная улица",
+    "city": "Железногорск",
+    "regionId": "RU-KYA",
+    "coordinates": [
+      56.2646714,
+      93.5458975
+    ],
+    "distanceKm": 1.8,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-216785024",
+    "name": "Роснефть АЗС №14",
+    "brand": "Роснефть",
+    "address": "г. Железногорск, Верхняя Саянская улица",
+    "city": "Железногорск",
+    "regionId": "RU-KYA",
+    "coordinates": [
+      56.2328698,
+      93.562665
+    ],
+    "distanceKm": 2.6,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-216490351",
+    "name": "Роснефть АЗС №6",
+    "brand": "Роснефть",
+    "address": "г. Железногорск, улица Ленина, 85",
+    "city": "Железногорск",
+    "regionId": "RU-KYA",
+    "coordinates": [
+      56.2744927,
+      93.5450498
+    ],
+    "distanceKm": 2.8,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-218057954",
+    "name": "Роснефть АЗС №11",
+    "brand": "Роснефть",
+    "address": "г. Железногорск, Ленинградский проспект, 8",
+    "city": "Железногорск",
+    "regionId": "RU-KYA",
+    "coordinates": [
+      56.2238378,
+      93.5361789
+    ],
+    "distanceKm": 2.9,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-216403540",
+    "name": "Роснефть АЗС №1",
+    "brand": "Роснефть",
+    "address": "г. Железногорск, Ленинградский проспект",
+    "city": "Железногорск",
+    "regionId": "RU-KYA",
+    "coordinates": [
+      56.2232761,
+      93.5217432
+    ],
+    "distanceKm": 3.1,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-216501609",
+    "name": "Роснефть АЗС №7",
+    "brand": "Роснефть",
+    "address": "г. Железногорск, Южная улица",
+    "city": "Железногорск",
+    "regionId": "RU-KYA",
+    "coordinates": [
+      56.2331488,
+      93.4884499
+    ],
+    "distanceKm": 3.3,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-221161700",
+    "name": "Роснефть АЗС №13",
+    "brand": "Роснефть",
+    "address": "г. Железногорск, Саянская улица",
+    "city": "Железногорск",
+    "regionId": "RU-KYA",
+    "coordinates": [
+      56.2227832,
+      93.5561585
+    ],
+    "distanceKm": 3.3,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-216581550",
+    "name": "Роснефть АЗС №2",
+    "brand": "Роснефть",
+    "address": "г. Железногорск, Южная улица",
+    "city": "Железногорск",
+    "regionId": "RU-KYA",
+    "coordinates": [
+      56.2308543,
+      93.485268
+    ],
+    "distanceKm": 3.7,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-216742342",
+    "name": "Роснефть АЗС №5",
+    "brand": "Роснефть",
+    "address": "г. Железногорск, Южная улица, 50",
+    "city": "Железногорск",
+    "regionId": "RU-KYA",
+    "coordinates": [
+      56.2169847,
+      93.4629206
+    ],
+    "distanceKm": 5.7,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-216757991",
+    "name": "Роснефть АЗС №8",
+    "brand": "Роснефть",
+    "address": "г. Железногорск, Южная улица, 53Г",
+    "city": "Железногорск",
+    "regionId": "RU-KYA",
+    "coordinates": [
+      56.2159688,
+      93.457776
+    ],
+    "distanceKm": 6,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-215476759",
+    "name": "Роснефть АЗС №15",
+    "brand": "Роснефть",
+    "address": "г. Минусинск, Советская улица",
+    "city": "Минусинск",
+    "regionId": "RU-KYA",
+    "coordinates": [
+      53.7032244,
+      91.6663717
+    ],
+    "distanceKm": 1.2,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-215477085",
+    "name": "Газпромнефть АЗС №13",
+    "brand": "Газпромнефть",
+    "address": "г. Минусинск, улица Чайковского, 59",
+    "city": "Минусинск",
+    "regionId": "RU-KYA",
+    "coordinates": [
+      53.68404,
+      91.69709
+    ],
+    "distanceKm": 2,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-217187956",
+    "name": "Роснефть АЗС №2",
+    "brand": "Роснефть",
+    "address": "г. Минусинск, улица Чайковского",
+    "city": "Минусинск",
+    "regionId": "RU-KYA",
+    "coordinates": [
+      53.6830107,
+      91.6955194
+    ],
+    "distanceKm": 2.1,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-215484162",
+    "name": "Роснефть АЗС №7",
+    "brand": "Роснефть",
+    "address": "г. Минусинск, Штабная улица",
+    "city": "Минусинск",
+    "regionId": "RU-KYA",
+    "coordinates": [
+      53.7151938,
+      91.7058978
+    ],
+    "distanceKm": 2.2,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-215473838",
+    "name": "ОПТИ АЗС №8",
+    "brand": "ОПТИ",
+    "address": "г. Минусинск, Кызыльская улица",
+    "city": "Минусинск",
+    "regionId": "RU-KYA",
+    "coordinates": [
+      53.6817773,
+      91.6977031
+    ],
+    "distanceKm": 2.2,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-215474505",
+    "name": "Роснефть АЗС №11",
+    "brand": "Роснефть",
+    "address": "г. Минусинск, Ботаническая улица",
+    "city": "Минусинск",
+    "regionId": "RU-KYA",
+    "coordinates": [
+      53.6917957,
+      91.6535262
+    ],
+    "distanceKm": 2.2,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-218147118",
+    "name": "Роснефть АЗС №17",
+    "brand": "Роснефть",
+    "address": "г. Минусинск, Абаканская улица",
+    "city": "Минусинск",
+    "regionId": "RU-KYA",
+    "coordinates": [
+      53.6862971,
+      91.6584585
+    ],
+    "distanceKm": 2.2,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-215482863",
+    "name": "Роснефть АЗС №6",
+    "brand": "Роснефть",
+    "address": "г. Минусинск, улица Красных Партизан, 189Б",
+    "city": "Минусинск",
+    "regionId": "RU-KYA",
+    "coordinates": [
+      53.6948853,
+      91.7187451
+    ],
+    "distanceKm": 2.4,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-215477819",
+    "name": "Газпромнефть АЗС №12",
+    "brand": "Газпромнефть",
+    "address": "г. Минусинск, Абаканская улица",
+    "city": "Минусинск",
+    "regionId": "RU-KYA",
+    "coordinates": [
+      53.6862007,
+      91.6545482
+    ],
+    "distanceKm": 2.4,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-215486834",
+    "name": "Роснефть АЗС №4",
+    "brand": "Роснефть",
+    "address": "г. Минусинск, Городокская улица",
+    "city": "Минусинск",
+    "regionId": "RU-KYA",
+    "coordinates": [
+      53.7244223,
+      91.6907233
+    ],
+    "distanceKm": 2.8,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-215561433",
+    "name": "Роснефть АЗС №10",
+    "brand": "Роснефть",
+    "address": "г. Минусинск, Комсомольская улица",
+    "city": "Минусинск",
+    "regionId": "RU-KYA",
+    "coordinates": [
+      53.7192864,
+      91.7108995
+    ],
+    "distanceKm": 2.8,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-215483858",
+    "name": "Роснефть АЗС №16",
+    "brand": "Роснефть",
+    "address": "г. Минусинск, Городокская улица",
+    "city": "Минусинск",
+    "regionId": "RU-KYA",
+    "coordinates": [
+      53.7259767,
+      91.6900259
+    ],
+    "distanceKm": 2.9,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-218673015",
+    "name": "Роснефть АЗС №1",
+    "brand": "Роснефть",
+    "address": "г. Минусинск, улица Сотниченко",
+    "city": "Минусинск",
+    "regionId": "RU-KYA",
+    "coordinates": [
+      53.6904674,
+      91.7253554
+    ],
+    "distanceKm": 3,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-215483208",
+    "name": "Роснефть АЗС №9",
+    "brand": "Роснефть",
+    "address": "г. Минусинск, Комсомольская улица, 149",
+    "city": "Минусинск",
+    "regionId": "RU-KYA",
+    "coordinates": [
+      53.7204049,
+      91.7134468
+    ],
+    "distanceKm": 3,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-215480826",
+    "name": "Роснефть АЗС №3",
+    "brand": "Роснефть",
+    "address": "г. Минусинск, улица Сотниченко",
+    "city": "Минусинск",
+    "regionId": "RU-KYA",
+    "coordinates": [
+      53.6798984,
+      91.7190726
+    ],
+    "distanceKm": 3.2,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-215484030",
+    "name": "Роснефть АЗС №20",
+    "brand": "Роснефть",
+    "address": "г. Минусинск, улица Сотниченко, 4",
+    "city": "Минусинск",
+    "regionId": "RU-KYA",
+    "coordinates": [
+      53.6810233,
+      91.7198803
+    ],
+    "distanceKm": 3.2,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-217196217",
+    "name": "Роснефть АЗС №5",
+    "brand": "Роснефть",
+    "address": "г. Минусинск, Городокская улица",
+    "city": "Минусинск",
+    "regionId": "RU-KYA",
+    "coordinates": [
+      53.7309833,
+      91.6905775
+    ],
+    "distanceKm": 3.5,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-215550771",
+    "name": "Роснефть АЗС №14",
+    "brand": "Роснефть",
+    "address": "г. Минусинск, Кызыльская улица",
+    "city": "Минусинск",
+    "regionId": "RU-KYA",
+    "coordinates": [
+      53.6776875,
+      91.7236291
+    ],
+    "distanceKm": 3.6,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-218147359",
+    "name": "Газпромнефть АЗС №19",
+    "brand": "Газпромнефть",
+    "address": "г. Минусинск, «Енисей»",
+    "city": "Минусинск",
+    "regionId": "RU-KYA",
+    "coordinates": [
+      53.6654918,
+      91.6814083
+    ],
+    "distanceKm": 3.8,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-216716781",
+    "name": "Роснефть АЗС №5",
+    "brand": "Роснефть",
+    "address": "г. Лесосибирск, улица Портнягина, 30",
+    "city": "Лесосибирск",
+    "regionId": "RU-KYA",
+    "coordinates": [
+      58.227584,
+      92.4772634
+    ],
+    "distanceKm": 0.7,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-217955193",
+    "name": "Роснефть АЗС №8",
+    "brand": "Роснефть",
+    "address": "г. Лесосибирск, улица Горького",
+    "city": "Лесосибирск",
+    "regionId": "RU-KYA",
+    "coordinates": [
+      58.2254358,
+      92.5070922
+    ],
+    "distanceKm": 1.6,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-216359415",
+    "name": "Газпромнефть АЗС №2",
+    "brand": "Газпромнефть",
+    "address": "г. Лесосибирск, улица Горького",
+    "city": "Лесосибирск",
+    "regionId": "RU-KYA",
+    "coordinates": [
+      58.2466777,
+      92.4686331
+    ],
+    "distanceKm": 1.7,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-216313051",
+    "name": "Роснефть АЗС №3",
+    "brand": "Роснефть",
+    "address": "г. Лесосибирск, Магистральная улица",
+    "city": "Лесосибирск",
+    "regionId": "RU-KYA",
+    "coordinates": [
+      58.2190635,
+      92.4935341
+    ],
+    "distanceKm": 1.7,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-216311018",
+    "name": "IRBIS АЗС №4",
+    "brand": "IRBIS",
+    "address": "г. Лесосибирск, улица Горького",
+    "city": "Лесосибирск",
+    "regionId": "RU-KYA",
+    "coordinates": [
+      58.220967,
+      92.5166259
+    ],
+    "distanceKm": 2.4,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-216307197",
+    "name": "Роснефть АЗС №6",
+    "brand": "Роснефть",
+    "address": "г. Лесосибирск, Енисейская улица, 16",
+    "city": "Лесосибирск",
+    "regionId": "RU-KYA",
+    "coordinates": [
+      58.2509401,
+      92.4541601
+    ],
+    "distanceKm": 2.6,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-216291433",
+    "name": "Роснефть АЗС №7",
+    "brand": "Роснефть",
+    "address": "г. Лесосибирск, улица Терешковой, 1Г",
+    "city": "Лесосибирск",
+    "regionId": "RU-KYA",
+    "coordinates": [
+      58.1890702,
+      92.5193974
+    ],
+    "distanceKm": 5.4,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-217253374",
+    "name": "Роснефть АЗС №9",
+    "brand": "Роснефть",
+    "address": "г. Зеленогорск, Майское шоссе",
+    "city": "Зеленогорск",
+    "regionId": "RU-KYA",
+    "coordinates": [
+      56.0960298,
+      94.5820288
+    ],
+    "distanceKm": 0.4,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-217327987",
+    "name": "Роснефть АЗС №2",
+    "brand": "Роснефть",
+    "address": "г. Зеленогорск, Майское шоссе",
+    "city": "Зеленогорск",
+    "regionId": "RU-KYA",
+    "coordinates": [
+      56.1029301,
+      94.589967
+    ],
+    "distanceKm": 0.5,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-217386737",
+    "name": "Роснефть АЗС №3",
+    "brand": "Роснефть",
+    "address": "г. Зеленогорск, Манежная улица",
+    "city": "Зеленогорск",
+    "regionId": "RU-KYA",
+    "coordinates": [
+      56.0998783,
+      94.5736871
+    ],
+    "distanceKm": 0.6,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-217392922",
+    "name": "Роснефть АЗС №11",
+    "brand": "Роснефть",
+    "address": "г. Зеленогорск, Октябрьское шоссе",
+    "city": "Зеленогорск",
+    "regionId": "RU-KYA",
+    "coordinates": [
+      56.1013067,
+      94.5932291
+    ],
+    "distanceKm": 0.6,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-217248298",
+    "name": "ОПТИ АЗС №10",
+    "brand": "ОПТИ",
+    "address": "г. Зеленогорск, Октябрьское шоссе, 55",
+    "city": "Зеленогорск",
+    "regionId": "RU-KYA",
+    "coordinates": [
+      56.0981491,
+      94.596429
+    ],
+    "distanceKm": 0.8,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-217396315",
+    "name": "Роснефть АЗС №8",
+    "brand": "Роснефть",
+    "address": "г. Зеленогорск, улица Полоскова",
+    "city": "Зеленогорск",
+    "regionId": "RU-KYA",
+    "coordinates": [
+      56.097334,
+      94.5674932
+    ],
+    "distanceKm": 1,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-217362225",
+    "name": "Роснефть АЗС №12",
+    "brand": "Роснефть",
+    "address": "г. Зеленогорск, Изыскательская улица",
+    "city": "Зеленогорск",
+    "regionId": "RU-KYA",
+    "coordinates": [
+      56.1050974,
+      94.5965319
+    ],
+    "distanceKm": 1,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-217655331",
+    "name": "Роснефть АЗС №1",
+    "brand": "Роснефть",
+    "address": "г. Зеленогорск, Майское шоссе, 18",
+    "city": "Зеленогорск",
+    "regionId": "RU-KYA",
+    "coordinates": [
+      56.0955223,
+      94.5673178
+    ],
+    "distanceKm": 1.1,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-217271787",
+    "name": "Роснефть АЗС №4",
+    "brand": "Роснефть",
+    "address": "г. Зеленогорск, Карьерная улица",
+    "city": "Зеленогорск",
+    "regionId": "RU-KYA",
+    "coordinates": [
+      56.0890651,
+      94.6231105
+    ],
+    "distanceKm": 2.8,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-217384689",
+    "name": "Роснефть АЗС №7",
+    "brand": "Роснефть",
+    "address": "г. Зеленогорск, Дорога №4",
+    "city": "Зеленогорск",
+    "regionId": "RU-KYA",
+    "coordinates": [
+      56.0576693,
+      94.6019728
+    ],
+    "distanceKm": 4.8,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-217390694",
+    "name": "Роснефть АЗС №6",
+    "brand": "Роснефть",
+    "address": "г. Зеленогорск, Индустриальная улица",
+    "city": "Зеленогорск",
+    "regionId": "RU-KYA",
+    "coordinates": [
+      56.0576406,
+      94.6432607
+    ],
+    "distanceKm": 6,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-216310098",
+    "name": "Роснефть АЗС №7",
+    "brand": "Роснефть",
+    "address": "г. Назарово, Школьная улица",
+    "city": "Назарово",
+    "regionId": "RU-KYA",
+    "coordinates": [
+      56.0051866,
+      90.3883792
+    ],
+    "distanceKm": 0.2,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-216318468",
+    "name": "Роснефть АЗС №5",
+    "brand": "Роснефть",
+    "address": "г. Назарово, Шоссейная улица",
+    "city": "Назарово",
+    "regionId": "RU-KYA",
+    "coordinates": [
+      56.0048241,
+      90.3768705
+    ],
+    "distanceKm": 0.9,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-216502981",
+    "name": "Роснефть АЗС №4",
+    "brand": "Роснефть",
+    "address": "г. Назарово, Ачинск - Назарово",
+    "city": "Назарово",
+    "regionId": "RU-KYA",
+    "coordinates": [
+      56.0169962,
+      90.4052193
+    ],
+    "distanceKm": 1.5,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-216672267",
+    "name": "Роснефть АЗС №9",
+    "brand": "Роснефть",
+    "address": "г. Назарово, Кузнечная улица",
+    "city": "Назарово",
+    "regionId": "RU-KYA",
+    "coordinates": [
+      56.0174338,
+      90.4136186
+    ],
+    "distanceKm": 1.8,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-216340952",
+    "name": "Газпромнефть АЗС №8",
+    "brand": "Газпромнефть",
+    "address": "г. Назарово, АЗС №8",
+    "city": "Назарово",
+    "regionId": "RU-KYA",
+    "coordinates": [
+      56.0163969,
+      90.4264722
+    ],
+    "distanceKm": 2.4,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-216331735",
+    "name": "Роснефть АЗС №10",
+    "brand": "Роснефть",
+    "address": "г. Назарово, Отвальная улица",
+    "city": "Назарово",
+    "regionId": "RU-KYA",
+    "coordinates": [
+      56.0050147,
+      90.4386953
+    ],
+    "distanceKm": 2.9,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-216560609",
+    "name": "Роснефть АЗС №2",
+    "brand": "Роснефть",
+    "address": "г. Назарово, Назарово - Сереуль",
+    "city": "Назарово",
+    "regionId": "RU-KYA",
+    "coordinates": [
+      55.996786,
+      90.4450214
+    ],
+    "distanceKm": 3.5,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-216419345",
+    "name": "Газпромнефть АЗС №1",
+    "brand": "Газпромнефть",
+    "address": "г. Назарово, АЗС №1",
+    "city": "Назарово",
+    "regionId": "RU-KYA",
+    "coordinates": [
+      56.0263621,
+      90.3403792
+    ],
+    "distanceKm": 3.9,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-216319695",
+    "name": "Роснефть АЗС №3",
+    "brand": "Роснефть",
+    "address": "г. Назарово, Ачинск — Ужур — Троицкое",
+    "city": "Назарово",
+    "regionId": "RU-KYA",
+    "coordinates": [
+      56.0231524,
+      90.3267481
+    ],
+    "distanceKm": 4.4,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-216274558",
+    "name": "Роснефть АЗС №6",
+    "brand": "Роснефть",
+    "address": "г. Назарово, Южная улица",
+    "city": "Назарово",
+    "regionId": "RU-KYA",
+    "coordinates": [
+      56.0231828,
+      90.3157959
+    ],
+    "distanceKm": 5.1,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-216614433",
+    "name": "Роснефть АЗС №4",
+    "brand": "Роснефть",
+    "address": "г. Сосновоборск, Заводская улица",
+    "city": "Сосновоборск",
+    "regionId": "RU-KYA",
+    "coordinates": [
+      56.1333907,
+      93.344378
+    ],
+    "distanceKm": 1.4,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-216614359",
+    "name": "Роснефть АЗС №3",
+    "brand": "Роснефть",
+    "address": "г. Сосновоборск, 04Н-374",
+    "city": "Сосновоборск",
+    "regionId": "RU-KYA",
+    "coordinates": [
+      56.1349035,
+      93.3368496
+    ],
+    "distanceKm": 1.9,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-216689831",
+    "name": "Роснефть АЗС №6",
+    "brand": "Роснефть",
+    "address": "г. Сосновоборск, улица Юности",
+    "city": "Сосновоборск",
+    "regionId": "RU-KYA",
+    "coordinates": [
+      56.1295667,
+      93.335913
+    ],
+    "distanceKm": 2,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-214494238",
+    "name": "Газпромнефть АЗС №1",
+    "brand": "Газпромнефть",
+    "address": "г. Сосновоборск, 04Н-374",
+    "city": "Сосновоборск",
+    "regionId": "RU-KYA",
+    "coordinates": [
+      56.1263572,
+      93.3265238
+    ],
+    "distanceKm": 2.6,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-216541562",
+    "name": "Роснефть АЗС №2",
+    "brand": "Роснефть",
+    "address": "г. Сосновоборск, 04Н-374",
+    "city": "Сосновоборск",
+    "regionId": "RU-KYA",
+    "coordinates": [
+      56.1170412,
+      93.3088111
+    ],
+    "distanceKm": 4,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-216721022",
+    "name": "Роснефть АЗС №1",
+    "brand": "Роснефть",
+    "address": "г. Шарыпово, Транзитная улица",
+    "city": "Шарыпово",
+    "regionId": "RU-KYA",
+    "coordinates": [
+      55.5267437,
+      89.2059905
+    ],
+    "distanceKm": 0.4,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-216718477",
+    "name": "Роснефть АЗС №7",
+    "brand": "Роснефть",
+    "address": "г. Шарыпово, Центральный проспект",
+    "city": "Шарыпово",
+    "regionId": "RU-KYA",
+    "coordinates": [
+      55.5230521,
+      89.1832133
+    ],
+    "distanceKm": 1.1,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-216960437",
+    "name": "Роснефть АЗС №8",
+    "brand": "Роснефть",
+    "address": "г. Шарыпово, Центральный проспект",
+    "city": "Шарыпово",
+    "regionId": "RU-KYA",
+    "coordinates": [
+      55.5293023,
+      89.1756856
+    ],
+    "distanceKm": 1.6,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-217028878",
+    "name": "ОПТИ АЗС №3",
+    "brand": "ОПТИ",
+    "address": "г. Шарыпово, Центральный проспект, 85",
+    "city": "Шарыпово",
+    "regionId": "RU-KYA",
+    "coordinates": [
+      55.5383215,
+      89.1672189
+    ],
+    "distanceKm": 2.5,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-216374594",
+    "name": "ОПТИ АЗС №10",
+    "brand": "ОПТИ",
+    "address": "г. Шарыпово, Ужур — Шарыпово",
+    "city": "Шарыпово",
+    "regionId": "RU-KYA",
+    "coordinates": [
+      55.50675,
+      89.17736
+    ],
+    "distanceKm": 2.5,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-216928925",
+    "name": "Роснефть АЗС №6",
+    "brand": "Роснефть",
+    "address": "г. Шарыпово, Шоссейная улица",
+    "city": "Шарыпово",
+    "regionId": "RU-KYA",
+    "coordinates": [
+      55.549425,
+      89.204598
+    ],
+    "distanceKm": 2.7,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-216927095",
+    "name": "Роснефть АЗС №4",
+    "brand": "Роснефть",
+    "address": "г. Шарыпово, Российская улица, 134В",
+    "city": "Шарыпово",
+    "regionId": "RU-KYA",
+    "coordinates": [
+      55.5448331,
+      89.1688721
+    ],
+    "distanceKm": 2.9,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-217014925",
+    "name": "Роснефть АЗС №2",
+    "brand": "Роснефть",
+    "address": "г. Шарыпово, Преображенский проспект",
+    "city": "Шарыпово",
+    "regionId": "RU-KYA",
+    "coordinates": [
+      55.5455088,
+      89.1544327
+    ],
+    "distanceKm": 3.7,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-216956226",
+    "name": "Роснефть АЗС №9",
+    "brand": "Роснефть",
+    "address": "г. Шарыпово, Шарыпово — Дубинино",
+    "city": "Шарыпово",
+    "regionId": "RU-KYA",
+    "coordinates": [
+      55.5477088,
+      89.1444764
+    ],
+    "distanceKm": 4.3,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-216726607",
+    "name": "Роснефть АЗС №5",
+    "brand": "Роснефть",
+    "address": "г. Шарыпово, Шоссейная улица, 3",
+    "city": "Шарыпово",
+    "regionId": "RU-KYA",
+    "coordinates": [
+      55.4811197,
+      89.1598007
+    ],
+    "distanceKm": 5.5,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-217172379",
+    "name": "Роснефть АЗС №4",
+    "brand": "Роснефть",
+    "address": "г. Дивногорск, улица Старый Скит",
+    "city": "Дивногорск",
+    "regionId": "RU-KYA",
+    "coordinates": [
+      55.9604939,
+      92.4076598
+    ],
+    "distanceKm": 1.9,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-217281641",
+    "name": "ОПТИ АЗС №6",
+    "brand": "ОПТИ",
+    "address": "г. Дивногорск, улица Старый Скит",
+    "city": "Дивногорск",
+    "regionId": "RU-KYA",
+    "coordinates": [
+      55.9611965,
+      92.4059432
+    ],
+    "distanceKm": 1.9,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-217299984",
+    "name": "Роснефть АЗС №5",
+    "brand": "Роснефть",
+    "address": "г. Дивногорск, «Енисей»",
+    "city": "Дивногорск",
+    "regionId": "RU-KYA",
+    "coordinates": [
+      55.95627,
+      92.431935
+    ],
+    "distanceKm": 3.1,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-217155922",
+    "name": "Роснефть АЗС №1",
+    "brand": "Роснефть",
+    "address": "г. Дивногорск, Нижний проезд",
+    "city": "Дивногорск",
+    "regionId": "RU-KYA",
+    "coordinates": [
+      55.9579236,
+      92.3236656
+    ],
+    "distanceKm": 3.8,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-217393326",
+    "name": "Роснефть АЗС №3",
+    "brand": "Роснефть",
+    "address": "г. Дивногорск, Верхний проезд",
+    "city": "Дивногорск",
+    "regionId": "RU-KYA",
+    "coordinates": [
+      55.9547578,
+      92.3222966
+    ],
+    "distanceKm": 3.8,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-217547624",
+    "name": "Роснефть АЗС №2",
+    "brand": "Роснефть",
+    "address": "г. Дивногорск, Нижний проезд",
+    "city": "Дивногорск",
+    "regionId": "RU-KYA",
+    "coordinates": [
+      55.9529668,
+      92.3190457
+    ],
+    "distanceKm": 4,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-271854137",
+    "name": "Роснефть АЗС №3",
+    "brand": "Роснефть",
+    "address": "г. Дудинка, улица Морозова",
+    "city": "Дудинка",
+    "regionId": "RU-KYA",
+    "coordinates": [
+      69.4025121,
+      86.1857192
+    ],
+    "distanceKm": 0.3,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-271626670",
+    "name": "Роснефть АЗС №4",
+    "brand": "Роснефть",
+    "address": "г. Дудинка, Советская улица",
+    "city": "Дудинка",
+    "regionId": "RU-KYA",
+    "coordinates": [
+      69.4083466,
+      86.164533
+    ],
+    "distanceKm": 1.2,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-271716452",
+    "name": "Роснефть АЗС №5",
+    "brand": "Роснефть",
+    "address": "г. Дудинка, улица Морозова, 12",
+    "city": "Дудинка",
+    "regionId": "RU-KYA",
+    "coordinates": [
+      69.3946482,
+      86.2148963
+    ],
+    "distanceKm": 1.4,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-271675644",
+    "name": "Роснефть АЗС №2",
+    "brand": "Роснефть",
+    "address": "г. Дудинка, Дальняя улица",
+    "city": "Дудинка",
+    "regionId": "RU-KYA",
+    "coordinates": [
+      69.4048909,
+      86.2256249
+    ],
+    "distanceKm": 1.7,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-271632256",
+    "name": "Роснефть АЗС №1",
+    "brand": "Роснефть",
+    "address": "г. Дудинка, Дальняя улица",
+    "city": "Дудинка",
+    "regionId": "RU-KYA",
+    "coordinates": [
+      69.4067113,
+      86.2355814
+    ],
+    "distanceKm": 2.2,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-216738091",
+    "name": "Роснефть АЗС №3",
+    "brand": "Роснефть",
+    "address": "г. Боготол, улица Кирова",
+    "city": "Боготол",
+    "regionId": "RU-KYA",
+    "coordinates": [
+      56.1886645,
+      89.548542
+    ],
+    "distanceKm": 2.3,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-216855279",
+    "name": "Роснефть АЗС №5",
+    "brand": "Роснефть",
+    "address": "г. Боготол, Октябрьская улица",
+    "city": "Боготол",
+    "regionId": "RU-KYA",
+    "coordinates": [
+      56.192292,
+      89.5506695
+    ],
+    "distanceKm": 2.3,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-216756385",
+    "name": "Роснефть АЗС №1",
+    "brand": "Роснефть",
+    "address": "г. Боготол, Элеваторная улица",
+    "city": "Боготол",
+    "regionId": "RU-KYA",
+    "coordinates": [
+      56.2172268,
+      89.5456215
+    ],
+    "distanceKm": 2.6,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-216623646",
+    "name": "Роснефть АЗС №6",
+    "brand": "Роснефть",
+    "address": "г. Боготол, улица Кирова",
+    "city": "Боготол",
+    "regionId": "RU-KYA",
+    "coordinates": [
+      56.1869163,
+      89.5531303
+    ],
+    "distanceKm": 2.7,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-214413101",
+    "name": "Роснефть АЗС №4",
+    "brand": "Роснефть",
+    "address": "г. Боготол, «Сибирь»",
+    "city": "Боготол",
+    "regionId": "RU-KYA",
+    "coordinates": [
+      56.1845211,
+      89.5627881
+    ],
+    "distanceKm": 3.3,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-216759894",
+    "name": "Роснефть АЗС №2",
+    "brand": "Роснефть",
+    "address": "г. Боготол, «Сибирь»",
+    "city": "Боготол",
+    "regionId": "RU-KYA",
+    "coordinates": [
+      56.1856586,
+      89.5646722
+    ],
+    "distanceKm": 3.4,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-217229382",
+    "name": "Роснефть АЗС №2",
+    "brand": "Роснефть",
+    "address": "г. Енисейск, Рабоче-Крестьянская улица, 197/1",
+    "city": "Енисейск",
+    "regionId": "RU-KYA",
+    "coordinates": [
+      58.4551995,
+      92.141637
+    ],
+    "distanceKm": 1.4,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-217297743",
+    "name": "Роснефть АЗС №3",
+    "brand": "Роснефть",
+    "address": "г. Енисейск, Ленинградская улица",
+    "city": "Енисейск",
+    "regionId": "RU-KYA",
+    "coordinates": [
+      58.4600119,
+      92.0932745
+    ],
+    "distanceKm": 2.4,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-217243808",
+    "name": "Роснефть АЗС №1",
+    "brand": "Роснефть",
+    "address": "г. Енисейск, Промышленная улица",
+    "city": "Енисейск",
+    "regionId": "RU-KYA",
+    "coordinates": [
+      58.4422022,
+      92.1594312
+    ],
+    "distanceKm": 3.1,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-218007089",
+    "name": "Роснефть АЗС №5",
+    "brand": "Роснефть",
+    "address": "г. Иланский, улица Советской Армии, 103А",
+    "city": "Иланский",
+    "regionId": "RU-KYA",
+    "coordinates": [
+      56.2285736,
+      96.0766317
+    ],
+    "distanceKm": 0.8,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-217984109",
+    "name": "Роснефть АЗС №4",
+    "brand": "Роснефть",
+    "address": "г. Иланский, Алгасинский переулок, 6А",
+    "city": "Иланский",
+    "regionId": "RU-KYA",
+    "coordinates": [
+      56.2265674,
+      96.0765979
+    ],
+    "distanceKm": 1,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-218007628",
+    "name": "Роснефть АЗС №1",
+    "brand": "Роснефть",
+    "address": "г. Иланский, Школьная улица",
+    "city": "Иланский",
+    "regionId": "RU-KYA",
+    "coordinates": [
+      56.2361484,
+      96.0858943
+    ],
+    "distanceKm": 1.2,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-218677785",
+    "name": "Роснефть АЗС №3",
+    "brand": "Роснефть",
+    "address": "г. Иланский, Алгасинский переулок",
+    "city": "Иланский",
+    "regionId": "RU-KYA",
+    "coordinates": [
+      56.2232272,
+      96.0779836
+    ],
+    "distanceKm": 1.3,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-217921601",
+    "name": "Роснефть АЗС №2",
+    "brand": "Роснефть",
+    "address": "г. Иланский, улица 50 лет Краснохлеборобской коммуны",
+    "city": "Иланский",
+    "regionId": "RU-KYA",
+    "coordinates": [
+      56.2523279,
+      96.0500167
+    ],
+    "distanceKm": 2.3,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-428725751",
+    "name": "Газпромнефть АЗС №6",
+    "brand": "Газпромнефть",
+    "address": "г. Иланский, «Сибирь»",
+    "city": "Иланский",
+    "regionId": "RU-KYA",
+    "coordinates": [
+      56.2109539,
+      96.062356
+    ],
+    "distanceKm": 2.5,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-217910088",
+    "name": "Роснефть АЗС №7",
+    "brand": "Роснефть",
+    "address": "г. Иланский, «Сибирь»",
+    "city": "Иланский",
+    "regionId": "RU-KYA",
+    "coordinates": [
+      56.2111275,
+      96.0706687
+    ],
+    "distanceKm": 2.5,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-217191615",
+    "name": "ОПТИ АЗС №1",
+    "brand": "ОПТИ",
+    "address": "г. Бородино, 04К-785",
+    "city": "Бородино",
+    "regionId": "RU-KYA",
+    "coordinates": [
+      55.8936278,
+      94.9046874
+    ],
+    "distanceKm": 0.8,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-217244370",
+    "name": "Роснефть АЗС №4",
+    "brand": "Роснефть",
+    "address": "г. Бородино, Зелёная улица",
+    "city": "Бородино",
+    "regionId": "RU-KYA",
+    "coordinates": [
+      55.8986346,
+      94.8857345
+    ],
+    "distanceKm": 0.9,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-217168231",
+    "name": "Роснефть АЗС №5",
+    "brand": "Роснефть",
+    "address": "г. Бородино, улица Кирова",
+    "city": "Бородино",
+    "regionId": "RU-KYA",
+    "coordinates": [
+      55.9063118,
+      94.9284595
+    ],
+    "distanceKm": 1.9,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-217544315",
+    "name": "Роснефть АЗС №3",
+    "brand": "Роснефть",
+    "address": "г. Бородино, Магистральная улица, 20",
+    "city": "Бородино",
+    "regionId": "RU-KYA",
+    "coordinates": [
+      55.9028435,
+      94.8664869
+    ],
+    "distanceKm": 2.1,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-217432693",
+    "name": "Роснефть АЗС №2",
+    "brand": "Роснефть",
+    "address": "г. Бородино, 04К-785",
+    "city": "Бородино",
+    "regionId": "RU-KYA",
+    "coordinates": [
+      55.8864812,
+      94.8631746
+    ],
+    "distanceKm": 2.7,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-217045004",
+    "name": "Роснефть АЗС №4",
+    "brand": "Роснефть",
+    "address": "г. Ужур, Рабочая улица",
+    "city": "Ужур",
+    "regionId": "RU-KYA",
+    "coordinates": [
+      55.3158755,
+      89.8138513
+    ],
+    "distanceKm": 0.2,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-214752534",
+    "name": "Роснефть АЗС №3",
+    "brand": "Роснефть",
+    "address": "г. Ужур, Ачинск — Ужур — Троицкое",
+    "city": "Ужур",
+    "regionId": "RU-KYA",
+    "coordinates": [
+      55.3177185,
+      89.8226791
+    ],
+    "distanceKm": 0.4,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-217004700",
+    "name": "Роснефть АЗС №6",
+    "brand": "Роснефть",
+    "address": "г. Ужур, улица Победа Социализма",
+    "city": "Ужур",
+    "regionId": "RU-KYA",
+    "coordinates": [
+      55.3250138,
+      89.8197915
+    ],
+    "distanceKm": 0.9,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-217138442",
+    "name": "Роснефть АЗС №8",
+    "brand": "Роснефть",
+    "address": "г. Ужур, улица Победа Социализма",
+    "city": "Ужур",
+    "regionId": "RU-KYA",
+    "coordinates": [
+      55.325343,
+      89.8159742
+    ],
+    "distanceKm": 1,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-217021162",
+    "name": "Роснефть АЗС №9",
+    "brand": "Роснефть",
+    "address": "г. Ужур, улица Победа Социализма",
+    "city": "Ужур",
+    "regionId": "RU-KYA",
+    "coordinates": [
+      55.3264029,
+      89.8121386
+    ],
+    "distanceKm": 1.1,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-214676240",
+    "name": "Роснефть АЗС №7",
+    "brand": "Роснефть",
+    "address": "г. Ужур, улица Крепцова-Зайченко",
+    "city": "Ужур",
+    "regionId": "RU-KYA",
+    "coordinates": [
+      55.2965573,
+      89.8241072
+    ],
+    "distanceKm": 2.3,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-217004069",
+    "name": "Роснефть АЗС №2",
+    "brand": "Роснефть",
+    "address": "г. Ужур, Балахтинская улица, 135",
+    "city": "Ужур",
+    "regionId": "RU-KYA",
+    "coordinates": [
+      55.3195516,
+      89.8665096
+    ],
+    "distanceKm": 3.2,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-217011429",
+    "name": "Роснефть АЗС №10",
+    "brand": "Роснефть",
+    "address": "г. Ужур, Балахта — Ужур",
+    "city": "Ужур",
+    "regionId": "RU-KYA",
+    "coordinates": [
+      55.3195341,
+      89.8737522
+    ],
+    "distanceKm": 3.6,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-217033197",
+    "name": "Роснефть АЗС №1",
+    "brand": "Роснефть",
+    "address": "г. Ужур, Солнечная улица",
+    "city": "Ужур",
+    "regionId": "RU-KYA",
+    "coordinates": [
+      55.2773631,
+      89.830784
+    ],
+    "distanceKm": 4.5,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-218811267",
+    "name": "Роснефть АЗС №2",
+    "brand": "Роснефть",
+    "address": "г. Кодинск, улица 1-я Коммунальная",
+    "city": "Кодинск",
+    "regionId": "RU-KYA",
+    "coordinates": [
+      58.6035271,
+      99.161759
+    ],
+    "distanceKm": 1.3,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-218810900",
+    "name": "Роснефть АЗС №1",
+    "brand": "Роснефть",
+    "address": "г. Кодинск, проспект Ленинского Комсомола",
+    "city": "Кодинск",
+    "regionId": "RU-KYA",
+    "coordinates": [
+      58.6153137,
+      99.1775484
+    ],
+    "distanceKm": 1.7,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-218935545",
+    "name": "Роснефть АЗС №3",
+    "brand": "Роснефть",
+    "address": "г. Кодинск, 04К-007",
+    "city": "Кодинск",
+    "regionId": "RU-KYA",
+    "coordinates": [
+      58.5872258,
+      99.1623353
+    ],
+    "distanceKm": 1.9,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-217216487",
+    "name": "Роснефть АЗС №3",
+    "brand": "Роснефть",
+    "address": "г. Уяр, Молодёжная улица",
+    "city": "Уяр",
+    "regionId": "RU-KYA",
+    "coordinates": [
+      55.7957249,
+      94.2712192
+    ],
+    "distanceKm": 3.7,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-216903470",
+    "name": "Газпромнефть АЗС №1",
+    "brand": "Газпромнефть",
+    "address": "г. Уяр, «Сибирь»",
+    "city": "Уяр",
+    "regionId": "RU-KYA",
+    "coordinates": [
+      55.8570397,
+      94.3033509
+    ],
+    "distanceKm": 4.6,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-216984550",
+    "name": "Роснефть АЗС №2",
+    "brand": "Роснефть",
+    "address": "г. Уяр, «Сибирь»",
+    "city": "Уяр",
+    "regionId": "RU-KYA",
+    "coordinates": [
+      55.8582804,
+      94.3097861
+    ],
+    "distanceKm": 4.6,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-217353324",
+    "name": "Роснефть АЗС №2",
+    "brand": "Роснефть",
+    "address": "г. Заозёрный, 04К-038",
+    "city": "Заозёрный",
+    "regionId": "RU-KYA",
+    "coordinates": [
+      55.9696275,
+      94.6889511
+    ],
+    "distanceKm": 0.8,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-217076173",
+    "name": "Роснефть АЗС №1",
+    "brand": "Роснефть",
+    "address": "г. Заозёрный, 04К-780",
+    "city": "Заозёрный",
+    "regionId": "RU-KYA",
+    "coordinates": [
+      55.9774809,
+      94.6873416
+    ],
+    "distanceKm": 1.4,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-217247802",
+    "name": "Роснефть АЗС №3",
+    "brand": "Роснефть",
+    "address": "г. Заозёрный, улица Прохорова, 68",
+    "city": "Заозёрный",
+    "regionId": "RU-KYA",
+    "coordinates": [
+      55.9482856,
+      94.6994725
+    ],
+    "distanceKm": 2,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-272215127",
+    "name": "Роснефть АЗС №1",
+    "brand": "Роснефть",
+    "address": "г. Игарка, улица Карла Маркса",
+    "city": "Игарка",
+    "regionId": "RU-KYA",
+    "coordinates": [
+      67.4579076,
+      86.5318425
+    ],
+    "distanceKm": 1.8,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-216840339",
+    "name": "Роснефть АЗС №1",
+    "brand": "Роснефть",
+    "address": "г. Артёмовск, 04К-565",
+    "city": "Артёмовск",
+    "regionId": "RU-KYA",
+    "coordinates": [
+      54.3116756,
+      93.4018062
+    ],
+    "distanceKm": 4.7,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  }
+]

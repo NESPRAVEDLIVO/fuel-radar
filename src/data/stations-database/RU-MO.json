@@ -1,0 +1,1218 @@
+[
+  {
+    "id": "osm-13344473454",
+    "name": "Лукойл АЗС №13202",
+    "brand": "Лукойл",
+    "address": "г. Саранск, Красная улица, 89",
+    "city": "Саранск",
+    "regionId": "RU-MO",
+    "coordinates": [
+      54.1845238,
+      45.2054645
+    ],
+    "distanceKm": 1.4,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-12899005844",
+    "name": "Лукойл АЗС №7",
+    "brand": "Лукойл",
+    "address": "г. Саранск, улица Гагарина",
+    "city": "Саранск",
+    "regionId": "RU-MO",
+    "coordinates": [
+      54.1937066,
+      45.1619471
+    ],
+    "distanceKm": 1.8,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-97425420",
+    "name": "Башнефть АЗС №13-007",
+    "brand": "Башнефть",
+    "address": "г. Саранск, Волгоградская улица, 8",
+    "city": "Саранск",
+    "regionId": "RU-MO",
+    "coordinates": [
+      54.1859642,
+      45.2104501
+    ],
+    "distanceKm": 1.8,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-936768103",
+    "name": "Татнефть АЗС №613",
+    "brand": "Татнефть",
+    "address": "г. Саранск, Севастопольская улица, 2Г",
+    "city": "Саранск",
+    "regionId": "RU-MO",
+    "coordinates": [
+      54.1713448,
+      45.2089999
+    ],
+    "distanceKm": 2.1,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-1080742154",
+    "name": "Газпромнефть АЗС №36",
+    "brand": "Газпромнефть",
+    "address": "г. Саранск, Севастопольская улица",
+    "city": "Саранск",
+    "regionId": "RU-MO",
+    "coordinates": [
+      54.1703883,
+      45.2080682
+    ],
+    "distanceKm": 2.2,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-955290834",
+    "name": "Лукойл АЗС №13226",
+    "brand": "Лукойл",
+    "address": "г. Саранск, Кочкуровская улица",
+    "city": "Саранск",
+    "regionId": "RU-MO",
+    "coordinates": [
+      54.176595,
+      45.2149576
+    ],
+    "distanceKm": 2.2,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-103947296",
+    "name": "Лукойл АЗС №31",
+    "brand": "Лукойл",
+    "address": "г. Саранск, Рабочая улица, 56",
+    "city": "Саранск",
+    "regionId": "RU-MO",
+    "coordinates": [
+      54.2041451,
+      45.1898295
+    ],
+    "distanceKm": 2.4,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-955290798",
+    "name": "Татнефть АЗС №674",
+    "brand": "Татнефть",
+    "address": "г. Саранск, Севастопольская улица",
+    "city": "Саранск",
+    "regionId": "RU-MO",
+    "coordinates": [
+      54.1771665,
+      45.2187127
+    ],
+    "distanceKm": 2.4,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-538233949",
+    "name": "Лукойл АЗС №8",
+    "brand": "Лукойл",
+    "address": "г. Саранск, Ботевградская улица, 16",
+    "city": "Саранск",
+    "regionId": "RU-MO",
+    "coordinates": [
+      54.2046758,
+      45.164879
+    ],
+    "distanceKm": 2.7,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-103947325",
+    "name": "Башнефть АЗС №13-002",
+    "brand": "Башнефть",
+    "address": "г. Саранск, проспект Ленина, 97В",
+    "city": "Саранск",
+    "regionId": "RU-MO",
+    "coordinates": [
+      54.2072052,
+      45.1914799
+    ],
+    "distanceKm": 2.7,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-11765521057",
+    "name": "Газпромнефть АЗС №15",
+    "brand": "Газпромнефть",
+    "address": "г. Саранск, Колхозная улица",
+    "city": "Саранск",
+    "regionId": "RU-MO",
+    "coordinates": [
+      54.1683558,
+      45.2253977
+    ],
+    "distanceKm": 3.2,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-1197130671",
+    "name": "Лукойл АЗС №14",
+    "brand": "Лукойл",
+    "address": "г. Саранск, Красная, 58А",
+    "city": "Саранск",
+    "regionId": "RU-MO",
+    "coordinates": [
+      54.1675358,
+      45.2262814
+    ],
+    "distanceKm": 3.3,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-1231026739",
+    "name": "Лукойл АЗС №29",
+    "brand": "Лукойл",
+    "address": "г. Саранск, Юго-Западное шоссе",
+    "city": "Саранск",
+    "regionId": "RU-MO",
+    "coordinates": [
+      54.1801666,
+      45.1323359
+    ],
+    "distanceKm": 3.3,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-12595260719",
+    "name": "Башнефть АЗС №13-013",
+    "brand": "Башнефть",
+    "address": "г. Саранск, улица Полежаева, 188",
+    "city": "Саранск",
+    "regionId": "RU-MO",
+    "coordinates": [
+      54.1973795,
+      45.1372292
+    ],
+    "distanceKm": 3.4,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-1199288015",
+    "name": "Лукойл АЗС №18",
+    "brand": "Лукойл",
+    "address": "г. Саранск, Александровское шоссе",
+    "city": "Саранск",
+    "regionId": "RU-MO",
+    "coordinates": [
+      54.2123824,
+      45.2017807
+    ],
+    "distanceKm": 3.4,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-1198485327",
+    "name": "Лукойл АЗС №13210",
+    "brand": "Лукойл",
+    "address": "г. Саранск, Малая Академическая улица, 71",
+    "city": "Саранск",
+    "regionId": "RU-MO",
+    "coordinates": [
+      54.1530521,
+      45.162082
+    ],
+    "distanceKm": 3.6,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-1203221163",
+    "name": "Лукойл АЗС №13218",
+    "brand": "Лукойл",
+    "address": "г. Саранск, улица Лихачёва, 84",
+    "city": "Саранск",
+    "regionId": "RU-MO",
+    "coordinates": [
+      54.2029478,
+      45.2269162
+    ],
+    "distanceKm": 3.6,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-10082909116",
+    "name": "Татнефть АЗС №586",
+    "brand": "Татнефть",
+    "address": "г. Саранск, Лямбирское шоссе",
+    "city": "Саранск",
+    "regionId": "RU-MO",
+    "coordinates": [
+      54.2043363,
+      45.1378397
+    ],
+    "distanceKm": 3.8,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-12595260724",
+    "name": "Лукойл АЗС №6",
+    "brand": "Лукойл",
+    "address": "г. Саранск, улица Победы, 1Б",
+    "city": "Саранск",
+    "regionId": "RU-MO",
+    "coordinates": [
+      54.2056044,
+      45.1368786
+    ],
+    "distanceKm": 3.9,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-1198100904",
+    "name": "Лукойл АЗС №10",
+    "brand": "Лукойл",
+    "address": "г. Саранск, Строительная улица, 100",
+    "city": "Саранск",
+    "regionId": "RU-MO",
+    "coordinates": [
+      54.2171082,
+      45.1671125
+    ],
+    "distanceKm": 3.9,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-12595260723",
+    "name": "Лукойл АЗС №5",
+    "brand": "Лукойл",
+    "address": "г. Саранск, улица Победы, 1В",
+    "city": "Саранск",
+    "regionId": "RU-MO",
+    "coordinates": [
+      54.2058217,
+      45.1356632
+    ],
+    "distanceKm": 4,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-12816346658",
+    "name": "Лукойл АЗС №12",
+    "brand": "Лукойл",
+    "address": "г. Саранск, улица Титова",
+    "city": "Саранск",
+    "regionId": "RU-MO",
+    "coordinates": [
+      54.217702,
+      45.165702
+    ],
+    "distanceKm": 4,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-1198528066",
+    "name": "Лукойл АЗС №11",
+    "brand": "Лукойл",
+    "address": "г. Саранск, улица Титова, 99",
+    "city": "Саранск",
+    "regionId": "RU-MO",
+    "coordinates": [
+      54.2196897,
+      45.167166
+    ],
+    "distanceKm": 4.2,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-10103581707",
+    "name": "Лукойл АЗС №13201",
+    "brand": "Лукойл",
+    "address": "г. Саранск, улица Лодыгина",
+    "city": "Саранск",
+    "regionId": "RU-MO",
+    "coordinates": [
+      54.2209465,
+      45.1831152
+    ],
+    "distanceKm": 4.2,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-103738771",
+    "name": "Башнефть АЗС №13-005",
+    "brand": "Башнефть",
+    "address": "г. Саранск, улица Лодыгина, 7Б",
+    "city": "Саранск",
+    "regionId": "RU-MO",
+    "coordinates": [
+      54.2209453,
+      45.1784617
+    ],
+    "distanceKm": 4.2,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-5044232913",
+    "name": "Лукойл АЗС №22",
+    "brand": "Лукойл",
+    "address": "г. Саранск, Северо-Восточное шоссе",
+    "city": "Саранск",
+    "regionId": "RU-MO",
+    "coordinates": [
+      54.2060188,
+      45.2413546
+    ],
+    "distanceKm": 4.5,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-104247576",
+    "name": "Башнефть АЗС №13-006",
+    "brand": "Башнефть",
+    "address": "г. Саранск, Лямбирское шоссе",
+    "city": "Саранск",
+    "regionId": "RU-MO",
+    "coordinates": [
+      54.2174525,
+      45.1472002
+    ],
+    "distanceKm": 4.5,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-601769449",
+    "name": "Лукойл АЗС №11",
+    "brand": "Лукойл",
+    "address": "г. Саранск, улица Лодыгина, 9В",
+    "city": "Саранск",
+    "regionId": "RU-MO",
+    "coordinates": [
+      54.2234816,
+      45.1870404
+    ],
+    "distanceKm": 4.5,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-9672035301",
+    "name": "Татнефть АЗС №587",
+    "brand": "Татнефть",
+    "address": "г. Саранск, улица Лодыгина",
+    "city": "Саранск",
+    "regionId": "RU-MO",
+    "coordinates": [
+      54.2238732,
+      45.2038992
+    ],
+    "distanceKm": 4.7,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-103766702",
+    "name": "Лукойл АЗС №40",
+    "brand": "Лукойл",
+    "address": "г. Саранск, Северо-Восточное шоссе",
+    "city": "Саранск",
+    "regionId": "RU-MO",
+    "coordinates": [
+      54.2093552,
+      45.2397799
+    ],
+    "distanceKm": 4.7,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-10997212377",
+    "name": "Татнефть АЗС №585",
+    "brand": "Татнефть",
+    "address": "г. Саранск, Северо-Восточное шоссе",
+    "city": "Саранск",
+    "regionId": "RU-MO",
+    "coordinates": [
+      54.2224378,
+      45.2141606
+    ],
+    "distanceKm": 4.8,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-1199293549",
+    "name": "Лукойл АЗС №23",
+    "brand": "Лукойл",
+    "address": "г. Саранск, АЗС №23",
+    "city": "Саранск",
+    "regionId": "RU-MO",
+    "coordinates": [
+      54.1907797,
+      45.2586775
+    ],
+    "distanceKm": 5,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-2024580507",
+    "name": "Татнефть АЗС №588",
+    "brand": "Татнефть",
+    "address": "г. Саранск, АЗС №588",
+    "city": "Саранск",
+    "regionId": "RU-MO",
+    "coordinates": [
+      54.2023745,
+      45.2531466
+    ],
+    "distanceKm": 5,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-12595260776",
+    "name": "Лукойл АЗС №9",
+    "brand": "Лукойл",
+    "address": "г. Саранск, АЗС №9",
+    "city": "Саранск",
+    "regionId": "RU-MO",
+    "coordinates": [
+      54.2267998,
+      45.1513895
+    ],
+    "distanceKm": 5.3,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-1199378976",
+    "name": "Лукойл АЗС №13221",
+    "brand": "Лукойл",
+    "address": "г. Саранск, улица Победы, 16А",
+    "city": "Саранск",
+    "regionId": "RU-MO",
+    "coordinates": [
+      54.2084507,
+      45.1115938
+    ],
+    "distanceKm": 5.4,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-589578800",
+    "name": "Лукойл АЗС №43",
+    "brand": "Лукойл",
+    "address": "г. Саранск, АЗС №43",
+    "city": "Саранск",
+    "regionId": "RU-MO",
+    "coordinates": [
+      54.2316026,
+      45.1807357
+    ],
+    "distanceKm": 5.4,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-2994289566",
+    "name": "Башнефть АЗС №13-008",
+    "brand": "Башнефть",
+    "address": "г. Саранск, АЗС №13-008",
+    "city": "Саранск",
+    "regionId": "RU-MO",
+    "coordinates": [
+      54.2076757,
+      45.2635274
+    ],
+    "distanceKm": 5.9,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-12016543589",
+    "name": "Лукойл АЗС №28",
+    "brand": "Лукойл",
+    "address": "г. Саранск, АЗС №28",
+    "city": "Саранск",
+    "regionId": "RU-MO",
+    "coordinates": [
+      54.2319875,
+      45.2204781
+    ],
+    "distanceKm": 5.9,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-4138056315",
+    "name": "Лукойл АЗС №13220",
+    "brand": "Лукойл",
+    "address": "г. Саранск, Северный обход города Саранска, 109",
+    "city": "Саранск",
+    "regionId": "RU-MO",
+    "coordinates": [
+      54.2358434,
+      45.1513073
+    ],
+    "distanceKm": 6.2,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-762106748",
+    "name": "Лукойл АЗС №13217",
+    "brand": "Лукойл",
+    "address": "г. Саранск, АЗС №13217",
+    "city": "Саранск",
+    "regionId": "RU-MO",
+    "coordinates": [
+      54.2101279,
+      45.268811
+    ],
+    "distanceKm": 6.3,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-5646376631",
+    "name": "Татнефть АЗС №589",
+    "brand": "Татнефть",
+    "address": "г. Саранск, АЗС №589",
+    "city": "Саранск",
+    "regionId": "RU-MO",
+    "coordinates": [
+      54.2377267,
+      45.1511591
+    ],
+    "distanceKm": 6.4,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-762106750",
+    "name": "Лукойл АЗС №42",
+    "brand": "Лукойл",
+    "address": "г. Саранск, АЗС №42",
+    "city": "Саранск",
+    "regionId": "RU-MO",
+    "coordinates": [
+      54.2118165,
+      45.2715415
+    ],
+    "distanceKm": 6.6,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-2475485366",
+    "name": "Лукойл АЗС №16",
+    "brand": "Лукойл",
+    "address": "г. Саранск, АЗС №16",
+    "city": "Саранск",
+    "regionId": "RU-MO",
+    "coordinates": [
+      54.1402553,
+      45.2566351
+    ],
+    "distanceKm": 6.8,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-762111549",
+    "name": "Татнефть АЗС №672",
+    "brand": "Татнефть",
+    "address": "г. Саранск, АЗС №672",
+    "city": "Саранск",
+    "regionId": "RU-MO",
+    "coordinates": [
+      54.2456225,
+      45.1882361
+    ],
+    "distanceKm": 6.9,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-103794233",
+    "name": "Лукойл АЗС №13223",
+    "brand": "Лукойл",
+    "address": "г. Саранск, Александровское шоссе, 22 с2",
+    "city": "Саранск",
+    "regionId": "RU-MO",
+    "coordinates": [
+      54.2392046,
+      45.2296176
+    ],
+    "distanceKm": 6.9,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-762106747",
+    "name": "Газпромнефть АЗС №46",
+    "brand": "Газпромнефть",
+    "address": "г. Саранск, АЗС №46",
+    "city": "Саранск",
+    "regionId": "RU-MO",
+    "coordinates": [
+      54.2437057,
+      45.2384483
+    ],
+    "distanceKm": 7.6,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-1645825327",
+    "name": "Лукойл АЗС №5",
+    "brand": "Лукойл",
+    "address": "г. Рузаевка, 89К-13",
+    "city": "Рузаевка",
+    "regionId": "RU-MO",
+    "coordinates": [
+      54.0734625,
+      44.9696177
+    ],
+    "distanceKm": 1.5,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-113384752",
+    "name": "Роснефть АЗС №11",
+    "brand": "Роснефть",
+    "address": "г. Рузаевка, улица Юрасова",
+    "city": "Рузаевка",
+    "regionId": "RU-MO",
+    "coordinates": [
+      54.0805536,
+      44.9552761
+    ],
+    "distanceKm": 1.6,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-1281361730",
+    "name": "Лукойл АЗС №13227",
+    "brand": "Лукойл",
+    "address": "г. Рузаевка, улица Льва Толстого",
+    "city": "Рузаевка",
+    "regionId": "RU-MO",
+    "coordinates": [
+      54.0799791,
+      44.9343497
+    ],
+    "distanceKm": 1.8,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-1281361759",
+    "name": "Лукойл АЗС №3",
+    "brand": "Лукойл",
+    "address": "г. Рузаевка, улица Льва Толстого",
+    "city": "Рузаевка",
+    "regionId": "RU-MO",
+    "coordinates": [
+      54.0779418,
+      44.9289317
+    ],
+    "distanceKm": 1.9,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-115699737",
+    "name": "Башнефть АЗС №13-004",
+    "brand": "Башнефть",
+    "address": "г. Рузаевка, 89К-13",
+    "city": "Рузаевка",
+    "regionId": "RU-MO",
+    "coordinates": [
+      54.0734132,
+      44.9785326
+    ],
+    "distanceKm": 2,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-3180561480",
+    "name": "Лукойл АЗС №6",
+    "brand": "Лукойл",
+    "address": "г. Рузаевка, 89К-13",
+    "city": "Рузаевка",
+    "regionId": "RU-MO",
+    "coordinates": [
+      54.0733978,
+      44.9808549
+    ],
+    "distanceKm": 2.1,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-113384755",
+    "name": "Лукойл АЗС №9",
+    "brand": "Лукойл",
+    "address": "г. Рузаевка, Строительная улица",
+    "city": "Рузаевка",
+    "regionId": "RU-MO",
+    "coordinates": [
+      54.051432,
+      44.9213845
+    ],
+    "distanceKm": 2.5,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-3180561275",
+    "name": "Башнефть АЗС №13-014",
+    "brand": "Башнефть",
+    "address": "г. Рузаевка, АЗС №13-014",
+    "city": "Рузаевка",
+    "regionId": "RU-MO",
+    "coordinates": [
+      54.0464686,
+      44.9261657
+    ],
+    "distanceKm": 2.7,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-113564254",
+    "name": "Лукойл АЗС №10",
+    "brand": "Лукойл",
+    "address": "г. Рузаевка, улица Титова",
+    "city": "Рузаевка",
+    "regionId": "RU-MO",
+    "coordinates": [
+      54.0338829,
+      44.9386371
+    ],
+    "distanceKm": 3.7,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-230115304",
+    "name": "Лукойл АЗС №8",
+    "brand": "Лукойл",
+    "address": "г. Рузаевка, 89Н-09",
+    "city": "Рузаевка",
+    "regionId": "RU-MO",
+    "coordinates": [
+      54.0396473,
+      44.9060726
+    ],
+    "distanceKm": 4.2,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-113479546",
+    "name": "Газпромнефть АЗС №7",
+    "brand": "Газпромнефть",
+    "address": "г. Рузаевка, 89Н-09",
+    "city": "Рузаевка",
+    "regionId": "RU-MO",
+    "coordinates": [
+      54.0362472,
+      44.9003912
+    ],
+    "distanceKm": 4.7,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-3710349153",
+    "name": "Татнефть АЗС №673",
+    "brand": "Татнефть",
+    "address": "г. Рузаевка, Р-158",
+    "city": "Рузаевка",
+    "regionId": "RU-MO",
+    "coordinates": [
+      54.0332726,
+      44.9018159
+    ],
+    "distanceKm": 4.9,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-610329124",
+    "name": "Лукойл АЗС №13215",
+    "brand": "Лукойл",
+    "address": "г. Ковылкино, АЗС №13215",
+    "city": "Ковылкино",
+    "regionId": "RU-MO",
+    "coordinates": [
+      54.0280394,
+      43.9138207
+    ],
+    "distanceKm": 0.6,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-1226556995",
+    "name": "Лукойл АЗС №3",
+    "brand": "Лукойл",
+    "address": "г. Ковылкино, АЗС №3",
+    "city": "Ковылкино",
+    "regionId": "RU-MO",
+    "coordinates": [
+      54.0394978,
+      43.9027146
+    ],
+    "distanceKm": 1.1,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-6236496676",
+    "name": "Лукойл АЗС №2",
+    "brand": "Лукойл",
+    "address": "г. Ковылкино, улица Строителей",
+    "city": "Ковылкино",
+    "regionId": "RU-MO",
+    "coordinates": [
+      54.0207914,
+      43.9089659
+    ],
+    "distanceKm": 1.5,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-4118469624",
+    "name": "Лукойл АЗС №5",
+    "brand": "Лукойл",
+    "address": "г. Ковылкино, улица Горького",
+    "city": "Ковылкино",
+    "regionId": "RU-MO",
+    "coordinates": [
+      54.0366021,
+      43.9389651
+    ],
+    "distanceKm": 1.5,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-974379990",
+    "name": "Лукойл АЗС №7",
+    "brand": "Лукойл",
+    "address": "г. Ковылкино, улица Мичурина",
+    "city": "Ковылкино",
+    "regionId": "RU-MO",
+    "coordinates": [
+      54.0378365,
+      43.9432967
+    ],
+    "distanceKm": 1.8,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-665144584",
+    "name": "Лукойл АЗС №6",
+    "brand": "Лукойл",
+    "address": "г. Ковылкино, улица Гагарина",
+    "city": "Ковылкино",
+    "regionId": "RU-MO",
+    "coordinates": [
+      54.0440935,
+      43.8920931
+    ],
+    "distanceKm": 2,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-2975755990",
+    "name": "Лукойл АЗС №1",
+    "brand": "Лукойл",
+    "address": "г. Ковылкино, 89Н-09",
+    "city": "Ковылкино",
+    "regionId": "RU-MO",
+    "coordinates": [
+      54.0150946,
+      43.9077754
+    ],
+    "distanceKm": 2.1,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-2962347241",
+    "name": "Лукойл АЗС №2",
+    "brand": "Лукойл",
+    "address": "г. Краснослободск, АЗС №2",
+    "city": "Краснослободск",
+    "regionId": "RU-MO",
+    "coordinates": [
+      54.4344148,
+      43.785758
+    ],
+    "distanceKm": 0.2,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-1975950370",
+    "name": "Лукойл АЗС №3",
+    "brand": "Лукойл",
+    "address": "г. Краснослободск, Кировский переулок",
+    "city": "Краснослободск",
+    "regionId": "RU-MO",
+    "coordinates": [
+      54.437292,
+      43.7980241
+    ],
+    "distanceKm": 1,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-1993636638",
+    "name": "Лукойл АЗС №1",
+    "brand": "Лукойл",
+    "address": "г. Краснослободск, 1-й микрорайон, 44А",
+    "city": "Краснослободск",
+    "regionId": "RU-MO",
+    "coordinates": [
+      54.4325523,
+      43.7663497
+    ],
+    "distanceKm": 1.1,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-1993636857",
+    "name": "Лукойл АЗС №4",
+    "brand": "Лукойл",
+    "address": "г. Краснослободск, 89К-234-47",
+    "city": "Краснослободск",
+    "regionId": "RU-MO",
+    "coordinates": [
+      54.4380902,
+      43.7998186
+    ],
+    "distanceKm": 1.2,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-4226192064",
+    "name": "Лукойл АЗС №2",
+    "brand": "Лукойл",
+    "address": "г. Ардатов, Р89К-06",
+    "city": "Ардатов",
+    "regionId": "RU-MO",
+    "coordinates": [
+      54.8457644,
+      46.2663321
+    ],
+    "distanceKm": 2.2,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-6335067671",
+    "name": "Лукойл АЗС №1",
+    "brand": "Лукойл",
+    "address": "г. Ардатов, АЗС №1",
+    "city": "Ардатов",
+    "regionId": "RU-MO",
+    "coordinates": [
+      54.8311092,
+      46.2486401
+    ],
+    "distanceKm": 2.3,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-533391924",
+    "name": "Лукойл АЗС №3",
+    "brand": "Лукойл",
+    "address": "г. Ардатов, Рабочая улица",
+    "city": "Ардатов",
+    "regionId": "RU-MO",
+    "coordinates": [
+      54.8260205,
+      46.2393765
+    ],
+    "distanceKm": 2.7,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-1521122209",
+    "name": "Лукойл АЗС №13205",
+    "brand": "Лукойл",
+    "address": "г. Инсар, улица Пугачёва, 1А",
+    "city": "Инсар",
+    "regionId": "RU-MO",
+    "coordinates": [
+      53.8723892,
+      44.3834152
+    ],
+    "distanceKm": 1.3,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-1521122206",
+    "name": "Лукойл АЗС №2",
+    "brand": "Лукойл",
+    "address": "г. Инсар, 89Н-04",
+    "city": "Инсар",
+    "regionId": "RU-MO",
+    "coordinates": [
+      53.8853204,
+      44.3984239
+    ],
+    "distanceKm": 2.9,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-4423162089",
+    "name": "Лукойл АЗС №1",
+    "brand": "Лукойл",
+    "address": "г. Темников, улица Белинского",
+    "city": "Темников",
+    "regionId": "RU-MO",
+    "coordinates": [
+      54.6256119,
+      43.227252
+    ],
+    "distanceKm": 1.1,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-3250015796",
+    "name": "Лукойл АЗС №13214",
+    "brand": "Лукойл",
+    "address": "г. Темников, улица Гагарина",
+    "city": "Темников",
+    "regionId": "RU-MO",
+    "coordinates": [
+      54.6425504,
+      43.2250269
+    ],
+    "distanceKm": 1.2,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  }
+]

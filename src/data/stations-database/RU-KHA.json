@@ -1,0 +1,1506 @@
+[
+  {
+    "id": "nom-271421998",
+    "name": "ННК АЗС №49",
+    "brand": "ННК",
+    "address": "г. Хабаровск, улица Ким Ю Чена, 44А",
+    "city": "Хабаровск",
+    "regionId": "RU-KHA",
+    "coordinates": [
+      48.489357,
+      135.0808411
+    ],
+    "distanceKm": 1.2,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-271328995",
+    "name": "ННК АЗС №25",
+    "brand": "ННК",
+    "address": "г. Хабаровск, Воронежская улица",
+    "city": "Хабаровск",
+    "regionId": "RU-KHA",
+    "coordinates": [
+      48.5013957,
+      135.0663992
+    ],
+    "distanceKm": 2,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-271639063",
+    "name": "ННК АЗС №13",
+    "brand": "ННК",
+    "address": "г. Хабаровск, улица Рабочий Городок, 1/2",
+    "city": "Хабаровск",
+    "regionId": "RU-KHA",
+    "coordinates": [
+      48.4832366,
+      135.0974674
+    ],
+    "distanceKm": 2.3,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-271491424",
+    "name": "ННК АЗС №44",
+    "brand": "ННК",
+    "address": "г. Хабаровск, улица Лермонтова",
+    "city": "Хабаровск",
+    "regionId": "RU-KHA",
+    "coordinates": [
+      48.4756113,
+      135.095727
+    ],
+    "distanceKm": 2.3,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-271403127",
+    "name": "ННК АЗС №11",
+    "brand": "ННК",
+    "address": "г. Хабаровск, улица Демьяна Бедного, 16",
+    "city": "Хабаровск",
+    "regionId": "RU-KHA",
+    "coordinates": [
+      48.5020406,
+      135.0949939
+    ],
+    "distanceKm": 2.9,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-272418122",
+    "name": "ННК АЗС №38",
+    "brand": "ННК",
+    "address": "г. Хабаровск, Хабаровская улица",
+    "city": "Хабаровск",
+    "regionId": "RU-KHA",
+    "coordinates": [
+      48.4920369,
+      135.1053404
+    ],
+    "distanceKm": 3,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-271374979",
+    "name": "ННК АЗС №23",
+    "brand": "ННК",
+    "address": "г. Хабаровск, улица Шелеста",
+    "city": "Хабаровск",
+    "regionId": "RU-KHA",
+    "coordinates": [
+      48.5116821,
+      135.0704776
+    ],
+    "distanceKm": 3.2,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-271516725",
+    "name": "ННК АЗС №22",
+    "brand": "ННК",
+    "address": "г. Хабаровск, Промышленная улица, 18Б",
+    "city": "Хабаровск",
+    "regionId": "RU-KHA",
+    "coordinates": [
+      48.4944305,
+      135.1088257
+    ],
+    "distanceKm": 3.3,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-271559850",
+    "name": "Роснефть АЗС №31",
+    "brand": "Роснефть",
+    "address": "г. Хабаровск, Волочаевская улица, 15/1",
+    "city": "Хабаровск",
+    "regionId": "RU-KHA",
+    "coordinates": [
+      48.4611256,
+      135.0962884
+    ],
+    "distanceKm": 3.3,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-271328897",
+    "name": "ННК АЗС №20",
+    "brand": "ННК",
+    "address": "г. Хабаровск, Краснодарская улица",
+    "city": "Хабаровск",
+    "regionId": "RU-KHA",
+    "coordinates": [
+      48.5062256,
+      135.1020813
+    ],
+    "distanceKm": 3.6,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-271315295",
+    "name": "ННК АЗС №3",
+    "brand": "ННК",
+    "address": "г. Хабаровск, Восточное шоссе, 52",
+    "city": "Хабаровск",
+    "regionId": "RU-KHA",
+    "coordinates": [
+      48.4778477,
+      135.1169224
+    ],
+    "distanceKm": 3.8,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-426316546",
+    "name": "ННК АЗС №9",
+    "brand": "ННК",
+    "address": "г. Хабаровск, проспект 60-летия Октября, 144 с1",
+    "city": "Хабаровск",
+    "regionId": "RU-KHA",
+    "coordinates": [
+      48.475962,
+      135.1164099
+    ],
+    "distanceKm": 3.8,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-271251693",
+    "name": "ННК АЗС №26",
+    "brand": "ННК",
+    "address": "г. Хабаровск, улица 65-летия Победы",
+    "city": "Хабаровск",
+    "regionId": "RU-KHA",
+    "coordinates": [
+      48.4612096,
+      135.1172715
+    ],
+    "distanceKm": 4.5,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-271368359",
+    "name": "ННК АЗС №2",
+    "brand": "ННК",
+    "address": "г. Хабаровск, Бородинский переулок",
+    "city": "Хабаровск",
+    "regionId": "RU-KHA",
+    "coordinates": [
+      48.5267358,
+      135.068389
+    ],
+    "distanceKm": 4.8,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-271470203",
+    "name": "ННК АЗС №37",
+    "brand": "ННК",
+    "address": "г. Хабаровск, проспект 60-летия Октября, 132А",
+    "city": "Хабаровск",
+    "regionId": "RU-KHA",
+    "coordinates": [
+      48.4577386,
+      135.1200649
+    ],
+    "distanceKm": 4.9,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-271381679",
+    "name": "ННК АЗС №50",
+    "brand": "ННК",
+    "address": "г. Хабаровск, улица Карла Маркса",
+    "city": "Хабаровск",
+    "regionId": "RU-KHA",
+    "coordinates": [
+      48.5065155,
+      135.1287537
+    ],
+    "distanceKm": 5.3,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-426316559",
+    "name": "ННК АЗС №12",
+    "brand": "ННК",
+    "address": "г. Хабаровск, Восточное шоссе, 21",
+    "city": "Хабаровск",
+    "regionId": "RU-KHA",
+    "coordinates": [
+      48.4795631,
+      135.1407631
+    ],
+    "distanceKm": 5.5,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-271357615",
+    "name": "Роснефть АЗС №16",
+    "brand": "Роснефть",
+    "address": "г. Хабаровск, 3-й Путевой переулок",
+    "city": "Хабаровск",
+    "regionId": "RU-KHA",
+    "coordinates": [
+      48.4455853,
+      135.1151676
+    ],
+    "distanceKm": 5.5,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-271376981",
+    "name": "ННК АЗС №33",
+    "brand": "ННК",
+    "address": "г. Хабаровск, улица Карла Маркса",
+    "city": "Хабаровск",
+    "regionId": "RU-KHA",
+    "coordinates": [
+      48.5058028,
+      135.1354205
+    ],
+    "distanceKm": 5.6,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-271303508",
+    "name": "ННК АЗС №15",
+    "brand": "ННК",
+    "address": "г. Хабаровск, Восточное шоссе",
+    "city": "Хабаровск",
+    "regionId": "RU-KHA",
+    "coordinates": [
+      48.4797962,
+      135.1484356
+    ],
+    "distanceKm": 6,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-271427153",
+    "name": "Роснефть АЗС №7",
+    "brand": "Роснефть",
+    "address": "г. Хабаровск, улица Морозова Павла Леонтьевича, 100",
+    "city": "Хабаровск",
+    "regionId": "RU-KHA",
+    "coordinates": [
+      48.4353778,
+      135.1063004
+    ],
+    "distanceKm": 6.1,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-271311328",
+    "name": "ННК АЗС №40",
+    "brand": "ННК",
+    "address": "г. Хабаровск, проспект 60-летия Октября, 128Б",
+    "city": "Хабаровск",
+    "regionId": "RU-KHA",
+    "coordinates": [
+      48.4458199,
+      135.1269379
+    ],
+    "distanceKm": 6.1,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-271468841",
+    "name": "ННК АЗС №34",
+    "brand": "ННК",
+    "address": "г. Хабаровск, улица Флегонтова",
+    "city": "Хабаровск",
+    "regionId": "RU-KHA",
+    "coordinates": [
+      48.4352238,
+      135.1115267
+    ],
+    "distanceKm": 6.3,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-271281561",
+    "name": "ННК АЗС №43",
+    "brand": "ННК",
+    "address": "г. Хабаровск, Трёхгорная улица, 24Б",
+    "city": "Хабаровск",
+    "regionId": "RU-KHA",
+    "coordinates": [
+      48.5377508,
+      135.029146
+    ],
+    "distanceKm": 6.7,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-271531889",
+    "name": "ННК АЗС №46",
+    "brand": "ННК",
+    "address": "г. Хабаровск, Тихоокеанская улица",
+    "city": "Хабаровск",
+    "regionId": "RU-KHA",
+    "coordinates": [
+      48.5413158,
+      135.0428412
+    ],
+    "distanceKm": 6.7,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-271439044",
+    "name": "ННК АЗС №6",
+    "brand": "ННК",
+    "address": "г. Хабаровск, Краснореченская улица, 151",
+    "city": "Хабаровск",
+    "regionId": "RU-KHA",
+    "coordinates": [
+      48.425836,
+      135.1100602
+    ],
+    "distanceKm": 7.1,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-271329495",
+    "name": "Роснефть АЗС №41",
+    "brand": "Роснефть",
+    "address": "г. Хабаровск, Чернореченское шоссе",
+    "city": "Хабаровск",
+    "regionId": "RU-KHA",
+    "coordinates": [
+      48.5087013,
+      135.1554278
+    ],
+    "distanceKm": 7.1,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-271362116",
+    "name": "ННК АЗС №47",
+    "brand": "ННК",
+    "address": "г. Хабаровск, Трёхгорная улица, 94",
+    "city": "Хабаровск",
+    "regionId": "RU-KHA",
+    "coordinates": [
+      48.5467207,
+      135.0513144
+    ],
+    "distanceKm": 7.1,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-271285139",
+    "name": "ННК АЗС №14",
+    "brand": "ННК",
+    "address": "г. Хабаровск, Совхозная улица, 79",
+    "city": "Хабаровск",
+    "regionId": "RU-KHA",
+    "coordinates": [
+      48.5467529,
+      135.0937653
+    ],
+    "distanceKm": 7.3,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-271628884",
+    "name": "ННК АЗС №45",
+    "brand": "ННК",
+    "address": "г. Хабаровск, проспект 60-летия Октября",
+    "city": "Хабаровск",
+    "regionId": "RU-KHA",
+    "coordinates": [
+      48.4324379,
+      135.1292877
+    ],
+    "distanceKm": 7.3,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-271330941",
+    "name": "ННК АЗС №21",
+    "brand": "ННК",
+    "address": "г. Хабаровск, 08А-22",
+    "city": "Хабаровск",
+    "regionId": "RU-KHA",
+    "coordinates": [
+      48.5456407,
+      135.0286982
+    ],
+    "distanceKm": 7.5,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-271259888",
+    "name": "ННК АЗС №17",
+    "brand": "ННК",
+    "address": "г. Хабаровск, улица Морозова Павла Леонтьевича",
+    "city": "Хабаровск",
+    "regionId": "RU-KHA",
+    "coordinates": [
+      48.4173746,
+      135.0977716
+    ],
+    "distanceKm": 7.7,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-271511712",
+    "name": "ННК АЗС №18",
+    "brand": "ННК",
+    "address": "г. Хабаровск, улица Морозова Павла Леонтьевича",
+    "city": "Хабаровск",
+    "regionId": "RU-KHA",
+    "coordinates": [
+      48.417366,
+      135.098999
+    ],
+    "distanceKm": 7.7,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-271445542",
+    "name": "ННК АЗС №30",
+    "brand": "ННК",
+    "address": "г. Хабаровск, проспект 60-летия Октября",
+    "city": "Хабаровск",
+    "regionId": "RU-KHA",
+    "coordinates": [
+      48.4265596,
+      135.1320076
+    ],
+    "distanceKm": 7.9,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-271566680",
+    "name": "ННК АЗС №24",
+    "brand": "ННК",
+    "address": "г. Хабаровск, Воронежское шоссе",
+    "city": "Хабаровск",
+    "regionId": "RU-KHA",
+    "coordinates": [
+      48.5573968,
+      135.0610444
+    ],
+    "distanceKm": 8.2,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-271331513",
+    "name": "ННК АЗС №32",
+    "brand": "ННК",
+    "address": "г. Хабаровск, Матвеевское шоссе",
+    "city": "Хабаровск",
+    "regionId": "RU-KHA",
+    "coordinates": [
+      48.5245131,
+      135.1641883
+    ],
+    "distanceKm": 8.5,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-271585302",
+    "name": "ННК АЗС №35",
+    "brand": "ННК",
+    "address": "г. Хабаровск, улица Богачёва",
+    "city": "Хабаровск",
+    "regionId": "RU-KHA",
+    "coordinates": [
+      48.4086914,
+      135.0990448
+    ],
+    "distanceKm": 8.6,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-271296160",
+    "name": "ННК АЗС №4",
+    "brand": "ННК",
+    "address": "г. Хабаровск, Комсомольское шоссе, 8К",
+    "city": "Хабаровск",
+    "regionId": "RU-KHA",
+    "coordinates": [
+      48.4941557,
+      135.1897294
+    ],
+    "distanceKm": 9.1,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-271305307",
+    "name": "ННК АЗС №39",
+    "brand": "ННК",
+    "address": "г. Хабаровск, Производственная улица",
+    "city": "Хабаровск",
+    "regionId": "RU-KHA",
+    "coordinates": [
+      48.4244314,
+      135.1626825
+    ],
+    "distanceKm": 9.6,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-271544674",
+    "name": "ННК АЗС №27",
+    "brand": "ННК",
+    "address": "г. Хабаровск, Фёдоровское шоссе, 3",
+    "city": "Хабаровск",
+    "regionId": "RU-KHA",
+    "coordinates": [
+      48.5628569,
+      135.1213211
+    ],
+    "distanceKm": 9.7,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-271546405",
+    "name": "ННК АЗС №28",
+    "brand": "ННК",
+    "address": "г. Хабаровск, Краснореченская улица, 31",
+    "city": "Хабаровск",
+    "regionId": "RU-KHA",
+    "coordinates": [
+      48.3873665,
+      135.0967968
+    ],
+    "distanceKm": 10.9,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-271625885",
+    "name": "ННК АЗС №29",
+    "brand": "ННК",
+    "address": "г. Хабаровск, улица Суворова",
+    "city": "Хабаровск",
+    "regionId": "RU-KHA",
+    "coordinates": [
+      48.3940535,
+      135.1286104
+    ],
+    "distanceKm": 10.9,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-271662464",
+    "name": "ННК АЗС №42",
+    "brand": "ННК",
+    "address": "г. Хабаровск, улица Суворова",
+    "city": "Хабаровск",
+    "regionId": "RU-KHA",
+    "coordinates": [
+      48.3931757,
+      135.1246701
+    ],
+    "distanceKm": 10.9,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-271602334",
+    "name": "ННК АЗС №1",
+    "brand": "ННК",
+    "address": "г. Хабаровск, Ситинская улица, 14/1",
+    "city": "Хабаровск",
+    "regionId": "RU-KHA",
+    "coordinates": [
+      48.4015814,
+      135.1500338
+    ],
+    "distanceKm": 11,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-271230480",
+    "name": "Роснефть АЗС №48",
+    "brand": "Роснефть",
+    "address": "г. Хабаровск, «Уссури»",
+    "city": "Хабаровск",
+    "regionId": "RU-KHA",
+    "coordinates": [
+      48.3925368,
+      135.1397134
+    ],
+    "distanceKm": 11.4,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-271353809",
+    "name": "ННК АЗС №10",
+    "brand": "ННК",
+    "address": "г. Хабаровск, улица Ворошилова, 9А",
+    "city": "Хабаровск",
+    "regionId": "RU-KHA",
+    "coordinates": [
+      48.3843846,
+      135.110209
+    ],
+    "distanceKm": 11.5,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-271379658",
+    "name": "ННК АЗС №36",
+    "brand": "ННК",
+    "address": "г. Хабаровск, Полярная улица, 80",
+    "city": "Хабаровск",
+    "regionId": "RU-KHA",
+    "coordinates": [
+      48.5883671,
+      135.0603566
+    ],
+    "distanceKm": 11.7,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-271313530",
+    "name": "ННК АЗС №19",
+    "brand": "ННК",
+    "address": "г. Хабаровск, Комсомольское шоссе, 2",
+    "city": "Хабаровск",
+    "regionId": "RU-KHA",
+    "coordinates": [
+      48.4908969,
+      135.2285815
+    ],
+    "distanceKm": 12,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-271443986",
+    "name": "ННК АЗС №22",
+    "brand": "ННК",
+    "address": "г. Комсомольск-на-Амуре, улица Димитрова",
+    "city": "Комсомольск-на-Амуре",
+    "regionId": "RU-KHA",
+    "coordinates": [
+      50.5540667,
+      137.0032906
+    ],
+    "distanceKm": 0.5,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-271468909",
+    "name": "Роснефть АЗС №21",
+    "brand": "Роснефть",
+    "address": "г. Комсомольск-на-Амуре, Волочаевское шоссе",
+    "city": "Комсомольск-на-Амуре",
+    "regionId": "RU-KHA",
+    "coordinates": [
+      50.5583902,
+      137.00209
+    ],
+    "distanceKm": 0.9,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-271882435",
+    "name": "ННК АЗС №23",
+    "brand": "ННК",
+    "address": "г. Комсомольск-на-Амуре, Магистральное шоссе, 8",
+    "city": "Комсомольск-на-Амуре",
+    "regionId": "RU-KHA",
+    "coordinates": [
+      50.551331,
+      136.9759679
+    ],
+    "distanceKm": 1.7,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-271720799",
+    "name": "ННК АЗС №10",
+    "brand": "ННК",
+    "address": "г. Комсомольск-на-Амуре, улица Павловского, 1/8",
+    "city": "Комсомольск-на-Амуре",
+    "regionId": "RU-KHA",
+    "coordinates": [
+      50.564474,
+      137.0124695
+    ],
+    "distanceKm": 1.8,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-271506211",
+    "name": "ННК АЗС №8",
+    "brand": "ННК",
+    "address": "г. Комсомольск-на-Амуре, Северное шоссе, 1/3А",
+    "city": "Комсомольск-на-Амуре",
+    "regionId": "RU-KHA",
+    "coordinates": [
+      50.5635252,
+      137.0165049
+    ],
+    "distanceKm": 1.9,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-271360249",
+    "name": "ННК АЗС №11",
+    "brand": "ННК",
+    "address": "г. Комсомольск-на-Амуре, улица Кирова, 48/1",
+    "city": "Комсомольск-на-Амуре",
+    "regionId": "RU-KHA",
+    "coordinates": [
+      50.5524334,
+      137.0274126
+    ],
+    "distanceKm": 2,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-271791931",
+    "name": "ННК АЗС №4",
+    "brand": "ННК",
+    "address": "г. Комсомольск-на-Амуре, улица Кирова",
+    "city": "Комсомольск-на-Амуре",
+    "regionId": "RU-KHA",
+    "coordinates": [
+      50.5634489,
+      137.0212165
+    ],
+    "distanceKm": 2.1,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-271869039",
+    "name": "ННК АЗС №25",
+    "brand": "ННК",
+    "address": "г. Комсомольск-на-Амуре, Комсомольское шоссе, 11",
+    "city": "Комсомольск-на-Амуре",
+    "regionId": "RU-KHA",
+    "coordinates": [
+      50.5593079,
+      137.0312234
+    ],
+    "distanceKm": 2.4,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-271367223",
+    "name": "ННК АЗС №3",
+    "brand": "ННК",
+    "address": "г. Комсомольск-на-Амуре, Базовая улица, 1/2",
+    "city": "Комсомольск-на-Амуре",
+    "regionId": "RU-KHA",
+    "coordinates": [
+      50.5605956,
+      137.0322658
+    ],
+    "distanceKm": 2.6,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-271608290",
+    "name": "Роснефть АЗС №1",
+    "brand": "Роснефть",
+    "address": "г. Комсомольск-на-Амуре, Орловская улица, 1/2",
+    "city": "Комсомольск-на-Амуре",
+    "regionId": "RU-KHA",
+    "coordinates": [
+      50.5278359,
+      136.9860651
+    ],
+    "distanceKm": 2.7,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-271393910",
+    "name": "ННК АЗС №2",
+    "brand": "ННК",
+    "address": "г. Комсомольск-на-Амуре, Орловская улица, 72/1",
+    "city": "Комсомольск-на-Амуре",
+    "regionId": "RU-KHA",
+    "coordinates": [
+      50.5281706,
+      136.9848087
+    ],
+    "distanceKm": 2.7,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-271432089",
+    "name": "ННК АЗС №6",
+    "brand": "ННК",
+    "address": "г. Комсомольск-на-Амуре, Орловская улица",
+    "city": "Комсомольск-на-Амуре",
+    "regionId": "RU-KHA",
+    "coordinates": [
+      50.5265698,
+      136.9815812
+    ],
+    "distanceKm": 2.9,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-278134233",
+    "name": "ННК АЗС №17",
+    "brand": "ННК",
+    "address": "г. Комсомольск-на-Амуре, улица Дзержинского, 23/1",
+    "city": "Комсомольск-на-Амуре",
+    "regionId": "RU-KHA",
+    "coordinates": [
+      50.5240876,
+      137.0085731
+    ],
+    "distanceKm": 2.9,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-271556176",
+    "name": "ННК АЗС №24",
+    "brand": "ННК",
+    "address": "г. Комсомольск-на-Амуре, улица Лазо",
+    "city": "Комсомольск-на-Амуре",
+    "regionId": "RU-KHA",
+    "coordinates": [
+      50.5762366,
+      137.0029615
+    ],
+    "distanceKm": 2.9,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-271627722",
+    "name": "ННК АЗС №26",
+    "brand": "ННК",
+    "address": "г. Комсомольск-на-Амуре, улица Дзержинского",
+    "city": "Комсомольск-на-Амуре",
+    "regionId": "RU-KHA",
+    "coordinates": [
+      50.52325,
+      137.0058921
+    ],
+    "distanceKm": 3,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-271478559",
+    "name": "ННК АЗС №27",
+    "brand": "ННК",
+    "address": "г. Комсомольск-на-Амуре, Магистральное шоссе, 53",
+    "city": "Комсомольск-на-Амуре",
+    "regionId": "RU-KHA",
+    "coordinates": [
+      50.5511527,
+      136.9542035
+    ],
+    "distanceKm": 3.2,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-273811274",
+    "name": "ННК АЗС №14",
+    "brand": "ННК",
+    "address": "г. Комсомольск-на-Амуре, Северное шоссе, 44/3",
+    "city": "Комсомольск-на-Амуре",
+    "regionId": "RU-KHA",
+    "coordinates": [
+      50.5808192,
+      136.9928649
+    ],
+    "distanceKm": 3.5,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-271700196",
+    "name": "ННК АЗС №9",
+    "brand": "ННК",
+    "address": "г. Комсомольск-на-Амуре, Станционная улица",
+    "city": "Комсомольск-на-Амуре",
+    "regionId": "RU-KHA",
+    "coordinates": [
+      50.5502494,
+      136.9458842
+    ],
+    "distanceKm": 3.8,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-271764677",
+    "name": "ННК АЗС №15",
+    "brand": "ННК",
+    "address": "г. Комсомольск-на-Амуре, Пропарочная улица, 31Б",
+    "city": "Комсомольск-на-Амуре",
+    "regionId": "RU-KHA",
+    "coordinates": [
+      50.5544053,
+      136.9374441
+    ],
+    "distanceKm": 4.4,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-271679429",
+    "name": "ННК АЗС №5",
+    "brand": "ННК",
+    "address": "г. Комсомольск-на-Амуре, Северное шоссе",
+    "city": "Комсомольск-на-Амуре",
+    "regionId": "RU-KHA",
+    "coordinates": [
+      50.589749,
+      136.9847581
+    ],
+    "distanceKm": 4.5,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-271738000",
+    "name": "ННК АЗС №20",
+    "brand": "ННК",
+    "address": "г. Комсомольск-на-Амуре, проспект Победы, 33А",
+    "city": "Комсомольск-на-Амуре",
+    "regionId": "RU-KHA",
+    "coordinates": [
+      50.5723144,
+      137.0576931
+    ],
+    "distanceKm": 4.8,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-271697488",
+    "name": "ННК АЗС №19",
+    "brand": "ННК",
+    "address": "г. Комсомольск-на-Амуре, Водонасосная улица",
+    "city": "Комсомольск-на-Амуре",
+    "regionId": "RU-KHA",
+    "coordinates": [
+      50.5925992,
+      137.0371696
+    ],
+    "distanceKm": 5.4,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-271588192",
+    "name": "ННК АЗС №7",
+    "brand": "ННК",
+    "address": "г. Комсомольск-на-Амуре, Машинная улица, 26",
+    "city": "Комсомольск-на-Амуре",
+    "regionId": "RU-KHA",
+    "coordinates": [
+      50.6029114,
+      137.0383783
+    ],
+    "distanceKm": 6.5,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-271378750",
+    "name": "ННК АЗС №13",
+    "brand": "ННК",
+    "address": "г. Комсомольск-на-Амуре, Северное шоссе",
+    "city": "Комсомольск-на-Амуре",
+    "regionId": "RU-KHA",
+    "coordinates": [
+      50.6036457,
+      136.9620853
+    ],
+    "distanceKm": 6.5,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-271725138",
+    "name": "ННК АЗС №16",
+    "brand": "ННК",
+    "address": "г. Комсомольск-на-Амуре, Запорожская улица, 5",
+    "city": "Комсомольск-на-Амуре",
+    "regionId": "RU-KHA",
+    "coordinates": [
+      50.5837133,
+      137.0805013
+    ],
+    "distanceKm": 6.8,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-271395307",
+    "name": "ННК АЗС №18",
+    "brand": "ННК",
+    "address": "г. Комсомольск-на-Амуре, улица Радищева",
+    "city": "Комсомольск-на-Амуре",
+    "regionId": "RU-KHA",
+    "coordinates": [
+      50.6097375,
+      137.0469151
+    ],
+    "distanceKm": 7.4,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-271688359",
+    "name": "ННК АЗС №2",
+    "brand": "ННК",
+    "address": "г. Амурск, проспект Мира, 38А",
+    "city": "Амурск",
+    "regionId": "RU-KHA",
+    "coordinates": [
+      50.2276199,
+      136.9019412
+    ],
+    "distanceKm": 1.2,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-271484619",
+    "name": "ННК АЗС №3",
+    "brand": "ННК",
+    "address": "г. Амурск, Западное шоссе, 10А",
+    "city": "Амурск",
+    "regionId": "RU-KHA",
+    "coordinates": [
+      50.2325139,
+      136.8987161
+    ],
+    "distanceKm": 1.8,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-271447267",
+    "name": "ННК АЗС №1",
+    "brand": "ННК",
+    "address": "г. Амурск, Западное шоссе",
+    "city": "Амурск",
+    "regionId": "RU-KHA",
+    "coordinates": [
+      50.2377002,
+      136.8782853
+    ],
+    "distanceKm": 2.8,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-271415408",
+    "name": "ННК АЗС №5",
+    "brand": "ННК",
+    "address": "г. Советская Гавань, Советская улица",
+    "city": "Советская Гавань",
+    "regionId": "RU-KHA",
+    "coordinates": [
+      48.9601733,
+      140.2840534
+    ],
+    "distanceKm": 0.7,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-271530560",
+    "name": "ННК АЗС №6",
+    "brand": "ННК",
+    "address": "г. Советская Гавань, улица Чкалова",
+    "city": "Советская Гавань",
+    "regionId": "RU-KHA",
+    "coordinates": [
+      48.9585484,
+      140.284953
+    ],
+    "distanceKm": 0.9,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-271505893",
+    "name": "ННК АЗС №2",
+    "brand": "ННК",
+    "address": "г. Советская Гавань, улица Ленина",
+    "city": "Советская Гавань",
+    "regionId": "RU-KHA",
+    "coordinates": [
+      48.9686276,
+      140.2977656
+    ],
+    "distanceKm": 1,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-271530719",
+    "name": "ННК АЗС №3",
+    "brand": "ННК",
+    "address": "г. Советская Гавань, 08А-4",
+    "city": "Советская Гавань",
+    "regionId": "RU-KHA",
+    "coordinates": [
+      48.9488947,
+      140.2777753
+    ],
+    "distanceKm": 2,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-271487452",
+    "name": "ННК АЗС №1",
+    "brand": "ННК",
+    "address": "г. Советская Гавань, Брянская улица",
+    "city": "Советская Гавань",
+    "regionId": "RU-KHA",
+    "coordinates": [
+      48.9394415,
+      140.3067792
+    ],
+    "distanceKm": 3.4,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-271425828",
+    "name": "ННК АЗС №4",
+    "brand": "ННК",
+    "address": "г. Советская Гавань, Коммунальная улица, 2А",
+    "city": "Советская Гавань",
+    "regionId": "RU-KHA",
+    "coordinates": [
+      48.9362569,
+      140.2707816
+    ],
+    "distanceKm": 3.5,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-271358948",
+    "name": "ННК АЗС №1",
+    "brand": "ННК",
+    "address": "г. Николаевск-на-Амуре, Красноармейская улица",
+    "city": "Николаевск-на-Амуре",
+    "regionId": "RU-KHA",
+    "coordinates": [
+      53.142985,
+      140.7126429
+    ],
+    "distanceKm": 1.6,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-271360463",
+    "name": "ННК АЗС №2",
+    "brand": "ННК",
+    "address": "г. Николаевск-на-Амуре, Советская улица, 169",
+    "city": "Николаевск-на-Амуре",
+    "regionId": "RU-KHA",
+    "coordinates": [
+      53.1419176,
+      140.755761
+    ],
+    "distanceKm": 1.7,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-271626985",
+    "name": "Газпром АЗС №3",
+    "brand": "Газпром",
+    "address": "г. Бикин, Строительный переулок",
+    "city": "Бикин",
+    "regionId": "RU-KHA",
+    "coordinates": [
+      46.8193551,
+      134.2738495
+    ],
+    "distanceKm": 1.8,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-268247721",
+    "name": "ННК АЗС №4",
+    "brand": "ННК",
+    "address": "г. Бикин, Восточный городок",
+    "city": "Бикин",
+    "regionId": "RU-KHA",
+    "coordinates": [
+      46.8063654,
+      134.2807472
+    ],
+    "distanceKm": 2.6,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-271391084",
+    "name": "Роснефть АЗС №2",
+    "brand": "Роснефть",
+    "address": "г. Бикин, «Уссури»",
+    "city": "Бикин",
+    "regionId": "RU-KHA",
+    "coordinates": [
+      46.8082567,
+      134.2893783
+    ],
+    "distanceKm": 3.1,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-271607101",
+    "name": "ННК АЗС №1",
+    "brand": "ННК",
+    "address": "г. Бикин, улица Лазо",
+    "city": "Бикин",
+    "regionId": "RU-KHA",
+    "coordinates": [
+      46.8479098,
+      134.2584556
+    ],
+    "distanceKm": 3.5,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-271888836",
+    "name": "ННК АЗС №5",
+    "brand": "ННК",
+    "address": "г. Вяземский, улица Дзержинского, 2",
+    "city": "Вяземский",
+    "regionId": "RU-KHA",
+    "coordinates": [
+      47.5323207,
+      134.7385558
+    ],
+    "distanceKm": 0.9,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-271659682",
+    "name": "ННК АЗС №2",
+    "brand": "ННК",
+    "address": "г. Вяземский, «Уссури»",
+    "city": "Вяземский",
+    "regionId": "RU-KHA",
+    "coordinates": [
+      47.5201935,
+      134.7640801
+    ],
+    "distanceKm": 1.8,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-271165855",
+    "name": "ННК АЗС №3",
+    "brand": "ННК",
+    "address": "г. Вяземский, «Уссури»",
+    "city": "Вяземский",
+    "regionId": "RU-KHA",
+    "coordinates": [
+      47.5280266,
+      134.785675
+    ],
+    "distanceKm": 2.7,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-269525919",
+    "name": "Роснефть АЗС №4",
+    "brand": "Роснефть",
+    "address": "г. Вяземский, «Уссури»",
+    "city": "Вяземский",
+    "regionId": "RU-KHA",
+    "coordinates": [
+      47.5292466,
+      134.7863355
+    ],
+    "distanceKm": 2.8,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-271976438",
+    "name": "ННК АЗС №1",
+    "brand": "ННК",
+    "address": "г. Вяземский, «Уссури»",
+    "city": "Вяземский",
+    "regionId": "RU-KHA",
+    "coordinates": [
+      47.5301659,
+      134.7883672
+    ],
+    "distanceKm": 2.9,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  }
+]

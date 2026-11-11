@@ -1,0 +1,1634 @@
+[
+  {
+    "id": "nom-198584820",
+    "name": "Лукойл АЗС №38",
+    "brand": "Лукойл",
+    "address": "г. Чебоксары, улица Фёдора Гладкова",
+    "city": "Чебоксары",
+    "regionId": "RU-CU",
+    "coordinates": [
+      56.1112816,
+      47.2467786
+    ],
+    "distanceKm": 1,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-197348538",
+    "name": "Татнефть АЗС №46",
+    "brand": "Татнефть",
+    "address": "г. Чебоксары, улица Шевченко, 29 к1",
+    "city": "Чебоксары",
+    "regionId": "RU-CU",
+    "coordinates": [
+      56.1238641,
+      47.2446202
+    ],
+    "distanceKm": 1.1,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-198881647",
+    "name": "Татнефть АЗС №11",
+    "brand": "Татнефть",
+    "address": "г. Чебоксары, улица Юлиуса Фучика",
+    "city": "Чебоксары",
+    "regionId": "RU-CU",
+    "coordinates": [
+      56.1253357,
+      47.2221842
+    ],
+    "distanceKm": 1.2,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-198787711",
+    "name": "Татнефть АЗС №32",
+    "brand": "Татнефть",
+    "address": "г. Чебоксары, улица Богдана Хмельницкого",
+    "city": "Чебоксары",
+    "regionId": "RU-CU",
+    "coordinates": [
+      56.1269497,
+      47.2309443
+    ],
+    "distanceKm": 1.2,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-201526807",
+    "name": "Татнефть АЗС №13",
+    "brand": "Татнефть",
+    "address": "г. Чебоксары, Президентский бульвар",
+    "city": "Чебоксары",
+    "regionId": "RU-CU",
+    "coordinates": [
+      56.1155356,
+      47.254419
+    ],
+    "distanceKm": 1.3,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-198796539",
+    "name": "Октан АЗС №15",
+    "brand": "Октан",
+    "address": "г. Чебоксары, Базовый проезд",
+    "city": "Чебоксары",
+    "regionId": "RU-CU",
+    "coordinates": [
+      56.1060112,
+      47.2502209
+    ],
+    "distanceKm": 1.6,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-198714166",
+    "name": "Татнефть АЗС №29",
+    "brand": "Татнефть",
+    "address": "г. Чебоксары, улица Богдана Хмельницкого, 135",
+    "city": "Чебоксары",
+    "regionId": "RU-CU",
+    "coordinates": [
+      56.1068979,
+      47.2148929
+    ],
+    "distanceKm": 1.6,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-198806361",
+    "name": "Лукойл АЗС №33",
+    "brand": "Лукойл",
+    "address": "г. Чебоксары, улица Шевченко, 7А",
+    "city": "Чебоксары",
+    "regionId": "RU-CU",
+    "coordinates": [
+      56.1306754,
+      47.2417395
+    ],
+    "distanceKm": 1.6,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-196663824",
+    "name": "Татнефть АЗС №34",
+    "brand": "Татнефть",
+    "address": "г. Чебоксары, Базовый проезд",
+    "city": "Чебоксары",
+    "regionId": "RU-CU",
+    "coordinates": [
+      56.1023415,
+      47.2497534
+    ],
+    "distanceKm": 1.9,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-198783694",
+    "name": "Татнефть АЗС №26",
+    "brand": "Татнефть",
+    "address": "г. Чебоксары, улица Коммунальная Слобода",
+    "city": "Чебоксары",
+    "regionId": "RU-CU",
+    "coordinates": [
+      56.1342087,
+      47.2271373
+    ],
+    "distanceKm": 2,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-198773031",
+    "name": "Татнефть АЗС №37",
+    "brand": "Татнефть",
+    "address": "г. Чебоксары, проспект Ивана Яковлева, 11",
+    "city": "Чебоксары",
+    "regionId": "RU-CU",
+    "coordinates": [
+      56.1063987,
+      47.2598372
+    ],
+    "distanceKm": 2,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-198740328",
+    "name": "Башнефть АЗС №50",
+    "brand": "Башнефть",
+    "address": "г. Чебоксары, Ярославская улица",
+    "city": "Чебоксары",
+    "regionId": "RU-CU",
+    "coordinates": [
+      56.1330379,
+      47.2505477
+    ],
+    "distanceKm": 2.1,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-198723790",
+    "name": "Татнефть АЗС №8",
+    "brand": "Татнефть",
+    "address": "г. Чебоксары, Пристанционная улица",
+    "city": "Чебоксары",
+    "regionId": "RU-CU",
+    "coordinates": [
+      56.0989798,
+      47.2511336
+    ],
+    "distanceKm": 2.3,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-197430394",
+    "name": "Татнефть АЗС №49",
+    "brand": "Татнефть",
+    "address": "г. Чебоксары, Пристанционная улица",
+    "city": "Чебоксары",
+    "regionId": "RU-CU",
+    "coordinates": [
+      56.1013599,
+      47.2586268
+    ],
+    "distanceKm": 2.3,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-196657754",
+    "name": "Татнефть АЗС №9",
+    "brand": "Татнефть",
+    "address": "г. Чебоксары, Вурнарское шоссе",
+    "city": "Чебоксары",
+    "regionId": "RU-CU",
+    "coordinates": [
+      56.099522,
+      47.260283
+    ],
+    "distanceKm": 2.5,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-198862240",
+    "name": "Татнефть АЗС №10",
+    "brand": "Татнефть",
+    "address": "г. Чебоксары, проспект Мира",
+    "city": "Чебоксары",
+    "regionId": "RU-CU",
+    "coordinates": [
+      56.1171971,
+      47.2741543
+    ],
+    "distanceKm": 2.5,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-198819198",
+    "name": "Башнефть АЗС №47",
+    "brand": "Башнефть",
+    "address": "г. Чебоксары, улица Ленинского Комсомола",
+    "city": "Чебоксары",
+    "regionId": "RU-CU",
+    "coordinates": [
+      56.0998966,
+      47.2645837
+    ],
+    "distanceKm": 2.7,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-198723628",
+    "name": "Татнефть АЗС №12",
+    "brand": "Татнефть",
+    "address": "г. Чебоксары, Вурнарское шоссе, 13А",
+    "city": "Чебоксары",
+    "regionId": "RU-CU",
+    "coordinates": [
+      56.0954772,
+      47.2612896
+    ],
+    "distanceKm": 2.9,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-197290233",
+    "name": "Татнефть АЗС №36",
+    "brand": "Татнефть",
+    "address": "г. Чебоксары, улица Ленинского Комсомола",
+    "city": "Чебоксары",
+    "regionId": "RU-CU",
+    "coordinates": [
+      56.1066508,
+      47.2779835
+    ],
+    "distanceKm": 3,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-196804326",
+    "name": "Татнефть АЗС №31",
+    "brand": "Татнефть",
+    "address": "г. Чебоксары, улица Калинина",
+    "city": "Чебоксары",
+    "regionId": "RU-CU",
+    "coordinates": [
+      56.1390211,
+      47.2726122
+    ],
+    "distanceKm": 3.5,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-197502307",
+    "name": "Татнефть АЗС №28",
+    "brand": "Татнефть",
+    "address": "г. Чебоксары, улица Чернышевского",
+    "city": "Чебоксары",
+    "regionId": "RU-CU",
+    "coordinates": [
+      56.1166666,
+      47.1759474
+    ],
+    "distanceKm": 3.6,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-198778497",
+    "name": "Татнефть АЗС №27",
+    "brand": "Татнефть",
+    "address": "г. Чебоксары, улица Олега Беспалова",
+    "city": "Чебоксары",
+    "regionId": "RU-CU",
+    "coordinates": [
+      56.1057618,
+      47.1769605
+    ],
+    "distanceKm": 3.7,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-198859850",
+    "name": "Татнефть АЗС №35",
+    "brand": "Татнефть",
+    "address": "г. Чебоксары, проезд Машиностроителей, 38",
+    "city": "Чебоксары",
+    "regionId": "RU-CU",
+    "coordinates": [
+      56.1096822,
+      47.2932864
+    ],
+    "distanceKm": 3.8,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-198191931",
+    "name": "Татнефть АЗС №42",
+    "brand": "Татнефть",
+    "address": "г. Чебоксары, Вурнарское шоссе, 40",
+    "city": "Чебоксары",
+    "regionId": "RU-CU",
+    "coordinates": [
+      56.0825269,
+      47.2355356
+    ],
+    "distanceKm": 3.8,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-198149875",
+    "name": "Лукойл АЗС №43",
+    "brand": "Лукойл",
+    "address": "г. Чебоксары, Марпосадское шоссе",
+    "city": "Чебоксары",
+    "regionId": "RU-CU",
+    "coordinates": [
+      56.129912,
+      47.2897398
+    ],
+    "distanceKm": 3.8,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-198737941",
+    "name": "Татнефть АЗС №40",
+    "brand": "Татнефть",
+    "address": "г. Чебоксары, проезд Машиностроителей, 39",
+    "city": "Чебоксары",
+    "regionId": "RU-CU",
+    "coordinates": [
+      56.1096614,
+      47.2946776
+    ],
+    "distanceKm": 3.9,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-197442396",
+    "name": "Татнефть АЗС №20",
+    "brand": "Татнефть",
+    "address": "г. Чебоксары, Университетская улица",
+    "city": "Чебоксары",
+    "regionId": "RU-CU",
+    "coordinates": [
+      56.130543,
+      47.1733467
+    ],
+    "distanceKm": 4,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-198779021",
+    "name": "Газпром АЗС №25",
+    "brand": "Газпром",
+    "address": "г. Чебоксары, Вурнарское шоссе, 42",
+    "city": "Чебоксары",
+    "regionId": "RU-CU",
+    "coordinates": [
+      56.0804676,
+      47.2328183
+    ],
+    "distanceKm": 4,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-197995003",
+    "name": "Татнефть АЗС №44",
+    "brand": "Татнефть",
+    "address": "г. Чебоксары, Дорожный проезд",
+    "city": "Чебоксары",
+    "regionId": "RU-CU",
+    "coordinates": [
+      56.1113513,
+      47.296646
+    ],
+    "distanceKm": 4,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-198812973",
+    "name": "Татнефть АЗС №3",
+    "brand": "Татнефть",
+    "address": "г. Чебоксары, Университетская улица",
+    "city": "Чебоксары",
+    "regionId": "RU-CU",
+    "coordinates": [
+      56.1311903,
+      47.1699121
+    ],
+    "distanceKm": 4.2,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-198770233",
+    "name": "Татнефть АЗС №6",
+    "brand": "Татнефть",
+    "address": "г. Чебоксары, Эгерский бульвар, 38",
+    "city": "Чебоксары",
+    "regionId": "RU-CU",
+    "coordinates": [
+      56.0931176,
+      47.2881683
+    ],
+    "distanceKm": 4.3,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-198859390",
+    "name": "Лукойл АЗС №4",
+    "brand": "Лукойл",
+    "address": "г. Чебоксары, проспект Ивана Яковлева",
+    "city": "Чебоксары",
+    "regionId": "RU-CU",
+    "coordinates": [
+      56.0821133,
+      47.2667379
+    ],
+    "distanceKm": 4.4,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-198785233",
+    "name": "Лукойл АЗС №14",
+    "brand": "Лукойл",
+    "address": "г. Чебоксары, проспект Максима Горького, 18",
+    "city": "Чебоксары",
+    "regionId": "RU-CU",
+    "coordinates": [
+      56.1492191,
+      47.1886732
+    ],
+    "distanceKm": 4.6,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-196686374",
+    "name": "Татнефть АЗС №18",
+    "brand": "Татнефть",
+    "address": "г. Чебоксары, Марпосадское шоссе",
+    "city": "Чебоксары",
+    "regionId": "RU-CU",
+    "coordinates": [
+      56.1291021,
+      47.3080912
+    ],
+    "distanceKm": 4.8,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-198860171",
+    "name": "Татнефть АЗС №39",
+    "brand": "Татнефть",
+    "address": "г. Чебоксары, Автозаправочный проезд, 24 к2",
+    "city": "Чебоксары",
+    "regionId": "RU-CU",
+    "coordinates": [
+      56.1189316,
+      47.3150836
+    ],
+    "distanceKm": 5.1,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-198792850",
+    "name": "Татнефть АЗС №22",
+    "brand": "Татнефть",
+    "address": "г. Чебоксары, Марпосадское шоссе, 15А",
+    "city": "Чебоксары",
+    "regionId": "RU-CU",
+    "coordinates": [
+      56.1283009,
+      47.3167969
+    ],
+    "distanceKm": 5.3,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-198854054",
+    "name": "Татнефть АЗС №41",
+    "brand": "Татнефть",
+    "address": "г. Чебоксары, Автозаправочный проезд",
+    "city": "Чебоксары",
+    "regionId": "RU-CU",
+    "coordinates": [
+      56.1234936,
+      47.3210941
+    ],
+    "distanceKm": 5.5,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-197991730",
+    "name": "Татнефть АЗС №30",
+    "brand": "Татнефть",
+    "address": "г. Чебоксары, Канашское шоссе",
+    "city": "Чебоксары",
+    "regionId": "RU-CU",
+    "coordinates": [
+      56.0730582,
+      47.2771842
+    ],
+    "distanceKm": 5.6,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-198775143",
+    "name": "Татнефть АЗС №7",
+    "brand": "Татнефть",
+    "address": "г. Чебоксары, проспект Тракторостроителей",
+    "city": "Чебоксары",
+    "regionId": "RU-CU",
+    "coordinates": [
+      56.1132001,
+      47.3278344
+    ],
+    "distanceKm": 5.9,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-196646506",
+    "name": "Татнефть АЗС №5",
+    "brand": "Татнефть",
+    "address": "г. Чебоксары, Придорожная улица",
+    "city": "Чебоксары",
+    "regionId": "RU-CU",
+    "coordinates": [
+      56.0598361,
+      47.2500728
+    ],
+    "distanceKm": 6.4,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-198749391",
+    "name": "IRBIS АЗС №21",
+    "brand": "IRBIS",
+    "address": "г. Чебоксары, Марпосадское шоссе, 30Б",
+    "city": "Чебоксары",
+    "regionId": "RU-CU",
+    "coordinates": [
+      56.1261176,
+      47.3354947
+    ],
+    "distanceKm": 6.4,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-197289154",
+    "name": "Татнефть АЗС №2",
+    "brand": "Татнефть",
+    "address": "г. Чебоксары, Канашское шоссе, 9",
+    "city": "Чебоксары",
+    "regionId": "RU-CU",
+    "coordinates": [
+      56.063037,
+      47.2778149
+    ],
+    "distanceKm": 6.6,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-198838256",
+    "name": "Башнефть АЗС №16",
+    "brand": "Башнефть",
+    "address": "г. Чебоксары, «Волга»",
+    "city": "Чебоксары",
+    "regionId": "RU-CU",
+    "coordinates": [
+      56.0812374,
+      47.1480102
+    ],
+    "distanceKm": 6.6,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-198693609",
+    "name": "Татнефть АЗС №48",
+    "brand": "Татнефть",
+    "address": "г. Чебоксары, «Волга»",
+    "city": "Чебоксары",
+    "regionId": "RU-CU",
+    "coordinates": [
+      56.0904143,
+      47.1161844
+    ],
+    "distanceKm": 7.8,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-198152514",
+    "name": "Татнефть АЗС №23",
+    "brand": "Татнефть",
+    "address": "г. Чебоксары, Марпосадское шоссе",
+    "city": "Чебоксары",
+    "regionId": "RU-CU",
+    "coordinates": [
+      56.1268313,
+      47.3600228
+    ],
+    "distanceKm": 7.9,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-198949360",
+    "name": "Татнефть АЗС №19",
+    "brand": "Татнефть",
+    "address": "г. Чебоксары, проспект Тракторостроителей, 118А",
+    "city": "Чебоксары",
+    "regionId": "RU-CU",
+    "coordinates": [
+      56.1239075,
+      47.361024
+    ],
+    "distanceKm": 8,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-198719079",
+    "name": "Teboil АЗС №1",
+    "brand": "Teboil",
+    "address": "г. Чебоксары, Восточная улица, 30",
+    "city": "Чебоксары",
+    "regionId": "RU-CU",
+    "coordinates": [
+      56.0496534,
+      47.2852792
+    ],
+    "distanceKm": 8.1,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-196672885",
+    "name": "Татнефть АЗС №17",
+    "brand": "Татнефть",
+    "address": "г. Чебоксары, Тепличная улица",
+    "city": "Чебоксары",
+    "regionId": "RU-CU",
+    "coordinates": [
+      56.0427939,
+      47.2899114
+    ],
+    "distanceKm": 8.9,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-199036905",
+    "name": "Татнефть АЗС №7",
+    "brand": "Татнефть",
+    "address": "г. Новочебоксарск, Коммунистическая улица, 13",
+    "city": "Новочебоксарск",
+    "regionId": "RU-CU",
+    "coordinates": [
+      56.119317,
+      47.5054997
+    ],
+    "distanceKm": 0.9,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-199084996",
+    "name": "Татнефть АЗС №6",
+    "brand": "Татнефть",
+    "address": "г. Новочебоксарск, Силикатная улица, 13 к2",
+    "city": "Новочебоксарск",
+    "regionId": "RU-CU",
+    "coordinates": [
+      56.1221962,
+      47.512661
+    ],
+    "distanceKm": 1.2,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-199203050",
+    "name": "Teboil АЗС №1",
+    "brand": "Teboil",
+    "address": "г. Новочебоксарск, Восточная улица, 1А",
+    "city": "Новочебоксарск",
+    "regionId": "RU-CU",
+    "coordinates": [
+      56.1090233,
+      47.4917561
+    ],
+    "distanceKm": 1.4,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-199372658",
+    "name": "Татнефть АЗС №13",
+    "brand": "Татнефть",
+    "address": "г. Новочебоксарск, Промышленная улица",
+    "city": "Новочебоксарск",
+    "regionId": "RU-CU",
+    "coordinates": [
+      56.110026,
+      47.5057009
+    ],
+    "distanceKm": 1.6,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-199016331",
+    "name": "Татнефть АЗС №10",
+    "brand": "Татнефть",
+    "address": "г. Новочебоксарск, Промышленная улица",
+    "city": "Новочебоксарск",
+    "regionId": "RU-CU",
+    "coordinates": [
+      56.117886,
+      47.520732
+    ],
+    "distanceKm": 1.8,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-199091674",
+    "name": "Лукойл АЗС №11",
+    "brand": "Лукойл",
+    "address": "г. Новочебоксарск, улица Винокурова, 44",
+    "city": "Новочебоксарск",
+    "regionId": "RU-CU",
+    "coordinates": [
+      56.1098429,
+      47.4735732
+    ],
+    "distanceKm": 1.8,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-199219941",
+    "name": "IRBIS АЗС №9",
+    "brand": "IRBIS",
+    "address": "г. Новочебоксарск, улица Семёнова, вл10",
+    "city": "Новочебоксарск",
+    "regionId": "RU-CU",
+    "coordinates": [
+      56.108918,
+      47.4735834
+    ],
+    "distanceKm": 1.9,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-199010366",
+    "name": "Лукойл АЗС №4",
+    "brand": "Лукойл",
+    "address": "г. Новочебоксарск, улица 10-й Пятилетки",
+    "city": "Новочебоксарск",
+    "regionId": "RU-CU",
+    "coordinates": [
+      56.1056943,
+      47.4653439
+    ],
+    "distanceKm": 2.5,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-199031345",
+    "name": "Татнефть АЗС №3",
+    "brand": "Татнефть",
+    "address": "г. Новочебоксарск, Пионерская улица",
+    "city": "Новочебоксарск",
+    "regionId": "RU-CU",
+    "coordinates": [
+      56.1065366,
+      47.4613729
+    ],
+    "distanceKm": 2.6,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-199010913",
+    "name": "Татнефть АЗС №8",
+    "brand": "Татнефть",
+    "address": "г. Новочебоксарск, Коммунальная улица",
+    "city": "Новочебоксарск",
+    "regionId": "RU-CU",
+    "coordinates": [
+      56.0987459,
+      47.487142
+    ],
+    "distanceKm": 2.6,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-199091273",
+    "name": "Татнефть АЗС №14",
+    "brand": "Татнефть",
+    "address": "г. Новочебоксарск, Коммунальная улица, 26",
+    "city": "Новочебоксарск",
+    "regionId": "RU-CU",
+    "coordinates": [
+      56.0948064,
+      47.491792
+    ],
+    "distanceKm": 3,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-199413953",
+    "name": "Татнефть АЗС №5",
+    "brand": "Татнефть",
+    "address": "г. Новочебоксарск, «Вятка»",
+    "city": "Новочебоксарск",
+    "regionId": "RU-CU",
+    "coordinates": [
+      56.1261761,
+      47.4379612
+    ],
+    "distanceKm": 3.4,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-198956814",
+    "name": "Татнефть АЗС №12",
+    "brand": "Татнефть",
+    "address": "г. Новочебоксарск, Советская улица",
+    "city": "Новочебоксарск",
+    "regionId": "RU-CU",
+    "coordinates": [
+      56.122058,
+      47.4332563
+    ],
+    "distanceKm": 3.7,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-199439899",
+    "name": "Газпром АЗС №16",
+    "brand": "Газпром",
+    "address": "г. Новочебоксарск, «Вятка»",
+    "city": "Новочебоксарск",
+    "regionId": "RU-CU",
+    "coordinates": [
+      56.1018075,
+      47.4235149
+    ],
+    "distanceKm": 4.8,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-199021329",
+    "name": "IRBIS АЗС №15",
+    "brand": "IRBIS",
+    "address": "г. Новочебоксарск, «Вятка»",
+    "city": "Новочебоксарск",
+    "regionId": "RU-CU",
+    "coordinates": [
+      56.1019881,
+      47.4208489
+    ],
+    "distanceKm": 5,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-199021328",
+    "name": "Татнефть АЗС №2",
+    "brand": "Татнефть",
+    "address": "г. Новочебоксарск, Марпосадское шоссе",
+    "city": "Новочебоксарск",
+    "regionId": "RU-CU",
+    "coordinates": [
+      56.1224939,
+      47.4080907
+    ],
+    "distanceKm": 5.2,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-199349413",
+    "name": "Татнефть АЗС №17",
+    "brand": "Татнефть",
+    "address": "г. Новочебоксарск, «Вятка»",
+    "city": "Новочебоксарск",
+    "regionId": "RU-CU",
+    "coordinates": [
+      56.1745085,
+      47.4704988
+    ],
+    "distanceKm": 6,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-201677021",
+    "name": "Лукойл АЗС №3",
+    "brand": "Лукойл",
+    "address": "г. Канаш, Железнодорожная улица",
+    "city": "Канаш",
+    "regionId": "RU-CU",
+    "coordinates": [
+      55.5135681,
+      47.4838059
+    ],
+    "distanceKm": 0.9,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-195600343",
+    "name": "Татнефть АЗС №1",
+    "brand": "Татнефть",
+    "address": "г. Канаш, Канашская улица, 38",
+    "city": "Канаш",
+    "regionId": "RU-CU",
+    "coordinates": [
+      55.5151102,
+      47.4961846
+    ],
+    "distanceKm": 1,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-201676223",
+    "name": "Татнефть АЗС №5",
+    "brand": "Татнефть",
+    "address": "г. Канаш, Кооперативная улица",
+    "city": "Канаш",
+    "regionId": "RU-CU",
+    "coordinates": [
+      55.5154954,
+      47.4663687
+    ],
+    "distanceKm": 1.8,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-196245219",
+    "name": "Газпромнефть АЗС №2",
+    "brand": "Газпромнефть",
+    "address": "г. Канаш, Зелёная улица",
+    "city": "Канаш",
+    "regionId": "RU-CU",
+    "coordinates": [
+      55.5123143,
+      47.4635465
+    ],
+    "distanceKm": 1.9,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-193487173",
+    "name": "Татнефть АЗС №4",
+    "brand": "Татнефть",
+    "address": "г. Канаш, улица Ильича",
+    "city": "Канаш",
+    "regionId": "RU-CU",
+    "coordinates": [
+      55.5101046,
+      47.5216922
+    ],
+    "distanceKm": 1.9,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-195844375",
+    "name": "Татнефть АЗС №8",
+    "brand": "Татнефть",
+    "address": "г. Канаш, А-151",
+    "city": "Канаш",
+    "regionId": "RU-CU",
+    "coordinates": [
+      55.5111342,
+      47.4572806
+    ],
+    "distanceKm": 2.2,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-193536737",
+    "name": "Башнефть АЗС №9",
+    "brand": "Башнефть",
+    "address": "г. Канаш, А-151",
+    "city": "Канаш",
+    "regionId": "RU-CU",
+    "coordinates": [
+      55.5138374,
+      47.4593642
+    ],
+    "distanceKm": 2.2,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-195216830",
+    "name": "Татнефть АЗС №7",
+    "brand": "Татнефть",
+    "address": "г. Канаш, А-151",
+    "city": "Канаш",
+    "regionId": "RU-CU",
+    "coordinates": [
+      55.4850286,
+      47.4806982
+    ],
+    "distanceKm": 2.5,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-193976804",
+    "name": "Татнефть АЗС №10",
+    "brand": "Татнефть",
+    "address": "г. Канаш, «Аниш»",
+    "city": "Канаш",
+    "regionId": "RU-CU",
+    "coordinates": [
+      55.5086315,
+      47.5397071
+    ],
+    "distanceKm": 3,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-193445255",
+    "name": "Башнефть АЗС №1",
+    "brand": "Башнефть",
+    "address": "г. Алатырь, Железнодорожная улица",
+    "city": "Алатырь",
+    "regionId": "RU-CU",
+    "coordinates": [
+      54.8453824,
+      46.5675861
+    ],
+    "distanceKm": 1.1,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-193436918",
+    "name": "Татнефть АЗС №4",
+    "brand": "Татнефть",
+    "address": "г. Алатырь, Кирпичная улица",
+    "city": "Алатырь",
+    "regionId": "RU-CU",
+    "coordinates": [
+      54.8329524,
+      46.6095437
+    ],
+    "distanceKm": 2.5,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-195561799",
+    "name": "Татнефть АЗС №3",
+    "brand": "Татнефть",
+    "address": "г. Алатырь, улица 40 лет Победы, 94А",
+    "city": "Алатырь",
+    "regionId": "RU-CU",
+    "coordinates": [
+      54.8252145,
+      46.5519057
+    ],
+    "distanceKm": 3.4,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-193431687",
+    "name": "Татнефть АЗС №2",
+    "brand": "Татнефть",
+    "address": "г. Алатырь, улица Гагарина",
+    "city": "Алатырь",
+    "regionId": "RU-CU",
+    "coordinates": [
+      54.8485518,
+      46.5011628
+    ],
+    "distanceKm": 5.3,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-193439722",
+    "name": "Татнефть АЗС №5",
+    "brand": "Татнефть",
+    "address": "г. Алатырь, улица 40 лет Победы",
+    "city": "Алатырь",
+    "regionId": "RU-CU",
+    "coordinates": [
+      54.822917,
+      46.5127215
+    ],
+    "distanceKm": 5.4,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-192587253",
+    "name": "Лукойл АЗС №2",
+    "brand": "Лукойл",
+    "address": "г. Шумерля, улица Щербакова",
+    "city": "Шумерля",
+    "regionId": "RU-CU",
+    "coordinates": [
+      55.4888273,
+      46.4265317
+    ],
+    "distanceKm": 1.4,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-194571296",
+    "name": "Татнефть АЗС №7",
+    "brand": "Татнефть",
+    "address": "г. Шумерля, улица Дзержинского",
+    "city": "Шумерля",
+    "regionId": "RU-CU",
+    "coordinates": [
+      55.4981083,
+      46.4383776
+    ],
+    "distanceKm": 1.4,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-194654715",
+    "name": "Татнефть АЗС №3",
+    "brand": "Татнефть",
+    "address": "г. Шумерля, Калининское шоссе",
+    "city": "Шумерля",
+    "regionId": "RU-CU",
+    "coordinates": [
+      55.4855311,
+      46.4388686
+    ],
+    "distanceKm": 2.1,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-194882350",
+    "name": "Татнефть АЗС №5",
+    "brand": "Татнефть",
+    "address": "г. Шумерля, Калининское шоссе",
+    "city": "Шумерля",
+    "regionId": "RU-CU",
+    "coordinates": [
+      55.4868325,
+      46.4414869
+    ],
+    "distanceKm": 2.1,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-193973955",
+    "name": "Татнефть АЗС №4",
+    "brand": "Татнефть",
+    "address": "г. Шумерля, «Сура»",
+    "city": "Шумерля",
+    "regionId": "RU-CU",
+    "coordinates": [
+      55.4937088,
+      46.381388
+    ],
+    "distanceKm": 2.3,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-193786642",
+    "name": "Татнефть АЗС №6",
+    "brand": "Татнефть",
+    "address": "г. Шумерля, улица Ленина",
+    "city": "Шумерля",
+    "regionId": "RU-CU",
+    "coordinates": [
+      55.5072174,
+      46.382594
+    ],
+    "distanceKm": 2.3,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-194570545",
+    "name": "Татнефть АЗС №8",
+    "brand": "Татнефть",
+    "address": "г. Шумерля, Калининское шоссе",
+    "city": "Шумерля",
+    "regionId": "RU-CU",
+    "coordinates": [
+      55.4872614,
+      46.4463482
+    ],
+    "distanceKm": 2.3,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-194633744",
+    "name": "Татнефть АЗС №9",
+    "brand": "Татнефть",
+    "address": "г. Шумерля, улица Котовского",
+    "city": "Шумерля",
+    "regionId": "RU-CU",
+    "coordinates": [
+      55.4751724,
+      46.4315071
+    ],
+    "distanceKm": 2.9,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-194645731",
+    "name": "Татнефть АЗС №1",
+    "brand": "Татнефть",
+    "address": "г. Шумерля, «Сура», 8",
+    "city": "Шумерля",
+    "regionId": "RU-CU",
+    "coordinates": [
+      55.5026874,
+      46.3666104
+    ],
+    "distanceKm": 3.2,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-196875475",
+    "name": "Татнефть АЗС №5",
+    "brand": "Татнефть",
+    "address": "г. Цивильск, улица Терешковой",
+    "city": "Цивильск",
+    "regionId": "RU-CU",
+    "coordinates": [
+      55.8667477,
+      47.4598616
+    ],
+    "distanceKm": 1.5,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-195048861",
+    "name": "Татнефть АЗС №4",
+    "brand": "Татнефть",
+    "address": "г. Цивильск, улица Николаева",
+    "city": "Цивильск",
+    "regionId": "RU-CU",
+    "coordinates": [
+      55.8599837,
+      47.4595321
+    ],
+    "distanceKm": 1.7,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-194137605",
+    "name": "Татнефть АЗС №2",
+    "brand": "Татнефть",
+    "address": "г. Цивильск, «Волга»",
+    "city": "Цивильск",
+    "regionId": "RU-CU",
+    "coordinates": [
+      55.88038,
+      47.4545786
+    ],
+    "distanceKm": 2.4,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-194125095",
+    "name": "Татнефть АЗС №1",
+    "brand": "Татнефть",
+    "address": "г. Цивильск, «Волга»",
+    "city": "Цивильск",
+    "regionId": "RU-CU",
+    "coordinates": [
+      55.8814708,
+      47.4527873
+    ],
+    "distanceKm": 2.5,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-194156836",
+    "name": "Газпромнефть АЗС №3",
+    "brand": "Газпромнефть",
+    "address": "г. Цивильск, «Волга», 17",
+    "city": "Цивильск",
+    "regionId": "RU-CU",
+    "coordinates": [
+      55.8866803,
+      47.4441145
+    ],
+    "distanceKm": 3.3,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-194831379",
+    "name": "Татнефть АЗС №5",
+    "brand": "Татнефть",
+    "address": "г. Ядрин, 97К-006",
+    "city": "Ядрин",
+    "regionId": "RU-CU",
+    "coordinates": [
+      55.9559964,
+      46.1838335
+    ],
+    "distanceKm": 1.2,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-194141677",
+    "name": "Татнефть АЗС №3",
+    "brand": "Татнефть",
+    "address": "г. Ядрин, «Волга»",
+    "city": "Ядрин",
+    "regionId": "RU-CU",
+    "coordinates": [
+      55.9906746,
+      46.1859114
+    ],
+    "distanceKm": 4.6,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-194156209",
+    "name": "Татнефть АЗС №1",
+    "brand": "Татнефть",
+    "address": "г. Ядрин, «Волга»",
+    "city": "Ядрин",
+    "regionId": "RU-CU",
+    "coordinates": [
+      55.9953336,
+      46.198407
+    ],
+    "distanceKm": 5,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-194593652",
+    "name": "Татнефть АЗС №4",
+    "brand": "Татнефть",
+    "address": "г. Ядрин, «Волга»",
+    "city": "Ядрин",
+    "regionId": "RU-CU",
+    "coordinates": [
+      55.9935404,
+      46.1595346
+    ],
+    "distanceKm": 5.5,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-199101086",
+    "name": "Татнефть АЗС №3",
+    "brand": "Татнефть",
+    "address": "г. Мариинский Посад, улица Николаева",
+    "city": "Мариинский Посад",
+    "regionId": "RU-CU",
+    "coordinates": [
+      56.1047822,
+      47.6985853
+    ],
+    "distanceKm": 1.7,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-198316051",
+    "name": "Татнефть АЗС №2",
+    "brand": "Татнефть",
+    "address": "г. Мариинский Посад, улица Николаева",
+    "city": "Мариинский Посад",
+    "regionId": "RU-CU",
+    "coordinates": [
+      56.0991485,
+      47.706424
+    ],
+    "distanceKm": 2,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-198455928",
+    "name": "Татнефть АЗС №1",
+    "brand": "Татнефть",
+    "address": "г. Мариинский Посад, улица Николаева",
+    "city": "Мариинский Посад",
+    "regionId": "RU-CU",
+    "coordinates": [
+      56.0979497,
+      47.7052672
+    ],
+    "distanceKm": 2.2,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-201878886",
+    "name": "Татнефть АЗС №2",
+    "brand": "Татнефть",
+    "address": "г. Козловка, 97Н-032",
+    "city": "Козловка",
+    "regionId": "RU-CU",
+    "coordinates": [
+      55.8268049,
+      48.2521204
+    ],
+    "distanceKm": 0.7,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-202008978",
+    "name": "IRBIS АЗС №3",
+    "brand": "IRBIS",
+    "address": "г. Козловка, улица Лобачевского",
+    "city": "Козловка",
+    "regionId": "RU-CU",
+    "coordinates": [
+      55.8377148,
+      48.2322139
+    ],
+    "distanceKm": 1.2,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  }
+]
