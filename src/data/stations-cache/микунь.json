@@ -1,0 +1,116 @@
+[
+  {
+    "id": "osm-5186254218",
+    "name": "Лукойл АЗС №11325",
+    "brand": "Лукойл",
+    "address": "г. Микунь, улица Мечникова",
+    "city": "Микунь",
+    "regionId": "RU-KO",
+    "coordinates": [
+      62.3420257,
+      50.0724508
+    ],
+    "distanceKm": 0.9,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": [
+      {
+        "type": "ai92",
+        "price": 66.04,
+        "isAvailable": true
+      },
+      {
+        "type": "ai95",
+        "price": 70.75,
+        "isAvailable": true
+      },
+      {
+        "type": "ai98",
+        "price": 76.25,
+        "isAvailable": true
+      },
+      {
+        "type": "ai100",
+        "price": 83.5,
+        "isAvailable": true
+      },
+      {
+        "type": "dt",
+        "price": 84.09,
+        "isAvailable": true
+      },
+      {
+        "type": "gas",
+        "price": 31.32,
+        "isAvailable": true
+      },
+      {
+        "type": "sug",
+        "price": 31.32,
+        "isAvailable": false
+      },
+      {
+        "type": "kpg",
+        "price": 40.43,
+        "isAvailable": true
+      }
+    ]
+  },
+  {
+    "id": "osm-1638637425",
+    "name": "Компания 2000 АЗС №2",
+    "brand": "Компания 2000",
+    "address": "г. Микунь, Молодёжная улица, 1",
+    "city": "Микунь",
+    "regionId": "RU-KO",
+    "coordinates": [
+      62.3644488,
+      50.0912184
+    ],
+    "distanceKm": 2,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": [
+      {
+        "type": "ai92",
+        "price": 65.24,
+        "isAvailable": true
+      },
+      {
+        "type": "ai95",
+        "price": 69.95,
+        "isAvailable": true
+      },
+      {
+        "type": "ai98",
+        "price": 76.25,
+        "isAvailable": true
+      },
+      {
+        "type": "ai100",
+        "price": 82.54,
+        "isAvailable": true
+      },
+      {
+        "type": "dt",
+        "price": 83.29,
+        "isAvailable": true
+      },
+      {
+        "type": "gas",
+        "price": 31.32,
+        "isAvailable": true
+      },
+      {
+        "type": "sug",
+        "price": 31.32,
+        "isAvailable": false
+      },
+      {
+        "type": "kpg",
+        "price": 40.43,
+        "isAvailable": true
+      }
+    ]
+  }
+]

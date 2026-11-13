@@ -11,10 +11,10 @@ import { FuelFilterBar } from '@/components/filters/FuelFilterBar';
 import { BrandFilterBar } from '@/components/filters/BrandFilterBar';
 import { StationCard } from '@/components/cards/StationCard';
 import { StationDetails } from '@/components/cards/StationDetails';
+import { StationsViewSwitcher } from '@/components/cards/StationsViewSwitcher';
 import { StationSkeleton } from '@/components/ui/StationSkeleton';
 import { useFuelStore } from '@/store/useFuelStore';
 import { ALL_RUSSIA_REGIONS } from '@/data/allRegionsData';
-import { Navigation, Fuel, MapPin } from 'lucide-react';
 import styles from './page.module.css';
 
 const CityStationsMap = dynamic(
@@ -48,13 +48,8 @@ export default function HomePage() {
   const currentRegion = selectedRegionId ? ALL_RUSSIA_REGIONS[selectedRegionId] : null;
 
   useEffect(() => {
-    document.documentElement.setAttribute('data-theme', theme);
-  }, [theme]);
-
-  const handleResetFilters = () => {
-    setSelectedFuel('ai92');
-    setSelectedBrand('all');
-  };
+    document.documentElement.setAttribute('data-theme', 'dark');
+  }, []);
 
   const minFuelPrice = useMemo(() => {
     const prices = filteredStations
@@ -67,7 +62,7 @@ export default function HomePage() {
   }, [filteredStations, selectedFuel]);
 
   return (
-    <div className={styles.page} data-theme={theme}>
+    <div className={styles.page} data-theme="dark">
       <CrisisHeader />
       <MacroSvgMap />
 
@@ -94,6 +89,8 @@ export default function HomePage() {
                     )}
                   </span>
                 </div>
+
+                <StationsViewSwitcher />
               </div>
 
               <FuelFilterBar />
@@ -139,22 +136,12 @@ export default function HomePage() {
                   transition={{ duration: 0.15 }}
                   className={styles.emptyState}
                 >
-                  <div className={styles.emptyIconWrap}>
-                    <Fuel className="w-5 h-5" />
-                  </div>
                   <h4 className={styles.emptyTitle}>
                     Нет заправок с выбранными параметрами
                   </h4>
                   <p className={styles.emptyDesc}>
-                    Попробуйте выбрать другую марку топлива или сбросить фильтрацию по сети АЗС
+                    Попробуйте выбрать другую марку топлива или выбрать другую сеть АЗС
                   </p>
-                  <button
-                    type="button"
-                    onClick={handleResetFilters}
-                    className={styles.resetBtn}
-                  >
-                    Сбросить фильтры (выбрать АИ-92)
-                  </button>
                 </motion.div>
               )
             ) : (
@@ -163,28 +150,22 @@ export default function HomePage() {
           </>
         ) : selectedRegionId ? (
           /* Регион на карте выбран, но город пользователь пока НЕ выбрал */
-          <div className="flex flex-col items-center justify-center p-10 text-center bg-zinc-900/40 rounded-2xl border border-zinc-800/80">
-            <div className="w-12 h-12 rounded-full bg-emerald-500/10 text-emerald-400 flex items-center justify-center mb-3">
-              <MapPin className="w-6 h-6" />
-            </div>
-            <h4 className="text-base font-bold text-white mb-1">
+          <div className={styles.guideState}>
+            <h4 className={styles.guideTitle}>
               Регион выбран: {currentRegion?.name || 'Субъект РФ'}
             </h4>
-            <p className="text-xs text-zinc-400 max-w-md">
-              Выберите нужный город из списка ТОП-10 выше или воспользуйтесь поиском, чтобы увидеть проверенные заправки и карту.
+            <p className={styles.guideDesc}>
+              Выберите город из списка выше или воспользуйтесь поиском, чтобы открыть проверенные АЗС с актуальными ценами.
             </p>
           </div>
         ) : (
           /* Ни регион, ни город еще не выбраны */
-          <div className="flex flex-col items-center justify-center p-12 text-center bg-zinc-900/40 rounded-2xl border border-zinc-800/80">
-            <div className="w-12 h-12 rounded-full bg-rose-500/10 text-rose-500 flex items-center justify-center mb-3">
-              <Navigation className="w-6 h-6" />
-            </div>
-            <h4 className="text-base font-bold text-white mb-1">
-              Регион и город еще не выбраны
+          <div className={styles.guideState}>
+            <h4 className={styles.guideTitle}>
+              Регион и город не выбраны
             </h4>
-            <p className="text-xs text-zinc-400 max-w-md">
-              Нажмите на интересующий субъект на карте России выше или воспользуйтесь поиском, чтобы открыть проверенные АЗС с ценами.
+            <p className={styles.guideDesc}>
+              Выберите субъект на карте России выше или найдите нужный город через поиск.
             </p>
           </div>
         )}

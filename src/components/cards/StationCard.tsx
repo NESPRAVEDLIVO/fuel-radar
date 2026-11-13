@@ -20,8 +20,8 @@ const FUEL_LABELS: Record<FuelType, string> = {
   ai100: 'АИ-100',
   dt: 'Дизель (ДТ)',
   gas: 'Газ',
-  sug: 'СУГ',
-  kpg: 'КПГ',
+  sug: 'Пропан',
+  kpg: 'Метан',
 };
 
 export const StationCard: React.FC<StationCardProps> = ({

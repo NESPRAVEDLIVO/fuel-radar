@@ -9,8 +9,8 @@
   border: 1px solid #27272a;
   border-radius: 1.25rem;
   padding: 1rem 1.25rem;
-  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.4);
-  transition: background-color 0.2s ease, border-color 0.2s ease, box-shadow 0.2s ease;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.2);
+  transition: background-color 0.2s ease, border-color 0.2s ease;
 }
 
 .topRow {
@@ -30,26 +30,7 @@
 .regionInfo {
   display: flex;
   align-items: center;
-  gap: 0.875rem;
   min-width: 0;
-}
-
-.regionIconWrap {
-  width: 2.35rem;
-  height: 2.35rem;
-  border-radius: 9999px;
-  background-color: rgba(16, 185, 129, 0.12);
-  color: #34d399;
-  border: 1px solid rgba(52, 211, 153, 0.2);
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  flex-shrink: 0;
-  box-shadow: 0 0 12px rgba(16, 185, 129, 0.15);
-}
-
-.regionIconWrap svg {
-  stroke: #34d399;
 }
 
 .regionText {
@@ -103,19 +84,10 @@
   width: 100%;
 }
 
-.searchIcon {
-  position: absolute;
-  left: 0.875rem;
-  width: 1rem;
-  height: 1rem;
-  color: #71717a;
-  pointer-events: none;
-}
-
 .input {
   width: 100%;
   height: 2.35rem;
-  padding: 0 2.25rem 0 2.35rem;
+  padding: 0 2.25rem 0 0.875rem;
   background-color: #18181b;
   border: 1px solid #27272a;
   border-radius: 0.75rem;
@@ -130,8 +102,8 @@
 }
 
 .input:focus {
-  border-color: #38bdf8;
-  box-shadow: 0 0 10px rgba(56, 189, 248, 0.2);
+  border-color: #10b981;
+  box-shadow: 0 0 0 1px #10b981;
 }
 
 .clearBtn {
@@ -274,11 +246,14 @@
   border-color: #3f3f46;
 }
 
+.cityChip:active {
+  transform: scale(0.98);
+}
+
 .cityChipActive {
-  background-color: rgba(16, 185, 129, 0.18);
+  background-color: rgba(16, 185, 129, 0.12);
   color: #34d399;
-  border-color: #10b981;
-  box-shadow: 0 0 10px rgba(16, 185, 129, 0.25);
+  border-color: rgba(16, 185, 129, 0.5);
 }
 
 .cityNameText {
@@ -311,23 +286,12 @@
 
 :global([data-theme='light']) .container {
   background-color: #ffffff;
-  border: 1px solid #e2e8f0;
-  box-shadow: 0 4px 20px rgba(15, 23, 42, 0.05);
-}
-
-:global([data-theme='light']) .regionIconWrap {
-  background-color: #ecfdf5;
-  color: #059669;
-  border: 1px solid #a7f3d0;
-  box-shadow: 0 0 12px rgba(16, 185, 129, 0.1);
-}
-
-:global([data-theme='light']) .regionIconWrap svg {
-  stroke: #059669;
+  border: 1px solid #d8dee6;
+  box-shadow: 0 1px 3px rgba(15, 23, 42, 0.04);
 }
 
 :global([data-theme='light']) .regionName {
-  color: #0f172a;
+  color: #1e293b;
 }
 
 :global([data-theme='light']) .regionLabel,
@@ -336,13 +300,13 @@
 }
 
 :global([data-theme='light']) .bottomRow {
-  border-top: 1px solid #f1f5f9;
+  border-top: 1px solid #eef1f5;
 }
 
 :global([data-theme='light']) .input {
-  background-color: #f8fafc;
-  border: 1px solid #cbd5e1;
-  color: #0f172a;
+  background-color: #f4f6f9;
+  border: 1px solid #d8dee6;
+  color: #1e293b;
 }
 
 :global([data-theme='light']) .input::placeholder {
@@ -351,12 +315,8 @@
 
 :global([data-theme='light']) .input:focus {
   background-color: #ffffff;
-  border-color: #0284c7;
-  box-shadow: 0 0 0 3px rgba(2, 132, 199, 0.15);
-}
-
-:global([data-theme='light']) .searchIcon {
-  color: #94a3b8;
+  border-color: #10b981;
+  box-shadow: 0 0 0 1px #10b981;
 }
 
 :global([data-theme='light']) .clearBtn {
@@ -399,21 +359,20 @@
 
 /* Чипы городов в светлой теме */
 :global([data-theme='light']) .cityChip {
-  background-color: #f8fafc;
-  border: 1px solid #e2e8f0;
+  background-color: #f4f6f9;
+  border: 1px solid #d8dee6;
   color: #475569;
 }
 
 :global([data-theme='light']) .cityChip:hover {
-  background-color: #e2e8f0;
-  color: #0f172a;
+  background-color: #e4e7ec;
+  color: #1e293b;
 }
 
 :global([data-theme='light']) .cityChipActive {
   background-color: #ecfdf5;
   border-color: #10b981;
   color: #047857;
-  box-shadow: 0 2px 8px rgba(16, 185, 129, 0.2);
 }
 
 :global([data-theme='light']) .cityBadge {

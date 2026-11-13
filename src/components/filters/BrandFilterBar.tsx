@@ -3,7 +3,6 @@
 
 import React, { useMemo, useEffect, useCallback, useState } from 'react';
 import { useFuelStore } from '@/store/useFuelStore';
-import { StationsViewSwitcher } from '@/components/cards/StationsViewSwitcher';
 import styles from './BrandFilterBar.module.css';
 
 interface BrandOption {
@@ -39,15 +38,34 @@ const BrandIcon: React.FC<{ file?: string; fallbackColor?: string; brandName: st
   brandName,
 }) => {
   const [imgFailed, setImgFailed] = useState(false);
+  const [currentSrc, setCurrentSrc] = useState<string>(() => {
+    if (!file) return '';
+    return file.includes('.') ? `/brands/${file}` : `/brands/${file}.png`;
+  });
+
+  useEffect(() => {
+    if (file) {
+      setCurrentSrc(file.includes('.') ? `/brands/${file}` : `/brands/${file}.png`);
+      setImgFailed(false);
+    }
+  }, [file]);
+
+  const handleError = () => {
+    if (currentSrc.endsWith('.png')) {
+      setCurrentSrc(currentSrc.replace(/\.png$/, '.jpg'));
+    } else {
+      setImgFailed(true);
+    }
+  };
 
   if (file && !imgFailed) {
     return (
       <span className={styles.brandIconWrap}>
         <img
-          src={`/brands/${file}.png`}
+          src={currentSrc}
           alt={brandName}
           className={styles.brandImg}
-          onError={() => setImgFailed(true)}
+          onError={handleError}
         />
       </span>
     );
@@ -120,15 +138,47 @@ export const BrandFilterBar: React.FC = () => {
         file = 'teboil';
         fallbackColor = '#0284c7';
       } else if (norm.includes('сургут')) {
+        file = 'surgutneftegas';
         fallbackColor = '#005596';
       } else if (norm.includes('октан')) {
+        file = 'oktan';
         fallbackColor = '#f97316';
       } else if (norm.includes('ннк')) {
+        file = 'nnk';
         fallbackColor = '#0284c7';
       } else if (norm.includes('атан') || norm.includes('atan')) {
+        file = 'atan';
         fallbackColor = '#2563eb';
       } else if (norm.includes('ртк')) {
+        file = 'rtk';
         fallbackColor = '#dc2626';
+      } else if (norm.includes('опти')) {
+        file = 'opti';
+        fallbackColor = '#0078d2';
+      } else if (norm.includes('нефтьмагистраль')) {
+        file = 'neftmagistral';
+        fallbackColor = '#e11d48';
+      } else if (norm.includes('irbis') || norm.includes('ирбис')) {
+        file = 'irbis';
+        fallbackColor = '#dc2626';
+      } else if (norm.includes('тэс')) {
+        file = 'tes';
+        fallbackColor = '#ea580c';
+      } else if (norm.includes('трасса')) {
+        file = 'trassa';
+        fallbackColor = '#16a34a';
+      } else if (norm.includes('брк')) {
+        file = 'brk.jpg';
+        fallbackColor = '#dc2626';
+      } else if (norm.includes('движение')) {
+        file = 'dvizhenie';
+        fallbackColor = '#10b981';
+      } else if (norm.includes('крайснефть')) {
+        file = 'kraisneft.jpg';
+        fallbackColor = '#005596';
+      } else if (norm.includes('саханефтегазсбыт')) {
+        file = 'sakhaneft.jpg';
+        fallbackColor = '#0078d2';
       }
 
       list.push({
@@ -206,10 +256,6 @@ export const BrandFilterBar: React.FC = () => {
             );
           })}
         </div>
-      </div>
-
-      <div className={styles.switcherWrap}>
-        <StationsViewSwitcher />
       </div>
     </div>
   );

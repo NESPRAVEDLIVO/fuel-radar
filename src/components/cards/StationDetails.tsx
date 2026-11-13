@@ -6,7 +6,8 @@ import { motion, AnimatePresence, PanInfo } from 'framer-motion';
 import { useFuelStore } from '@/store/useFuelStore';
 import { FuelType } from '@/types/fuel';
 import { ALL_RUSSIA_REGIONS } from '@/data/allRegionsData';
-import { X, Navigation, ShieldCheck } from 'lucide-react';
+import { BrandAvatar } from '@/components/ui/BrandAvatar';
+import { X, Navigation } from 'lucide-react';
 import styles from './StationDetails.module.css';
 
 export const StationDetails: React.FC = () => {
@@ -52,8 +53,8 @@ export const StationDetails: React.FC = () => {
     ai100: 'АИ-100',
     dt: 'Дизель (ДТ)',
     gas: 'Газ',
-    sug: 'СУГ',
-    kpg: 'КПГ',
+    sug: 'Пропан',
+    kpg: 'Метан',
   };
 
   // Форматирование заголовка: бренд впереди, без кавычек (например: "Лукойл АЗС №202")
@@ -70,31 +71,35 @@ export const StationDetails: React.FC = () => {
     return `${brand} АЗС ${clean}`.trim();
   };
 
-  if (!station) return null;
-
   // Получение города и адреса
   const stationRegionId = station?.regionId || selectedRegionId;
   const regionData = stationRegionId ? ALL_RUSSIA_REGIONS[stationRegionId] : null;
 
-  const rawCity = station.city || selectedCity || '';
+  const rawCity = station?.city || selectedCity || '';
 
   const cleanCity = rawCity.replace(/^г\.\s*/i, '').trim();
   const regionName = regionData?.name || '';
 
-  let cleanStreet = (station?.address || '').trim();
-  if (cleanCity) {
-    cleanStreet = cleanStreet
-      .replace(new RegExp(`,?\\s*г\\.?\\s*${cleanCity}`, 'gi'), '')
-      .replace(new RegExp(`г\\.?\\s*${cleanCity},?\\s*`, 'gi'), '')
-      .trim();
-  }
+  let cleanStreet = (station?.address || '')
+    .replace(new RegExp(`,?\\s*г\\.?\\s*${cleanCity}`, 'gi'), '')
+    .replace(new RegExp(`г\\.?\\s*${cleanCity},?\\s*`, 'gi'), '')
+    .replace(/^[,\s]+|[,\s]+$/g, '')
+    .replace(/,\s*,/g, ', ')
+    .trim();
 
   const displayAddress = cleanCity
-    ? `г. ${cleanCity}, ${cleanStreet}`
-    : cleanStreet;
+    ? (cleanStreet ? `г. ${cleanCity}, ${cleanStreet}` : `г. ${cleanCity}`)
+    : (cleanStreet || 'Адрес не указан');
+
+  // Дедупликация топлива (если есть 'sug', убираем дублирующий 'gas'):
+  const hasSug = station?.fuels?.some((f) => f.type === 'sug');
+  const displayFuels = (station?.fuels || []).filter((f) => {
+    if (f.type === 'gas' && hasSug) return false;
+    return true;
+  });
 
   // Получение координат АЗС
-  const [lat, lon] = station.coordinates || [];
+  const [lat, lon] = station?.coordinates || [];
   const hasCoordinates =
     typeof lat === 'number' &&
     typeof lon === 'number' &&
@@ -104,7 +109,7 @@ export const StationDetails: React.FC = () => {
     lon !== 0;
 
   // Резервный текстовый поисковый запрос (если вдруг нет координат)
-  const mapSearchQuery = [station.name, displayAddress, regionName]
+  const mapSearchQuery = [station?.name || '', displayAddress, regionName]
     .map((part) => part.trim())
     .filter(Boolean)
     .join(', ');
@@ -122,37 +127,6 @@ export const StationDetails: React.FC = () => {
     if (isMobile && hasCoordinates) {
       // Deeplink для мобильного приложения Яндекс Карты / Навигатор
       const appUrl = `yandexmaps://build_route_on_map?lat_to=${lat}&lon_to=${lon}`;
-
-      const timer = window.setTimeout(() => {
-        window.open(webUrl, '_blank', 'noopener,noreferrer');
-      }, 1000);
-
-      const onVisibilityChange = () => {
-        if (document.hidden) {
-          window.clearTimeout(timer);
-          document.removeEventListener('visibilitychange', onVisibilityChange);
-        }
-      };
-      document.addEventListener('visibilitychange', onVisibilityChange);
-
-      window.location.href = appUrl;
-    } else {
-      window.open(webUrl, '_blank', 'noopener,noreferrer');
-    }
-  };
-
-  // Построение маршрута в 2ГИС
-  const handleOpen2GisRoute = () => {
-    if (!hasCoordinates && !hasSearchQuery) return;
-
-    // В 2ГИС координаты передаются в формате lon,lat
-    const webUrl = hasCoordinates
-      ? `https://2gis.ru/routeSearch/rsType/car/to/${lon}%2C${lat}`
-      : `https://2gis.ru/search/${encodeURIComponent(mapSearchQuery)}`;
-
-    if (isMobile && hasCoordinates) {
-      // Deeplink для мобильного приложения 2ГИС
-      const appUrl = `dgis://2gis.ru/routeSearch/rsType/car/to/${lon}%2C${lat}`;
 
       const timer = window.setTimeout(() => {
         window.open(webUrl, '_blank', 'noopener,noreferrer');
@@ -215,12 +189,15 @@ export const StationDetails: React.FC = () => {
             </div>
 
             <div className={styles.header}>
-              <div>
-                <h3 className={styles.title}>
-                  {getFormattedTitle(station.name, station.brand)}
-                </h3>
-                <div className={styles.addressRow}>
-                  <span>{displayAddress}</span>
+              <div className={styles.headerLeft}>
+                <BrandAvatar brand={station.brand} size={46} />
+                <div className={styles.headerMeta}>
+                  <h3 className={styles.title}>
+                    {getFormattedTitle(station.name, station.brand)}
+                  </h3>
+                  <div className={styles.addressRow}>
+                    <span>{displayAddress}</span>
+                  </div>
                 </div>
               </div>
 
@@ -237,16 +214,10 @@ export const StationDetails: React.FC = () => {
             <div className={styles.section}>
               <div className={styles.sectionHeaderRow}>
                 <h4 className={styles.sectionTitle}>Цены и наличие топлива</h4>
-                <div
-                  className={styles.priceSourceBadge}
-                  title="Цены сформированы на основе официального биржевого индекса ОМТ региона с учётом спреда сети"
-                >
-                  <ShieldCheck className="w-3.5 h-3.5 text-emerald-400 shrink-0" />
-                  <span>Индекс ОМТ региона</span>
-                </div>
               </div>
+
               <div className={styles.fuelsList}>
-                {station.fuels.map((fuel) => (
+                {displayFuels.map((fuel) => (
                   <div
                     key={fuel.type}
                     className={`${styles.fuelItem} ${
@@ -277,27 +248,16 @@ export const StationDetails: React.FC = () => {
             </div>
 
             <div className={styles.footer}>
-              <div className={styles.routeButtonsRow}>
-                <button
-                  type="button"
-                  className={styles.routeBtn}
-                  onClick={handleOpenYandexRoute}
-                  disabled={!hasCoordinates && !hasSearchQuery}
-                  aria-label={`Построить маршрут к ${station.name} в Яндекс Картах`}
-                >
-                  <Navigation className="w-4 h-4" />
-                  <span>Яндекс Карты</span>
-                </button>
-                <button
-                  type="button"
-                  className={styles.twoGisBtn}
-                  onClick={handleOpen2GisRoute}
-                  disabled={!hasCoordinates && !hasSearchQuery}
-                  aria-label={`Построить маршрут к ${station.name} в 2ГИС`}
-                >
-                  <span>2ГИС</span>
-                </button>
-              </div>
+              <button
+                type="button"
+                className={styles.routeBtn}
+                onClick={handleOpenYandexRoute}
+                disabled={!hasCoordinates && !hasSearchQuery}
+                aria-label={`Построить маршрут к ${station.name} в Яндекс Картах`}
+              >
+                <Navigation className="w-4 h-4" />
+                <span>Яндекс Карты</span>
+              </button>
             </div>
           </motion.div>
         </div>

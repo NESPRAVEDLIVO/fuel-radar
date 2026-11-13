@@ -27,7 +27,7 @@ export default function RootLayout({
   children: React.ReactNode;
 }) {
   return (
-    <html lang="ru">
+    <html lang="ru" data-theme="dark" className="dark">
       <head>
         <link rel="apple-touch-icon" href="/favicon.ico" />
       </head>

@@ -17,8 +17,8 @@ const FUEL_LABELS: Record<FuelType, string> = {
   ai100: 'АИ-100',
   dt: 'ДТ',
   gas: 'Газ',
-  sug: 'СУГ',
-  kpg: 'КПГ',
+  sug: 'Пропан',
+  kpg: 'Метан',
 };
 
 export const CityStationsMap: React.FC = () => {
@@ -139,6 +139,7 @@ export const CityStationsMap: React.FC = () => {
         center,
         zoom: 12,
         zoomControl: false,
+        attributionControl: false,
       });
 
       L.control.zoom({ position: 'topright' }).addTo(map);

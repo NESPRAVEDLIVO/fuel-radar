@@ -230,6 +230,15 @@
   overflow: visible;
 }
 
+.legendBarTrack {
+  position: absolute;
+  inset: 0;
+  border-radius: 9999px;
+  overflow: hidden;
+  background-repeat: no-repeat;
+  background-size: 100% 100%;
+}
+
 /* Бегунок выбранного региона на градиентной полосе */
 .legendMarker {
   position: absolute;
@@ -581,36 +590,6 @@
   box-shadow: 0 0 12px rgba(0, 0, 0, 0.35);
 }
 
-/* Индикатор активной плитки */
-.tileDot {
-  display: inline-block;
-  width: 0.375rem;
-  height: 0.375rem;
-  border-radius: 9999px;
-  margin-right: 0.25rem;
-  vertical-align: middle;
-}
-
-.tileDot_petrol {
-  background-color: #ea580c;
-  box-shadow: 0 0 6px rgba(234, 88, 12, 0.8);
-}
-
-.tileDot_diesel {
-  background-color: #d97706;
-  box-shadow: 0 0 6px rgba(217, 119, 6, 0.8);
-}
-
-.tileDot_sug {
-  background-color: #0284c7;
-  box-shadow: 0 0 6px rgba(2, 132, 199, 0.8);
-}
-
-.tileDot_kpg {
-  background-color: #10b981;
-  box-shadow: 0 0 6px rgba(16, 185, 129, 0.8);
-}
-
 .cardPriceTileActive_petrol {
   background-color: rgba(234, 88, 12, 0.18);
   border-color: #ea580c;
@@ -729,7 +708,7 @@
 }
 
 :global([data-theme='light']) .title {
-  color: #0f172a;
+  color: #1e293b;
 }
 
 :global([data-theme='light']) .subtitle {

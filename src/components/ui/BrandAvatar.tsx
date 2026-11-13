@@ -1,7 +1,7 @@
 // src/components/ui/BrandAvatar.tsx
 'use client';
 
-import React, { useState } from 'react';
+import React, { useState, useEffect } from 'react';
 import { Fuel } from 'lucide-react';
 
 interface BrandAvatarProps {
@@ -10,12 +10,33 @@ interface BrandAvatarProps {
 }
 
 const BRAND_FILE_MAP: Record<string, string> = {
-  газпром: 'gazprom',
-  лукойл: 'lukoil',
-  роснефть: 'rosneft',
-  татнефть: 'tatneft',
-  башнефть: 'bashneft',
-  teboil: 'teboil',
+  газпром: 'gazprom.png',
+  газпромнефть: 'gazprom.png',
+  лукойл: 'lukoil.png',
+  роснефть: 'rosneft.png',
+  татнефть: 'tatneft.png',
+  башнефть: 'bashneft.png',
+  teboil: 'teboil.png',
+  сургутнефтегаз: 'surgutneftegas.png',
+  ннк: 'nnk.png',
+  ртк: 'rtk.png',
+  atan: 'atan.png',
+  атан: 'atan.png',
+  опти: 'opti.png',
+  нефтьмагистраль: 'neftmagistral.png',
+  октан: 'oktan.jpg',
+  irbis: 'irbis.png',
+  ирбис: 'irbis.png',
+  тэс: 'tes.png',
+  движение: 'dvizhenie.png',
+  брк: 'brk.jpg',
+  крайснефть: 'kraisneft.jpg',
+  трасса: 'trassa.png',
+  новатэк: 'novatek.png',
+  ека: 'eka.png',
+  топлайн: 'topline.png',
+  сибойл: 'siboil.png',
+  саханефтегазсбыт: 'sakhaneft.jpg',
 };
 
 const BRAND_COLOR_MAP: Record<string, string> = {
@@ -29,13 +50,23 @@ const BRAND_COLOR_MAP: Record<string, string> = {
   октан: '#f97316',
   ннк: '#0284c7',
   atan: '#2563eb',
+  атан: '#2563eb',
   ртк: '#dc2626',
   сибнефть: '#0284c7',
+  опти: '#0078d2',
+  нефтьмагистраль: '#e11d48',
+  irbis: '#dc2626',
+  тэс: '#ea580c',
+  трасса: '#16a34a',
+  новатэк: '#0284c7',
+  саханефтегазсбыт: '#059669',
+  движение: '#10b981',
+  брк: '#2563eb',
+  крайснефть: '#0284c7',
+  топлайн: '#d97706',
 };
 
 export const BrandAvatar: React.FC<BrandAvatarProps> = ({ brand = 'АЗС', size = 52 }) => {
-  const [imgError, setImgError] = useState(false);
-
   const cleanBrand = (brand || 'АЗС').trim();
   const norm = cleanBrand.toLowerCase();
 
@@ -46,6 +77,27 @@ export const BrandAvatar: React.FC<BrandAvatarProps> = ({ brand = 'АЗС', size
       break;
     }
   }
+
+  const [currentSrc, setCurrentSrc] = useState<string>(() => {
+    if (!fileName) return '';
+    return fileName.includes('.') ? `/brands/${fileName}` : `/brands/${fileName}.png`;
+  });
+  const [imgError, setImgError] = useState(false);
+
+  useEffect(() => {
+    if (fileName) {
+      setCurrentSrc(fileName.includes('.') ? `/brands/${fileName}` : `/brands/${fileName}.png`);
+      setImgError(false);
+    }
+  }, [fileName]);
+
+  const handleImgError = () => {
+    if (currentSrc.endsWith('.png')) {
+      setCurrentSrc(currentSrc.replace(/\.png$/, '.jpg'));
+    } else {
+      setImgError(true);
+    }
+  };
 
   // Если файл загружен в public/brands/
   if (fileName && !imgError) {
@@ -64,12 +116,12 @@ export const BrandAvatar: React.FC<BrandAvatarProps> = ({ brand = 'АЗС', size
           display: 'flex',
           alignItems: 'center',
           justifyContent: 'center',
-          padding: '6px',
+          padding: '4px',
           boxShadow: '0 4px 14px rgba(0, 0, 0, 0.4)',
         }}
       >
         <img
-          src={`/brands/${fileName}.png`}
+          src={currentSrc}
           alt={cleanBrand}
           width={size}
           height={size}
@@ -78,7 +130,7 @@ export const BrandAvatar: React.FC<BrandAvatarProps> = ({ brand = 'АЗС', size
             height: '100%',
             objectFit: 'contain',
           }}
-          onError={() => setImgError(true)}
+          onError={handleImgError}
         />
       </div>
     );

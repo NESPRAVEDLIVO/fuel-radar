@@ -66,10 +66,10 @@ const FUEL_PALETTES: Record<FuelCategory, PaletteStops> = {
 };
 
 const LEGEND_GRADIENTS: Record<FuelCategory, string> = {
-  petrol: 'linear-gradient(to right, #fbbf24, #ea580c, #881337)',
-  diesel: 'linear-gradient(to right, #fde68a, #d97706, #451a03)',
-  sug: 'linear-gradient(to right, #67e8f9, #0284c7, #1e3a8a)',
-  kpg: 'linear-gradient(to right, #6ee7b7, #10b981, #064e3b)',
+  petrol: 'linear-gradient(to right, #fbbf24 0%, #ea580c 50%, #881337 98%, #881337 100%)',
+  diesel: 'linear-gradient(to right, #fde68a 0%, #d97706 50%, #451a03 98%, #451a03 100%)',
+  sug: 'linear-gradient(to right, #67e8f9 0%, #0284c7 50%, #1e3a8a 98%, #1e3a8a 100%)',
+  kpg: 'linear-gradient(to right, #6ee7b7 0%, #10b981 50%, #064e3b 98%, #064e3b 100%)',
 };
 
 function interpolateColor(
@@ -499,8 +499,8 @@ export const MacroSvgMap: React.FC = () => {
     ai95: 'АИ-95',
     ai100: 'АИ-100',
     dt: 'Дизель (ДТ)',
-    sug: 'СУГ',
-    kpg: 'КПГ',
+    sug: 'Пропан',
+    kpg: 'Метан',
   };
 
   const isLight = theme === 'light';
@@ -533,12 +533,14 @@ export const MacroSvgMap: React.FC = () => {
     }
   };
 
+  const headerFuelLabel = mapFuel === 'dt' ? 'Дизель' : fuelLabels[mapFuel];
+
   return (
     <section className={styles.section}>
       <div className={styles.controlsBar}>
         <div>
           <h2 className={styles.title}>
-            Цены на топливо по субъектам РФ ({fuelLabels[mapFuel]})
+            Цены на топливо по субъектам РФ ({headerFuelLabel})
           </h2>
           <p className={styles.subtitle}>
             Интерактивная карта 89 регионов. Нажмите на субъект для открытия карточки с ценами
@@ -596,7 +598,22 @@ export const MacroSvgMap: React.FC = () => {
           <div className={styles.legendBarWrapper}>
             <span className={styles.legendPriceVal}>{minPrice.toFixed(2)} ₽</span>
 
-            <div className={styles.legendBar} style={{ background: legendGradient }}>
+            <div className={styles.legendBar}>
+              <div
+                className={styles.legendBarTrack}
+                style={{
+                  background: legendGradient,
+                  backgroundColor:
+                    activeCategory === 'kpg'
+                      ? '#064e3b'
+                      : activeCategory === 'sug'
+                      ? '#1e3a8a'
+                      : activeCategory === 'diesel'
+                      ? '#451a03'
+                      : '#881337',
+                  backgroundRepeat: 'no-repeat',
+                }}
+              />
               {markerPercent !== null && (
                 <div
                   className={`${styles.legendMarker} ${styles[`legendMarker_${activeCategory}`]}`}
@@ -634,8 +651,8 @@ export const MacroSvgMap: React.FC = () => {
                 { mode: 'ai95', label: 'АИ-95' },
                 { mode: 'ai100', label: 'АИ-100' },
                 { mode: 'dt', label: 'Дизель' },
-                { mode: 'sug', label: 'СУГ' },
-                { mode: 'kpg', label: 'КПГ' },
+                { mode: 'sug', label: 'Пропан' },
+                { mode: 'kpg', label: 'Метан' },
               ] as const).map(({ mode, label }) => {
                 const cat = getFuelCategory(mode);
                 const isActive = mapFuel === mode;
@@ -666,7 +683,7 @@ export const MacroSvgMap: React.FC = () => {
             </div>
 
             <div className={styles.clickHint}>
-              <span>Нажмите, чтобы открыть дополнительную информацию</span>
+              <span>Нажмите, чтобы выбрать регион</span>
             </div>
           </div>
         )}
@@ -710,8 +727,8 @@ export const MacroSvgMap: React.FC = () => {
                   { mode: 'ai95', label: 'АИ-95' },
                   { mode: 'ai100', label: 'АИ-100' },
                   { mode: 'dt', label: 'Дизель' },
-                  { mode: 'sug', label: 'СУГ' },
-                  { mode: 'kpg', label: 'КПГ' },
+                  { mode: 'sug', label: 'Пропан' },
+                  { mode: 'kpg', label: 'Метан' },
                 ] as const).map(({ mode, label }) => {
                   const cat = getFuelCategory(mode);
                   const isActive = mapFuel === mode;
@@ -730,7 +747,6 @@ export const MacroSvgMap: React.FC = () => {
                       }`}
                     >
                       <div className={styles.tileLabel}>
-                        {isActive && <span className={`${styles.tileDot} ${styles[`tileDot_${cat}`]}`} />}
                         {label}
                       </div>
                       <div className={styles.tilePrice}>
@@ -759,11 +775,11 @@ export const MacroSvgMap: React.FC = () => {
               >
                 <span>
                   {mapFuel === 'sug'
-                    ? 'Найти АГЗС с СУГ'
+                    ? 'Найти АЗС с пропаном'
                     : mapFuel === 'kpg'
-                    ? 'Найти АГНКС с КПГ'
+                    ? 'Найти АЗС с метаном'
                     : mapFuel === 'dt'
-                    ? 'Найти АЗС с ДТ'
+                    ? 'Найти АЗС с дизелем'
                     : 'Найти АЗС с бензином'}
                 </span>
               </button>

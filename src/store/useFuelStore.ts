@@ -51,14 +51,7 @@ let activeAbortController: AbortController | null = null;
 
 export const useFuelStore = create<FuelStore>()((set, get) => ({
   theme: 'dark',
-  toggleTheme: () =>
-    set((state) => {
-      const nextTheme = state.theme === 'dark' ? 'light' : 'dark';
-      if (typeof document !== 'undefined') {
-        document.documentElement.setAttribute('data-theme', nextTheme);
-      }
-      return { theme: nextTheme };
-    }),
+  toggleTheme: () => {},
 
   regions: Object.values(ALL_RUSSIA_REGIONS),
   selectedRegionId: '',
@@ -97,15 +90,26 @@ export const useFuelStore = create<FuelStore>()((set, get) => ({
       return;
     }
 
+    const defaultCityMap: Record<string, string> = {
+      'RU-MOW': 'Москва',
+      'RU-SPE': 'Санкт-Петербург',
+      'RU-SEV': 'Севастополь',
+    };
+    const defaultCity = defaultCityMap[regionId] || '';
+
     set({
       selectedRegionId: regionId,
       selectedRegion: regionId,
-      selectedCity: '',
+      selectedCity: defaultCity,
       stations: [],
       selectedStationId: null,
       selectedBrand: 'all',
-      isLoadingStations: false,
+      isLoadingStations: Boolean(defaultCity),
     });
+
+    if (defaultCity) {
+      get().setSelectedCity(defaultCity);
+    }
   },
 
   setSelectedCity: (city: string) => {

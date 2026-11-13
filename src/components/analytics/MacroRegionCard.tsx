@@ -101,7 +101,7 @@ export const MacroRegionCard: React.FC = () => {
           )}
           {currentRegion.averagePrices.sug && (
             <div className={styles.priceCard}>
-              <span className={styles.fuelLabel}>СУГ</span>
+              <span className={styles.fuelLabel}>Пропан</span>
               <span className={styles.fuelPrice}>
                 {currentRegion.averagePrices.sug.toFixed(2)} ₽
               </span>
@@ -109,7 +109,7 @@ export const MacroRegionCard: React.FC = () => {
           )}
           {currentRegion.averagePrices.kpg && (
             <div className={styles.priceCard}>
-              <span className={styles.fuelLabel}>КПГ</span>
+              <span className={styles.fuelLabel}>Метан</span>
               <span className={styles.fuelPrice}>
                 {currentRegion.averagePrices.kpg.toFixed(2)} ₽
               </span>

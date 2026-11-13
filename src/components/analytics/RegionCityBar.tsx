@@ -6,7 +6,7 @@ import { useFuelStore } from '@/store/useFuelStore';
 import { ALL_RUSSIA_REGIONS } from '@/data/allRegionsData';
 import { getCitiesForRegion, REGION_CITIES_MAP, CityInfo } from '@/data/citiesData';
 import { getStationCountForCity } from '@/data/cityStationCounts';
-import { MapPin, Search, X, Check, HelpCircle } from 'lucide-react';
+import { X, Check, HelpCircle } from 'lucide-react';
 import styles from './RegionCityBar.module.css';
 
 interface SearchItem {
@@ -149,9 +149,6 @@ export const RegionCityBar: React.FC = () => {
     <div className={styles.container} ref={containerRef}>
       <div className={styles.topRow}>
         <div className={styles.regionInfo}>
-          <div className={styles.regionIconWrap}>
-            <MapPin className="w-5 h-5" />
-          </div>
           <div className={styles.regionText}>
             <span className={styles.regionLabel}>Текущий регион:</span>
             <div className={styles.regionTitleRow}>
@@ -164,7 +161,6 @@ export const RegionCityBar: React.FC = () => {
 
         <div className={styles.searchWrapper}>
           <div className={styles.inputContainer}>
-            <Search className={styles.searchIcon} />
             <input
               type="text"
               className={styles.input}
@@ -249,9 +245,6 @@ export const RegionCityBar: React.FC = () => {
                   key={city.name}
                   type="button"
                   onClick={() => {
-                    if (selectedRegionId) {
-                      setSelectedRegion(selectedRegionId);
-                    }
                     setSelectedCity(city.name);
                   }}
                   className={`${styles.cityChip} ${isActive ? styles.cityChipActive : ''}`}

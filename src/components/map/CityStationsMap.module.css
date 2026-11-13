@@ -24,6 +24,10 @@
   background-color: #17212f;
 }
 
+.mapContainer :global(.leaflet-control-attribution) {
+  display: none !important;
+}
+
 :global([data-theme='dark']) .mapContainer :global(.leaflet-tile-pane) {
   filter: grayscale(100%) invert(94%) sepia(35%) hue-rotate(185deg) saturate(260%) brightness(78%) contrast(125%);
 }

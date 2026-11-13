@@ -12,8 +12,8 @@ const FUEL_OPTIONS: { type: FuelType; label: string }[] = [
   { type: 'ai98', label: 'АИ-98' },
   { type: 'ai100', label: 'АИ-100' },
   { type: 'dt', label: 'Дизель (ДТ)' },
-  { type: 'sug', label: 'СУГ' },
-  { type: 'kpg', label: 'КПГ' },
+  { type: 'sug', label: 'Пропан' },
+  { type: 'kpg', label: 'Метан' },
 ];
 
 export const FuelFilterBar: React.FC = () => {

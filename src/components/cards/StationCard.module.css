@@ -18,9 +18,12 @@
 }
 
 .card:hover {
-  transform: translateY(-2px);
-  border-color: rgba(56, 189, 248, 0.45);
-  box-shadow: 0 14px 32px rgba(0, 0, 0, 0.6), 0 0 16px rgba(56, 189, 248, 0.12);
+  border-color: #3f3f46;
+  box-shadow: 0 4px 14px rgba(0, 0, 0, 0.35);
+}
+
+.card:active {
+  transform: scale(0.99);
 }
 
 /* Левая часть: Круглая аватарка (52px) + Название и адрес */
@@ -76,7 +79,8 @@
 }
 
 .mainPrice {
-  font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+  font-family: var(--font-mono), ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+  font-variant-numeric: tabular-nums;
   font-size: 1.35rem;
   font-weight: 800;
   color: #ffffff;
@@ -106,7 +110,7 @@
 
 /* Бейдж "Лучшая цена" */
 .bestPriceText {
-  color: #38bdf8;
+  color: #10b981;
   font-weight: 700;
 }
 
@@ -124,19 +128,19 @@
 
 :global([data-theme='light']) .card {
   background-color: #ffffff;
-  border: 1px solid #e2e8f0;
+  border: 1px solid #d8dee6;
   box-shadow: 0 1px 3px rgba(15, 23, 42, 0.04), 0 4px 12px rgba(15, 23, 42, 0.03);
 }
 
 @media (hover: hover) and (pointer: fine) {
   :global([data-theme='light']) .card:hover {
     border-color: #cbd5e1;
-    box-shadow: 0 12px 28px rgba(15, 23, 42, 0.08), 0 0 14px rgba(56, 189, 248, 0.12);
+    box-shadow: 0 4px 14px rgba(15, 23, 42, 0.06);
   }
 }
 
 :global([data-theme='light']) .brandName {
-  color: #0f172a;
+  color: #1e293b;
 }
 
 :global([data-theme='light']) .address {
@@ -144,7 +148,7 @@
 }
 
 :global([data-theme='light']) .mainPrice {
-  color: #0f172a;
+  color: #1e293b;
 }
 
 :global([data-theme='light']) .priceUnavailable {
@@ -156,7 +160,7 @@
 }
 
 :global([data-theme='light']) .bestPriceText {
-  color: #0284c7;
+  color: #059669;
 }
 
 :global([data-theme='light']) .dotSeparator {

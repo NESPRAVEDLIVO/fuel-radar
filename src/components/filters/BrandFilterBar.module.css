@@ -2,27 +2,18 @@
 
 .container {
   display: flex;
-  flex-direction: column;
-  gap: 0.75rem;
+  align-items: flex-start;
+  gap: 0.625rem;
   width: 100%;
   border-top: 1px solid var(--border-color, #27272a);
   padding-top: 0.75rem;
 }
 
-@media (min-width: 768px) {
-  .container {
-    flex-direction: row;
-    align-items: center;
-    justify-content: space-between;
-  }
-}
-
 .leftGroup {
   display: flex;
-  align-items: center;
+  align-items: flex-start;
   gap: 0.625rem;
-  flex: 1;
-  min-width: 0;
+  width: 100%;
 }
 
 .label {
@@ -30,21 +21,15 @@
   font-weight: 600;
   color: var(--text-secondary, #a1a1aa);
   white-space: nowrap;
+  padding-top: 0.35rem;
 }
 
 .chipsScroll {
   display: flex;
   align-items: center;
   gap: 0.375rem;
-  overflow-x: auto;
-  max-width: 100%;
-  padding-bottom: 0.125rem;
-  -webkit-overflow-scrolling: touch;
-  scrollbar-width: none;
-}
-
-.chipsScroll::-webkit-scrollbar {
-  display: none;
+  flex-wrap: wrap;
+  flex: 1;
 }
 
 .brandChip {
@@ -70,11 +55,14 @@
   border-color: #3f3f46;
 }
 
+.brandChip:active {
+  transform: scale(0.98);
+}
+
 .brandChipActive {
-  background-color: #222c3d;
-  color: #ffffff;
-  border-color: #38bdf8;
-  box-shadow: 0 0 10px rgba(56, 189, 248, 0.25);
+  background-color: rgba(16, 185, 129, 0.12);
+  color: #34d399;
+  border-color: rgba(16, 185, 129, 0.5);
 }
 
 /* Круглый контейнер под мини-логотип сети (20px) */
@@ -124,24 +112,23 @@
 }
 
 :global([data-theme='light']) .brandChip {
-  background-color: #ffffff;
-  border-color: #e2e8f0;
+  background-color: #f4f6f9;
+  border-color: #d8dee6;
   color: #475569;
   box-shadow: 0 1px 2px rgba(15, 23, 42, 0.04);
 }
 
 :global([data-theme='light']) .brandChip:hover {
-  background-color: #f8fafc;
+  background-color: #e4e7ec;
   border-color: #cbd5e1;
-  color: #0f172a;
+  color: #1e293b;
 }
 
-/* Активная кнопка («Все бренды»): чистый белый фон, синяя рамка и синий текст вместо черного */
+/* Активная кнопка («Все бренды»): чистый фон, изумрудная рамка и контрастный текст */
 :global([data-theme='light']) .container .brandChipActive {
-  background-color: #ffffff !important;
-  border-color: #0284c7 !important;
-  color: #0284c7 !important;
-  box-shadow: 0 2px 8px rgba(2, 132, 199, 0.18) !important;
+  background-color: #ecfdf5 !important;
+  border-color: #10b981 !important;
+  color: #047857 !important;
 }
 
 :global([data-theme='light']) .brandIconWrap {
