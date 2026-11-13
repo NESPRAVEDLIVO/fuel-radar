@@ -19,6 +19,26 @@ interface SearchItem {
   stationCount?: number;
 }
 
+// Кэшированный список всех населённых пунктов для поиска (вычисляется 1 раз при старте модуля)
+const ALL_SEARCHABLE_CITIES: SearchItem[] = (() => {
+  const list: SearchItem[] = [];
+  Object.entries(REGION_CITIES_MAP).forEach(([regId, cities]) => {
+    const regName = ALL_RUSSIA_REGIONS[regId]?.name || regId;
+    cities.forEach((c) => {
+      list.push({
+        cityName: c.name,
+        regionId: regId,
+        regionName: regName,
+        lat: c.lat,
+        lon: c.lon,
+        population: c.population || 0,
+        stationCount: c.stationCount ?? getStationCountForCity(c.name, c.population),
+      });
+    });
+  });
+  return list.sort((a, b) => (b.population || 0) - (a.population || 0));
+})();
+
 export const RegionCityBar: React.FC = () => {
   const {
     selectedRegionId,
@@ -49,30 +69,12 @@ export const RegionCityBar: React.FC = () => {
       setSelectedCity('');
     }
 
-    const defaultCities = getCitiesForRegion(selectedRegionId, 30);
+    const defaultCities = getCitiesForRegion(selectedRegionId, 10);
     setActiveChips(defaultCities);
   }, [selectedRegionId, currentRegion, setSelectedCity]);
 
-  // Все города с сортировкой по населению
-  const allSearchableCities = useMemo<SearchItem[]>(() => {
-    const list: SearchItem[] = [];
-    Object.entries(REGION_CITIES_MAP).forEach(([regId, cities]) => {
-      const regName = ALL_RUSSIA_REGIONS[regId]?.name || regId;
-      cities.forEach((c) => {
-        list.push({
-          cityName: c.name,
-          regionId: regId,
-          regionName: regName,
-          lat: c.lat,
-          lon: c.lon,
-          population: c.population || 0,
-          stationCount: c.stationCount ?? getStationCountForCity(c.name, c.population),
-        });
-      });
-    });
-
-    return list.sort((a, b) => (b.population || 0) - (a.population || 0));
-  }, []);
+  // Все города с сортировкой по населению (взяты из статического кэша)
+  const allSearchableCities = ALL_SEARCHABLE_CITIES;
 
   const searchResults = useMemo(() => {
     const q = searchQuery.trim().toLowerCase();

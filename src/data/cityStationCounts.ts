@@ -1130,11 +1130,10 @@ export function getStationCountForCity(cityName: string, population?: number): n
   if (!cityName) return 0;
   const clean = cityName.toLowerCase().trim().replace(/ё/g, 'е');
 
-  // 1. Поиск по словарю
-  for (const [key, count] of Object.entries(CITY_STATION_COUNTS)) {
-    if (key.replace(/ё/g, 'е') === clean) {
-      return count;
-    }
+  // 1. Мгновенный O(1) поиск по словарю
+  const direct = CITY_STATION_COUNTS[clean] ?? CITY_STATION_COUNTS[cityName.toLowerCase().trim()];
+  if (direct !== undefined) {
+    return direct;
   }
 
   // 2. Логическая модель на основе численности населения города

@@ -36,9 +36,9 @@ export const StationCard: React.FC<StationCardProps> = ({
 
   return (
     <div className={styles.card} onClick={onClick}>
-      {/* Левая часть: крупная аватарка (увеличена в 2.5 раза) + название и адрес */}
+      {/* Левая часть: аватарка бренда + название и адрес */}
       <div className={styles.leftBlock}>
-        <BrandAvatar brand={station.brand} size={68} />
+        <BrandAvatar brand={station.brand} size={52} />
 
         <div className={styles.metaInfo}>
           <span className={styles.brandName}>{station.name || station.brand}</span>

@@ -85,6 +85,63 @@ export const BrandFilterBar: React.FC = () => {
     return filtered.length > 0 ? filtered : stations;
   }, [stations, selectedCity]);
 
+  const availableBrands = useMemo<BrandOption[]>(() => {
+    const brandMap = new Map<string, number>();
+    currentCityStations.forEach((station) => {
+      const b = (station.brand || 'АЗС').trim();
+      brandMap.set(b, (brandMap.get(b) || 0) + 1);
+    });
+
+    const list: BrandOption[] = [{ id: 'all', name: 'Все бренды' }];
+
+    const sorted = Array.from(brandMap.entries()).sort((a, b) => b[1] - a[1]);
+
+    for (const [name] of sorted) {
+      const norm = name.toLowerCase();
+      let file: string | undefined;
+      let fallbackColor = '#3b82f6';
+
+      if (norm.includes('газпром')) {
+        file = 'gazprom';
+        fallbackColor = '#0078d2';
+      } else if (norm.includes('лукойл')) {
+        file = 'lukoil';
+        fallbackColor = '#ee1c25';
+      } else if (norm.includes('роснефть')) {
+        file = 'rosneft';
+        fallbackColor = '#ffd000';
+      } else if (norm.includes('татнефть')) {
+        file = 'tatneft';
+        fallbackColor = '#059669';
+      } else if (norm.includes('башнефть')) {
+        file = 'bashneft';
+        fallbackColor = '#00985f';
+      } else if (norm.includes('teboil') || norm.includes('тебойл')) {
+        file = 'teboil';
+        fallbackColor = '#0284c7';
+      } else if (norm.includes('сургут')) {
+        fallbackColor = '#005596';
+      } else if (norm.includes('октан')) {
+        fallbackColor = '#f97316';
+      } else if (norm.includes('ннк')) {
+        fallbackColor = '#0284c7';
+      } else if (norm.includes('атан') || norm.includes('atan')) {
+        fallbackColor = '#2563eb';
+      } else if (norm.includes('ртк')) {
+        fallbackColor = '#dc2626';
+      }
+
+      list.push({
+        id: norm,
+        name,
+        file,
+        fallbackColor,
+      });
+    }
+
+    return list;
+  }, [currentCityStations]);
+
   const getBrandCount = useCallback(
     (brandId: string) => {
       if (brandId === 'all') return currentCityStations.length;
@@ -115,7 +172,7 @@ export const BrandFilterBar: React.FC = () => {
       <div className={styles.leftGroup}>
         <span className={styles.label}>Сеть АЗС:</span>
         <div className={styles.chipsScroll}>
-          {BRAND_OPTIONS.map((item) => {
+          {availableBrands.map((item) => {
             const isActive = selectedBrand === item.id;
             const count = getBrandCount(item.id);
             const isDisabled = stations.length > 0 && item.id !== 'all' && count === 0;
