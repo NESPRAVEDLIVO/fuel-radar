@@ -1,3 +1,4 @@
+//Срипт для сборки полной бд АЗС России по всем регионам для офлайн-работы и индексации.
 // scripts/build-russia-database.ts
 import fs from 'fs';
 import path from 'path';
@@ -43,9 +44,9 @@ function haversine(lat1: number, lon1: number, lat2: number, lon2: number): numb
   const a =
     Math.sin(dLat / 2) * Math.sin(dLat / 2) +
     Math.cos((lat1 * Math.PI) / 180) *
-      Math.cos((lat2 * Math.PI) / 180) *
-      Math.sin(dLon / 2) *
-      Math.sin(dLon / 2);
+    Math.cos((lat2 * Math.PI) / 180) *
+    Math.sin(dLon / 2) *
+    Math.sin(dLon / 2);
   return R * 2 * Math.atan2(Math.sqrt(a), Math.sqrt(1 - a));
 }
 
@@ -462,7 +463,7 @@ async function fetchCityStationsOverpass(city: CityInfo, regionId: string): Prom
           }
         }
         await sleep(300);
-      } catch {}
+      } catch { }
     }
   }
 
@@ -521,7 +522,7 @@ export async function buildRegion(regionId: string) {
           console.log(`\n  [Защита] Сохранено ${preservedFromOld.length} АЗС из прошлых стабильных запросов.`);
         }
       }
-    } catch {}
+    } catch { }
   }
 
   fs.writeFileSync(outFile, JSON.stringify(finalStations, null, 2), 'utf-8');

@@ -18,7 +18,7 @@ export interface GasStation {
   city: string;
   regionId: string;
   coordinates: [number, number];
-  distanceKm: number; // Расстояние до заправки (как в Т-Банке)
+  distanceKm: number; // Расстояние до заправки 
   fuels: FuelItem[];
   status: 'open' | 'limited' | 'closed';
   priceSource?: 'omt_index' | 'direct';

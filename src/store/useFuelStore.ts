@@ -37,7 +37,7 @@ export interface FuelStore {
   getFilteredStations: () => GasStation[];
 }
 
-const BRAND_ALIASES: Record<string, string[]> = {
+export const BRAND_ALIASES: Record<string, string[]> = {
   газпром: ['газпром', 'gazprom', 'газпромнефть'],
   лукойл: ['лукойл', 'lukoil'],
   роснефть: ['роснефть', 'rosneft'],

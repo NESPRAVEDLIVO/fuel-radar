@@ -81,9 +81,14 @@ export const StationDetails: React.FC = () => {
   const cleanCity = rawCity.replace(/^г\.\s*/i, '').trim();
   const regionName = regionData?.name || '';
 
-  let cleanStreet = (station?.address || '')
-    .replace(new RegExp(`,?\\s*г\\.?\\s*${cleanCity}`, 'gi'), '')
-    .replace(new RegExp(`г\\.?\\s*${cleanCity},?\\s*`, 'gi'), '')
+  const escapedCity = cleanCity ? cleanCity.replace(/[.*+?^${}()|[\]\\]/g, '\\$&') : '';
+  let cleanStreet = station?.address || '';
+  if (escapedCity) {
+    cleanStreet = cleanStreet
+      .replace(new RegExp(`,?\\s*г\\.?\\s*${escapedCity}`, 'gi'), '')
+      .replace(new RegExp(`г\\.?\\s*${escapedCity},?\\s*`, 'gi'), '');
+  }
+  cleanStreet = cleanStreet
     .replace(/^[,\s]+|[,\s]+$/g, '')
     .replace(/,\s*,/g, ', ')
     .trim();

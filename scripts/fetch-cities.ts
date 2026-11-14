@@ -1,3 +1,4 @@
+//Синхронизирует реестр городов России (координаты центров, привязка к регионам) в citiesData.json.
 // scripts/fetch-cities.ts
 import fs from 'fs';
 import path from 'path';

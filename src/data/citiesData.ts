@@ -16,31 +16,13 @@ export const REGION_CITIES_MAP: Record<string, CityInfo[]> = citiesJson as Recor
   CityInfo[]
 >;
 
-// Нормализация ID регионов для обратной совместимости
+// Нормализация ID регионов для обратной совместимости (GeoJSON / ISO)
 const REGION_ID_NORM: Record<string, string> = {
-  'khmao-yugra': 'RU-KHM',
-  'tyumen-obl': 'RU-TYU',
-  'sverdlovsk-obl': 'RU-SVE',
-  'moscow-region': 'RU-MOW',
   'RU-DON': 'RU-DNR',
   'RU-LUG': 'RU-LNR',
   'RU-ZO': 'RU-ZAP',
   'RU-HRS': 'RU-KHE',
 };
-
-// Топ-10 мегаполисов России
-export const CITIES_TOP10: CityInfo[] = [
-  { name: 'Москва', lat: 55.7558, lon: 37.6173, isCapital: true },
-  { name: 'Санкт-Петербург', lat: 59.9343, lon: 30.3351, isCapital: true },
-  { name: 'Новосибирск', lat: 55.0084, lon: 82.9357, isCapital: true },
-  { name: 'Екатеринбург', lat: 56.8389, lon: 60.6057, isCapital: true },
-  { name: 'Казань', lat: 55.7887, lon: 49.1221, isCapital: true },
-  { name: 'Нижний Новгород', lat: 56.3269, lon: 44.0059, isCapital: true },
-  { name: 'Челябинск', lat: 55.1644, lon: 61.4368, isCapital: true },
-  { name: 'Красноярск', lat: 56.0153, lon: 92.8932, isCapital: true },
-  { name: 'Самара', lat: 53.1959, lon: 50.1002, isCapital: true },
-  { name: 'Уфа', lat: 54.7388, lon: 55.9721, isCapital: true },
-];
 
 // Получить города конкретного региона
 export function getCitiesForRegion(regionId: string, limit: number = 30): CityInfo[] {

@@ -1,3 +1,4 @@
+//Пересчитывает точное количество заправок в городах
 // scripts/sync-city-counts.ts
 import fs from 'fs';
 import path from 'path';

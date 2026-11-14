@@ -2,7 +2,7 @@
 'use client';
 
 import React, { useMemo, useEffect, useCallback, useState } from 'react';
-import { useFuelStore } from '@/store/useFuelStore';
+import { useFuelStore, BRAND_ALIASES } from '@/store/useFuelStore';
 import styles from './BrandFilterBar.module.css';
 
 interface BrandOption {
@@ -11,26 +11,6 @@ interface BrandOption {
   file?: string;
   fallbackColor?: string;
 }
-
-const BRAND_OPTIONS: BrandOption[] = [
-  { id: 'all', name: 'Все бренды' },
-  { id: 'газпром', name: 'Газпромнефть', file: 'gazprom', fallbackColor: '#0078d2' },
-  { id: 'лукойл', name: 'Лукойл', file: 'lukoil', fallbackColor: '#ee1c25' },
-  { id: 'роснефть', name: 'Роснефть', file: 'rosneft', fallbackColor: '#ffd000' },
-  { id: 'татнефть', name: 'Татнефть', file: 'tatneft', fallbackColor: '#059669' },
-  { id: 'башнефть', name: 'Башнефть', file: 'bashneft', fallbackColor: '#00985f' },
-  { id: 'teboil', name: 'Teboil', file: 'teboil', fallbackColor: '#0284c7' },
-];
-
-const BRAND_ALIASES: Record<string, string[]> = {
-  газпром: ['газпром', 'gazprom', 'газпромнефть'],
-  лукойл: ['лукойл', 'lukoil'],
-  роснефть: ['роснефть', 'rosneft'],
-  татнефть: ['татнефть', 'tatneft'],
-  башнефть: ['башнефть', 'bashneft'],
-  teboil: ['teboil', 'тебойл', 'shell'],
-  сургутнефтегаз: ['сургутнефтегаз', 'surgut'],
-};
 
 const BrandIcon: React.FC<{ file?: string; fallbackColor?: string; brandName: string }> = ({
   file,

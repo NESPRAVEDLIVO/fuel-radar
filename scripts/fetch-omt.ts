@@ -1,3 +1,4 @@
+//Парсит свежие цены на бензин и обновляет файл latest-omt.json
 // scripts/fetch-omt.ts
 import * as cheerio from 'cheerio';
 import fs from 'fs';
