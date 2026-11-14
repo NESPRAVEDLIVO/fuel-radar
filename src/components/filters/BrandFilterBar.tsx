@@ -3,42 +3,34 @@
 
 import React, { useMemo, useEffect, useCallback, useState } from 'react';
 import { useFuelStore, BRAND_ALIASES } from '@/store/useFuelStore';
+import { BRAND_FILE_MAP } from '@/components/ui/BrandAvatar';
 import styles from './BrandFilterBar.module.css';
 
 interface BrandOption {
   id: string;
   name: string;
   file?: string;
-  fallbackColor?: string;
 }
 
-const BrandIcon: React.FC<{ file?: string; fallbackColor?: string; brandName: string }> = ({
+const BrandIcon: React.FC<{ file?: string; brandName: string }> = ({
   file,
-  fallbackColor,
   brandName,
 }) => {
   const [imgFailed, setImgFailed] = useState(false);
   const [currentSrc, setCurrentSrc] = useState<string>(() => {
-    if (!file) return '';
-    return file.includes('.') ? `/brands/${file}` : `/brands/${file}.png`;
+    return file ? `/brands/${file}` : '';
   });
 
   useEffect(() => {
-    if (file) {
-      setCurrentSrc(file.includes('.') ? `/brands/${file}` : `/brands/${file}.png`);
-      setImgFailed(false);
-    }
+    setCurrentSrc(file ? `/brands/${file}` : '');
+    setImgFailed(false);
   }, [file]);
 
   const handleError = () => {
-    if (currentSrc.endsWith('.png')) {
-      setCurrentSrc(currentSrc.replace(/\.png$/, '.jpg'));
-    } else {
-      setImgFailed(true);
-    }
+    setImgFailed(true);
   };
 
-  if (file && !imgFailed) {
+  if (file && !imgFailed && currentSrc) {
     return (
       <span className={styles.brandIconWrap}>
         <img
@@ -51,19 +43,32 @@ const BrandIcon: React.FC<{ file?: string; fallbackColor?: string; brandName: st
     );
   }
 
-  if (fallbackColor) {
-    return (
-      <span className={styles.brandIconWrap}>
-        <span
-          className={styles.brandDotFallback}
-          style={{ backgroundColor: fallbackColor }}
-          aria-hidden="true"
-        />
+  // Если логотипа нет — аккуратная первая буква названия сети/АЗС
+  const initial = (brandName || 'А').trim()[0].toUpperCase();
+  return (
+    <span className={styles.brandIconWrap}>
+      <span
+        style={{
+          width: 18,
+          height: 18,
+          borderRadius: '9999px',
+          backgroundColor: '#1e293b',
+          border: '1px solid rgba(255, 255, 255, 0.25)',
+          display: 'flex',
+          alignItems: 'center',
+          justifyContent: 'center',
+          fontSize: '0.625rem',
+          fontWeight: 800,
+          color: '#ffffff',
+          lineHeight: 1,
+          boxShadow: '0 1px 3px rgba(0,0,0,0.3)',
+        }}
+        aria-hidden="true"
+      >
+        {initial}
       </span>
-    );
-  }
-
-  return null;
+    </span>
+  );
 };
 
 export const BrandFilterBar: React.FC = () => {
@@ -97,75 +102,18 @@ export const BrandFilterBar: React.FC = () => {
     for (const [name] of sorted) {
       const norm = name.toLowerCase();
       let file: string | undefined;
-      let fallbackColor = '#3b82f6';
 
-      if (norm.includes('газпром')) {
-        file = 'gazprom';
-        fallbackColor = '#0078d2';
-      } else if (norm.includes('лукойл')) {
-        file = 'lukoil';
-        fallbackColor = '#ee1c25';
-      } else if (norm.includes('роснефть')) {
-        file = 'rosneft';
-        fallbackColor = '#ffd000';
-      } else if (norm.includes('татнефть')) {
-        file = 'tatneft';
-        fallbackColor = '#059669';
-      } else if (norm.includes('башнефть')) {
-        file = 'bashneft';
-        fallbackColor = '#00985f';
-      } else if (norm.includes('teboil') || norm.includes('тебойл')) {
-        file = 'teboil';
-        fallbackColor = '#0284c7';
-      } else if (norm.includes('сургут')) {
-        file = 'surgutneftegas';
-        fallbackColor = '#005596';
-      } else if (norm.includes('октан')) {
-        file = 'oktan';
-        fallbackColor = '#f97316';
-      } else if (norm.includes('ннк')) {
-        file = 'nnk';
-        fallbackColor = '#0284c7';
-      } else if (norm.includes('атан') || norm.includes('atan')) {
-        file = 'atan';
-        fallbackColor = '#2563eb';
-      } else if (norm.includes('ртк')) {
-        file = 'rtk';
-        fallbackColor = '#dc2626';
-      } else if (norm.includes('опти')) {
-        file = 'opti';
-        fallbackColor = '#0078d2';
-      } else if (norm.includes('нефтьмагистраль')) {
-        file = 'neftmagistral';
-        fallbackColor = '#e11d48';
-      } else if (norm.includes('irbis') || norm.includes('ирбис')) {
-        file = 'irbis';
-        fallbackColor = '#dc2626';
-      } else if (norm.includes('тэс')) {
-        file = 'tes';
-        fallbackColor = '#ea580c';
-      } else if (norm.includes('трасса')) {
-        file = 'trassa';
-        fallbackColor = '#16a34a';
-      } else if (norm.includes('брк')) {
-        file = 'brk.jpg';
-        fallbackColor = '#dc2626';
-      } else if (norm.includes('движение')) {
-        file = 'dvizhenie';
-        fallbackColor = '#10b981';
-      } else if (norm.includes('крайснефть')) {
-        file = 'kraisneft.jpg';
-        fallbackColor = '#005596';
-      } else if (norm.includes('саханефтегазсбыт')) {
-        file = 'sakhaneft.jpg';
-        fallbackColor = '#0078d2';
+      for (const [key, f] of Object.entries(BRAND_FILE_MAP)) {
+        if (norm.includes(key)) {
+          file = f;
+          break;
+        }
       }
 
       list.push({
         id: norm,
         name,
         file,
-        fallbackColor,
       });
     }
 
@@ -228,8 +176,8 @@ export const BrandFilterBar: React.FC = () => {
                 aria-pressed={isActive}
                 disabled={isDisabled}
               >
-                {item.file || item.fallbackColor ? (
-                  <BrandIcon file={item.file} fallbackColor={item.fallbackColor} brandName={item.name} />
+                {item.id !== 'all' ? (
+                  <BrandIcon file={item.file} brandName={item.name} />
                 ) : null}
                 <span>{item.name}</span>
               </button>

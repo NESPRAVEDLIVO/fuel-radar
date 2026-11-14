@@ -2,14 +2,14 @@
 'use client';
 
 import React, { useState, useEffect } from 'react';
-import { Fuel } from 'lucide-react';
 
 interface BrandAvatarProps {
   brand?: string;
   size?: number;
+  className?: string;
 }
 
-const BRAND_FILE_MAP: Record<string, string> = {
+export const BRAND_FILE_MAP: Record<string, string> = {
   газпром: 'gazprom.png',
   газпромнефть: 'gazprom.png',
   лукойл: 'lukoil.png',
@@ -17,56 +17,56 @@ const BRAND_FILE_MAP: Record<string, string> = {
   татнефть: 'tatneft.png',
   башнефть: 'bashneft.png',
   teboil: 'teboil.png',
+  тебойл: 'teboil.png',
   сургутнефтегаз: 'surgutneftegas.png',
+  сургут: 'surgutneftegas.png',
   ннк: 'nnk.png',
-  ртк: 'rtk.png',
   atan: 'atan.png',
   атан: 'atan.png',
   опти: 'opti.png',
+  opti: 'opti.png',
   нефтьмагистраль: 'neftmagistral.png',
-  октан: 'oktan.jpg',
+  октан: 'oktan.png',
   irbis: 'irbis.png',
   ирбис: 'irbis.png',
   тэс: 'tes.png',
+  тес: 'tes.png',
   движение: 'dvizhenie.png',
-  брк: 'brk.jpg',
-  крайснефть: 'kraisneft.jpg',
+  брк: 'brk.png',
+  крайснефть: 'kraisneft.png',
+  крайс: 'kraisneft.png',
   трасса: 'trassa.png',
   новатэк: 'novatek.png',
-  ека: 'eka.png',
+  новатек: 'novatek.png',
+  novatek: 'novatek.png',
   топлайн: 'topline.png',
+  topline: 'topline.png',
   сибойл: 'siboil.png',
-  саханефтегазсбыт: 'sakhaneft.jpg',
+  siboil: 'siboil.png',
+  саханефтегазсбыт: 'sakhaneft.png',
+  саханефть: 'sakhaneft.png',
+  flash: 'flash.png',
+  флэш: 'flash.png',
+  флеш: 'flash.png',
+  formula: 'formula.png',
+  формула: 'formula.png',
+  нефтемаркет: 'neftemarket.png',
+  олви: 'olvi.png',
+  olvi: 'olvi.png',
+  омни: 'omni.png',
+  omni: 'omni.png',
+  прайм: 'prime.png',
+  prime: 'prime.png',
 };
 
-const BRAND_COLOR_MAP: Record<string, string> = {
-  газпром: '#0078d2',
-  сургутнефтегаз: '#005596',
-  лукойл: '#ee1c25',
-  роснефть: '#ffd000',
-  татнефть: '#059669',
-  башнефть: '#00985f',
-  teboil: '#0284c7',
-  октан: '#f97316',
-  ннк: '#0284c7',
-  atan: '#2563eb',
-  атан: '#2563eb',
-  ртк: '#dc2626',
-  сибнефть: '#0284c7',
-  опти: '#0078d2',
-  нефтьмагистраль: '#e11d48',
-  irbis: '#dc2626',
-  тэс: '#ea580c',
-  трасса: '#16a34a',
-  новатэк: '#0284c7',
-  саханефтегазсбыт: '#059669',
-  движение: '#10b981',
-  брк: '#2563eb',
-  крайснефть: '#0284c7',
-  топлайн: '#d97706',
-};
+// Извлечение первой буквы для безымянных, частных и региональных АЗС без логотипа
+export function getBrandInitial(brand: string): string {
+  const clean = (brand || '').trim();
+  if (!clean) return 'А';
+  return clean[0].toUpperCase();
+}
 
-export const BrandAvatar: React.FC<BrandAvatarProps> = ({ brand = 'АЗС', size = 52 }) => {
+export const BrandAvatar: React.FC<BrandAvatarProps> = ({ brand = 'АЗС', size = 46, className }) => {
   const cleanBrand = (brand || 'АЗС').trim();
   const norm = cleanBrand.toLowerCase();
 
@@ -79,30 +79,24 @@ export const BrandAvatar: React.FC<BrandAvatarProps> = ({ brand = 'АЗС', size
   }
 
   const [currentSrc, setCurrentSrc] = useState<string>(() => {
-    if (!fileName) return '';
-    return fileName.includes('.') ? `/brands/${fileName}` : `/brands/${fileName}.png`;
+    return fileName ? `/brands/${fileName}` : '';
   });
   const [imgError, setImgError] = useState(false);
 
   useEffect(() => {
-    if (fileName) {
-      setCurrentSrc(fileName.includes('.') ? `/brands/${fileName}` : `/brands/${fileName}.png`);
-      setImgError(false);
-    }
+    setCurrentSrc(fileName ? `/brands/${fileName}` : '');
+    setImgError(false);
   }, [fileName]);
 
   const handleImgError = () => {
-    if (currentSrc.endsWith('.png')) {
-      setCurrentSrc(currentSrc.replace(/\.png$/, '.jpg'));
-    } else {
-      setImgError(true);
-    }
+    setImgError(true);
   };
 
-  // Если файл загружен в public/brands/
-  if (fileName && !imgError) {
+  // 1. Если для бренда есть PNG-файл логотипа в public/brands/ и он успешно загружен
+  if (fileName && !imgError && currentSrc) {
     return (
       <div
+        className={className}
         style={{
           width: size,
           height: size,
@@ -136,19 +130,12 @@ export const BrandAvatar: React.FC<BrandAvatarProps> = ({ brand = 'АЗС', size
     );
   }
 
-  // Для всех остальных брендов (Сургутнефтегаз, Октан, СибНефтьСервис, АЗС и др.) — чистый бейдж без опасных scale-трансформаций
-  let bg = '#1e293b';
-  for (const [key, color] of Object.entries(BRAND_COLOR_MAP)) {
-    if (norm.includes(key)) {
-      bg = color;
-      break;
-    }
-  }
-
-  const initial = cleanBrand !== 'АЗС' && cleanBrand.length > 0 ? cleanBrand[0].toUpperCase() : '';
+  // 2. Для всех остальных частных и безымянных АЗС — аккуратный круглый бейдж с первой буквой названия
+  const initial = getBrandInitial(cleanBrand);
 
   return (
     <div
+      className={className}
       style={{
         width: size,
         height: size,
@@ -157,23 +144,22 @@ export const BrandAvatar: React.FC<BrandAvatarProps> = ({ brand = 'АЗС', size
         borderRadius: '9999px',
         overflow: 'hidden',
         flexShrink: 0,
-        backgroundColor: bg,
-        border: '1.5px solid rgba(255, 255, 255, 0.2)',
+        backgroundColor: '#1e293b',
+        border: '1.5px solid rgba(255, 255, 255, 0.16)',
         display: 'flex',
         alignItems: 'center',
         justifyContent: 'center',
         boxShadow: '0 4px 12px rgba(0, 0, 0, 0.35)',
-        color: bg === '#ffd000' ? '#000000' : '#ffffff',
+        color: '#ffffff',
         fontWeight: 800,
-        fontSize: Math.round(size * 0.42),
+        fontSize: Math.round(size * 0.44),
+        fontFamily: 'inherit',
         userSelect: 'none',
+        lineHeight: 1,
       }}
+      aria-label={cleanBrand}
     >
-      {initial ? (
-        <span>{initial}</span>
-      ) : (
-        <Fuel style={{ width: Math.round(size * 0.45), height: Math.round(size * 0.45) }} />
-      )}
+      <span>{initial}</span>
     </div>
   );
 };

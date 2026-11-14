@@ -1,17 +1,9 @@
 // src/components/map/stationIcons.ts
 import { escapeHtml } from '@/lib/security';
-
-const BRAND_FILE_MAP: Record<string, string> = {
-  газпром: 'gazprom',
-  лукойл: 'lukoil',
-  роснефть: 'rosneft',
-  татнефть: 'tatneft',
-  башнефть: 'bashneft',
-  teboil: 'teboil',
-};
+import { BRAND_FILE_MAP } from '@/components/ui/BrandAvatar';
 
 export function getBrandIconSvg(brand: string, isAvailable: boolean): string {
-  const norm = brand.toLowerCase();
+  const norm = (brand || '').toLowerCase();
   let fileName = '';
 
   for (const [key, val] of Object.entries(BRAND_FILE_MAP)) {
@@ -26,7 +18,7 @@ export function getBrandIconSvg(brand: string, isAvailable: boolean): string {
     const safeBrand = escapeHtml(brand);
     return `
       <div style="width: 36px; height: 36px; border-radius: 9999px; background: #ffffff; border: 1.5px solid rgba(255,255,255,0.3); display: flex; align-items: center; justify-content: center; flex-shrink: 0; padding: 4px; overflow: hidden; box-shadow: 0 4px 12px rgba(0,0,0,0.5);">
-        <img src="/brands/${fileName}.png" alt="${safeBrand}" style="width: 100%; height: 100%; object-fit: contain;" />
+        <img src="/brands/${fileName}" alt="${safeBrand}" style="width: 100%; height: 100%; object-fit: contain;" />
       </div>
     `;
   }
@@ -43,11 +35,11 @@ export function getBrandIconSvg(brand: string, isAvailable: boolean): string {
     `;
   }
 
+  // Для частных и региональных АЗС без логотипа — аккуратная первая буква названия
+  const initial = escapeHtml(((brand || 'А').trim()[0] || 'А').toUpperCase());
   return `
-    <div style="width: 36px; height: 36px; border-radius: 9999px; background: #0078d2; border: 1.5px solid rgba(255,255,255,0.4); display: flex; align-items: center; justify-content: center; flex-shrink: 0; box-shadow: 0 4px 12px rgba(0, 120, 210, 0.6);">
-      <svg width="18" height="18" viewBox="0 0 24 24" fill="#ffffff">
-        <path d="M12 2L4 12l8 10 8-10z" />
-      </svg>
+    <div style="width: 36px; height: 36px; border-radius: 9999px; background: #1e293b; border: 1.5px solid rgba(255,255,255,0.3); display: flex; align-items: center; justify-content: center; flex-shrink: 0; box-shadow: 0 4px 12px rgba(0, 0, 0, 0.45); color: #ffffff; font-weight: 800; font-size: 15px; font-family: inherit;">
+      ${initial}
     </div>
   `;
 }
