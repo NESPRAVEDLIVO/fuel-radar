@@ -23,16 +23,18 @@ export const CrisisHeader: React.FC = () => {
         <div className={styles.rightBlock}>
           <div className={styles.metaRow}>
             <span className={styles.metaText}>
-              Индексы ОМТ взяты с сайта{' '}
-              <a
-                href="https://benzup.ru"
-                target="_blank"
-                rel="noopener noreferrer"
-                className={styles.link}
-              >
-                benzup.ru ↗
-              </a>
-              <span className={styles.separator}>·</span>
+              <span className={styles.sourceText}>
+                Индексы ОМТ взяты с сайта{' '}
+                <a
+                  href="https://benzup.ru"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className={styles.link}
+                >
+                  benzup.ru
+                </a>
+                <span className={styles.separator}>·</span>
+              </span>
               <span className={styles.dateText}>{OMT_DATE}</span>
             </span>
           </div>

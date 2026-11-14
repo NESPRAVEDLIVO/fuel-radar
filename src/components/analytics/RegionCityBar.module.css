@@ -112,18 +112,15 @@
   display: flex;
   align-items: center;
   justify-content: center;
-  width: 1.25rem;
-  height: 1.25rem;
-  border-radius: 9999px;
-  background-color: #27272a;
-  color: #a1a1aa;
+  background: transparent;
+  color: #71717a;
   border: none;
   cursor: pointer;
-  transition: all 0.15s ease;
+  padding: 0;
+  transition: color 0.15s ease;
 }
 
 .clearBtn:hover {
-  background-color: #3f3f46;
   color: #ffffff;
 }
 
@@ -135,12 +132,40 @@
   right: 0;
   max-height: 16rem;
   overflow-y: auto;
-  background-color: #18181b;
-  border: 1px solid #27272a;
+  background-color: rgba(18, 19, 22, 0.98);
+  backdrop-filter: blur(16px);
+  border: 1px solid var(--border-color, #27272a);
   border-radius: 0.875rem;
-  padding: 0.375rem;
+  padding: 0.35rem 0.25rem 0.35rem 0.35rem;
   z-index: 50;
-  box-shadow: 0 12px 30px rgba(0, 0, 0, 0.6);
+  box-shadow: 0 16px 36px rgba(0, 0, 0, 0.5);
+  scrollbar-width: thin;
+  scrollbar-color: rgba(255, 255, 255, 0.2) transparent;
+}
+
+.dropdown::-webkit-scrollbar {
+  width: 5px;
+}
+
+.dropdown::-webkit-scrollbar-button {
+  display: none;
+  width: 0;
+  height: 0;
+}
+
+.dropdown::-webkit-scrollbar-track {
+  background: transparent;
+  margin: 0.35rem 0;
+}
+
+.dropdown::-webkit-scrollbar-thumb {
+  background: rgba(255, 255, 255, 0.18);
+  border-radius: 9999px;
+  transition: background-color 0.15s ease;
+}
+
+.dropdown::-webkit-scrollbar-thumb:hover {
+  background: var(--accent-teal, #528a9a);
 }
 
 .dropdownItem {

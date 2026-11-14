@@ -12,9 +12,9 @@
 
 .mainContent {
   width: 100%;
-  max-width: 84rem;
+  max-width: calc(84rem + 2rem);
   margin: 0 auto;
-  padding: 1.25rem 0.875rem 4rem 0.875rem;
+  padding: 1.25rem 1rem 4rem 1rem;
   display: flex;
   flex-direction: column;
   gap: 1.5rem;
@@ -22,6 +22,7 @@
 
 @media (min-width: 768px) {
   .mainContent {
+    max-width: calc(84rem + 3rem);
     padding: 1.5rem 1.5rem 5rem 1.5rem;
     gap: 2rem;
   }

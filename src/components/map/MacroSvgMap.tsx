@@ -6,12 +6,13 @@ import { motion, AnimatePresence } from 'framer-motion';
 import { useFuelStore } from '@/store/useFuelStore';
 import {
   ALL_RUSSIA_REGIONS,
+  OFFICIAL_REGIONS_LIST,
   RegionPriceInfo,
   OMT_DATE,
   getRegionInfoFromSvgPath,
 } from '@/data/allRegionsData';
 import { REGION_CITIES_MAP } from '@/data/citiesData';
-import { X } from 'lucide-react';
+import { X, Check } from 'lucide-react';
 import styles from './MacroSvgMap.module.css';
 
 type MapFuelMode = 'ai92' | 'ai95' | 'ai100' | 'dt' | 'sug' | 'kpg';
@@ -174,6 +175,74 @@ export const MacroSvgMap: React.FC = () => {
       (typeof kpg === 'number' && kpg > 0)
     );
   }, [selectedCardRegion]);
+
+  // Поиск регионов над картой
+  const [regionSearchQuery, setRegionSearchQuery] = useState('');
+  const [isRegionSearchOpen, setIsRegionSearchOpen] = useState(false);
+  const regionSearchRef = useRef<HTMLDivElement>(null);
+
+  const allRegionsList = useMemo(() => {
+    return [...OFFICIAL_REGIONS_LIST].sort((a, b) =>
+      a.name.localeCompare(b.name, 'ru')
+    );
+  }, []);
+
+  const filteredRegions = useMemo(() => {
+    const q = regionSearchQuery.trim().toLowerCase();
+    if (!q) {
+      return allRegionsList;
+    }
+
+    const matches = allRegionsList.filter((r) =>
+      r.name.toLowerCase().includes(q)
+    );
+
+    // Умная сортировка релевантности (точное совпадение начала слова выше частичного)
+    return matches.sort((a, b) => {
+      const nameA = a.name.toLowerCase();
+      const nameB = b.name.toLowerCase();
+
+      // 1. Название начинается с запроса (например "Москва" для "мос")
+      const startsA = nameA.startsWith(q);
+      const startsB = nameB.startsWith(q);
+      if (startsA && !startsB) return -1;
+      if (!startsA && startsB) return 1;
+
+      // 2. Слово внутри названия начинается с запроса (например "Республика Мордовия" для "мор")
+      const wordsA = nameA.split(/[\s-]+/);
+      const wordsB = nameB.split(/[\s-]+/);
+      const wordStartsA = wordsA.some((w) => w.startsWith(q));
+      const wordStartsB = wordsB.some((w) => w.startsWith(q));
+      if (wordStartsA && !wordStartsB) return -1;
+      if (!wordStartsA && wordStartsB) return 1;
+
+      // 3. Более короткое название выше (например "Москва" выше "Московская область")
+      if (nameA.length !== nameB.length) return nameA.length - nameB.length;
+
+      return a.name.localeCompare(b.name, 'ru');
+    });
+  }, [regionSearchQuery, allRegionsList]);
+
+  useEffect(() => {
+    const handleClickOutside = (e: MouseEvent) => {
+      if (
+        regionSearchRef.current &&
+        !regionSearchRef.current.contains(e.target as Node)
+      ) {
+        setIsRegionSearchOpen(false);
+      }
+    };
+    document.addEventListener('mousedown', handleClickOutside);
+    return () => document.removeEventListener('mousedown', handleClickOutside);
+  }, []);
+
+  const handleSelectRegionFromSearch = (region: RegionPriceInfo) => {
+    setSelectedCardRegion(region);
+    setSelectedRegion(region.id);
+    updateSelectedOverlay(region.id);
+    setRegionSearchQuery('');
+    setIsRegionSearchOpen(false);
+  };
 
   const getPriceForRegion = useCallback((info: RegionPriceInfo, mode: MapFuelMode): number => {
     if (mode === 'ai92') return info.prices.ai92;
@@ -535,20 +604,38 @@ export const MacroSvgMap: React.FC = () => {
 
   const headerFuelLabel = mapFuel === 'dt' ? 'Дизель' : fuelLabels[mapFuel];
 
-  return (
-    <section className={styles.section}>
-      <div className={styles.controlsBar}>
-        <div>
-          <h2 className={styles.title}>
-            Цены на топливо по субъектам РФ ({headerFuelLabel})
-          </h2>
-          <p className={styles.subtitle}>
-            Интерактивная карта 89 регионов. Нажмите на субъект для открытия карточки с ценами
-          </p>
+  const renderCardContent = () => {
+    if (!selectedCardRegion) return null;
+    return (
+      <>
+        <div className={styles.cardDragHeader}>
+          <div className={styles.cardTitleBlock}>
+            <h3 className={styles.cardTitle}>{selectedCardRegion.name}</h3>
+            <div className={styles.cardDate}>
+              {hasFuelData ? `Данные на ${OMT_DATE} · Индексы ОМТ` : 'Данные отсутствуют · Индексы ОМТ'}
+            </div>
+          </div>
+          <button
+            type="button"
+            onClick={handleCloseCard}
+            className={styles.cardCloseBtn}
+            title="Закрыть"
+          >
+            <X className="w-4 h-4" />
+          </button>
         </div>
 
-        <div className={styles.fuelChipsGroup}>
-          {(['ai92', 'ai95', 'ai100', 'dt', 'sug', 'kpg'] as MapFuelMode[]).map((mode) => {
+        <div className={styles.sectionHeading}>Текущие цены:</div>
+
+        <div className={styles.cardPricesGrid}>
+          {([
+            { mode: 'ai92', label: 'АИ-92' },
+            { mode: 'ai95', label: 'АИ-95' },
+            { mode: 'ai100', label: 'АИ-100' },
+            { mode: 'dt', label: 'Дизель' },
+            { mode: 'sug', label: 'Пропан' },
+            { mode: 'kpg', label: 'Метан' },
+          ] as const).map(({ mode, label }) => {
             const cat = getFuelCategory(mode);
             const isActive = mapFuel === mode;
             return (
@@ -559,16 +646,181 @@ export const MacroSvgMap: React.FC = () => {
                   setMapFuel(mode);
                   setSelectedFuel(mode);
                 }}
-                className={`${styles.fuelChip} ${
-                  isActive
-                    ? `${styles.fuelChipActive} ${styles[`fuelChipActive_${cat}`]}`
-                    : ''
-                }`}
+                className={`${styles.cardPriceTile} ${isActive
+                  ? `${styles.cardPriceTileActive} ${styles[`cardPriceTileActive_${cat}`]}`
+                  : ''
+                  }`}
               >
-                {fuelLabels[mode]}
+                <div className={styles.tileLabel}>
+                  {label}
+                </div>
+                <div className={styles.tilePrice}>
+                  {formatPrice(getPriceForRegion(selectedCardRegion, mode))}
+                </div>
               </button>
             );
           })}
+        </div>
+
+        <button
+          type="button"
+          disabled={!hasFuelData}
+          onClick={hasFuelData ? handleScrollToStations : undefined}
+          className={`${styles.goToStationsBtn} ${styles[`goToStationsBtn_${activeCategory}`]}`}
+          style={
+            !hasFuelData
+              ? {
+                opacity: 0.35,
+                cursor: 'not-allowed',
+                filter: 'grayscale(1)',
+              }
+              : undefined
+          }
+          title={!hasFuelData ? 'Цены на топливо в данном регионе отсутствуют' : undefined}
+        >
+          <span>
+            {mapFuel === 'sug'
+              ? 'Найти АЗС с пропаном'
+              : mapFuel === 'kpg'
+                ? 'Найти АЗС с метаном'
+                : mapFuel === 'dt'
+                  ? 'Найти АЗС с дизелем'
+                  : 'Найти АЗС с бензином'}
+          </span>
+        </button>
+      </>
+    );
+  };
+
+  const renderGradientLegend = (isMobile = false) => (
+    <div className={isMobile ? styles.mobileGradientLegend : styles.gradientLegend}>
+      <span className={styles.legendFuelLabel}>{fuelLabels[mapFuel]}:</span>
+      <div className={styles.legendBarWrapper}>
+        <span className={styles.legendPriceVal}>{minPrice.toFixed(2)} ₽</span>
+
+        <div className={styles.legendBar}>
+          <div
+            className={styles.legendBarTrack}
+            style={{
+              backgroundImage: legendGradient,
+              backgroundColor:
+                activeCategory === 'kpg'
+                  ? '#064e3b'
+                  : activeCategory === 'sug'
+                    ? '#1e3a8a'
+                    : activeCategory === 'diesel'
+                      ? '#451a03'
+                      : '#881337',
+              backgroundRepeat: 'no-repeat',
+            }}
+          />
+          {markerPercent !== null && (
+            <div
+              className={`${styles.legendMarker} ${styles[`legendMarker_${activeCategory}`]}`}
+              style={{ left: `${markerPercent}%` }}
+            >
+              <div className={styles.legendMarkerBadge}>
+                {selectedRegionPrice ? `${selectedRegionPrice.toFixed(2)} ₽` : '—'}
+              </div>
+              <div className={styles.legendMarkerPin} />
+            </div>
+          )}
+        </div>
+
+        <span className={styles.legendPriceVal}>{maxPrice.toFixed(2)} ₽</span>
+      </div>
+    </div>
+  );
+
+  return (
+    <section className={styles.section}>
+      <div className={styles.controlsBar}>
+        <div className={styles.titleBlock}>
+          <h2 className={styles.title}>
+            Цены на топливо по субъектам РФ ({headerFuelLabel})
+          </h2>
+          <p className={styles.subtitle}>
+            Интерактивная карта 89 регионов. Нажмите на субъект для открытия карточки с ценами
+          </p>
+        </div>
+
+        <div className={styles.chipsAndSearch}>
+          <div className={styles.fuelChipsGroup}>
+            {(['ai92', 'ai95', 'ai100', 'dt', 'sug', 'kpg'] as MapFuelMode[]).map((mode) => {
+              const cat = getFuelCategory(mode);
+              const isActive = mapFuel === mode;
+              return (
+                <button
+                  key={mode}
+                  type="button"
+                  onClick={() => {
+                    setMapFuel(mode);
+                    setSelectedFuel(mode);
+                  }}
+                  className={`${styles.fuelChip} ${isActive
+                    ? `${styles.fuelChipActive} ${styles[`fuelChipActive_${cat}`]}`
+                    : ''
+                    }`}
+                >
+                  {fuelLabels[mode]}
+                </button>
+              );
+            })}
+          </div>
+
+          {/* Поиск субъекта РФ */}
+          <div className={styles.regionSearchWrapper} ref={regionSearchRef}>
+            <div className={styles.searchInputContainer}>
+              <input
+                type="text"
+                value={regionSearchQuery}
+                onChange={(e) => {
+                  setRegionSearchQuery(e.target.value);
+                  setIsRegionSearchOpen(true);
+                }}
+                onFocus={() => setIsRegionSearchOpen(true)}
+                onClick={() => setIsRegionSearchOpen(true)}
+                placeholder="Поиск региона..."
+                className={styles.regionSearchInput}
+              />
+              {regionSearchQuery && (
+                <button
+                  type="button"
+                  onClick={() => setRegionSearchQuery('')}
+                  className={styles.regionSearchClearBtn}
+                  title="Очистить"
+                >
+                  <X className="w-3.5 h-3.5" />
+                </button>
+              )}
+            </div>
+
+            {isRegionSearchOpen && (
+              <div className={styles.regionDropdown}>
+                {filteredRegions.length > 0 ? (
+                  filteredRegions.map((region) => {
+                    const isSelected = selectedCardRegion?.id === region.id;
+                    return (
+                      <button
+                        key={region.id}
+                        type="button"
+                        onClick={() => handleSelectRegionFromSearch(region)}
+                        className={`${styles.regionDropdownItem} ${isSelected ? styles.regionDropdownItemActive : ''
+                          }`}
+                      >
+                        <span className={styles.regionDropdownName}>
+                          {region.name}
+                        </span>
+                        {isSelected && <Check className="w-4 h-4 text-emerald-500 shrink-0" />}
+                      </button>
+                    );
+                  })
+                ) : (
+                  <div className={styles.regionNoResults}>Регион не найден</div>
+                )}
+              </div>
+            )}
+          </div>
         </div>
       </div>
 
@@ -589,46 +841,13 @@ export const MacroSvgMap: React.FC = () => {
           className="w-full h-full flex items-center justify-center pointer-events-auto"
         />
 
-        <p className={styles.omtInfoText}>
-          ОМТ — это региональные индексы розничных цен на топливо
-        </p>
+        {/* На десктопе шкала и текст ОМТ отображаются внутри canvas */}
+        <div className={styles.desktopOnly}>
+          <p className={styles.omtInfoText}>
+            *ОМТ — это региональные индексы розничных цен на топливо
+          </p>
 
-        <div className={styles.gradientLegend}>
-          <span className={styles.legendFuelLabel}>{fuelLabels[mapFuel]}:</span>
-          <div className={styles.legendBarWrapper}>
-            <span className={styles.legendPriceVal}>{minPrice.toFixed(2)} ₽</span>
-
-            <div className={styles.legendBar}>
-              <div
-                className={styles.legendBarTrack}
-                style={{
-                  background: legendGradient,
-                  backgroundColor:
-                    activeCategory === 'kpg'
-                      ? '#064e3b'
-                      : activeCategory === 'sug'
-                      ? '#1e3a8a'
-                      : activeCategory === 'diesel'
-                      ? '#451a03'
-                      : '#881337',
-                  backgroundRepeat: 'no-repeat',
-                }}
-              />
-              {markerPercent !== null && (
-                <div
-                  className={`${styles.legendMarker} ${styles[`legendMarker_${activeCategory}`]}`}
-                  style={{ left: `${markerPercent}%` }}
-                >
-                  <div className={styles.legendMarkerBadge}>
-                    {selectedRegionPrice ? `${selectedRegionPrice.toFixed(2)} ₽` : '—'}
-                  </div>
-                  <div className={styles.legendMarkerPin} />
-                </div>
-              )}
-            </div>
-
-            <span className={styles.legendPriceVal}>{maxPrice.toFixed(2)} ₽</span>
-          </div>
+          {renderGradientLegend(false)}
         </div>
 
         {/* Тултип при наведении */}
@@ -659,9 +878,8 @@ export const MacroSvgMap: React.FC = () => {
                 return (
                   <div
                     key={mode}
-                    className={`${styles.priceRow} ${
-                      isActive ? `${styles.priceRowActive} ${styles[`priceRowActive_${cat}`]}` : ''
-                    }`}
+                    className={`${styles.priceRow} ${isActive ? `${styles.priceRowActive} ${styles[`priceRowActive_${cat}`]}` : ''
+                      }`}
                   >
                     <span className={styles.priceLabel}>{label}</span>
                     <span className={styles.priceVal}>{formatPrice(getPriceForRegion(tooltip.region, mode))}</span>
@@ -672,10 +890,10 @@ export const MacroSvgMap: React.FC = () => {
               <div className={styles.trendMeta}>
                 <span>
                   {tooltip.region.prices.ai92 > 0 ||
-                  tooltip.region.prices.ai95 > 0 ||
-                  tooltip.region.prices.dt > 0 ||
-                  (typeof tooltip.region.prices.sug === 'number' && tooltip.region.prices.sug > 0) ||
-                  (typeof tooltip.region.prices.kpg === 'number' && tooltip.region.prices.kpg > 0)
+                    tooltip.region.prices.ai95 > 0 ||
+                    tooltip.region.prices.dt > 0 ||
+                    (typeof tooltip.region.prices.sug === 'number' && tooltip.region.prices.sug > 0) ||
+                    (typeof tooltip.region.prices.kpg === 'number' && tooltip.region.prices.kpg > 0)
                     ? `Индексы ОМТ на ${OMT_DATE}`
                     : 'Данные отсутствуют'}
                 </span>
@@ -688,104 +906,49 @@ export const MacroSvgMap: React.FC = () => {
           </div>
         )}
 
-        {/* Карточка по клику или выбору из поиска */}
+        {/* Десктопная плавающая карточка */}
+        <div className={styles.desktopOnly}>
+          <AnimatePresence>
+            {selectedCardRegion && (
+              <motion.div
+                drag
+                dragMomentum={false}
+                dragElastic={0}
+                dragConstraints={canvasRef}
+                initial={{ opacity: 0, scale: 0.95, y: -10 }}
+                animate={{ opacity: 1, scale: 1, y: 0 }}
+                exit={{ opacity: 0, scale: 0.95, y: 10 }}
+                transition={{ duration: 0.15 }}
+                className={styles.floatingCard}
+              >
+                {renderCardContent()}
+              </motion.div>
+            )}
+          </AnimatePresence>
+        </div>
+      </div>
+
+      {/* Мобильный блок под картой: Шкала -> Карточка выбранного региона -> ОМТ */}
+      <div className={styles.mobileMapFooter}>
+        {renderGradientLegend(true)}
+
         <AnimatePresence>
           {selectedCardRegion && (
             <motion.div
-              drag
-              dragMomentum={false}
-              dragElastic={0}
-              dragConstraints={canvasRef}
-              initial={{ opacity: 0, scale: 0.95, y: -10 }}
-              animate={{ opacity: 1, scale: 1, y: 0 }}
-              exit={{ opacity: 0, scale: 0.95, y: 10 }}
-              transition={{ duration: 0.15 }}
-              className={styles.floatingCard}
+              initial={{ opacity: 0, y: -10, scale: 0.98 }}
+              animate={{ opacity: 1, y: 0, scale: 1 }}
+              exit={{ opacity: 0, y: -10, scale: 0.98 }}
+              transition={{ duration: 0.18 }}
+              className={styles.mobileCard}
             >
-              <div className={styles.cardDragHeader}>
-                <div className={styles.cardTitleBlock}>
-                  <h3 className={styles.cardTitle}>{selectedCardRegion.name}</h3>
-                  <div className={styles.cardDate}>
-                    {hasFuelData ? `Данные на ${OMT_DATE} · Индексы ОМТ` : 'Данные отсутствуют · Индексы ОМТ'}
-                  </div>
-                </div>
-                <button
-                  type="button"
-                  onClick={handleCloseCard}
-                  className={styles.cardCloseBtn}
-                  title="Закрыть"
-                >
-                  <X className="w-4 h-4" />
-                </button>
-              </div>
-
-              <div className={styles.sectionHeading}>Текущие цены:</div>
-
-              <div className={styles.cardPricesGrid}>
-                {([
-                  { mode: 'ai92', label: 'АИ-92' },
-                  { mode: 'ai95', label: 'АИ-95' },
-                  { mode: 'ai100', label: 'АИ-100' },
-                  { mode: 'dt', label: 'Дизель' },
-                  { mode: 'sug', label: 'Пропан' },
-                  { mode: 'kpg', label: 'Метан' },
-                ] as const).map(({ mode, label }) => {
-                  const cat = getFuelCategory(mode);
-                  const isActive = mapFuel === mode;
-                  return (
-                    <button
-                      key={mode}
-                      type="button"
-                      onClick={() => {
-                        setMapFuel(mode);
-                        setSelectedFuel(mode);
-                      }}
-                      className={`${styles.cardPriceTile} ${
-                        isActive
-                          ? `${styles.cardPriceTileActive} ${styles[`cardPriceTileActive_${cat}`]}`
-                          : ''
-                      }`}
-                    >
-                      <div className={styles.tileLabel}>
-                        {label}
-                      </div>
-                      <div className={styles.tilePrice}>
-                        {formatPrice(getPriceForRegion(selectedCardRegion, mode))}
-                      </div>
-                    </button>
-                  );
-                })}
-              </div>
-
-              <button
-                type="button"
-                disabled={!hasFuelData}
-                onClick={hasFuelData ? handleScrollToStations : undefined}
-                className={`${styles.goToStationsBtn} ${styles[`goToStationsBtn_${activeCategory}`]}`}
-                style={
-                  !hasFuelData
-                    ? {
-                        opacity: 0.35,
-                        cursor: 'not-allowed',
-                        filter: 'grayscale(1)',
-                      }
-                    : undefined
-                }
-                title={!hasFuelData ? 'Цены на топливо в данном регионе отсутствуют' : undefined}
-              >
-                <span>
-                  {mapFuel === 'sug'
-                    ? 'Найти АЗС с пропаном'
-                    : mapFuel === 'kpg'
-                    ? 'Найти АЗС с метаном'
-                    : mapFuel === 'dt'
-                    ? 'Найти АЗС с дизелем'
-                    : 'Найти АЗС с бензином'}
-                </span>
-              </button>
+              {renderCardContent()}
             </motion.div>
           )}
         </AnimatePresence>
+
+        <p className={styles.mobileOmtText}>
+          ОМТ — это региональные индексы розничных цен на топливо
+        </p>
       </div>
     </section>
   );

@@ -5,22 +5,23 @@
   border-bottom: 1px solid var(--border-color, #27272a);
   background-color: var(--bg-primary, #0a0a0c);
   transition: background-color 0.2s ease, border-color 0.2s ease;
+  padding: 0 1rem;
+}
+
+@media (min-width: 768px) {
+  .header {
+    padding: 0 1.5rem;
+  }
 }
 
 .container {
-  max-width: 1360px;
+  max-width: 84rem;
   margin: 0 auto;
-  padding: 0.875rem 1rem;
+  padding: 0.875rem 0;
   display: flex;
   align-items: center;
   justify-content: space-between;
   gap: 1.25rem;
-}
-
-@media (min-width: 640px) {
-  .container {
-    padding: 0.875rem 1.5rem;
-  }
 }
 
 /* Левый блок */
@@ -101,13 +102,31 @@
   flex-shrink: 0;
 }
 
+.sourceText {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.35rem;
+}
+
+.separator {
+  color: var(--text-secondary, #71717a);
+  margin-left: 0.15rem;
+}
+
+.dateText {
+  font-size: 0.75rem;
+  font-weight: 500;
+  color: var(--text-secondary, #a1a1aa);
+  white-space: nowrap;
+}
+
 .dateDot {
   color: var(--text-secondary, #71717a);
 }
 
-/* Кнопка переключения темы */
-@media (max-width: 768px) {
-  .metaRow {
+/* При нехватке места на узком окне ПК или на мобилке скрываем длинный источник, оставляя только текущую дату */
+@media (max-width: 860px) {
+  .sourceText {
     display: none;
   }
 }

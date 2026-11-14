@@ -215,7 +215,12 @@ export const ALL_RUSSIA_REGIONS: Record<string, RegionPriceInfo> = Object.entrie
   {} as Record<string, RegionPriceInfo>
 );
 
-// Дублируем алиасы для мгновенного доступа
+// 89 официальных субъектов РФ без дубликатов и технических SVG-алиасов
+export const OFFICIAL_REGIONS_LIST: RegionPriceInfo[] = Object.keys(BASE_REGIONS).map(
+  (id) => ALL_RUSSIA_REGIONS[id]
+);
+
+// Дублируем алиасы для мгновенного доступа к SVG-путям
 Object.entries(SVG_CODE_MAP).forEach(([alias, targetId]) => {
   if (ALL_RUSSIA_REGIONS[targetId] && !ALL_RUSSIA_REGIONS[alias]) {
     ALL_RUSSIA_REGIONS[alias] = ALL_RUSSIA_REGIONS[targetId];
