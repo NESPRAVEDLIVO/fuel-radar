@@ -1,0 +1,2722 @@
+[
+  {
+    "id": "nom-193413082",
+    "name": "РТК АЗС №5",
+    "brand": "РТК",
+    "address": "г. Донецк, Набережная улица",
+    "city": "Донецк",
+    "regionId": "RU-DNR",
+    "coordinates": [
+      48.0140627,
+      37.8229461
+    ],
+    "distanceKm": 1.5,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-193453121",
+    "name": "РТК АЗС №22",
+    "brand": "РТК",
+    "address": "г. Донецк, Панфилова проспект",
+    "city": "Донецк",
+    "regionId": "RU-DNR",
+    "coordinates": [
+      48.0192812,
+      37.7803594
+    ],
+    "distanceKm": 1.7,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-193729326",
+    "name": "РТК АЗС №9",
+    "brand": "РТК",
+    "address": "г. Донецк, Таманский проспект",
+    "city": "Донецк",
+    "regionId": "RU-DNR",
+    "coordinates": [
+      48.0267311,
+      37.782582
+    ],
+    "distanceKm": 1.9,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-193453037",
+    "name": "РТК АЗС №32",
+    "brand": "РТК",
+    "address": "г. Донецк, Мира проспект",
+    "city": "Донецк",
+    "regionId": "RU-DNR",
+    "coordinates": [
+      48.0165144,
+      37.8322991
+    ],
+    "distanceKm": 2.2,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-193796189",
+    "name": "ННК АЗС №30",
+    "brand": "ННК",
+    "address": "г. Донецк, Молодых Шахтёров улица",
+    "city": "Донецк",
+    "regionId": "RU-DNR",
+    "coordinates": [
+      48.038021,
+      37.7910837
+    ],
+    "distanceKm": 2.6,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-422304880",
+    "name": "РТК АЗС №29",
+    "brand": "РТК",
+    "address": "г. Донецк, Первомайская улица",
+    "city": "Донецк",
+    "regionId": "RU-DNR",
+    "coordinates": [
+      47.9898598,
+      37.7982907
+    ],
+    "distanceKm": 2.9,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-207696439",
+    "name": "РТК АЗС №23",
+    "brand": "РТК",
+    "address": "г. Донецк, Лагутенко проспект, 2",
+    "city": "Донецк",
+    "regionId": "RU-DNR",
+    "coordinates": [
+      47.9876522,
+      37.8041322
+    ],
+    "distanceKm": 3.1,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-205444022",
+    "name": "РТК АЗС №16",
+    "brand": "РТК",
+    "address": "г. Донецк, Артёма улица",
+    "city": "Донецк",
+    "regionId": "RU-DNR",
+    "coordinates": [
+      47.9867971,
+      37.803987
+    ],
+    "distanceKm": 3.2,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-193518754",
+    "name": "РТК АЗС №24",
+    "brand": "РТК",
+    "address": "г. Донецк, Мира проспект",
+    "city": "Донецк",
+    "regionId": "RU-DNR",
+    "coordinates": [
+      48.0175605,
+      37.8462161
+    ],
+    "distanceKm": 3.2,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-206019612",
+    "name": "РТК АЗС №15",
+    "brand": "РТК",
+    "address": "г. Донецк, Панфилова проспект",
+    "city": "Донецк",
+    "regionId": "RU-DNR",
+    "coordinates": [
+      47.9996306,
+      37.7633295
+    ],
+    "distanceKm": 3.5,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-205568827",
+    "name": "РТК АЗС №11",
+    "brand": "РТК",
+    "address": "г. Донецк, Панфилова проспект",
+    "city": "Донецк",
+    "regionId": "RU-DNR",
+    "coordinates": [
+      47.9980351,
+      37.7589509
+    ],
+    "distanceKm": 3.8,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-205587693",
+    "name": "РТК АЗС №33",
+    "brand": "РТК",
+    "address": "г. Донецк, Харитонова улица",
+    "city": "Донецк",
+    "regionId": "RU-DNR",
+    "coordinates": [
+      47.9966276,
+      37.8452367
+    ],
+    "distanceKm": 3.8,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-195691895",
+    "name": "РТК АЗС №35",
+    "brand": "РТК",
+    "address": "г. Донецк, Югославская улица",
+    "city": "Донецк",
+    "regionId": "RU-DNR",
+    "coordinates": [
+      48.0025901,
+      37.7532867
+    ],
+    "distanceKm": 4,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-193417182",
+    "name": "РТК АЗС №14",
+    "brand": "РТК",
+    "address": "г. Донецк, Лермонтова улица",
+    "city": "Донецк",
+    "regionId": "RU-DNR",
+    "coordinates": [
+      48.0071767,
+      37.749555
+    ],
+    "distanceKm": 4.1,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-205505192",
+    "name": "РТК АЗС №21",
+    "brand": "РТК",
+    "address": "г. Донецк, Павших Коммунаров проспект, 116А",
+    "city": "Донецк",
+    "regionId": "RU-DNR",
+    "coordinates": [
+      47.9921047,
+      37.8460796
+    ],
+    "distanceKm": 4.2,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-193415015",
+    "name": "РТК АЗС №34",
+    "brand": "РТК",
+    "address": "г. Донецк, Горная улица",
+    "city": "Донецк",
+    "regionId": "RU-DNR",
+    "coordinates": [
+      48.0195897,
+      37.7400702
+    ],
+    "distanceKm": 4.7,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-193436488",
+    "name": "Лукойл АЗС №28",
+    "brand": "Лукойл",
+    "address": "г. Донецк, Заварзина улица",
+    "city": "Донецк",
+    "regionId": "RU-DNR",
+    "coordinates": [
+      48.0303067,
+      37.7413051
+    ],
+    "distanceKm": 4.8,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-193671260",
+    "name": "РТК АЗС №12",
+    "brand": "РТК",
+    "address": "г. Донецк, Угольного Пути улица",
+    "city": "Донецк",
+    "regionId": "RU-DNR",
+    "coordinates": [
+      48.0332447,
+      37.7413072
+    ],
+    "distanceKm": 5,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-193637988",
+    "name": "РТК АЗС №49",
+    "brand": "РТК",
+    "address": "г. Донецк, Свободы улица, 27а",
+    "city": "Донецк",
+    "regionId": "RU-DNR",
+    "coordinates": [
+      48.035992,
+      37.8634046
+    ],
+    "distanceKm": 5,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-193399283",
+    "name": "РТК АЗС №37",
+    "brand": "РТК",
+    "address": "г. Донецк, Спартака улица",
+    "city": "Донецк",
+    "regionId": "RU-DNR",
+    "coordinates": [
+      48.0310058,
+      37.7368637
+    ],
+    "distanceKm": 5.2,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-205606345",
+    "name": "РТК АЗС №17",
+    "brand": "РТК",
+    "address": "г. Донецк, Павших Коммунаров проспект",
+    "city": "Донецк",
+    "regionId": "RU-DNR",
+    "coordinates": [
+      47.9925687,
+      37.8645459
+    ],
+    "distanceKm": 5.3,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-205912140",
+    "name": "РТК АЗС №20",
+    "brand": "РТК",
+    "address": "г. Донецк, Павших Коммунаров проспект",
+    "city": "Донецк",
+    "regionId": "RU-DNR",
+    "coordinates": [
+      47.9932113,
+      37.8716209
+    ],
+    "distanceKm": 5.7,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-194025054",
+    "name": "РТК АЗС №8",
+    "brand": "РТК",
+    "address": "г. Донецк, Манежный проспект",
+    "city": "Донецк",
+    "regionId": "RU-DNR",
+    "coordinates": [
+      48.0614128,
+      37.7473546
+    ],
+    "distanceKm": 6.5,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-193984369",
+    "name": "РТК АЗС №48",
+    "brand": "РТК",
+    "address": "г. Донецк, Завокзальная улица, 1",
+    "city": "Донецк",
+    "regionId": "RU-DNR",
+    "coordinates": [
+      48.0421596,
+      37.8805886
+    ],
+    "distanceKm": 6.5,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-205531134",
+    "name": "РТК АЗС №27",
+    "brand": "РТК",
+    "address": "г. Донецк, Куприна улица",
+    "city": "Донецк",
+    "regionId": "RU-DNR",
+    "coordinates": [
+      47.9673873,
+      37.7486194
+    ],
+    "distanceKm": 6.7,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-205595188",
+    "name": "РТК АЗС №6",
+    "brand": "РТК",
+    "address": "г. Донецк, улица Пухова",
+    "city": "Донецк",
+    "regionId": "RU-DNR",
+    "coordinates": [
+      47.9548967,
+      37.8075747
+    ],
+    "distanceKm": 6.8,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-193754179",
+    "name": "РТК АЗС №42",
+    "brand": "РТК",
+    "address": "г. Донецк, Н-20",
+    "city": "Донецк",
+    "regionId": "RU-DNR",
+    "coordinates": [
+      48.040049,
+      37.8896036
+    ],
+    "distanceKm": 7,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-194052655",
+    "name": "РТК АЗС №1",
+    "brand": "РТК",
+    "address": "г. Донецк, Крылова улица",
+    "city": "Донецк",
+    "regionId": "RU-DNR",
+    "coordinates": [
+      48.0441676,
+      37.8887917
+    ],
+    "distanceKm": 7.1,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-205767421",
+    "name": "РТК АЗС №26",
+    "brand": "РТК",
+    "address": "г. Донецк, Кирова улица",
+    "city": "Донецк",
+    "regionId": "RU-DNR",
+    "coordinates": [
+      47.9624782,
+      37.7497969
+    ],
+    "distanceKm": 7.1,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-193486418",
+    "name": "РТК АЗС №19",
+    "brand": "РТК",
+    "address": "г. Донецк, Донецкое шоссе",
+    "city": "Донецк",
+    "regionId": "RU-DNR",
+    "coordinates": [
+      48.0161829,
+      37.9008505
+    ],
+    "distanceKm": 7.3,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-193889408",
+    "name": "РТК АЗС №50",
+    "brand": "РТК",
+    "address": "г. Донецк, Крылова улица",
+    "city": "Донецк",
+    "regionId": "RU-DNR",
+    "coordinates": [
+      48.0444163,
+      37.8918162
+    ],
+    "distanceKm": 7.3,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-205532693",
+    "name": "РТК АЗС №13",
+    "brand": "РТК",
+    "address": "г. Донецк, Баумана улица",
+    "city": "Донецк",
+    "regionId": "RU-DNR",
+    "coordinates": [
+      47.9656662,
+      37.8688887
+    ],
+    "distanceKm": 7.4,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-205804268",
+    "name": "РТК АЗС №31",
+    "brand": "РТК",
+    "address": "г. Донецк, Волоколамская улица",
+    "city": "Донецк",
+    "regionId": "RU-DNR",
+    "coordinates": [
+      47.9679262,
+      37.7318055
+    ],
+    "distanceKm": 7.5,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-193472659",
+    "name": "РТК АЗС №45",
+    "brand": "РТК",
+    "address": "г. Донецк, Донецкое шоссе",
+    "city": "Донецк",
+    "regionId": "RU-DNR",
+    "coordinates": [
+      48.0213643,
+      37.9147708
+    ],
+    "distanceKm": 8.3,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-193431101",
+    "name": "РТК АЗС №36",
+    "brand": "РТК",
+    "address": "г. Донецк, Красноармейское шоссе",
+    "city": "Донецк",
+    "regionId": "RU-DNR",
+    "coordinates": [
+      48.0482404,
+      37.6979166
+    ],
+    "distanceKm": 8.6,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-193775636",
+    "name": "РТК АЗС №38",
+    "brand": "РТК",
+    "address": "г. Донецк, Антропова улица",
+    "city": "Донецк",
+    "regionId": "RU-DNR",
+    "coordinates": [
+      48.0243831,
+      37.9186239
+    ],
+    "distanceKm": 8.7,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-193833477",
+    "name": "РТК АЗС №39",
+    "brand": "РТК",
+    "address": "г. Донецк, Магистральная улица",
+    "city": "Донецк",
+    "regionId": "RU-DNR",
+    "coordinates": [
+      48.0233823,
+      37.9203662
+    ],
+    "distanceKm": 8.8,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-205979829",
+    "name": "РТК АЗС №18",
+    "brand": "РТК",
+    "address": "г. Донецк, Державная улица, 122",
+    "city": "Донецк",
+    "regionId": "RU-DNR",
+    "coordinates": [
+      47.9567452,
+      37.7177127
+    ],
+    "distanceKm": 9.1,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-205791168",
+    "name": "РТК АЗС №10",
+    "brand": "РТК",
+    "address": "г. Донецк, Петровского улица",
+    "city": "Донецк",
+    "regionId": "RU-DNR",
+    "coordinates": [
+      47.9555383,
+      37.7106356
+    ],
+    "distanceKm": 9.6,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-193929512",
+    "name": "РТК АЗС №40",
+    "brand": "РТК",
+    "address": "г. Донецк, 250-летия Донбасса проспект",
+    "city": "Донецк",
+    "regionId": "RU-DNR",
+    "coordinates": [
+      48.0325375,
+      37.9406886
+    ],
+    "distanceKm": 10.4,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-193686229",
+    "name": "РТК АЗС №47",
+    "brand": "РТК",
+    "address": "г. Донецк, Трамвайная улица",
+    "city": "Донецк",
+    "regionId": "RU-DNR",
+    "coordinates": [
+      48.0491545,
+      37.9489337
+    ],
+    "distanceKm": 11.5,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-207667155",
+    "name": "РТК АЗС №3",
+    "brand": "РТК",
+    "address": "г. Донецк, Н-20",
+    "city": "Донецк",
+    "regionId": "RU-DNR",
+    "coordinates": [
+      47.9119489,
+      37.7861835
+    ],
+    "distanceKm": 11.6,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-193834511",
+    "name": "РТК АЗС №46",
+    "brand": "РТК",
+    "address": "г. Донецк, Донецкая улица",
+    "city": "Донецк",
+    "regionId": "RU-DNR",
+    "coordinates": [
+      48.0373446,
+      37.9626225
+    ],
+    "distanceKm": 12.1,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-193493096",
+    "name": "РТК АЗС №44",
+    "brand": "РТК",
+    "address": "г. Донецк, Куйбышева улица",
+    "city": "Донецк",
+    "regionId": "RU-DNR",
+    "coordinates": [
+      48.0529392,
+      37.9607554
+    ],
+    "distanceKm": 12.4,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-205449074",
+    "name": "РТК АЗС №7",
+    "brand": "РТК",
+    "address": "г. Донецк, Кирова улица",
+    "city": "Донецк",
+    "regionId": "RU-DNR",
+    "coordinates": [
+      47.9897699,
+      37.6385918
+    ],
+    "distanceKm": 12.6,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-205444008",
+    "name": "РТК АЗС №4",
+    "brand": "РТК",
+    "address": "г. Донецк, Петровского улица",
+    "city": "Донецк",
+    "regionId": "RU-DNR",
+    "coordinates": [
+      47.9435262,
+      37.6638477
+    ],
+    "distanceKm": 13.1,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-193463894",
+    "name": "РТК АЗС №41",
+    "brand": "РТК",
+    "address": "г. Донецк, Ленина улица",
+    "city": "Донецк",
+    "regionId": "RU-DNR",
+    "coordinates": [
+      48.073078,
+      37.9613863
+    ],
+    "distanceKm": 13.4,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-193551061",
+    "name": "РТК АЗС №2",
+    "brand": "РТК",
+    "address": "г. Донецк, 250-летия Донбасса проспект",
+    "city": "Донецк",
+    "regionId": "RU-DNR",
+    "coordinates": [
+      48.0464772,
+      37.9805119
+    ],
+    "distanceKm": 13.6,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-193754754",
+    "name": "РТК АЗС №43",
+    "brand": "РТК",
+    "address": "г. Донецк, Трубицина улица",
+    "city": "Донецк",
+    "regionId": "RU-DNR",
+    "coordinates": [
+      48.0887308,
+      37.959522
+    ],
+    "distanceKm": 14.2,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-205658036",
+    "name": "РТК АЗС №14",
+    "brand": "РТК",
+    "address": "г. Мариуполь, улица Куинджи",
+    "city": "Мариуполь",
+    "regionId": "RU-DNR",
+    "coordinates": [
+      47.1041844,
+      37.5579724
+    ],
+    "distanceKm": 1.1,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-205717676",
+    "name": "РТК АЗС №38",
+    "brand": "РТК",
+    "address": "г. Мариуполь, Торговая улица",
+    "city": "Мариуполь",
+    "regionId": "RU-DNR",
+    "coordinates": [
+      47.1051419,
+      37.5643934
+    ],
+    "distanceKm": 1.5,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-205633338",
+    "name": "РТК АЗС №5",
+    "brand": "РТК",
+    "address": "г. Мариуполь, проспект Металлургов, 108",
+    "city": "Мариуполь",
+    "regionId": "RU-DNR",
+    "coordinates": [
+      47.1130739,
+      37.5569222
+    ],
+    "distanceKm": 2,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-205690854",
+    "name": "РТК АЗС №27",
+    "brand": "РТК",
+    "address": "г. Мариуполь, улица Карпинского",
+    "city": "Мариуполь",
+    "regionId": "RU-DNR",
+    "coordinates": [
+      47.1157664,
+      37.5542212
+    ],
+    "distanceKm": 2.2,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-205629176",
+    "name": "РТК АЗС №15",
+    "brand": "РТК",
+    "address": "г. Мариуполь, улица Макара Мазая",
+    "city": "Мариуполь",
+    "regionId": "RU-DNR",
+    "coordinates": [
+      47.1139046,
+      37.5670382
+    ],
+    "distanceKm": 2.4,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-205696378",
+    "name": "РТК АЗС №45",
+    "brand": "РТК",
+    "address": "г. Мариуполь, проспект Металлургов",
+    "city": "Мариуполь",
+    "regionId": "RU-DNR",
+    "coordinates": [
+      47.1159908,
+      37.5614722
+    ],
+    "distanceKm": 2.4,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-205670924",
+    "name": "РТК АЗС №32",
+    "brand": "РТК",
+    "address": "г. Мариуполь, улица Карпинского",
+    "city": "Мариуполь",
+    "regionId": "RU-DNR",
+    "coordinates": [
+      47.1182535,
+      37.5547515
+    ],
+    "distanceKm": 2.5,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-205694276",
+    "name": "РТК АЗС №24",
+    "brand": "РТК",
+    "address": "г. Мариуполь, 7-й проезд",
+    "city": "Мариуполь",
+    "regionId": "RU-DNR",
+    "coordinates": [
+      47.1158139,
+      37.5662394
+    ],
+    "distanceKm": 2.6,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-205619453",
+    "name": "РТК АЗС №19",
+    "brand": "РТК",
+    "address": "г. Мариуполь, Громовой улица, 15",
+    "city": "Мариуполь",
+    "regionId": "RU-DNR",
+    "coordinates": [
+      47.0950402,
+      37.5131041
+    ],
+    "distanceKm": 2.7,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-205653256",
+    "name": "РТК АЗС №36",
+    "brand": "РТК",
+    "address": "г. Мариуполь, улица Макара Мазая",
+    "city": "Мариуполь",
+    "regionId": "RU-DNR",
+    "coordinates": [
+      47.1174932,
+      37.56911
+    ],
+    "distanceKm": 2.8,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-205714441",
+    "name": "РТК АЗС №4",
+    "brand": "РТК",
+    "address": "г. Мариуполь, Митрополитская улица",
+    "city": "Мариуполь",
+    "regionId": "RU-DNR",
+    "coordinates": [
+      47.1084702,
+      37.508445
+    ],
+    "distanceKm": 3.4,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-205676806",
+    "name": "РТК АЗС №48",
+    "brand": "РТК",
+    "address": "г. Мариуполь, проспект Строителей",
+    "city": "Мариуполь",
+    "regionId": "RU-DNR",
+    "coordinates": [
+      47.1230763,
+      37.5267003
+    ],
+    "distanceKm": 3.5,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-205689870",
+    "name": "РТК АЗС №11",
+    "brand": "РТК",
+    "address": "г. Мариуполь, проспект Строителей",
+    "city": "Мариуполь",
+    "regionId": "RU-DNR",
+    "coordinates": [
+      47.0790261,
+      37.5090088
+    ],
+    "distanceKm": 3.6,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-205673185",
+    "name": "РТК АЗС №21",
+    "brand": "РТК",
+    "address": "г. Мариуполь, Краснофлотская улица, 147",
+    "city": "Мариуполь",
+    "regionId": "RU-DNR",
+    "coordinates": [
+      47.0957148,
+      37.5003796
+    ],
+    "distanceKm": 3.7,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-205685528",
+    "name": "РТК АЗС №34",
+    "brand": "РТК",
+    "address": "г. Мариуполь, Краснофлотская улица, 212",
+    "city": "Мариуполь",
+    "regionId": "RU-DNR",
+    "coordinates": [
+      47.0994423,
+      37.5002236
+    ],
+    "distanceKm": 3.7,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-205566614",
+    "name": "РТК АЗС №23",
+    "brand": "РТК",
+    "address": "г. Мариуполь, улица Бахчиванджи",
+    "city": "Мариуполь",
+    "regionId": "RU-DNR",
+    "coordinates": [
+      47.0930807,
+      37.4995149
+    ],
+    "distanceKm": 3.8,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-205566579",
+    "name": "РТК АЗС №37",
+    "brand": "РТК",
+    "address": "г. Мариуполь, Краснофлотская улица, 153",
+    "city": "Мариуполь",
+    "regionId": "RU-DNR",
+    "coordinates": [
+      47.0982352,
+      37.4996493
+    ],
+    "distanceKm": 3.8,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-205661872",
+    "name": "РТК АЗС №39",
+    "brand": "РТК",
+    "address": "г. Мариуполь, улица Макара Мазая",
+    "city": "Мариуполь",
+    "regionId": "RU-DNR",
+    "coordinates": [
+      47.1246327,
+      37.5759727
+    ],
+    "distanceKm": 3.8,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-205712541",
+    "name": "РТК АЗС №50",
+    "brand": "РТК",
+    "address": "г. Мариуполь, Запорожское шоссе, 60",
+    "city": "Мариуполь",
+    "regionId": "RU-DNR",
+    "coordinates": [
+      47.1172008,
+      37.5087843
+    ],
+    "distanceKm": 3.9,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-205661499",
+    "name": "РТК АЗС №6",
+    "brand": "РТК",
+    "address": "г. Мариуполь, Краснофлотская улица",
+    "city": "Мариуполь",
+    "regionId": "RU-DNR",
+    "coordinates": [
+      47.0862117,
+      37.493709
+    ],
+    "distanceKm": 4.3,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-205735246",
+    "name": "РТК АЗС №25",
+    "brand": "РТК",
+    "address": "г. Мариуполь, Тополиная улица",
+    "city": "Мариуполь",
+    "regionId": "RU-DNR",
+    "coordinates": [
+      47.1337727,
+      37.5345044
+    ],
+    "distanceKm": 4.4,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-205738571",
+    "name": "РТК АЗС №29",
+    "brand": "РТК",
+    "address": "г. Мариуполь, Тополиная улица",
+    "city": "Мариуполь",
+    "regionId": "RU-DNR",
+    "coordinates": [
+      47.1335132,
+      37.5332408
+    ],
+    "distanceKm": 4.4,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-205694896",
+    "name": "РТК АЗС №12",
+    "brand": "РТК",
+    "address": "г. Мариуполь, Краснофлотская улица",
+    "city": "Мариуполь",
+    "regionId": "RU-DNR",
+    "coordinates": [
+      47.083701,
+      37.4919632
+    ],
+    "distanceKm": 4.6,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-205647598",
+    "name": "РТК АЗС №7",
+    "brand": "РТК",
+    "address": "г. Мариуполь, Краснофлотская улица",
+    "city": "Мариуполь",
+    "regionId": "RU-DNR",
+    "coordinates": [
+      47.0794994,
+      37.4918706
+    ],
+    "distanceKm": 4.7,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-205719751",
+    "name": "РТК АЗС №20",
+    "brand": "РТК",
+    "address": "г. Мариуполь, Никопольский проспект",
+    "city": "Мариуполь",
+    "regionId": "RU-DNR",
+    "coordinates": [
+      47.1399276,
+      37.5653045
+    ],
+    "distanceKm": 5.1,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-205660921",
+    "name": "РТК АЗС №40",
+    "brand": "РТК",
+    "address": "г. Мариуполь, Литейная улица",
+    "city": "Мариуполь",
+    "regionId": "RU-DNR",
+    "coordinates": [
+      47.1376955,
+      37.5775921
+    ],
+    "distanceKm": 5.1,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-205669108",
+    "name": "РТК АЗС №8",
+    "brand": "РТК",
+    "address": "г. Мариуполь, Запорожское шоссе",
+    "city": "Мариуполь",
+    "regionId": "RU-DNR",
+    "coordinates": [
+      47.1263815,
+      37.4955598
+    ],
+    "distanceKm": 5.3,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-205672324",
+    "name": "РТК АЗС №31",
+    "brand": "РТК",
+    "address": "г. Мариуполь, Никопольский проспект",
+    "city": "Мариуполь",
+    "regionId": "RU-DNR",
+    "coordinates": [
+      47.138141,
+      37.5813244
+    ],
+    "distanceKm": 5.3,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-205712957",
+    "name": "РТК АЗС №16",
+    "brand": "РТК",
+    "address": "г. Мариуполь, Никопольский проспект",
+    "city": "Мариуполь",
+    "regionId": "RU-DNR",
+    "coordinates": [
+      47.1348347,
+      37.5988735
+    ],
+    "distanceKm": 5.7,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-205703343",
+    "name": "РТК АЗС №28",
+    "brand": "РТК",
+    "address": "г. Мариуполь, Тополиная улица",
+    "city": "Мариуполь",
+    "regionId": "RU-DNR",
+    "coordinates": [
+      47.1479782,
+      37.5490896
+    ],
+    "distanceKm": 5.8,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-205732709",
+    "name": "РТК АЗС №22",
+    "brand": "РТК",
+    "address": "г. Мариуполь, Тополиная улица",
+    "city": "Мариуполь",
+    "regionId": "RU-DNR",
+    "coordinates": [
+      47.1490512,
+      37.5495864
+    ],
+    "distanceKm": 5.9,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-205597991",
+    "name": "РТК АЗС №1",
+    "brand": "РТК",
+    "address": "г. Мариуполь, проспект Победы",
+    "city": "Мариуполь",
+    "regionId": "RU-DNR",
+    "coordinates": [
+      47.1076004,
+      37.6271513
+    ],
+    "distanceKm": 6,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-205690861",
+    "name": "РТК АЗС №30",
+    "brand": "РТК",
+    "address": "г. Мариуполь, улица Голубенко",
+    "city": "Мариуполь",
+    "regionId": "RU-DNR",
+    "coordinates": [
+      47.1133925,
+      37.6251379
+    ],
+    "distanceKm": 6.1,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-205634090",
+    "name": "РТК АЗС №10",
+    "brand": "РТК",
+    "address": "г. Мариуполь, проспект Победы",
+    "city": "Мариуполь",
+    "regionId": "RU-DNR",
+    "coordinates": [
+      47.1073473,
+      37.6301715
+    ],
+    "distanceKm": 6.2,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-205750654",
+    "name": "РТК АЗС №9",
+    "brand": "РТК",
+    "address": "г. Мариуполь, Заозёрная улица, 80",
+    "city": "Мариуполь",
+    "regionId": "RU-DNR",
+    "coordinates": [
+      47.1397685,
+      37.6126853
+    ],
+    "distanceKm": 6.8,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-212619196",
+    "name": "РТК АЗС №3",
+    "brand": "РТК",
+    "address": "г. Мариуполь, проспект 1 Мая",
+    "city": "Мариуполь",
+    "regionId": "RU-DNR",
+    "coordinates": [
+      47.1186568,
+      37.6388511
+    ],
+    "distanceKm": 7.2,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-205712092",
+    "name": "РТК АЗС №17",
+    "brand": "РТК",
+    "address": "г. Мариуполь, улица Мамина-Сибиряка",
+    "city": "Мариуполь",
+    "regionId": "RU-DNR",
+    "coordinates": [
+      47.1421155,
+      37.6187008
+    ],
+    "distanceKm": 7.3,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-205730881",
+    "name": "РТК АЗС №44",
+    "brand": "РТК",
+    "address": "г. Мариуполь, проспект 1 Мая",
+    "city": "Мариуполь",
+    "regionId": "RU-DNR",
+    "coordinates": [
+      47.1306844,
+      37.6391437
+    ],
+    "distanceKm": 7.8,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-205732400",
+    "name": "РТК АЗС №49",
+    "brand": "РТК",
+    "address": "г. Мариуполь, проспект 1 Мая, 107",
+    "city": "Мариуполь",
+    "regionId": "RU-DNR",
+    "coordinates": [
+      47.1293144,
+      37.6403144
+    ],
+    "distanceKm": 7.8,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-205712466",
+    "name": "РТК АЗС №13",
+    "brand": "РТК",
+    "address": "г. Мариуполь, проспект Карпова",
+    "city": "Мариуполь",
+    "regionId": "RU-DNR",
+    "coordinates": [
+      47.1716537,
+      37.5393411
+    ],
+    "distanceKm": 8.5,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-205652541",
+    "name": "РТК АЗС №41",
+    "brand": "РТК",
+    "address": "г. Мариуполь, проспект Карпова",
+    "city": "Мариуполь",
+    "regionId": "RU-DNR",
+    "coordinates": [
+      47.174694,
+      37.5377223
+    ],
+    "distanceKm": 8.8,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-205728534",
+    "name": "РТК АЗС №33",
+    "brand": "РТК",
+    "address": "г. Мариуполь, Таганрогская улица",
+    "city": "Мариуполь",
+    "regionId": "RU-DNR",
+    "coordinates": [
+      47.1246011,
+      37.659519
+    ],
+    "distanceKm": 8.9,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-205716461",
+    "name": "РТК АЗС №42",
+    "brand": "РТК",
+    "address": "г. Мариуполь, Таганрогская улица",
+    "city": "Мариуполь",
+    "regionId": "RU-DNR",
+    "coordinates": [
+      47.1253636,
+      37.6614941
+    ],
+    "distanceKm": 9.1,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-205712827",
+    "name": "РТК АЗС №2",
+    "brand": "РТК",
+    "address": "г. Мариуполь, Таганрогская улица",
+    "city": "Мариуполь",
+    "regionId": "RU-DNR",
+    "coordinates": [
+      47.1258566,
+      37.6629887
+    ],
+    "distanceKm": 9.2,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-205681982",
+    "name": "РТК АЗС №35",
+    "brand": "РТК",
+    "address": "г. Мариуполь, Олимпийская улица",
+    "city": "Мариуполь",
+    "regionId": "RU-DNR",
+    "coordinates": [
+      47.1091113,
+      37.6776164
+    ],
+    "distanceKm": 9.8,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-193493096",
+    "name": "РТК АЗС №41",
+    "brand": "РТК",
+    "address": "г. Макеевка, Куйбышева улица",
+    "city": "Макеевка",
+    "regionId": "RU-DNR",
+    "coordinates": [
+      48.0529392,
+      37.9607554
+    ],
+    "distanceKm": 0.3,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-193700047",
+    "name": "РТК АЗС №49",
+    "brand": "РТК",
+    "address": "г. Макеевка, Плеханова улица",
+    "city": "Макеевка",
+    "regionId": "RU-DNR",
+    "coordinates": [
+      48.0431921,
+      37.9526597
+    ],
+    "distanceKm": 1.5,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-193459643",
+    "name": "РТК АЗС №37",
+    "brand": "РТК",
+    "address": "г. Макеевка, Ленина улица",
+    "city": "Макеевка",
+    "regionId": "RU-DNR",
+    "coordinates": [
+      48.0700017,
+      37.9623228
+    ],
+    "distanceKm": 1.6,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-193551061",
+    "name": "РТК АЗС №3",
+    "brand": "РТК",
+    "address": "г. Макеевка, 250-летия Донбасса проспект",
+    "city": "Макеевка",
+    "regionId": "RU-DNR",
+    "coordinates": [
+      48.0464772,
+      37.9805119
+    ],
+    "distanceKm": 1.8,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-193531300",
+    "name": "РТК АЗС №40",
+    "brand": "РТК",
+    "address": "г. Макеевка, 250-летия Донбасса проспект",
+    "city": "Макеевка",
+    "regionId": "RU-DNR",
+    "coordinates": [
+      48.0399522,
+      37.9672047
+    ],
+    "distanceKm": 1.8,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-193918425",
+    "name": "РТК АЗС №34",
+    "brand": "РТК",
+    "address": "г. Макеевка, Генерала Данилова проспект",
+    "city": "Макеевка",
+    "regionId": "RU-DNR",
+    "coordinates": [
+      48.0465343,
+      37.9836906
+    ],
+    "distanceKm": 2,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-193742934",
+    "name": "РТК АЗС №39",
+    "brand": "РТК",
+    "address": "г. Макеевка, 250-летия Донбасса проспект",
+    "city": "Макеевка",
+    "regionId": "RU-DNR",
+    "coordinates": [
+      48.033018,
+      37.9483587
+    ],
+    "distanceKm": 2.7,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-193686488",
+    "name": "РТК АЗС №36",
+    "brand": "РТК",
+    "address": "г. Макеевка, Генерала Данилова проспект",
+    "city": "Макеевка",
+    "regionId": "RU-DNR",
+    "coordinates": [
+      48.0460105,
+      37.9954304
+    ],
+    "distanceKm": 2.8,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-193579748",
+    "name": "РТК АЗС №44",
+    "brand": "РТК",
+    "address": "г. Макеевка, Жуковского улица",
+    "city": "Макеевка",
+    "regionId": "RU-DNR",
+    "coordinates": [
+      48.0697339,
+      37.9246921
+    ],
+    "distanceKm": 3.1,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-193469810",
+    "name": "РТК АЗС №32",
+    "brand": "РТК",
+    "address": "г. Макеевка, Генерала Данилова проспект",
+    "city": "Макеевка",
+    "regionId": "RU-DNR",
+    "coordinates": [
+      48.0439095,
+      38.0168222
+    ],
+    "distanceKm": 4.3,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-193735159",
+    "name": "РТК АЗС №29",
+    "brand": "РТК",
+    "address": "г. Макеевка, Магистральная улица",
+    "city": "Макеевка",
+    "regionId": "RU-DNR",
+    "coordinates": [
+      48.021901,
+      37.9306411
+    ],
+    "distanceKm": 4.4,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-194097192",
+    "name": "РТК АЗС №42",
+    "brand": "РТК",
+    "address": "г. Макеевка, 8-го Сентября бульвар",
+    "city": "Макеевка",
+    "regionId": "RU-DNR",
+    "coordinates": [
+      48.0950207,
+      37.9576675
+    ],
+    "distanceKm": 4.4,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-193703193",
+    "name": "РТК АЗС №33",
+    "brand": "РТК",
+    "address": "г. Макеевка, Антропова улица",
+    "city": "Макеевка",
+    "regionId": "RU-DNR",
+    "coordinates": [
+      48.0374525,
+      37.9072079
+    ],
+    "distanceKm": 4.5,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-193568723",
+    "name": "РТК АЗС №50",
+    "brand": "РТК",
+    "address": "г. Макеевка, Магистральная улица",
+    "city": "Макеевка",
+    "regionId": "RU-DNR",
+    "coordinates": [
+      48.0219343,
+      37.9242297
+    ],
+    "distanceKm": 4.6,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-193833477",
+    "name": "РТК АЗС №30",
+    "brand": "РТК",
+    "address": "г. Макеевка, Магистральная улица",
+    "city": "Макеевка",
+    "regionId": "RU-DNR",
+    "coordinates": [
+      48.0233823,
+      37.9203662
+    ],
+    "distanceKm": 4.7,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-193949577",
+    "name": "РТК АЗС №38",
+    "brand": "РТК",
+    "address": "г. Макеевка, Генерала Данилова проспект",
+    "city": "Макеевка",
+    "regionId": "RU-DNR",
+    "coordinates": [
+      48.0444286,
+      38.0218127
+    ],
+    "distanceKm": 4.7,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-193592723",
+    "name": "РТК АЗС №28",
+    "brand": "РТК",
+    "address": "г. Макеевка, Антропова улица",
+    "city": "Макеевка",
+    "regionId": "RU-DNR",
+    "coordinates": [
+      48.0313938,
+      37.9025605
+    ],
+    "distanceKm": 5.1,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-193842518",
+    "name": "РТК АЗС №45",
+    "brand": "РТК",
+    "address": "г. Макеевка, Генерала Данилова проспект, 80",
+    "city": "Макеевка",
+    "regionId": "RU-DNR",
+    "coordinates": [
+      48.0450622,
+      38.0277389
+    ],
+    "distanceKm": 5.1,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-193472659",
+    "name": "РТК АЗС №46",
+    "brand": "РТК",
+    "address": "г. Макеевка, Донецкое шоссе",
+    "city": "Макеевка",
+    "regionId": "RU-DNR",
+    "coordinates": [
+      48.0213643,
+      37.9147708
+    ],
+    "distanceKm": 5.1,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-193782045",
+    "name": "РТК АЗС №48",
+    "brand": "РТК",
+    "address": "г. Макеевка, Городецкая улица",
+    "city": "Макеевка",
+    "regionId": "RU-DNR",
+    "coordinates": [
+      48.04625,
+      38.0357469
+    ],
+    "distanceKm": 5.6,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-193499856",
+    "name": "Formula АЗС №2",
+    "brand": "Formula",
+    "address": "г. Макеевка, Генерала Данилова проспект, 93",
+    "city": "Макеевка",
+    "regionId": "RU-DNR",
+    "coordinates": [
+      48.0467672,
+      38.0441052
+    ],
+    "distanceKm": 6.2,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-193486418",
+    "name": "РТК АЗС №12",
+    "brand": "РТК",
+    "address": "г. Макеевка, Донецкое шоссе",
+    "city": "Макеевка",
+    "regionId": "RU-DNR",
+    "coordinates": [
+      48.0161829,
+      37.9008505
+    ],
+    "distanceKm": 6.3,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-193471242",
+    "name": "Октан АЗС №43",
+    "brand": "Октан",
+    "address": "г. Макеевка, Н-21",
+    "city": "Макеевка",
+    "regionId": "RU-DNR",
+    "coordinates": [
+      48.0445328,
+      38.0552993
+    ],
+    "distanceKm": 7.1,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-193519040",
+    "name": "РТК АЗС №24",
+    "brand": "РТК",
+    "address": "г. Макеевка, Горностаевская улица, 21",
+    "city": "Макеевка",
+    "regionId": "RU-DNR",
+    "coordinates": [
+      48.0010566,
+      37.899071
+    ],
+    "distanceKm": 7.6,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-194043591",
+    "name": "РТК АЗС №31",
+    "brand": "РТК",
+    "address": "г. Макеевка, Репина улица",
+    "city": "Макеевка",
+    "regionId": "RU-DNR",
+    "coordinates": [
+      48.0015975,
+      38.0237429
+    ],
+    "distanceKm": 7.6,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-193569135",
+    "name": "РТК АЗС №1",
+    "brand": "РТК",
+    "address": "г. Макеевка, Макеевское шоссе",
+    "city": "Макеевка",
+    "regionId": "RU-DNR",
+    "coordinates": [
+      48.008098,
+      37.8797123
+    ],
+    "distanceKm": 8,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-205411939",
+    "name": "Лукойл АЗС №27",
+    "brand": "Лукойл",
+    "address": "г. Макеевка, Полоцкая улица",
+    "city": "Макеевка",
+    "regionId": "RU-DNR",
+    "coordinates": [
+      47.9960999,
+      37.8999458
+    ],
+    "distanceKm": 8,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-206021028",
+    "name": "РТК АЗС №14",
+    "brand": "РТК",
+    "address": "г. Макеевка, Клайпеды улица, 29",
+    "city": "Макеевка",
+    "regionId": "RU-DNR",
+    "coordinates": [
+      47.9888669,
+      37.9002516
+    ],
+    "distanceKm": 8.7,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-193427218",
+    "name": "РТК АЗС №17",
+    "brand": "РТК",
+    "address": "г. Макеевка, Красногвардейский проспект",
+    "city": "Макеевка",
+    "regionId": "RU-DNR",
+    "coordinates": [
+      48.0076968,
+      37.8662718
+    ],
+    "distanceKm": 8.8,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-193410012",
+    "name": "РТК АЗС №4",
+    "brand": "РТК",
+    "address": "г. Макеевка, Элеваторная улица, 1а",
+    "city": "Макеевка",
+    "regionId": "RU-DNR",
+    "coordinates": [
+      48.0035875,
+      37.869277
+    ],
+    "distanceKm": 8.9,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-197099490",
+    "name": "РТК АЗС №18",
+    "brand": "РТК",
+    "address": "г. Макеевка, Всеволода Вишневского улица",
+    "city": "Макеевка",
+    "regionId": "RU-DNR",
+    "coordinates": [
+      48.0170573,
+      37.8542634
+    ],
+    "distanceKm": 9,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-193484601",
+    "name": "РТК АЗС №35",
+    "brand": "РТК",
+    "address": "г. Макеевка, Кирова проспект",
+    "city": "Макеевка",
+    "regionId": "RU-DNR",
+    "coordinates": [
+      48.0826774,
+      38.075454
+    ],
+    "distanceKm": 9,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-193291568",
+    "name": "РТК АЗС №3",
+    "brand": "РТК",
+    "address": "г. Горловка, улица Клокова",
+    "city": "Горловка",
+    "regionId": "RU-DNR",
+    "coordinates": [
+      48.3038696,
+      38.044708
+    ],
+    "distanceKm": 0.6,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-193407222",
+    "name": "РТК АЗС №5",
+    "brand": "РТК",
+    "address": "г. Горловка, улица Кузнецова-Зубарева",
+    "city": "Горловка",
+    "regionId": "RU-DNR",
+    "coordinates": [
+      48.3059556,
+      38.0516545
+    ],
+    "distanceKm": 0.7,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-193433936",
+    "name": "РТК АЗС №11",
+    "brand": "РТК",
+    "address": "г. Горловка, улица Горловской Дивизии",
+    "city": "Горловка",
+    "regionId": "RU-DNR",
+    "coordinates": [
+      48.3029928,
+      38.0598122
+    ],
+    "distanceKm": 0.8,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-193524768",
+    "name": "РТК АЗС №23",
+    "brand": "РТК",
+    "address": "г. Горловка, улица Горловской Дивизии",
+    "city": "Горловка",
+    "regionId": "RU-DNR",
+    "coordinates": [
+      48.3020098,
+      38.0616492
+    ],
+    "distanceKm": 0.9,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-193354393",
+    "name": "РТК АЗС №24",
+    "brand": "РТК",
+    "address": "г. Горловка, улица Кузнецова-Зубарева",
+    "city": "Горловка",
+    "regionId": "RU-DNR",
+    "coordinates": [
+      48.3075344,
+      38.0525737
+    ],
+    "distanceKm": 0.9,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-193502549",
+    "name": "РТК АЗС №22",
+    "brand": "РТК",
+    "address": "г. Горловка, Кузнецова-Зубарева улица",
+    "city": "Горловка",
+    "regionId": "RU-DNR",
+    "coordinates": [
+      48.3192355,
+      38.0533317
+    ],
+    "distanceKm": 2.2,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-193484395",
+    "name": "РТК АЗС №17",
+    "brand": "РТК",
+    "address": "г. Горловка, улица Минина и Пожарского",
+    "city": "Горловка",
+    "regionId": "RU-DNR",
+    "coordinates": [
+      48.2896577,
+      38.020709
+    ],
+    "distanceKm": 2.5,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-191316876",
+    "name": "Лукойл АЗС №1",
+    "brand": "Лукойл",
+    "address": "г. Горловка, Горловской Дивизии улица",
+    "city": "Горловка",
+    "regionId": "RU-DNR",
+    "coordinates": [
+      48.2965021,
+      38.0883016
+    ],
+    "distanceKm": 2.9,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-193219134",
+    "name": "РТК АЗС №29",
+    "brand": "РТК",
+    "address": "г. Горловка, Горловской Дивизии улица",
+    "city": "Горловка",
+    "regionId": "RU-DNR",
+    "coordinates": [
+      48.2964555,
+      38.0883253
+    ],
+    "distanceKm": 2.9,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-193439967",
+    "name": "РТК АЗС №20",
+    "brand": "РТК",
+    "address": "г. Горловка, улица Гагарина",
+    "city": "Горловка",
+    "regionId": "RU-DNR",
+    "coordinates": [
+      48.2906192,
+      38.0120386
+    ],
+    "distanceKm": 3,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-193369619",
+    "name": "РТК АЗС №27",
+    "brand": "РТК",
+    "address": "г. Горловка, Интернациональная улица, 90А",
+    "city": "Горловка",
+    "regionId": "RU-DNR",
+    "coordinates": [
+      48.2797662,
+      38.0222187
+    ],
+    "distanceKm": 3,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-193384748",
+    "name": "РТК АЗС №25",
+    "brand": "РТК",
+    "address": "г. Горловка, улица Маршала Пересыпкина",
+    "city": "Горловка",
+    "regionId": "RU-DNR",
+    "coordinates": [
+      48.327488,
+      38.0529091
+    ],
+    "distanceKm": 3.1,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-193462070",
+    "name": "РТК АЗС №28",
+    "brand": "РТК",
+    "address": "г. Горловка, улица Маршала Пересыпкина",
+    "city": "Горловка",
+    "regionId": "RU-DNR",
+    "coordinates": [
+      48.328598,
+      38.0528202
+    ],
+    "distanceKm": 3.2,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-193407057",
+    "name": "РТК АЗС №9",
+    "brand": "РТК",
+    "address": "г. Горловка, проспект Ленина, 59",
+    "city": "Горловка",
+    "regionId": "RU-DNR",
+    "coordinates": [
+      48.310527,
+      38.0069939
+    ],
+    "distanceKm": 3.4,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-191952550",
+    "name": "РТК АЗС №2",
+    "brand": "РТК",
+    "address": "г. Горловка, улица Маршала Пересыпкина",
+    "city": "Горловка",
+    "regionId": "RU-DNR",
+    "coordinates": [
+      48.3348148,
+      38.052468
+    ],
+    "distanceKm": 3.9,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-193602820",
+    "name": "РТК АЗС №26",
+    "brand": "РТК",
+    "address": "г. Горловка, улица Маршала Пересыпкина",
+    "city": "Горловка",
+    "regionId": "RU-DNR",
+    "coordinates": [
+      48.3380777,
+      38.0535033
+    ],
+    "distanceKm": 4.2,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-193448270",
+    "name": "РТК АЗС №4",
+    "brand": "РТК",
+    "address": "г. Горловка, Маршала Пересыпкина улица",
+    "city": "Горловка",
+    "regionId": "RU-DNR",
+    "coordinates": [
+      48.3395036,
+      38.0522056
+    ],
+    "distanceKm": 4.4,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-193238300",
+    "name": "РТК АЗС №15",
+    "brand": "РТК",
+    "address": "г. Горловка, Победы проспект",
+    "city": "Горловка",
+    "regionId": "RU-DNR",
+    "coordinates": [
+      48.2975387,
+      37.979271
+    ],
+    "distanceKm": 5.2,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-193534742",
+    "name": "РТК АЗС №8",
+    "brand": "РТК",
+    "address": "г. Горловка, Артёмовское шоссе",
+    "city": "Горловка",
+    "regionId": "RU-DNR",
+    "coordinates": [
+      48.351146,
+      38.046907
+    ],
+    "distanceKm": 5.7,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-193469169",
+    "name": "РТК АЗС №16",
+    "brand": "РТК",
+    "address": "г. Горловка, Артёмовское шоссе",
+    "city": "Горловка",
+    "regionId": "RU-DNR",
+    "coordinates": [
+      48.3534068,
+      38.0425878
+    ],
+    "distanceKm": 6,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-193396271",
+    "name": "РТК АЗС №12",
+    "brand": "РТК",
+    "address": "г. Горловка, Ленина проспект",
+    "city": "Горловка",
+    "regionId": "RU-DNR",
+    "coordinates": [
+      48.3130666,
+      37.9700769
+    ],
+    "distanceKm": 6.1,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-193240671",
+    "name": "РТК АЗС №33",
+    "brand": "РТК",
+    "address": "г. Горловка, улица Маршала Жукова",
+    "city": "Горловка",
+    "regionId": "RU-DNR",
+    "coordinates": [
+      48.3133123,
+      37.9684808
+    ],
+    "distanceKm": 6.2,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-193216326",
+    "name": "РТК АЗС №6",
+    "brand": "РТК",
+    "address": "г. Горловка, Маршала Жукова улица",
+    "city": "Горловка",
+    "regionId": "RU-DNR",
+    "coordinates": [
+      48.3201889,
+      37.9655231
+    ],
+    "distanceKm": 6.6,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-191488347",
+    "name": "РТК АЗС №13",
+    "brand": "РТК",
+    "address": "г. Горловка, Гольмовская улица",
+    "city": "Горловка",
+    "regionId": "RU-DNR",
+    "coordinates": [
+      48.3589446,
+      38.056417
+    ],
+    "distanceKm": 6.6,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-192155892",
+    "name": "РТК АЗС №31",
+    "brand": "РТК",
+    "address": "г. Горловка, Магистральная улица",
+    "city": "Горловка",
+    "regionId": "RU-DNR",
+    "coordinates": [
+      48.2801829,
+      38.1345296
+    ],
+    "distanceKm": 6.6,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-191310739",
+    "name": "РТК АЗС №21",
+    "brand": "РТК",
+    "address": "г. Горловка, улица Ивана Сусанина",
+    "city": "Горловка",
+    "regionId": "RU-DNR",
+    "coordinates": [
+      48.3135472,
+      38.1432714
+    ],
+    "distanceKm": 7.1,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-193194722",
+    "name": "РТК АЗС №7",
+    "brand": "РТК",
+    "address": "г. Горловка, Терриконная улица",
+    "city": "Горловка",
+    "regionId": "RU-DNR",
+    "coordinates": [
+      48.3412661,
+      37.9711143
+    ],
+    "distanceKm": 7.4,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-193231634",
+    "name": "РТК АЗС №10",
+    "brand": "РТК",
+    "address": "г. Горловка, улица Болотникова",
+    "city": "Горловка",
+    "regionId": "RU-DNR",
+    "coordinates": [
+      48.3303802,
+      37.9611517
+    ],
+    "distanceKm": 7.4,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-191318990",
+    "name": "РТК АЗС №19",
+    "brand": "РТК",
+    "address": "г. Горловка, улица Болотникова",
+    "city": "Горловка",
+    "regionId": "RU-DNR",
+    "coordinates": [
+      48.3331884,
+      37.9639924
+    ],
+    "distanceKm": 7.4,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-192822752",
+    "name": "РТК АЗС №9",
+    "brand": "РТК",
+    "address": "г. Енакиево, улица Блюхера",
+    "city": "Енакиево",
+    "regionId": "RU-DNR",
+    "coordinates": [
+      48.2186001,
+      38.2018106
+    ],
+    "distanceKm": 0.3,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-192823961",
+    "name": "РТК АЗС №2",
+    "brand": "РТК",
+    "address": "г. Енакиево, проспект Металлургов",
+    "city": "Енакиево",
+    "regionId": "RU-DNR",
+    "coordinates": [
+      48.2164799,
+      38.1897449
+    ],
+    "distanceKm": 0.8,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-192858680",
+    "name": "РТК АЗС №8",
+    "brand": "РТК",
+    "address": "г. Енакиево, улица Крупской, 11",
+    "city": "Енакиево",
+    "regionId": "RU-DNR",
+    "coordinates": [
+      48.214552,
+      38.2104344
+    ],
+    "distanceKm": 0.8,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-193139073",
+    "name": "РТК АЗС №3",
+    "brand": "РТК",
+    "address": "г. Енакиево, Кронштадтская улица",
+    "city": "Енакиево",
+    "regionId": "RU-DNR",
+    "coordinates": [
+      48.2303026,
+      38.2070784
+    ],
+    "distanceKm": 1.6,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-193201543",
+    "name": "РТК АЗС №1",
+    "brand": "РТК",
+    "address": "г. Енакиево, Черкасская улица",
+    "city": "Енакиево",
+    "regionId": "RU-DNR",
+    "coordinates": [
+      48.2132939,
+      38.1772383
+    ],
+    "distanceKm": 1.7,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-193056353",
+    "name": "РТК АЗС №6",
+    "brand": "РТК",
+    "address": "г. Енакиево, Кронштадтская улица, 1/2",
+    "city": "Енакиево",
+    "regionId": "RU-DNR",
+    "coordinates": [
+      48.2303034,
+      38.2108399
+    ],
+    "distanceKm": 1.7,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-192820962",
+    "name": "РТК АЗС №15",
+    "brand": "РТК",
+    "address": "г. Енакиево, улица Красные Зори",
+    "city": "Енакиево",
+    "regionId": "RU-DNR",
+    "coordinates": [
+      48.2100937,
+      38.2405382
+    ],
+    "distanceKm": 3.1,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-193489588",
+    "name": "РТК АЗС №7",
+    "brand": "РТК",
+    "address": "г. Енакиево, Ревкомовская улица, 123",
+    "city": "Енакиево",
+    "regionId": "RU-DNR",
+    "coordinates": [
+      48.1932386,
+      38.2379307
+    ],
+    "distanceKm": 3.8,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-193393205",
+    "name": "РТК АЗС №16",
+    "brand": "РТК",
+    "address": "г. Енакиево, М-30",
+    "city": "Енакиево",
+    "regionId": "RU-DNR",
+    "coordinates": [
+      48.2418645,
+      38.1602323
+    ],
+    "distanceKm": 4.1,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-192856448",
+    "name": "РТК АЗС №4",
+    "brand": "РТК",
+    "address": "г. Енакиево, Чубаря улица, 194",
+    "city": "Енакиево",
+    "regionId": "RU-DNR",
+    "coordinates": [
+      48.2539014,
+      38.1875768
+    ],
+    "distanceKm": 4.2,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-193180434",
+    "name": "РТК АЗС №13",
+    "brand": "РТК",
+    "address": "г. Енакиево, улица Федоренко",
+    "city": "Енакиево",
+    "regionId": "RU-DNR",
+    "coordinates": [
+      48.2532489,
+      38.2184898
+    ],
+    "distanceKm": 4.3,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-192854611",
+    "name": "РТК АЗС №5",
+    "brand": "РТК",
+    "address": "г. Енакиево, Чубаря улица, 181",
+    "city": "Енакиево",
+    "regionId": "RU-DNR",
+    "coordinates": [
+      48.2554355,
+      38.1848478
+    ],
+    "distanceKm": 4.5,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-192857160",
+    "name": "РТК АЗС №11",
+    "brand": "РТК",
+    "address": "г. Енакиево, Луганское шоссе",
+    "city": "Енакиево",
+    "regionId": "RU-DNR",
+    "coordinates": [
+      48.257446,
+      38.2192605
+    ],
+    "distanceKm": 4.7,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-193670998",
+    "name": "РТК АЗС №12",
+    "brand": "РТК",
+    "address": "г. Енакиево, М-30",
+    "city": "Енакиево",
+    "regionId": "RU-DNR",
+    "coordinates": [
+      48.2608303,
+      38.1826553
+    ],
+    "distanceKm": 5.1,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-193503185",
+    "name": "РТК АЗС №10",
+    "brand": "РТК",
+    "address": "г. Енакиево, М-30",
+    "city": "Енакиево",
+    "regionId": "RU-DNR",
+    "coordinates": [
+      48.2636821,
+      38.1836643
+    ],
+    "distanceKm": 5.4,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  }
+]

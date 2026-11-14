@@ -1,0 +1,146 @@
+[
+  {
+    "id": "nom-272128709",
+    "name": "Колыманефтепродукт АЗС №5",
+    "brand": "Колыманефтепродукт",
+    "address": "г. Магадан, улица Набережная реки Магаданки",
+    "city": "Магадан",
+    "regionId": "RU-MAG",
+    "coordinates": [
+      59.5669374,
+      150.8151222
+    ],
+    "distanceKm": 0.9,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-272952343",
+    "name": "Колыманефтепродукт АЗС №8",
+    "brand": "Колыманефтепродукт",
+    "address": "г. Магадан, Колымское шоссе",
+    "city": "Магадан",
+    "regionId": "RU-MAG",
+    "coordinates": [
+      59.5711498,
+      150.8127331
+    ],
+    "distanceKm": 0.9,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-272590283",
+    "name": "Колыманефтепродукт АЗС №4",
+    "brand": "Колыманефтепродукт",
+    "address": "г. Магадан, Пролетарская улица",
+    "city": "Магадан",
+    "regionId": "RU-MAG",
+    "coordinates": [
+      59.563511,
+      150.8163972
+    ],
+    "distanceKm": 1,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-272705689",
+    "name": "Колыманефтепродукт АЗС №6",
+    "brand": "Колыманефтепродукт",
+    "address": "г. Магадан, Колымское шоссе",
+    "city": "Магадан",
+    "regionId": "RU-MAG",
+    "coordinates": [
+      59.5729581,
+      150.8148264
+    ],
+    "distanceKm": 1.1,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-270041549",
+    "name": "Колыманефтепродукт АЗС №7",
+    "brand": "Колыманефтепродукт",
+    "address": "г. Магадан, Сибирская улица",
+    "city": "Магадан",
+    "regionId": "RU-MAG",
+    "coordinates": [
+      59.582471,
+      150.7950787
+    ],
+    "distanceKm": 1.8,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-272905974",
+    "name": "ЕКА АЗС №3",
+    "brand": "ЕКА",
+    "address": "г. Магадан, Марчеканское шоссе",
+    "city": "Магадан",
+    "regionId": "RU-MAG",
+    "coordinates": [
+      59.5467334,
+      150.7938334
+    ],
+    "distanceKm": 2.2,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-272893844",
+    "name": "Колыманефтепродукт АЗС №1",
+    "brand": "Колыманефтепродукт",
+    "address": "г. Магадан, Объездное шоссе",
+    "city": "Магадан",
+    "regionId": "RU-MAG",
+    "coordinates": [
+      59.5783611,
+      150.8380139
+    ],
+    "distanceKm": 2.5,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-272828436",
+    "name": "Колыманефтепродукт АЗС №2",
+    "brand": "Колыманефтепродукт",
+    "address": "г. Магадан, Объездное шоссе",
+    "city": "Магадан",
+    "regionId": "RU-MAG",
+    "coordinates": [
+      59.5556198,
+      150.8418871
+    ],
+    "distanceKm": 2.7,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-271675661",
+    "name": "Колыманефтепродукт АЗС №1",
+    "brand": "Колыманефтепродукт",
+    "address": "г. Сусуман, Колыма",
+    "city": "Сусуман",
+    "regionId": "RU-MAG",
+    "coordinates": [
+      62.7747011,
+      148.09889
+    ],
+    "distanceKm": 2.8,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  }
+]

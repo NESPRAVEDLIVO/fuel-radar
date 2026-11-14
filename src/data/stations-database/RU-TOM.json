@@ -1,0 +1,1202 @@
+[
+  {
+    "id": "nom-216921182",
+    "name": "Газпромнефть АЗС №29",
+    "brand": "Газпромнефть",
+    "address": "г. Томск, Красноармейская улица, 1",
+    "city": "Томск",
+    "regionId": "RU-TOM",
+    "coordinates": [
+      56.4830221,
+      84.965548
+    ],
+    "distanceKm": 1,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-216973417",
+    "name": "Газпромнефть АЗС №16",
+    "brand": "Газпромнефть",
+    "address": "г. Томск, Сибирская улица",
+    "city": "Томск",
+    "regionId": "RU-TOM",
+    "coordinates": [
+      56.4824407,
+      84.9668303
+    ],
+    "distanceKm": 1.1,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-217079890",
+    "name": "Газпромнефть АЗС №28",
+    "brand": "Газпромнефть",
+    "address": "г. Томск, улица Яковлева, 50",
+    "city": "Томск",
+    "regionId": "RU-TOM",
+    "coordinates": [
+      56.4904512,
+      84.970474
+    ],
+    "distanceKm": 1.1,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-216636438",
+    "name": "Роснефть АЗС №18",
+    "brand": "Роснефть",
+    "address": "г. Томск, Комсомольский проспект, 11",
+    "city": "Томск",
+    "regionId": "RU-TOM",
+    "coordinates": [
+      56.4946278,
+      84.9817149
+    ],
+    "distanceKm": 1.9,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-216968713",
+    "name": "Газпромнефть АЗС №27",
+    "brand": "Газпромнефть",
+    "address": "г. Томск, АЗС №27",
+    "city": "Томск",
+    "regionId": "RU-TOM",
+    "coordinates": [
+      56.4834197,
+      84.9823794
+    ],
+    "distanceKm": 1.9,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-217087660",
+    "name": "Газпромнефть АЗС №17",
+    "brand": "Газпромнефть",
+    "address": "г. Томск, улица Герцена, 61А",
+    "city": "Томск",
+    "regionId": "RU-TOM",
+    "coordinates": [
+      56.4735058,
+      84.9862557
+    ],
+    "distanceKm": 2.7,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-217317155",
+    "name": "Газпромнефть АЗС №43",
+    "brand": "Газпромнефть",
+    "address": "г. Томск, проспект Ленина",
+    "city": "Томск",
+    "regionId": "RU-TOM",
+    "coordinates": [
+      56.5126857,
+      84.941116
+    ],
+    "distanceKm": 2.8,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-217038615",
+    "name": "Газпромнефть АЗС №31",
+    "brand": "Газпромнефть",
+    "address": "г. Томск, улица Шевченко, 34А",
+    "city": "Томск",
+    "regionId": "RU-TOM",
+    "coordinates": [
+      56.4723301,
+      84.9924307
+    ],
+    "distanceKm": 3.1,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-217161338",
+    "name": "Газпромнефть АЗС №32",
+    "brand": "Газпромнефть",
+    "address": "г. Томск, Транспортная улица, 23",
+    "city": "Томск",
+    "regionId": "RU-TOM",
+    "coordinates": [
+      56.5062836,
+      84.9957977
+    ],
+    "distanceKm": 3.3,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-217061413",
+    "name": "Роснефть АЗС №7",
+    "brand": "Роснефть",
+    "address": "г. Томск, улица Елизаровых, 58",
+    "city": "Томск",
+    "regionId": "RU-TOM",
+    "coordinates": [
+      56.4671981,
+      84.9975517
+    ],
+    "distanceKm": 3.7,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-217297226",
+    "name": "Газпромнефть АЗС №35",
+    "brand": "Газпромнефть",
+    "address": "г. Томск, Московский тракт",
+    "city": "Томск",
+    "regionId": "RU-TOM",
+    "coordinates": [
+      56.4558009,
+      84.9381612
+    ],
+    "distanceKm": 3.7,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-217143148",
+    "name": "Газпромнефть АЗС №40",
+    "brand": "Газпромнефть",
+    "address": "г. Томск, Шегарский тракт, 12",
+    "city": "Томск",
+    "regionId": "RU-TOM",
+    "coordinates": [
+      56.4619902,
+      84.9130714
+    ],
+    "distanceKm": 3.8,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-216889211",
+    "name": "Татнефть АЗС №41",
+    "brand": "Татнефть",
+    "address": "г. Томск, Шегарский тракт",
+    "city": "Томск",
+    "regionId": "RU-TOM",
+    "coordinates": [
+      56.4622751,
+      84.9136402
+    ],
+    "distanceKm": 3.8,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-217069525",
+    "name": "Газпромнефть АЗС №8",
+    "brand": "Газпромнефть",
+    "address": "г. Томск, проспект Мира, 68",
+    "city": "Томск",
+    "regionId": "RU-TOM",
+    "coordinates": [
+      56.5230887,
+      84.9781007
+    ],
+    "distanceKm": 4.1,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-217235317",
+    "name": "Газпромнефть АЗС №5",
+    "brand": "Газпромнефть",
+    "address": "г. Томск, Предвокзальная улица, 51",
+    "city": "Томск",
+    "regionId": "RU-TOM",
+    "coordinates": [
+      56.4541312,
+      84.9798934
+    ],
+    "distanceKm": 4.2,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-217320394",
+    "name": "Роснефть АЗС №38",
+    "brand": "Роснефть",
+    "address": "г. Томск, проспект Ленина",
+    "city": "Томск",
+    "regionId": "RU-TOM",
+    "coordinates": [
+      56.5255902,
+      84.9355189
+    ],
+    "distanceKm": 4.2,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-217243865",
+    "name": "Газпромнефть АЗС №13",
+    "brand": "Газпромнефть",
+    "address": "г. Томск, улица Елизаровых",
+    "city": "Томск",
+    "regionId": "RU-TOM",
+    "coordinates": [
+      56.4749377,
+      85.0171262
+    ],
+    "distanceKm": 4.3,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-216941821",
+    "name": "Роснефть АЗС №42",
+    "brand": "Роснефть",
+    "address": "г. Томск, Шегарский тракт",
+    "city": "Томск",
+    "regionId": "RU-TOM",
+    "coordinates": [
+      56.4535647,
+      84.9206647
+    ],
+    "distanceKm": 4.4,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-217039837",
+    "name": "Газпромнефть АЗС №6",
+    "brand": "Газпромнефть",
+    "address": "г. Томск, проспект Мира, 47",
+    "city": "Томск",
+    "regionId": "RU-TOM",
+    "coordinates": [
+      56.5271903,
+      84.9804158
+    ],
+    "distanceKm": 4.6,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-216879306",
+    "name": "Газпромнефть АЗС №12",
+    "brand": "Газпромнефть",
+    "address": "г. Томск, улица Смирнова, 43",
+    "city": "Томск",
+    "regionId": "RU-TOM",
+    "coordinates": [
+      56.5315878,
+      84.9702555
+    ],
+    "distanceKm": 4.9,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-217070440",
+    "name": "Газпромнефть АЗС №39",
+    "brand": "Газпромнефть",
+    "address": "г. Томск, Московский тракт",
+    "city": "Томск",
+    "regionId": "RU-TOM",
+    "coordinates": [
+      56.4457481,
+      84.9246479
+    ],
+    "distanceKm": 5.1,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-217207834",
+    "name": "Роснефть АЗС №11",
+    "brand": "Роснефть",
+    "address": "г. Томск, Осенняя улица, 1",
+    "city": "Томск",
+    "regionId": "RU-TOM",
+    "coordinates": [
+      56.4840415,
+      85.0371116
+    ],
+    "distanceKm": 5.2,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-216977330",
+    "name": "Газпромнефть АЗС №19",
+    "brand": "Газпромнефть",
+    "address": "г. Томск, Осенняя улица",
+    "city": "Томск",
+    "regionId": "RU-TOM",
+    "coordinates": [
+      56.4860447,
+      85.0379952
+    ],
+    "distanceKm": 5.3,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-217255597",
+    "name": "Роснефть АЗС №44",
+    "brand": "Роснефть",
+    "address": "г. Томск, Иркутский тракт, 75",
+    "city": "Томск",
+    "regionId": "RU-TOM",
+    "coordinates": [
+      56.5086105,
+      85.0309643
+    ],
+    "distanceKm": 5.3,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-216918961",
+    "name": "Лукойл АЗС №36",
+    "brand": "Лукойл",
+    "address": "г. Томск, улица Мичурина, 47Б",
+    "city": "Томск",
+    "regionId": "RU-TOM",
+    "coordinates": [
+      56.5179291,
+      85.0243759
+    ],
+    "distanceKm": 5.5,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-217174370",
+    "name": "Лукойл АЗС №20",
+    "brand": "Лукойл",
+    "address": "г. Томск, улица Бирюкова, 12А",
+    "city": "Томск",
+    "regionId": "RU-TOM",
+    "coordinates": [
+      56.5047989,
+      85.0388641
+    ],
+    "distanceKm": 5.6,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-217060322",
+    "name": "Газпромнефть АЗС №2",
+    "brand": "Газпромнефть",
+    "address": "г. Томск, Коларовский тракт",
+    "city": "Томск",
+    "regionId": "RU-TOM",
+    "coordinates": [
+      56.4423776,
+      84.9904735
+    ],
+    "distanceKm": 5.7,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-217092567",
+    "name": "Лукойл АЗС №14",
+    "brand": "Лукойл",
+    "address": "г. Томск, улица Богдана Хмельницкого",
+    "city": "Томск",
+    "regionId": "RU-TOM",
+    "coordinates": [
+      56.4538864,
+      85.0196679
+    ],
+    "distanceKm": 5.7,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-217123244",
+    "name": "Роснефть АЗС №25",
+    "brand": "Роснефть",
+    "address": "г. Томск, Парковая улица, 32",
+    "city": "Томск",
+    "regionId": "RU-TOM",
+    "coordinates": [
+      56.5221512,
+      85.0301396
+    ],
+    "distanceKm": 6.1,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-217122966",
+    "name": "Газпромнефть АЗС №15",
+    "brand": "Газпромнефть",
+    "address": "г. Томск, Степановская улица, 48Бс1",
+    "city": "Томск",
+    "regionId": "RU-TOM",
+    "coordinates": [
+      56.4490488,
+      85.0250808
+    ],
+    "distanceKm": 6.3,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-217119462",
+    "name": "Газпромнефть АЗС №10",
+    "brand": "Газпромнефть",
+    "address": "г. Томск, АЗС №10",
+    "city": "Томск",
+    "regionId": "RU-TOM",
+    "coordinates": [
+      56.4988215,
+      84.8459927
+    ],
+    "distanceKm": 6.6,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-217340676",
+    "name": "Газпромнефть АЗС №21",
+    "brand": "Газпромнефть",
+    "address": "г. Томск, Иркутский тракт, 101А",
+    "city": "Томск",
+    "regionId": "RU-TOM",
+    "coordinates": [
+      56.5140714,
+      85.0510378
+    ],
+    "distanceKm": 6.7,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-217258261",
+    "name": "Лукойл АЗС №33",
+    "brand": "Лукойл",
+    "address": "г. Томск, улица Ивана Черных, 64",
+    "city": "Томск",
+    "regionId": "RU-TOM",
+    "coordinates": [
+      56.5198122,
+      85.0502635
+    ],
+    "distanceKm": 6.9,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-217148837",
+    "name": "Газпромнефть АЗС №3",
+    "brand": "Газпромнефть",
+    "address": "г. Томск, Богашёвский тракт, 34",
+    "city": "Томск",
+    "regionId": "RU-TOM",
+    "coordinates": [
+      56.4298275,
+      85.0035291
+    ],
+    "distanceKm": 7.3,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-217198331",
+    "name": "Роснефть АЗС №45",
+    "brand": "Роснефть",
+    "address": "г. Томск, Нефтехимовская трасса",
+    "city": "Томск",
+    "regionId": "RU-TOM",
+    "coordinates": [
+      56.5308747,
+      85.0438564
+    ],
+    "distanceKm": 7.3,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-217038167",
+    "name": "Газпромнефть АЗС №4",
+    "brand": "Газпромнефть",
+    "address": "г. Томск, Иркутский тракт, 167",
+    "city": "Томск",
+    "regionId": "RU-TOM",
+    "coordinates": [
+      56.5174927,
+      85.0632337
+    ],
+    "distanceKm": 7.5,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-216985331",
+    "name": "Лукойл АЗС №47",
+    "brand": "Лукойл",
+    "address": "г. Томск, улица Высоцкого, 1А",
+    "city": "Томск",
+    "regionId": "RU-TOM",
+    "coordinates": [
+      56.5171871,
+      85.0636518
+    ],
+    "distanceKm": 7.5,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-216987742",
+    "name": "Газпромнефть АЗС №1",
+    "brand": "Газпромнефть",
+    "address": "г. Томск, Чекистский тракт",
+    "city": "Томск",
+    "regionId": "RU-TOM",
+    "coordinates": [
+      56.5567049,
+      84.9699281
+    ],
+    "distanceKm": 7.6,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-217143027",
+    "name": "Газпромнефть АЗС №22",
+    "brand": "Газпромнефть",
+    "address": "г. Томск, улица Высоцкого",
+    "city": "Томск",
+    "regionId": "RU-TOM",
+    "coordinates": [
+      56.5177998,
+      85.08456
+    ],
+    "distanceKm": 8.7,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-217115531",
+    "name": "Лукойл АЗС №30",
+    "brand": "Лукойл",
+    "address": "г. Томск, улица Высоцкого",
+    "city": "Томск",
+    "regionId": "RU-TOM",
+    "coordinates": [
+      56.5192037,
+      85.0852039
+    ],
+    "distanceKm": 8.8,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-217126747",
+    "name": "Газпромнефть АЗС №23",
+    "brand": "Газпромнефть",
+    "address": "г. Томск, Шегарский тракт",
+    "city": "Томск",
+    "regionId": "RU-TOM",
+    "coordinates": [
+      56.5094848,
+      84.8082623
+    ],
+    "distanceKm": 9.1,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-217091790",
+    "name": "Роснефть АЗС №46",
+    "brand": "Роснефть",
+    "address": "г. Томск, Астраханская улица",
+    "city": "Томск",
+    "regionId": "RU-TOM",
+    "coordinates": [
+      56.4172368,
+      85.024428
+    ],
+    "distanceKm": 9.1,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-217090020",
+    "name": "Газпромнефть АЗС №24",
+    "brand": "Газпромнефть",
+    "address": "г. Томск, Объездная дорога г. Томска",
+    "city": "Томск",
+    "regionId": "RU-TOM",
+    "coordinates": [
+      56.5222702,
+      84.8108694
+    ],
+    "distanceKm": 9.4,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-217065653",
+    "name": "Газпромнефть АЗС №37",
+    "brand": "Газпромнефть",
+    "address": "г. Томск, Северный объезд Томска",
+    "city": "Томск",
+    "regionId": "RU-TOM",
+    "coordinates": [
+      56.5677763,
+      84.8865231
+    ],
+    "distanceKm": 9.7,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-217113180",
+    "name": "ННК АЗС №26",
+    "brand": "ННК",
+    "address": "г. Томск, Кузовлевский тракт",
+    "city": "Томск",
+    "regionId": "RU-TOM",
+    "coordinates": [
+      56.5733088,
+      85.0119597
+    ],
+    "distanceKm": 10.1,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-217164442",
+    "name": "Газпромнефть АЗС №49",
+    "brand": "Газпромнефть",
+    "address": "г. Томск, Шегарский тракт, 21",
+    "city": "Томск",
+    "regionId": "RU-TOM",
+    "coordinates": [
+      56.5102156,
+      84.7883167
+    ],
+    "distanceKm": 10.3,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-217130350",
+    "name": "Роснефть АЗС №9",
+    "brand": "Роснефть",
+    "address": "г. Томск, Кольцо",
+    "city": "Томск",
+    "regionId": "RU-TOM",
+    "coordinates": [
+      56.5835899,
+      84.9297999
+    ],
+    "distanceKm": 10.7,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-216946712",
+    "name": "Газпромнефть АЗС №34",
+    "brand": "Газпромнефть",
+    "address": "г. Томск, Лесная улица, 1Б",
+    "city": "Томск",
+    "regionId": "RU-TOM",
+    "coordinates": [
+      56.6103949,
+      84.8454446
+    ],
+    "distanceKm": 15,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-217242675",
+    "name": "Газпромнефть АЗС №48",
+    "brand": "Газпромнефть",
+    "address": "г. Томск, Первомайская улица",
+    "city": "Томск",
+    "regionId": "RU-TOM",
+    "coordinates": [
+      56.6262931,
+      84.845759
+    ],
+    "distanceKm": 16.6,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-217204217",
+    "name": "Газпромнефть АЗС №50",
+    "brand": "Газпромнефть",
+    "address": "г. Томск, Первомайская улица",
+    "city": "Томск",
+    "regionId": "RU-TOM",
+    "coordinates": [
+      56.6305135,
+      84.8449364
+    ],
+    "distanceKm": 17.1,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-216946712",
+    "name": "Газпромнефть АЗС №10",
+    "brand": "Газпромнефть",
+    "address": "г. Северск, Лесная улица, 1Б",
+    "city": "Северск",
+    "regionId": "RU-TOM",
+    "coordinates": [
+      56.6103949,
+      84.8454446
+    ],
+    "distanceKm": 1.2,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-217269577",
+    "name": "Газпромнефть АЗС №7",
+    "brand": "Газпромнефть",
+    "address": "г. Северск, Советская улица",
+    "city": "Северск",
+    "regionId": "RU-TOM",
+    "coordinates": [
+      56.6088931,
+      84.8891897
+    ],
+    "distanceKm": 2.6,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-217242675",
+    "name": "Газпромнефть АЗС №14",
+    "brand": "Газпромнефть",
+    "address": "г. Северск, Первомайская улица",
+    "city": "Северск",
+    "regionId": "RU-TOM",
+    "coordinates": [
+      56.6262931,
+      84.845759
+    ],
+    "distanceKm": 2.9,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-217103060",
+    "name": "Газпромнефть АЗС №6",
+    "brand": "Газпромнефть",
+    "address": "г. Северск, улица Северная автодорога",
+    "city": "Северск",
+    "regionId": "RU-TOM",
+    "coordinates": [
+      56.6071058,
+      84.896519
+    ],
+    "distanceKm": 3,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-216818071",
+    "name": "Газпромнефть АЗС №4",
+    "brand": "Газпромнефть",
+    "address": "г. Северск, Автодорога № 12",
+    "city": "Северск",
+    "regionId": "RU-TOM",
+    "coordinates": [
+      56.6124431,
+      84.8962123
+    ],
+    "distanceKm": 3.1,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-217204217",
+    "name": "Газпромнефть АЗС №15",
+    "brand": "Газпромнефть",
+    "address": "г. Северск, Первомайская улица",
+    "city": "Северск",
+    "regionId": "RU-TOM",
+    "coordinates": [
+      56.6305135,
+      84.8449364
+    ],
+    "distanceKm": 3.4,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-217065653",
+    "name": "Газпромнефть АЗС №5",
+    "brand": "Газпромнефть",
+    "address": "г. Северск, Северный объезд Томска",
+    "city": "Северск",
+    "regionId": "RU-TOM",
+    "coordinates": [
+      56.5677763,
+      84.8865231
+    ],
+    "distanceKm": 4.2,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-217259766",
+    "name": "Газпромнефть АЗС №8",
+    "brand": "Газпромнефть",
+    "address": "г. Северск, Северная улица",
+    "city": "Северск",
+    "regionId": "RU-TOM",
+    "coordinates": [
+      56.59396,
+      84.9269589
+    ],
+    "distanceKm": 4.8,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-217130350",
+    "name": "Роснефть АЗС №3",
+    "brand": "Роснефть",
+    "address": "г. Северск, Кольцо",
+    "city": "Северск",
+    "regionId": "RU-TOM",
+    "coordinates": [
+      56.5835899,
+      84.9297999
+    ],
+    "distanceKm": 5.2,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-216778581",
+    "name": "Роснефть АЗС №9",
+    "brand": "Роснефть",
+    "address": "г. Северск, Подъездная дорога к подкачиваемой станции",
+    "city": "Северск",
+    "regionId": "RU-TOM",
+    "coordinates": [
+      56.5960816,
+      84.9358398
+    ],
+    "distanceKm": 5.3,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-217295667",
+    "name": "Газпромнефть АЗС №13",
+    "brand": "Газпромнефть",
+    "address": "г. Северск, улица Славского",
+    "city": "Северск",
+    "regionId": "RU-TOM",
+    "coordinates": [
+      56.5736613,
+      84.9558347
+    ],
+    "distanceKm": 7.1,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-215108956",
+    "name": "Роснефть АЗС №5",
+    "brand": "Роснефть",
+    "address": "г. Стрежевой, Коммунальная улица",
+    "city": "Стрежевой",
+    "regionId": "RU-TOM",
+    "coordinates": [
+      60.7350166,
+      77.5923338
+    ],
+    "distanceKm": 0.5,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-215110599",
+    "name": "Газпромнефть АЗС №2",
+    "brand": "Газпромнефть",
+    "address": "г. Стрежевой, Коммунальная улица",
+    "city": "Стрежевой",
+    "regionId": "RU-TOM",
+    "coordinates": [
+      60.7291751,
+      77.5778047
+    ],
+    "distanceKm": 0.6,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-218270109",
+    "name": "Газпромнефть АЗС №3",
+    "brand": "Газпромнефть",
+    "address": "г. Стрежевой, улица Ермакова, 5",
+    "city": "Стрежевой",
+    "regionId": "RU-TOM",
+    "coordinates": [
+      60.7245097,
+      77.5915444
+    ],
+    "distanceKm": 1.1,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-215117819",
+    "name": "Газпромнефть АЗС №1",
+    "brand": "Газпромнефть",
+    "address": "г. Стрежевой, Транспортная улица",
+    "city": "Стрежевой",
+    "regionId": "RU-TOM",
+    "coordinates": [
+      60.7369859,
+      77.561095
+    ],
+    "distanceKm": 1.3,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-216009454",
+    "name": "Роснефть АЗС №4",
+    "brand": "Роснефть",
+    "address": "г. Стрежевой, Транспортная улица",
+    "city": "Стрежевой",
+    "regionId": "RU-TOM",
+    "coordinates": [
+      60.7345303,
+      77.5496396
+    ],
+    "distanceKm": 1.8,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-215264356",
+    "name": "Газпромнефть АЗС №1",
+    "brand": "Газпромнефть",
+    "address": "г. Асино, улица Ленина, 89А",
+    "city": "Асино",
+    "regionId": "RU-TOM",
+    "coordinates": [
+      57.0042968,
+      86.118197
+    ],
+    "distanceKm": 2,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-429680222",
+    "name": "Газпромнефть АЗС №2",
+    "brand": "Газпромнефть",
+    "address": "г. Асино, 9 Мая улица, 76",
+    "city": "Асино",
+    "regionId": "RU-TOM",
+    "coordinates": [
+      56.9808575,
+      86.1701101
+    ],
+    "distanceKm": 2.5,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-215276070",
+    "name": "Роснефть АЗС №3",
+    "brand": "Роснефть",
+    "address": "г. Асино, улица Ленина, 160",
+    "city": "Асино",
+    "regionId": "RU-TOM",
+    "coordinates": [
+      57.0092087,
+      86.1069088
+    ],
+    "distanceKm": 2.8,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-215262801",
+    "name": "Газпромнефть АЗС №4",
+    "brand": "Газпромнефть",
+    "address": "г. Асино, улица 370-й Стрелковой Дивизии",
+    "city": "Асино",
+    "regionId": "RU-TOM",
+    "coordinates": [
+      56.9750307,
+      86.1484136
+    ],
+    "distanceKm": 2.8,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-216967984",
+    "name": "Роснефть АЗС №5",
+    "brand": "Роснефть",
+    "address": "г. Асино, улица Мясокомбинат, 160",
+    "city": "Асино",
+    "regionId": "RU-TOM",
+    "coordinates": [
+      56.971714,
+      86.1890652
+    ],
+    "distanceKm": 3.9,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-215359862",
+    "name": "Газпромнефть АЗС №2",
+    "brand": "Газпромнефть",
+    "address": "г. Колпашево, переулок Сергея Лазо",
+    "city": "Колпашево",
+    "regionId": "RU-TOM",
+    "coordinates": [
+      58.3179722,
+      82.9279867
+    ],
+    "distanceKm": 0.7,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-215280134",
+    "name": "Роснефть АЗС №1",
+    "brand": "Роснефть",
+    "address": "г. Колпашево, улица Гоголя, 162",
+    "city": "Колпашево",
+    "regionId": "RU-TOM",
+    "coordinates": [
+      58.3259515,
+      82.9817093
+    ],
+    "distanceKm": 3.9,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-225406008",
+    "name": "Роснефть АЗС №3",
+    "brand": "Роснефть",
+    "address": "г. Колпашево, Колпашево — Тогур",
+    "city": "Колпашево",
+    "regionId": "RU-TOM",
+    "coordinates": [
+      58.341732,
+      82.8587822
+    ],
+    "distanceKm": 4.4,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-216380147",
+    "name": "Газпромнефть АЗС №1",
+    "brand": "Газпромнефть",
+    "address": "г. Кедровый, Кедровый — Кёнга",
+    "city": "Кедровый",
+    "regionId": "RU-TOM",
+    "coordinates": [
+      57.5594208,
+      79.5655427
+    ],
+    "distanceKm": 0.8,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  }
+]

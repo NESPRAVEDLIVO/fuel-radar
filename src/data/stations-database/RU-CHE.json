@@ -1,0 +1,5602 @@
+[
+  {
+    "id": "nom-201083575",
+    "name": "Лукойл АЗС №15",
+    "brand": "Лукойл",
+    "address": "г. Челябинск, улица Первой Пятилетки",
+    "city": "Челябинск",
+    "regionId": "RU-CHE",
+    "coordinates": [
+      55.1680387,
+      61.4308015
+    ],
+    "distanceKm": 2.8,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-201080503",
+    "name": "Лукойл АЗС №35",
+    "brand": "Лукойл",
+    "address": "г. Челябинск, Копейское шоссе",
+    "city": "Челябинск",
+    "regionId": "RU-CHE",
+    "coordinates": [
+      55.1529262,
+      61.4482165
+    ],
+    "distanceKm": 3.1,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-201051001",
+    "name": "Лукойл АЗС №21",
+    "brand": "Лукойл",
+    "address": "г. Челябинск, Троицкий тракт",
+    "city": "Челябинск",
+    "regionId": "RU-CHE",
+    "coordinates": [
+      55.1211686,
+      61.3838079
+    ],
+    "distanceKm": 3.4,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-201059625",
+    "name": "Лукойл АЗС №26",
+    "brand": "Лукойл",
+    "address": "г. Челябинск, Троицкий тракт",
+    "city": "Челябинск",
+    "regionId": "RU-CHE",
+    "coordinates": [
+      55.1114294,
+      61.3874227
+    ],
+    "distanceKm": 4.4,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-201080360",
+    "name": "Лукойл АЗС №6",
+    "brand": "Лукойл",
+    "address": "г. Челябинск, улица Горького",
+    "city": "Челябинск",
+    "regionId": "RU-CHE",
+    "coordinates": [
+      55.1871058,
+      61.4321955
+    ],
+    "distanceKm": 4.6,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-201051546",
+    "name": "Лукойл АЗС №8",
+    "brand": "Лукойл",
+    "address": "г. Челябинск, 2-я Потребительская улица",
+    "city": "Челябинск",
+    "regionId": "RU-CHE",
+    "coordinates": [
+      55.1029855,
+      61.3842918
+    ],
+    "distanceKm": 5.3,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-201063976",
+    "name": "Лукойл АЗС №10",
+    "brand": "Лукойл",
+    "address": "г. Челябинск, Ижевская улица",
+    "city": "Челябинск",
+    "regionId": "RU-CHE",
+    "coordinates": [
+      55.1832665,
+      61.3370535
+    ],
+    "distanceKm": 5.4,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-201080963",
+    "name": "Лукойл АЗС №22",
+    "brand": "Лукойл",
+    "address": "г. Челябинск, улица Машиностроителей, 9А",
+    "city": "Челябинск",
+    "regionId": "RU-CHE",
+    "coordinates": [
+      55.125927,
+      61.4781457
+    ],
+    "distanceKm": 5.6,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-201083078",
+    "name": "Лукойл АЗС №17",
+    "brand": "Лукойл",
+    "address": "г. Челябинск, Свердловский тракт",
+    "city": "Челябинск",
+    "regionId": "RU-CHE",
+    "coordinates": [
+      55.2047749,
+      61.3872283
+    ],
+    "distanceKm": 6.1,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-201072752",
+    "name": "Лукойл АЗС №1",
+    "brand": "Лукойл",
+    "address": "г. Челябинск, Северная улица",
+    "city": "Челябинск",
+    "regionId": "RU-CHE",
+    "coordinates": [
+      55.1575558,
+      61.2973959
+    ],
+    "distanceKm": 6.6,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-203554556",
+    "name": "НОВАТЭК АЗС №28",
+    "brand": "НОВАТЭК",
+    "address": "г. Челябинск, улица Салавата Юлаева",
+    "city": "Челябинск",
+    "regionId": "RU-CHE",
+    "coordinates": [
+      55.1680999,
+      61.2979376
+    ],
+    "distanceKm": 6.8,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-201089254",
+    "name": "Лукойл АЗС №36",
+    "brand": "Лукойл",
+    "address": "г. Челябинск, Жилая улица",
+    "city": "Челябинск",
+    "regionId": "RU-CHE",
+    "coordinates": [
+      55.1884389,
+      61.3037297
+    ],
+    "distanceKm": 7.5,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-201086961",
+    "name": "Лукойл АЗС №33",
+    "brand": "Лукойл",
+    "address": "г. Челябинск, улица Северный Луч",
+    "city": "Челябинск",
+    "regionId": "RU-CHE",
+    "coordinates": [
+      55.2174216,
+      61.4303292
+    ],
+    "distanceKm": 7.7,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-201076895",
+    "name": "Лукойл АЗС №34",
+    "brand": "Лукойл",
+    "address": "г. Челябинск, улица Северный Луч",
+    "city": "Челябинск",
+    "regionId": "RU-CHE",
+    "coordinates": [
+      55.2180275,
+      61.4249272
+    ],
+    "distanceKm": 7.7,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-201061266",
+    "name": "Газпромнефть АЗС №37",
+    "brand": "Газпромнефть",
+    "address": "г. Челябинск, улица Чичерина",
+    "city": "Челябинск",
+    "regionId": "RU-CHE",
+    "coordinates": [
+      55.1843936,
+      61.2886182
+    ],
+    "distanceKm": 8,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-201061098",
+    "name": "Лукойл АЗС №25",
+    "brand": "Лукойл",
+    "address": "г. Челябинск, Комсомольский проспект",
+    "city": "Челябинск",
+    "regionId": "RU-CHE",
+    "coordinates": [
+      55.1853542,
+      61.2829888
+    ],
+    "distanceKm": 8.4,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-201104119",
+    "name": "Лукойл АЗС №23",
+    "brand": "Лукойл",
+    "address": "г. Челябинск, улица Молодогвардейцев",
+    "city": "Челябинск",
+    "regionId": "RU-CHE",
+    "coordinates": [
+      55.2087747,
+      61.3142031
+    ],
+    "distanceKm": 8.5,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-201092460",
+    "name": "Лукойл АЗС №11",
+    "brand": "Лукойл",
+    "address": "г. Челябинск, Хлебозаводская улица",
+    "city": "Челябинск",
+    "regionId": "RU-CHE",
+    "coordinates": [
+      55.2296475,
+      61.4168927
+    ],
+    "distanceKm": 8.9,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-201100400",
+    "name": "Лукойл АЗС №4",
+    "brand": "Лукойл",
+    "address": "г. Челябинск, Первомайская улица",
+    "city": "Челябинск",
+    "regionId": "RU-CHE",
+    "coordinates": [
+      55.2296881,
+      61.3659914
+    ],
+    "distanceKm": 9.1,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-201167998",
+    "name": "Башнефть АЗС №24",
+    "brand": "Башнефть",
+    "address": "г. Челябинск, Звенигородская улица",
+    "city": "Челябинск",
+    "regionId": "RU-CHE",
+    "coordinates": [
+      55.193363,
+      61.2792841
+    ],
+    "distanceKm": 9.1,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-201209963",
+    "name": "Газпром АЗС №30",
+    "brand": "Газпром",
+    "address": "г. Челябинск, Копейское шоссе",
+    "city": "Челябинск",
+    "regionId": "RU-CHE",
+    "coordinates": [
+      55.1211863,
+      61.5335655
+    ],
+    "distanceKm": 9.1,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-201041878",
+    "name": "Лукойл АЗС №16",
+    "brand": "Лукойл",
+    "address": "г. Челябинск, Городская улица",
+    "city": "Челябинск",
+    "regionId": "RU-CHE",
+    "coordinates": [
+      55.1845168,
+      61.2667282
+    ],
+    "distanceKm": 9.3,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-203548150",
+    "name": "Газпромнефть АЗС №9",
+    "brand": "Газпромнефть",
+    "address": "г. Челябинск, улица Асфальтная Станция, 7/1",
+    "city": "Челябинск",
+    "regionId": "RU-CHE",
+    "coordinates": [
+      55.0738845,
+      61.3263274
+    ],
+    "distanceKm": 9.7,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-201158565",
+    "name": "Лукойл АЗС №18",
+    "brand": "Лукойл",
+    "address": "г. Челябинск, Копейское шоссе",
+    "city": "Челябинск",
+    "regionId": "RU-CHE",
+    "coordinates": [
+      55.1203965,
+      61.5433752
+    ],
+    "distanceKm": 9.7,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-203548040",
+    "name": "Газпромнефть АЗС №19",
+    "brand": "Газпромнефть",
+    "address": "г. Челябинск, Асфальтная улица, 1/2",
+    "city": "Челябинск",
+    "regionId": "RU-CHE",
+    "coordinates": [
+      55.0722905,
+      61.3249728
+    ],
+    "distanceKm": 9.9,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-201056988",
+    "name": "Лукойл АЗС №12",
+    "brand": "Лукойл",
+    "address": "г. Челябинск, Кольцевой переулок",
+    "city": "Челябинск",
+    "regionId": "RU-CHE",
+    "coordinates": [
+      55.0747127,
+      61.4856559
+    ],
+    "distanceKm": 10,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-201161057",
+    "name": "Лукойл АЗС №29",
+    "brand": "Лукойл",
+    "address": "г. Челябинск, проспект Победы, 59",
+    "city": "Челябинск",
+    "regionId": "RU-CHE",
+    "coordinates": [
+      55.1192735,
+      61.5515672
+    ],
+    "distanceKm": 10.2,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-201135455",
+    "name": "Лукойл АЗС №31",
+    "brand": "Лукойл",
+    "address": "г. Челябинск, проспект Победы",
+    "city": "Челябинск",
+    "regionId": "RU-CHE",
+    "coordinates": [
+      55.1205328,
+      61.5536248
+    ],
+    "distanceKm": 10.3,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-201052303",
+    "name": "Газпромнефть АЗС №27",
+    "brand": "Газпромнефть",
+    "address": "г. Челябинск, Троицкий тракт",
+    "city": "Челябинск",
+    "regionId": "RU-CHE",
+    "coordinates": [
+      55.054843,
+      61.4073713
+    ],
+    "distanceKm": 10.6,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-201134109",
+    "name": "НОВАТЭК АЗС №13",
+    "brand": "НОВАТЭК",
+    "address": "г. Челябинск, Бродокалмакский тракт",
+    "city": "Челябинск",
+    "regionId": "RU-CHE",
+    "coordinates": [
+      55.2286343,
+      61.5028798
+    ],
+    "distanceKm": 10.9,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-201087431",
+    "name": "Лукойл АЗС №7",
+    "brand": "Лукойл",
+    "address": "г. Челябинск, Индивидуальная улица",
+    "city": "Челябинск",
+    "regionId": "RU-CHE",
+    "coordinates": [
+      55.2407102,
+      61.3242493
+    ],
+    "distanceKm": 11.2,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-201043374",
+    "name": "Лукойл АЗС №20",
+    "brand": "Лукойл",
+    "address": "г. Челябинск, Ново-Смолинский каменный карьер",
+    "city": "Челябинск",
+    "regionId": "RU-CHE",
+    "coordinates": [
+      55.0553042,
+      61.330664
+    ],
+    "distanceKm": 11.4,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-201247785",
+    "name": "Лукойл АЗС №38",
+    "brand": "Лукойл",
+    "address": "г. Челябинск, проспект Победы",
+    "city": "Челябинск",
+    "regionId": "RU-CHE",
+    "coordinates": [
+      55.1190794,
+      61.5713768
+    ],
+    "distanceKm": 11.4,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-203535598",
+    "name": "Газпромнефть АЗС №32",
+    "brand": "Газпромнефть",
+    "address": "г. Челябинск, Челябинская улица, 38а/1",
+    "city": "Челябинск",
+    "regionId": "RU-CHE",
+    "coordinates": [
+      55.0468786,
+      61.3794719
+    ],
+    "distanceKm": 11.5,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-201106249",
+    "name": "Лукойл АЗС №14",
+    "brand": "Лукойл",
+    "address": "г. Челябинск, улица 60-летия Октября, 2Б к1",
+    "city": "Челябинск",
+    "regionId": "RU-CHE",
+    "coordinates": [
+      55.2649553,
+      61.4073327
+    ],
+    "distanceKm": 12.8,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-201051259",
+    "name": "Лукойл АЗС №5",
+    "brand": "Лукойл",
+    "address": "г. Челябинск, Железнодорожная улица",
+    "city": "Челябинск",
+    "regionId": "RU-CHE",
+    "coordinates": [
+      55.0343914,
+      61.363969
+    ],
+    "distanceKm": 13.1,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-203533072",
+    "name": "Лукойл АЗС №3",
+    "brand": "Лукойл",
+    "address": "г. Челябинск, «Урал»",
+    "city": "Челябинск",
+    "regionId": "RU-CHE",
+    "coordinates": [
+      55.0445877,
+      61.3028135
+    ],
+    "distanceKm": 13.3,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-201116638",
+    "name": "Лукойл АЗС №50",
+    "brand": "Лукойл",
+    "address": "г. Челябинск, улица Авиаторов",
+    "city": "Челябинск",
+    "regionId": "RU-CHE",
+    "coordinates": [
+      55.2370644,
+      61.2542135
+    ],
+    "distanceKm": 13.4,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-420617294",
+    "name": "Лукойл АЗС №2",
+    "brand": "Лукойл",
+    "address": "г. Челябинск, Элеваторная улица, 11",
+    "city": "Челябинск",
+    "regionId": "RU-CHE",
+    "coordinates": [
+      55.1213796,
+      61.6184972
+    ],
+    "distanceKm": 14.2,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-201129726",
+    "name": "Лукойл АЗС №42",
+    "brand": "Лукойл",
+    "address": "г. Челябинск, Томская улица",
+    "city": "Челябинск",
+    "regionId": "RU-CHE",
+    "coordinates": [
+      55.1713012,
+      61.6255694
+    ],
+    "distanceKm": 14.5,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-201148584",
+    "name": "Лукойл АЗС №41",
+    "brand": "Лукойл",
+    "address": "г. Челябинск, 75К-555",
+    "city": "Челябинск",
+    "regionId": "RU-CHE",
+    "coordinates": [
+      55.0906622,
+      61.6072724
+    ],
+    "distanceKm": 14.7,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-201138991",
+    "name": "Лукойл АЗС №44",
+    "brand": "Лукойл",
+    "address": "г. Челябинск, Алжирская улица",
+    "city": "Челябинск",
+    "regionId": "RU-CHE",
+    "coordinates": [
+      55.1249964,
+      61.6357957
+    ],
+    "distanceKm": 15.2,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-201155970",
+    "name": "Лукойл АЗС №39",
+    "brand": "Лукойл",
+    "address": "г. Челябинск, улица Кузнецова, 33",
+    "city": "Челябинск",
+    "regionId": "RU-CHE",
+    "coordinates": [
+      55.1205403,
+      61.6360412
+    ],
+    "distanceKm": 15.4,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-207145115",
+    "name": "Лукойл АЗС №45",
+    "brand": "Лукойл",
+    "address": "г. Челябинск, Линейная улица",
+    "city": "Челябинск",
+    "regionId": "RU-CHE",
+    "coordinates": [
+      55.1226706,
+      61.6486879
+    ],
+    "distanceKm": 16.1,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-201100374",
+    "name": "Лукойл АЗС №43",
+    "brand": "Лукойл",
+    "address": "г. Челябинск, 2-я Строительная улица",
+    "city": "Челябинск",
+    "regionId": "RU-CHE",
+    "coordinates": [
+      55.0858257,
+      61.6314057
+    ],
+    "distanceKm": 16.4,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-201145143",
+    "name": "Лукойл АЗС №40",
+    "brand": "Лукойл",
+    "address": "г. Челябинск, улица Красная Горнячка",
+    "city": "Челябинск",
+    "regionId": "RU-CHE",
+    "coordinates": [
+      55.1463483,
+      61.6758795
+    ],
+    "distanceKm": 17.5,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-201029927",
+    "name": "Лукойл АЗС №46",
+    "brand": "Лукойл",
+    "address": "г. Челябинск, «Урал»",
+    "city": "Челябинск",
+    "regionId": "RU-CHE",
+    "coordinates": [
+      55.0107733,
+      61.2567071
+    ],
+    "distanceKm": 18,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-200984768",
+    "name": "Лукойл АЗС №37",
+    "brand": "Лукойл",
+    "address": "г. Магнитогорск, улица Ухтомского",
+    "city": "Магнитогорск",
+    "regionId": "RU-CHE",
+    "coordinates": [
+      53.3966513,
+      59.0345229
+    ],
+    "distanceKm": 1.5,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-200933618",
+    "name": "Лукойл АЗС №46",
+    "brand": "Лукойл",
+    "address": "г. Магнитогорск, улица Зеленцова",
+    "city": "Магнитогорск",
+    "regionId": "RU-CHE",
+    "coordinates": [
+      53.3995073,
+      59.0234419
+    ],
+    "distanceKm": 1.9,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-200692182",
+    "name": "Лукойл АЗС №25",
+    "brand": "Лукойл",
+    "address": "г. Магнитогорск, Полевая улица",
+    "city": "Магнитогорск",
+    "regionId": "RU-CHE",
+    "coordinates": [
+      53.3677766,
+      59.0619721
+    ],
+    "distanceKm": 2.6,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-200673959",
+    "name": "Лукойл АЗС №48",
+    "brand": "Лукойл",
+    "address": "г. Магнитогорск, Вознесенская улица, 24",
+    "city": "Магнитогорск",
+    "regionId": "RU-CHE",
+    "coordinates": [
+      53.386084,
+      58.9947032
+    ],
+    "distanceKm": 2.6,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-200437240",
+    "name": "Лукойл АЗС №49",
+    "brand": "Лукойл",
+    "address": "г. Магнитогорск, шоссе Космонавтов",
+    "city": "Магнитогорск",
+    "regionId": "RU-CHE",
+    "coordinates": [
+      53.3658941,
+      59.0603559
+    ],
+    "distanceKm": 2.6,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-200955968",
+    "name": "Лукойл АЗС №27",
+    "brand": "Лукойл",
+    "address": "г. Магнитогорск, проспект Пушкина, 8/1",
+    "city": "Магнитогорск",
+    "regionId": "RU-CHE",
+    "coordinates": [
+      53.400937,
+      59.061509
+    ],
+    "distanceKm": 2.7,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-200588299",
+    "name": "Лукойл АЗС №9",
+    "brand": "Лукойл",
+    "address": "г. Магнитогорск, Сиреневый проезд, 1",
+    "city": "Магнитогорск",
+    "regionId": "RU-CHE",
+    "coordinates": [
+      53.360561,
+      59.0139298
+    ],
+    "distanceKm": 2.8,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-200435661",
+    "name": "Лукойл АЗС №42",
+    "brand": "Лукойл",
+    "address": "г. Магнитогорск, проспект Ленина",
+    "city": "Магнитогорск",
+    "regionId": "RU-CHE",
+    "coordinates": [
+      53.3792851,
+      58.9909757
+    ],
+    "distanceKm": 2.8,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-200432905",
+    "name": "Лукойл АЗС №47",
+    "brand": "Лукойл",
+    "address": "г. Магнитогорск, Сиреневый проезд",
+    "city": "Магнитогорск",
+    "regionId": "RU-CHE",
+    "coordinates": [
+      53.3614035,
+      59.0113772
+    ],
+    "distanceKm": 2.8,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-200415633",
+    "name": "Лукойл АЗС №34",
+    "brand": "Лукойл",
+    "address": "г. Магнитогорск, Вознесенская улица",
+    "city": "Магнитогорск",
+    "regionId": "RU-CHE",
+    "coordinates": [
+      53.3923557,
+      58.9916191
+    ],
+    "distanceKm": 2.9,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-200467688",
+    "name": "Лукойл АЗС №29",
+    "brand": "Лукойл",
+    "address": "г. Магнитогорск, улица Электросети, 1",
+    "city": "Магнитогорск",
+    "regionId": "RU-CHE",
+    "coordinates": [
+      53.4078183,
+      59.0506063
+    ],
+    "distanceKm": 3,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-200514671",
+    "name": "Лукойл АЗС №35",
+    "brand": "Лукойл",
+    "address": "г. Магнитогорск, проспект Ленина, 112А",
+    "city": "Магнитогорск",
+    "regionId": "RU-CHE",
+    "coordinates": [
+      53.3894519,
+      58.9894691
+    ],
+    "distanceKm": 3,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-200441305",
+    "name": "Лукойл АЗС №43",
+    "brand": "Лукойл",
+    "address": "г. Магнитогорск, проспект Ленина",
+    "city": "Магнитогорск",
+    "regionId": "RU-CHE",
+    "coordinates": [
+      53.4005442,
+      58.9863689
+    ],
+    "distanceKm": 3.7,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-200440672",
+    "name": "Лукойл АЗС №23",
+    "brand": "Лукойл",
+    "address": "г. Магнитогорск, Шоссейная улица",
+    "city": "Магнитогорск",
+    "regionId": "RU-CHE",
+    "coordinates": [
+      53.398006,
+      59.0872461
+    ],
+    "distanceKm": 3.9,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-200444408",
+    "name": "Лукойл АЗС №24",
+    "brand": "Лукойл",
+    "address": "г. Магнитогорск, переулок Чаадаева, 24",
+    "city": "Магнитогорск",
+    "regionId": "RU-CHE",
+    "coordinates": [
+      53.3930254,
+      59.0905465
+    ],
+    "distanceKm": 3.9,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-200992755",
+    "name": "Газпромнефть АЗС №33",
+    "brand": "Газпромнефть",
+    "address": "г. Магнитогорск, проспект Ленина",
+    "city": "Магнитогорск",
+    "regionId": "RU-CHE",
+    "coordinates": [
+      53.4043078,
+      58.9866017
+    ],
+    "distanceKm": 3.9,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-200456543",
+    "name": "Башнефть АЗС №44",
+    "brand": "Башнефть",
+    "address": "г. Магнитогорск, Сиреневый проезд",
+    "city": "Магнитогорск",
+    "regionId": "RU-CHE",
+    "coordinates": [
+      53.3605481,
+      58.9896247
+    ],
+    "distanceKm": 3.9,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-200480037",
+    "name": "Лукойл АЗС №30",
+    "brand": "Лукойл",
+    "address": "г. Магнитогорск, улица Центральный Переход",
+    "city": "Магнитогорск",
+    "regionId": "RU-CHE",
+    "coordinates": [
+      53.421642,
+      59.029991
+    ],
+    "distanceKm": 4.3,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-200415883",
+    "name": "Лукойл АЗС №32",
+    "brand": "Лукойл",
+    "address": "г. Магнитогорск, улица Гагарина",
+    "city": "Магнитогорск",
+    "regionId": "RU-CHE",
+    "coordinates": [
+      53.4103163,
+      58.9860447
+    ],
+    "distanceKm": 4.3,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-200446197",
+    "name": "Лукойл АЗС №4",
+    "brand": "Лукойл",
+    "address": "г. Магнитогорск, улица 50-летия Магнитки",
+    "city": "Магнитогорск",
+    "regionId": "RU-CHE",
+    "coordinates": [
+      53.3585521,
+      58.9795642
+    ],
+    "distanceKm": 4.5,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-200717922",
+    "name": "Лукойл АЗС №31",
+    "brand": "Лукойл",
+    "address": "г. Магнитогорск, улица Советской Армии, 2А",
+    "city": "Магнитогорск",
+    "regionId": "RU-CHE",
+    "coordinates": [
+      53.3871484,
+      58.9640769
+    ],
+    "distanceKm": 4.6,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-200917032",
+    "name": "Лукойл АЗС №50",
+    "brand": "Лукойл",
+    "address": "г. Магнитогорск, улица Чкалова",
+    "city": "Магнитогорск",
+    "regionId": "RU-CHE",
+    "coordinates": [
+      53.382717,
+      59.104599
+    ],
+    "distanceKm": 4.7,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-200863003",
+    "name": "Лукойл АЗС №20",
+    "brand": "Лукойл",
+    "address": "г. Магнитогорск, Челябинский тракт",
+    "city": "Магнитогорск",
+    "regionId": "RU-CHE",
+    "coordinates": [
+      53.376495,
+      59.1053729
+    ],
+    "distanceKm": 4.8,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-200697776",
+    "name": "Лукойл АЗС №26",
+    "brand": "Лукойл",
+    "address": "г. Магнитогорск, Восточное шоссе",
+    "city": "Магнитогорск",
+    "regionId": "RU-CHE",
+    "coordinates": [
+      53.3849381,
+      59.1049214
+    ],
+    "distanceKm": 4.8,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-200824070",
+    "name": "Башнефть АЗС №11",
+    "brand": "Башнефть",
+    "address": "г. Магнитогорск, Советская улица, 134",
+    "city": "Магнитогорск",
+    "regionId": "RU-CHE",
+    "coordinates": [
+      53.375255,
+      58.9614603
+    ],
+    "distanceKm": 4.9,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-200430431",
+    "name": "Лукойл АЗС №3",
+    "brand": "Лукойл",
+    "address": "г. Магнитогорск, Советская улица",
+    "city": "Магнитогорск",
+    "regionId": "RU-CHE",
+    "coordinates": [
+      53.3697022,
+      58.958254
+    ],
+    "distanceKm": 5.2,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-200890442",
+    "name": "Лукойл АЗС №45",
+    "brand": "Лукойл",
+    "address": "г. Магнитогорск, Зелёная улица, 2",
+    "city": "Магнитогорск",
+    "regionId": "RU-CHE",
+    "coordinates": [
+      53.3971072,
+      58.9526089
+    ],
+    "distanceKm": 5.6,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-200671785",
+    "name": "Лукойл АЗС №2",
+    "brand": "Лукойл",
+    "address": "г. Магнитогорск, улица Электросети, 30",
+    "city": "Магнитогорск",
+    "regionId": "RU-CHE",
+    "coordinates": [
+      53.4267086,
+      59.0784569
+    ],
+    "distanceKm": 5.7,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-203202287",
+    "name": "Башнефть АЗС №6",
+    "brand": "Башнефть",
+    "address": "г. Магнитогорск, Башнефть",
+    "city": "Магнитогорск",
+    "regionId": "RU-CHE",
+    "coordinates": [
+      53.4152113,
+      58.9611349
+    ],
+    "distanceKm": 6,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-201047657",
+    "name": "Лукойл АЗС №10",
+    "brand": "Лукойл",
+    "address": "г. Магнитогорск, улица Тевосяна, 18",
+    "city": "Магнитогорск",
+    "regionId": "RU-CHE",
+    "coordinates": [
+      53.3543368,
+      58.9536131
+    ],
+    "distanceKm": 6.2,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-200518035",
+    "name": "Башнефть АЗС №13",
+    "brand": "Башнефть",
+    "address": "г. Магнитогорск, улица 50-летия Магнитки, 76/2",
+    "city": "Магнитогорск",
+    "regionId": "RU-CHE",
+    "coordinates": [
+      53.3562977,
+      58.9508689
+    ],
+    "distanceKm": 6.2,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-201017223",
+    "name": "Лукойл АЗС №5",
+    "brand": "Лукойл",
+    "address": "г. Магнитогорск, улица 50-летия Магнитки, 76/3",
+    "city": "Магнитогорск",
+    "regionId": "RU-CHE",
+    "coordinates": [
+      53.3564035,
+      58.9502723
+    ],
+    "distanceKm": 6.3,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-201061664",
+    "name": "Лукойл АЗС №21",
+    "brand": "Лукойл",
+    "address": "г. Магнитогорск, Челябинский тракт, 29",
+    "city": "Магнитогорск",
+    "regionId": "RU-CHE",
+    "coordinates": [
+      53.3640979,
+      59.1282177
+    ],
+    "distanceKm": 6.6,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-200455643",
+    "name": "Лукойл АЗС №17",
+    "brand": "Лукойл",
+    "address": "г. Магнитогорск, Западное шоссе",
+    "city": "Магнитогорск",
+    "regionId": "RU-CHE",
+    "coordinates": [
+      53.3534696,
+      58.9419651
+    ],
+    "distanceKm": 6.9,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-200434884",
+    "name": "Лукойл АЗС №15",
+    "brand": "Лукойл",
+    "address": "г. Магнитогорск, Зелёная улица",
+    "city": "Магнитогорск",
+    "regionId": "RU-CHE",
+    "coordinates": [
+      53.3921419,
+      58.9288761
+    ],
+    "distanceKm": 7,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-200551971",
+    "name": "Лукойл АЗС №8",
+    "brand": "Лукойл",
+    "address": "г. Магнитогорск, улица 9 Мая",
+    "city": "Магнитогорск",
+    "regionId": "RU-CHE",
+    "coordinates": [
+      53.4513106,
+      59.0286609
+    ],
+    "distanceKm": 7.6,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-200639581",
+    "name": "Лукойл АЗС №40",
+    "brand": "Лукойл",
+    "address": "г. Магнитогорск, улица 9 Мая",
+    "city": "Магнитогорск",
+    "regionId": "RU-CHE",
+    "coordinates": [
+      53.4500481,
+      59.0569041
+    ],
+    "distanceKm": 7.6,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-200812062",
+    "name": "Лукойл АЗС №12",
+    "brand": "Лукойл",
+    "address": "г. Магнитогорск, Западное шоссе",
+    "city": "Магнитогорск",
+    "regionId": "RU-CHE",
+    "coordinates": [
+      53.3665692,
+      58.9205547
+    ],
+    "distanceKm": 7.7,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-201245608",
+    "name": "Лукойл АЗС №39",
+    "brand": "Лукойл",
+    "address": "г. Магнитогорск, улица Кирова",
+    "city": "Магнитогорск",
+    "regionId": "RU-CHE",
+    "coordinates": [
+      53.442157,
+      59.093955
+    ],
+    "distanceKm": 7.7,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-423427579",
+    "name": "Лукойл АЗС №7",
+    "brand": "Лукойл",
+    "address": "г. Магнитогорск, Западное шоссе, 33",
+    "city": "Магнитогорск",
+    "regionId": "RU-CHE",
+    "coordinates": [
+      53.4164128,
+      58.9255048
+    ],
+    "distanceKm": 8,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-200418655",
+    "name": "Лукойл АЗС №1",
+    "brand": "Лукойл",
+    "address": "г. Магнитогорск, Западное шоссе, 2А",
+    "city": "Магнитогорск",
+    "regionId": "RU-CHE",
+    "coordinates": [
+      53.4146101,
+      58.9229288
+    ],
+    "distanceKm": 8.1,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-204542054",
+    "name": "Газпром АЗС №28",
+    "brand": "Газпром",
+    "address": "г. Магнитогорск, Сибайское шоссе",
+    "city": "Магнитогорск",
+    "regionId": "RU-CHE",
+    "coordinates": [
+      53.3142454,
+      58.9955262
+    ],
+    "distanceKm": 8.1,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-200430076",
+    "name": "Лукойл АЗС №16",
+    "brand": "Лукойл",
+    "address": "г. Магнитогорск, улица Энергетиков",
+    "city": "Магнитогорск",
+    "regionId": "RU-CHE",
+    "coordinates": [
+      53.4327556,
+      58.9392111
+    ],
+    "distanceKm": 8.3,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-201037467",
+    "name": "Лукойл АЗС №18",
+    "brand": "Лукойл",
+    "address": "г. Магнитогорск, 75К-518",
+    "city": "Магнитогорск",
+    "regionId": "RU-CHE",
+    "coordinates": [
+      53.365398,
+      58.8987262
+    ],
+    "distanceKm": 9.1,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-200940480",
+    "name": "Лукойл АЗС №41",
+    "brand": "Лукойл",
+    "address": "г. Магнитогорск, Верхнеуральское шоссе",
+    "city": "Магнитогорск",
+    "regionId": "RU-CHE",
+    "coordinates": [
+      53.478721,
+      59.076084
+    ],
+    "distanceKm": 11,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-200467567",
+    "name": "Лукойл АЗС №38",
+    "brand": "Лукойл",
+    "address": "г. Магнитогорск, Заготовительная улица",
+    "city": "Магнитогорск",
+    "regionId": "RU-CHE",
+    "coordinates": [
+      53.4827245,
+      59.0937692
+    ],
+    "distanceKm": 11.8,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-201607857",
+    "name": "Лукойл АЗС №10",
+    "brand": "Лукойл",
+    "address": "г. Златоуст, Таганайская улица",
+    "city": "Златоуст",
+    "regionId": "RU-CHE",
+    "coordinates": [
+      55.1676935,
+      59.6759125
+    ],
+    "distanceKm": 0.6,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-201463872",
+    "name": "Башнефть АЗС №15",
+    "brand": "Башнефть",
+    "address": "г. Златоуст, Береговая Демидовская улица",
+    "city": "Златоуст",
+    "regionId": "RU-CHE",
+    "coordinates": [
+      55.164959,
+      59.6831899
+    ],
+    "distanceKm": 1.1,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-201415801",
+    "name": "Лукойл АЗС №14",
+    "brand": "Лукойл",
+    "address": "г. Златоуст, улица Теплоухова",
+    "city": "Златоуст",
+    "regionId": "RU-CHE",
+    "coordinates": [
+      55.1771793,
+      59.6587185
+    ],
+    "distanceKm": 1.3,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-201788327",
+    "name": "Лукойл АЗС №11",
+    "brand": "Лукойл",
+    "address": "г. Златоуст, улица Ленина",
+    "city": "Златоуст",
+    "regionId": "RU-CHE",
+    "coordinates": [
+      55.157038,
+      59.6362314
+    ],
+    "distanceKm": 2.2,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-201590682",
+    "name": "Лукойл АЗС №19",
+    "brand": "Лукойл",
+    "address": "г. Златоуст, улица Короленко",
+    "city": "Златоуст",
+    "regionId": "RU-CHE",
+    "coordinates": [
+      55.1734441,
+      59.7048516
+    ],
+    "distanceKm": 2.5,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-201724703",
+    "name": "Лукойл АЗС №24",
+    "brand": "Лукойл",
+    "address": "г. Златоуст, 1-я Лесопильная улица",
+    "city": "Златоуст",
+    "regionId": "RU-CHE",
+    "coordinates": [
+      55.1747391,
+      59.704569
+    ],
+    "distanceKm": 2.6,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-203561566",
+    "name": "Лукойл АЗС №25",
+    "brand": "Лукойл",
+    "address": "г. Златоуст, улица Щорса",
+    "city": "Златоуст",
+    "regionId": "RU-CHE",
+    "coordinates": [
+      55.1701407,
+      59.7066116
+    ],
+    "distanceKm": 2.6,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-201496654",
+    "name": "Лукойл АЗС №6",
+    "brand": "Лукойл",
+    "address": "г. Златоуст, проспект 30-летия Победы",
+    "city": "Златоуст",
+    "regionId": "RU-CHE",
+    "coordinates": [
+      55.1389004,
+      59.6729354
+    ],
+    "distanceKm": 3.1,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-201540259",
+    "name": "Лукойл АЗС №1",
+    "brand": "Лукойл",
+    "address": "г. Златоуст, проспект имени Ю. А. Гагарина 1-я линия",
+    "city": "Златоуст",
+    "regionId": "RU-CHE",
+    "coordinates": [
+      55.1362777,
+      59.6696312
+    ],
+    "distanceKm": 3.4,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-201744951",
+    "name": "Лукойл АЗС №5",
+    "brand": "Лукойл",
+    "address": "г. Златоуст, Кусинское шоссе",
+    "city": "Златоуст",
+    "regionId": "RU-CHE",
+    "coordinates": [
+      55.1920538,
+      59.6324154
+    ],
+    "distanceKm": 3.6,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-201485841",
+    "name": "Лукойл АЗС №12",
+    "brand": "Лукойл",
+    "address": "г. Златоуст, Малковский тупик",
+    "city": "Златоуст",
+    "regionId": "RU-CHE",
+    "coordinates": [
+      55.1897313,
+      59.7127381
+    ],
+    "distanceKm": 3.9,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-201672700",
+    "name": "Лукойл АЗС №17",
+    "brand": "Лукойл",
+    "address": "г. Златоуст, Айский посёлок",
+    "city": "Златоуст",
+    "regionId": "RU-CHE",
+    "coordinates": [
+      55.1271327,
+      59.69284
+    ],
+    "distanceKm": 4.7,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-201428450",
+    "name": "Лукойл АЗС №4",
+    "brand": "Лукойл",
+    "address": "г. Златоуст, Айский посёлок",
+    "city": "Златоуст",
+    "regionId": "RU-CHE",
+    "coordinates": [
+      55.1266172,
+      59.6941164
+    ],
+    "distanceKm": 4.8,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-202231946",
+    "name": "Башнефть АЗС №13",
+    "brand": "Башнефть",
+    "address": "г. Златоуст, Айский посёлок",
+    "city": "Златоуст",
+    "regionId": "RU-CHE",
+    "coordinates": [
+      55.1245831,
+      59.6962007
+    ],
+    "distanceKm": 5,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-201412822",
+    "name": "Formula АЗС №3",
+    "brand": "Formula",
+    "address": "г. Златоуст, улица 40-летия Победы",
+    "city": "Златоуст",
+    "regionId": "RU-CHE",
+    "coordinates": [
+      55.1305901,
+      59.7208139
+    ],
+    "distanceKm": 5.3,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-201508763",
+    "name": "Башнефть АЗС №16",
+    "brand": "Башнефть",
+    "address": "г. Златоуст, улица 40-летия Победы",
+    "city": "Златоуст",
+    "regionId": "RU-CHE",
+    "coordinates": [
+      55.1286733,
+      59.7203831
+    ],
+    "distanceKm": 5.4,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-201505670",
+    "name": "Лукойл АЗС №18",
+    "brand": "Лукойл",
+    "address": "г. Златоуст, Шоссейная улица",
+    "city": "Златоуст",
+    "regionId": "RU-CHE",
+    "coordinates": [
+      55.1172925,
+      59.6985286
+    ],
+    "distanceKm": 5.9,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-201452401",
+    "name": "Лукойл АЗС №8",
+    "brand": "Лукойл",
+    "address": "г. Златоуст, улица Аносова",
+    "city": "Златоуст",
+    "regionId": "RU-CHE",
+    "coordinates": [
+      55.2040168,
+      59.7340403
+    ],
+    "distanceKm": 6,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-201559357",
+    "name": "Лукойл АЗС №20",
+    "brand": "Лукойл",
+    "address": "г. Златоуст, Шоссейная улица",
+    "city": "Златоуст",
+    "regionId": "RU-CHE",
+    "coordinates": [
+      55.1135247,
+      59.7025772
+    ],
+    "distanceKm": 6.3,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-201453771",
+    "name": "Лукойл АЗС №7",
+    "brand": "Лукойл",
+    "address": "г. Златоуст, улица Грибоедова",
+    "city": "Златоуст",
+    "regionId": "RU-CHE",
+    "coordinates": [
+      55.1131578,
+      59.7115291
+    ],
+    "distanceKm": 6.6,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-201834025",
+    "name": "Лукойл АЗС №2",
+    "brand": "Лукойл",
+    "address": "г. Златоуст, «Урал»",
+    "city": "Златоуст",
+    "regionId": "RU-CHE",
+    "coordinates": [
+      55.1224578,
+      59.5944938
+    ],
+    "distanceKm": 6.7,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-201754612",
+    "name": "Лукойл АЗС №22",
+    "brand": "Лукойл",
+    "address": "г. Златоуст, проспект Мира",
+    "city": "Златоуст",
+    "regionId": "RU-CHE",
+    "coordinates": [
+      55.108725,
+      59.7122544
+    ],
+    "distanceKm": 7.1,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-201435622",
+    "name": "Лукойл АЗС №23",
+    "brand": "Лукойл",
+    "address": "г. Златоуст, улица Грибоедова",
+    "city": "Златоуст",
+    "regionId": "RU-CHE",
+    "coordinates": [
+      55.115919,
+      59.7350403
+    ],
+    "distanceKm": 7.1,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-207489608",
+    "name": "Лукойл АЗС №3",
+    "brand": "Лукойл",
+    "address": "г. Миасс, улица 8 Июля",
+    "city": "Миасс",
+    "regionId": "RU-CHE",
+    "coordinates": [
+      55.0515584,
+      60.1027889
+    ],
+    "distanceKm": 0.2,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-199300956",
+    "name": "Лукойл АЗС №25",
+    "brand": "Лукойл",
+    "address": "г. Миасс, улица 8 Июля",
+    "city": "Миасс",
+    "regionId": "RU-CHE",
+    "coordinates": [
+      55.0500527,
+      60.10314
+    ],
+    "distanceKm": 0.2,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-199294178",
+    "name": "Башнефть АЗС №9",
+    "brand": "Башнефть",
+    "address": "г. Миасс, Гвардейская улица",
+    "city": "Миасс",
+    "regionId": "RU-CHE",
+    "coordinates": [
+      55.0566146,
+      60.101692
+    ],
+    "distanceKm": 0.7,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-199310897",
+    "name": "Лукойл АЗС №15",
+    "brand": "Лукойл",
+    "address": "г. Миасс, Набережная улица",
+    "city": "Миасс",
+    "regionId": "RU-CHE",
+    "coordinates": [
+      55.0561355,
+      60.1000831
+    ],
+    "distanceKm": 0.7,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-199293116",
+    "name": "Лукойл АЗС №26",
+    "brand": "Лукойл",
+    "address": "г. Миасс, улица 8 Июля",
+    "city": "Миасс",
+    "regionId": "RU-CHE",
+    "coordinates": [
+      55.0601971,
+      60.1036264
+    ],
+    "distanceKm": 1.2,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-200939702",
+    "name": "Лукойл АЗС №4",
+    "brand": "Лукойл",
+    "address": "г. Миасс, улица 8 Июля",
+    "city": "Миасс",
+    "regionId": "RU-CHE",
+    "coordinates": [
+      55.0610801,
+      60.1033347
+    ],
+    "distanceKm": 1.3,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-199954522",
+    "name": "Лукойл АЗС №22",
+    "brand": "Лукойл",
+    "address": "г. Миасс, Набережная улица",
+    "city": "Миасс",
+    "regionId": "RU-CHE",
+    "coordinates": [
+      55.063443,
+      60.1011425
+    ],
+    "distanceKm": 1.5,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-199291863",
+    "name": "Лукойл АЗС №8",
+    "brand": "Лукойл",
+    "address": "г. Миасс, Динамовское шоссе",
+    "city": "Миасс",
+    "regionId": "RU-CHE",
+    "coordinates": [
+      55.0703474,
+      60.0992554
+    ],
+    "distanceKm": 2.3,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-199299501",
+    "name": "Башнефть АЗС №17",
+    "brand": "Башнефть",
+    "address": "г. Миасс, улица Академика Павлова",
+    "city": "Миасс",
+    "regionId": "RU-CHE",
+    "coordinates": [
+      55.0312221,
+      60.1170648
+    ],
+    "distanceKm": 2.4,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-200938802",
+    "name": "ННК АЗС №29",
+    "brand": "ННК",
+    "address": "г. Миасс, Объездная дорога",
+    "city": "Миасс",
+    "regionId": "RU-CHE",
+    "coordinates": [
+      55.071181,
+      60.1136329
+    ],
+    "distanceKm": 2.5,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-202031429",
+    "name": "Лукойл АЗС №23",
+    "brand": "Лукойл",
+    "address": "г. Миасс, Объездная дорога",
+    "city": "Миасс",
+    "regionId": "RU-CHE",
+    "coordinates": [
+      55.0761684,
+      60.1208152
+    ],
+    "distanceKm": 3.2,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-199293867",
+    "name": "Лукойл АЗС №30",
+    "brand": "Лукойл",
+    "address": "г. Миасс, улица 60 лет Октября",
+    "city": "Миасс",
+    "regionId": "RU-CHE",
+    "coordinates": [
+      55.0196611,
+      60.1063029
+    ],
+    "distanceKm": 3.4,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-199293404",
+    "name": "Лукойл АЗС №14",
+    "brand": "Лукойл",
+    "address": "г. Миасс, улица 60 лет Октября",
+    "city": "Миасс",
+    "regionId": "RU-CHE",
+    "coordinates": [
+      55.0183073,
+      60.109956
+    ],
+    "distanceKm": 3.6,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-202545710",
+    "name": "Башнефть АЗС №18",
+    "brand": "Башнефть",
+    "address": "г. Миасс, улица Труда",
+    "city": "Миасс",
+    "regionId": "RU-CHE",
+    "coordinates": [
+      55.0249703,
+      60.1348347
+    ],
+    "distanceKm": 3.6,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-199292002",
+    "name": "Лукойл АЗС №32",
+    "brand": "Лукойл",
+    "address": "г. Миасс, Тургоякское шоссе",
+    "city": "Миасс",
+    "regionId": "RU-CHE",
+    "coordinates": [
+      55.0822271,
+      60.1187965
+    ],
+    "distanceKm": 3.8,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-199506527",
+    "name": "Лукойл АЗС №7",
+    "brand": "Лукойл",
+    "address": "г. Миасс, улица Труда",
+    "city": "Миасс",
+    "regionId": "RU-CHE",
+    "coordinates": [
+      55.022677,
+      60.1396118
+    ],
+    "distanceKm": 3.9,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-202538184",
+    "name": "Лукойл АЗС №24",
+    "brand": "Лукойл",
+    "address": "г. Миасс, улица Готвальда",
+    "city": "Миасс",
+    "regionId": "RU-CHE",
+    "coordinates": [
+      55.0870331,
+      60.0939462
+    ],
+    "distanceKm": 4.1,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-200955443",
+    "name": "Башнефть АЗС №19",
+    "brand": "Башнефть",
+    "address": "г. Миасс, улица 60 лет Октября",
+    "city": "Миасс",
+    "regionId": "RU-CHE",
+    "coordinates": [
+      55.0109461,
+      60.1008372
+    ],
+    "distanceKm": 4.3,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-199294108",
+    "name": "Башнефть АЗС №1",
+    "brand": "Башнефть",
+    "address": "г. Миасс, Объездная дорога",
+    "city": "Миасс",
+    "regionId": "RU-CHE",
+    "coordinates": [
+      55.0891992,
+      60.1303645
+    ],
+    "distanceKm": 4.8,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-200930948",
+    "name": "Лукойл АЗС №6",
+    "brand": "Лукойл",
+    "address": "г. Миасс, Объездная дорога",
+    "city": "Миасс",
+    "regionId": "RU-CHE",
+    "coordinates": [
+      55.0912122,
+      60.1289938
+    ],
+    "distanceKm": 4.9,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-418068347",
+    "name": "Лукойл АЗС №27",
+    "brand": "Лукойл",
+    "address": "г. Миасс, улица 60 лет Октября",
+    "city": "Миасс",
+    "regionId": "RU-CHE",
+    "coordinates": [
+      55.0032012,
+      60.0985448
+    ],
+    "distanceKm": 5.2,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-199897920",
+    "name": "Газпромнефть АЗС №12",
+    "brand": "Газпромнефть",
+    "address": "г. Миасс, Тургоякское шоссе",
+    "city": "Миасс",
+    "regionId": "RU-CHE",
+    "coordinates": [
+      55.0971601,
+      60.130436
+    ],
+    "distanceKm": 5.6,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-200138433",
+    "name": "Башнефть АЗС №13",
+    "brand": "Башнефть",
+    "address": "г. Миасс, Советская улица",
+    "city": "Миасс",
+    "regionId": "RU-CHE",
+    "coordinates": [
+      54.9993721,
+      60.0994983
+    ],
+    "distanceKm": 5.6,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-199299311",
+    "name": "Лукойл АЗС №28",
+    "brand": "Лукойл",
+    "address": "г. Миасс, Рабочий переулок",
+    "city": "Миасс",
+    "regionId": "RU-CHE",
+    "coordinates": [
+      55.0000851,
+      60.0980768
+    ],
+    "distanceKm": 5.6,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-199292401",
+    "name": "Лукойл АЗС №31",
+    "brand": "Лукойл",
+    "address": "г. Миасс, Тургоякское шоссе",
+    "city": "Миасс",
+    "regionId": "RU-CHE",
+    "coordinates": [
+      55.1005161,
+      60.1342135
+    ],
+    "distanceKm": 6,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-431968094",
+    "name": "Лукойл АЗС №2",
+    "brand": "Лукойл",
+    "address": "г. Миасс, Тургоякское шоссе",
+    "city": "Миасс",
+    "regionId": "RU-CHE",
+    "coordinates": [
+      55.1015305,
+      60.1315331
+    ],
+    "distanceKm": 6.1,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-199289379",
+    "name": "Лукойл АЗС №10",
+    "brand": "Лукойл",
+    "address": "г. Миасс, Объездная дорога",
+    "city": "Миасс",
+    "regionId": "RU-CHE",
+    "coordinates": [
+      55.1007325,
+      60.1355199
+    ],
+    "distanceKm": 6.1,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-199476371",
+    "name": "Лукойл АЗС №11",
+    "brand": "Лукойл",
+    "address": "г. Миасс, улица Чехова",
+    "city": "Миасс",
+    "regionId": "RU-CHE",
+    "coordinates": [
+      54.9945907,
+      60.0707583
+    ],
+    "distanceKm": 6.4,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-199307723",
+    "name": "НОВАТЭК АЗС №21",
+    "brand": "НОВАТЭК",
+    "address": "г. Миасс, Миасский тракт",
+    "city": "Миасс",
+    "regionId": "RU-CHE",
+    "coordinates": [
+      55.1162633,
+      60.0960356
+    ],
+    "distanceKm": 7.4,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-199287067",
+    "name": "Лукойл АЗС №16",
+    "brand": "Лукойл",
+    "address": "г. Миасс, Объездная дорога",
+    "city": "Миасс",
+    "regionId": "RU-CHE",
+    "coordinates": [
+      55.1111277,
+      60.1482859
+    ],
+    "distanceKm": 7.5,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-200603034",
+    "name": "Башнефть АЗС №21",
+    "brand": "Башнефть",
+    "address": "г. Копейск, улица Темника",
+    "city": "Копейск",
+    "regionId": "RU-CHE",
+    "coordinates": [
+      55.102982,
+      61.618178
+    ],
+    "distanceKm": 0.3,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-200675542",
+    "name": "Лукойл АЗС №32",
+    "brand": "Лукойл",
+    "address": "г. Копейск, 75К-555",
+    "city": "Копейск",
+    "regionId": "RU-CHE",
+    "coordinates": [
+      55.0908006,
+      61.6080789
+    ],
+    "distanceKm": 1.2,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-200681107",
+    "name": "Газпромнефть АЗС №37",
+    "brand": "Газпромнефть",
+    "address": "г. Копейск, 75К-555",
+    "city": "Копейск",
+    "regionId": "RU-CHE",
+    "coordinates": [
+      55.0901775,
+      61.6064919
+    ],
+    "distanceKm": 1.3,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-200746278",
+    "name": "Лукойл АЗС №25",
+    "brand": "Лукойл",
+    "address": "г. Копейск, 2-я Строительная улица",
+    "city": "Копейск",
+    "regionId": "RU-CHE",
+    "coordinates": [
+      55.0858257,
+      61.6314057
+    ],
+    "distanceKm": 1.8,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-198499048",
+    "name": "Газпромнефть АЗС №20",
+    "brand": "Газпромнефть",
+    "address": "г. Копейск, проспект Победы, 4Б",
+    "city": "Копейск",
+    "regionId": "RU-CHE",
+    "coordinates": [
+      55.117413,
+      61.6174446
+    ],
+    "distanceKm": 1.9,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-200656713",
+    "name": "Башнефть АЗС №22",
+    "brand": "Башнефть",
+    "address": "г. Копейск, улица Сутягина",
+    "city": "Копейск",
+    "regionId": "RU-CHE",
+    "coordinates": [
+      55.1194285,
+      61.6207749
+    ],
+    "distanceKm": 2.2,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-421744185",
+    "name": "Лукойл АЗС №3",
+    "brand": "Лукойл",
+    "address": "г. Копейск, Элеваторная улица, 11",
+    "city": "Копейск",
+    "regionId": "RU-CHE",
+    "coordinates": [
+      55.1213796,
+      61.6184972
+    ],
+    "distanceKm": 2.4,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-200600609",
+    "name": "Октан АЗС №33",
+    "brand": "Октан",
+    "address": "г. Копейск, улица 4 Пятилетка",
+    "city": "Копейск",
+    "regionId": "RU-CHE",
+    "coordinates": [
+      55.1200561,
+      61.6042655
+    ],
+    "distanceKm": 2.4,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-200601119",
+    "name": "Лукойл АЗС №24",
+    "brand": "Лукойл",
+    "address": "г. Копейск, улица Кузнецова, 33",
+    "city": "Копейск",
+    "regionId": "RU-CHE",
+    "coordinates": [
+      55.1205403,
+      61.6360412
+    ],
+    "distanceKm": 2.6,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-200628650",
+    "name": "Лукойл АЗС №36",
+    "brand": "Лукойл",
+    "address": "г. Копейск, проспект Победы",
+    "city": "Копейск",
+    "regionId": "RU-CHE",
+    "coordinates": [
+      55.1184087,
+      61.5907826
+    ],
+    "distanceKm": 2.6,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-200587468",
+    "name": "Лукойл АЗС №28",
+    "brand": "Лукойл",
+    "address": "г. Копейск, улица Лихачёва",
+    "city": "Копейск",
+    "regionId": "RU-CHE",
+    "coordinates": [
+      55.1251962,
+      61.6184011
+    ],
+    "distanceKm": 2.8,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-198482242",
+    "name": "Лукойл АЗС №15",
+    "brand": "Лукойл",
+    "address": "г. Копейск, улица Лихачёва",
+    "city": "Копейск",
+    "regionId": "RU-CHE",
+    "coordinates": [
+      55.1254652,
+      61.6331244
+    ],
+    "distanceKm": 3,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-200588672",
+    "name": "Лукойл АЗС №26",
+    "brand": "Лукойл",
+    "address": "г. Копейск, Алжирская улица",
+    "city": "Копейск",
+    "regionId": "RU-CHE",
+    "coordinates": [
+      55.1249964,
+      61.6357957
+    ],
+    "distanceKm": 3,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-200588848",
+    "name": "Лукойл АЗС №35",
+    "brand": "Лукойл",
+    "address": "г. Копейск, улица Меховова",
+    "city": "Копейск",
+    "regionId": "RU-CHE",
+    "coordinates": [
+      55.1237185,
+      61.6400573
+    ],
+    "distanceKm": 3,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-200453722",
+    "name": "Башнефть АЗС №16",
+    "brand": "Башнефть",
+    "address": "г. Копейск, проспект Победы, 41/1",
+    "city": "Копейск",
+    "regionId": "RU-CHE",
+    "coordinates": [
+      55.1183202,
+      61.5793407
+    ],
+    "distanceKm": 3.1,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-200725994",
+    "name": "Башнефть АЗС №19",
+    "brand": "Башнефть",
+    "address": "г. Копейск, проспект Победы",
+    "city": "Копейск",
+    "regionId": "RU-CHE",
+    "coordinates": [
+      55.1192111,
+      61.5803469
+    ],
+    "distanceKm": 3.1,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-198517926",
+    "name": "Лукойл АЗС №18",
+    "brand": "Лукойл",
+    "address": "г. Копейск, проспект Победы, 45",
+    "city": "Копейск",
+    "regionId": "RU-CHE",
+    "coordinates": [
+      55.1185619,
+      61.5773767
+    ],
+    "distanceKm": 3.2,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-200633241",
+    "name": "Лукойл АЗС №27",
+    "brand": "Лукойл",
+    "address": "г. Копейск, Линейная улица",
+    "city": "Копейск",
+    "regionId": "RU-CHE",
+    "coordinates": [
+      55.1226706,
+      61.6486879
+    ],
+    "distanceKm": 3.2,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-200617670",
+    "name": "Лукойл АЗС №17",
+    "brand": "Лукойл",
+    "address": "г. Копейск, Железнодорожный города Копейска - Октябрьский города Копейска",
+    "city": "Копейск",
+    "regionId": "RU-CHE",
+    "coordinates": [
+      55.0888837,
+      61.5628754
+    ],
+    "distanceKm": 3.6,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-200716882",
+    "name": "Лукойл АЗС №30",
+    "brand": "Лукойл",
+    "address": "г. Копейск, проспект Победы",
+    "city": "Копейск",
+    "regionId": "RU-CHE",
+    "coordinates": [
+      55.1190794,
+      61.5713768
+    ],
+    "distanceKm": 3.6,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-200703827",
+    "name": "Лукойл АЗС №29",
+    "brand": "Лукойл",
+    "address": "г. Копейск, улица Мира, 2Г",
+    "city": "Копейск",
+    "regionId": "RU-CHE",
+    "coordinates": [
+      55.0657714,
+      61.602429
+    ],
+    "distanceKm": 3.9,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-198498207",
+    "name": "Лукойл АЗС №23",
+    "brand": "Лукойл",
+    "address": "г. Копейск, Артиллерийская улица, 2А",
+    "city": "Копейск",
+    "regionId": "RU-CHE",
+    "coordinates": [
+      55.1238243,
+      61.6639799
+    ],
+    "distanceKm": 4,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-200602127",
+    "name": "Лукойл АЗС №12",
+    "brand": "Лукойл",
+    "address": "г. Копейск, проспект Победы, 55",
+    "city": "Копейск",
+    "regionId": "RU-CHE",
+    "coordinates": [
+      55.1195542,
+      61.5554631
+    ],
+    "distanceKm": 4.5,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-200602107",
+    "name": "Лукойл АЗС №5",
+    "brand": "Лукойл",
+    "address": "г. Копейск, проспект Победы",
+    "city": "Копейск",
+    "regionId": "RU-CHE",
+    "coordinates": [
+      55.1196617,
+      61.5534675
+    ],
+    "distanceKm": 4.6,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-200061684",
+    "name": "Лукойл АЗС №10",
+    "brand": "Лукойл",
+    "address": "г. Копейск, проспект Победы",
+    "city": "Копейск",
+    "regionId": "RU-CHE",
+    "coordinates": [
+      55.1205328,
+      61.5536248
+    ],
+    "distanceKm": 4.6,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-200627757",
+    "name": "Лукойл АЗС №6",
+    "brand": "Лукойл",
+    "address": "г. Копейск, проспект Победы, 59",
+    "city": "Копейск",
+    "regionId": "RU-CHE",
+    "coordinates": [
+      55.1192735,
+      61.5515672
+    ],
+    "distanceKm": 4.7,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-200831466",
+    "name": "Лукойл АЗС №1",
+    "brand": "Лукойл",
+    "address": "г. Копейск, Копейское шоссе",
+    "city": "Копейск",
+    "regionId": "RU-CHE",
+    "coordinates": [
+      55.1189868,
+      61.541363
+    ],
+    "distanceKm": 5.2,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-198499504",
+    "name": "Лукойл АЗС №11",
+    "brand": "Лукойл",
+    "address": "г. Копейск, Копейское шоссе",
+    "city": "Копейск",
+    "regionId": "RU-CHE",
+    "coordinates": [
+      55.1203965,
+      61.5433752
+    ],
+    "distanceKm": 5.2,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-200454069",
+    "name": "Газпромнефть АЗС №4",
+    "brand": "Газпромнефть",
+    "address": "г. Копейск, Копейское шоссе",
+    "city": "Копейск",
+    "regionId": "RU-CHE",
+    "coordinates": [
+      55.1205912,
+      61.5358669
+    ],
+    "distanceKm": 5.6,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-200616583",
+    "name": "Газпром АЗС №9",
+    "brand": "Газпром",
+    "address": "г. Копейск, Копейское шоссе",
+    "city": "Копейск",
+    "regionId": "RU-CHE",
+    "coordinates": [
+      55.1211863,
+      61.5335655
+    ],
+    "distanceKm": 5.8,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-200675447",
+    "name": "Лукойл АЗС №34",
+    "brand": "Лукойл",
+    "address": "г. Копейск, улица Красная Горнячка",
+    "city": "Копейск",
+    "regionId": "RU-CHE",
+    "coordinates": [
+      55.1463483,
+      61.6758795
+    ],
+    "distanceKm": 6.4,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-200726324",
+    "name": "Лукойл АЗС №7",
+    "brand": "Лукойл",
+    "address": "г. Копейск, Копейское шоссе, 2",
+    "city": "Копейск",
+    "regionId": "RU-CHE",
+    "coordinates": [
+      55.1203841,
+      61.5172362
+    ],
+    "distanceKm": 6.7,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-200400329",
+    "name": "НОВАТЭК АЗС №31",
+    "brand": "НОВАТЭК",
+    "address": "г. Копейск, улица Похвалина, 169А",
+    "city": "Копейск",
+    "regionId": "RU-CHE",
+    "coordinates": [
+      55.1499224,
+      61.6791719
+    ],
+    "distanceKm": 6.8,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-204179237",
+    "name": "Лукойл АЗС №7",
+    "brand": "Лукойл",
+    "address": "г. Озёрск, Кыштымская улица, 10",
+    "city": "Озёрск",
+    "regionId": "RU-CHE",
+    "coordinates": [
+      55.7534729,
+      60.7159058
+    ],
+    "distanceKm": 0.4,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-200584584",
+    "name": "Лукойл АЗС №4",
+    "brand": "Лукойл",
+    "address": "г. Озёрск, Кызылташская улица",
+    "city": "Озёрск",
+    "regionId": "RU-CHE",
+    "coordinates": [
+      55.745816,
+      60.7194715
+    ],
+    "distanceKm": 0.5,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-200218371",
+    "name": "Лукойл АЗС №16",
+    "brand": "Лукойл",
+    "address": "г. Озёрск, Кыштымская улица, 60",
+    "city": "Озёрск",
+    "regionId": "RU-CHE",
+    "coordinates": [
+      55.7484373,
+      60.7076428
+    ],
+    "distanceKm": 0.6,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-200622088",
+    "name": "Лукойл АЗС №10",
+    "brand": "Лукойл",
+    "address": "г. Озёрск, Октябрьская улица",
+    "city": "Озёрск",
+    "regionId": "RU-CHE",
+    "coordinates": [
+      55.7526184,
+      60.7022975
+    ],
+    "distanceKm": 0.9,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-200025452",
+    "name": "Лукойл АЗС №3",
+    "brand": "Лукойл",
+    "address": "г. Озёрск, Озёрское шоссе",
+    "city": "Озёрск",
+    "regionId": "RU-CHE",
+    "coordinates": [
+      55.7551182,
+      60.729886
+    ],
+    "distanceKm": 1,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-200030666",
+    "name": "Лукойл АЗС №5",
+    "brand": "Лукойл",
+    "address": "г. Озёрск, проспект Ленина",
+    "city": "Озёрск",
+    "regionId": "RU-CHE",
+    "coordinates": [
+      55.7587052,
+      60.7199948
+    ],
+    "distanceKm": 1,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-200013623",
+    "name": "Лукойл АЗС №8",
+    "brand": "Лукойл",
+    "address": "г. Озёрск, МП УАТ",
+    "city": "Озёрск",
+    "regionId": "RU-CHE",
+    "coordinates": [
+      55.7537948,
+      60.7309979
+    ],
+    "distanceKm": 1,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-200642334",
+    "name": "ОПТИ АЗС №6",
+    "brand": "ОПТИ",
+    "address": "г. Озёрск, Кыштымская улица",
+    "city": "Озёрск",
+    "regionId": "RU-CHE",
+    "coordinates": [
+      55.7437639,
+      60.7029112
+    ],
+    "distanceKm": 1.1,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-209035192",
+    "name": "Лукойл АЗС №12",
+    "brand": "Лукойл",
+    "address": "г. Озёрск, Челябинская улица",
+    "city": "Озёрск",
+    "regionId": "RU-CHE",
+    "coordinates": [
+      55.7596013,
+      60.7229155
+    ],
+    "distanceKm": 1.1,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-200396995",
+    "name": "Лукойл АЗС №11",
+    "brand": "Лукойл",
+    "address": "г. Озёрск, улица Монтажников",
+    "city": "Озёрск",
+    "regionId": "RU-CHE",
+    "coordinates": [
+      55.7506244,
+      60.6906898
+    ],
+    "distanceKm": 1.6,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-200395411",
+    "name": "Лукойл АЗС №2",
+    "brand": "Лукойл",
+    "address": "г. Озёрск, Челябинская улица",
+    "city": "Озёрск",
+    "regionId": "RU-CHE",
+    "coordinates": [
+      55.7685685,
+      60.7322527
+    ],
+    "distanceKm": 2.3,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-200266864",
+    "name": "Лукойл АЗС №1",
+    "brand": "Лукойл",
+    "address": "г. Озёрск, Челябинская улица, 37",
+    "city": "Озёрск",
+    "regionId": "RU-CHE",
+    "coordinates": [
+      55.7687596,
+      60.7386841
+    ],
+    "distanceKm": 2.5,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-200010654",
+    "name": "Лукойл АЗС №13",
+    "brand": "Лукойл",
+    "address": "г. Озёрск, Челябинская улица, 36",
+    "city": "Озёрск",
+    "regionId": "RU-CHE",
+    "coordinates": [
+      55.7697693,
+      60.7384865
+    ],
+    "distanceKm": 2.6,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-200561938",
+    "name": "Лукойл АЗС №9",
+    "brand": "Лукойл",
+    "address": "г. Озёрск, Челябинская улица, 49",
+    "city": "Озёрск",
+    "regionId": "RU-CHE",
+    "coordinates": [
+      55.7700526,
+      60.743486
+    ],
+    "distanceKm": 2.8,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-200203918",
+    "name": "Лукойл АЗС №17",
+    "brand": "Лукойл",
+    "address": "г. Озёрск, Каслинское шоссе",
+    "city": "Озёрск",
+    "regionId": "RU-CHE",
+    "coordinates": [
+      55.7777636,
+      60.7527201
+    ],
+    "distanceKm": 3.8,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-200974321",
+    "name": "Лукойл АЗС №8",
+    "brand": "Лукойл",
+    "address": "г. Троицк, Сибирская улица",
+    "city": "Троицк",
+    "regionId": "RU-CHE",
+    "coordinates": [
+      54.0904456,
+      61.5683262
+    ],
+    "distanceKm": 0.8,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-201483362",
+    "name": "Лукойл АЗС №12",
+    "brand": "Лукойл",
+    "address": "г. Троицк, улица Карла Маркса",
+    "city": "Троицк",
+    "regionId": "RU-CHE",
+    "coordinates": [
+      54.0937122,
+      61.5685152
+    ],
+    "distanceKm": 1.2,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-201146698",
+    "name": "Лукойл АЗС №15",
+    "brand": "Лукойл",
+    "address": "г. Троицк, Сибирская улица",
+    "city": "Троицк",
+    "regionId": "RU-CHE",
+    "coordinates": [
+      54.0922921,
+      61.5569195
+    ],
+    "distanceKm": 1.2,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-201037665",
+    "name": "Лукойл АЗС №21",
+    "brand": "Лукойл",
+    "address": "г. Троицк, Заводская улица",
+    "city": "Троицк",
+    "regionId": "RU-CHE",
+    "coordinates": [
+      54.0717545,
+      61.5678229
+    ],
+    "distanceKm": 1.3,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-201033490",
+    "name": "Лукойл АЗС №4",
+    "brand": "Лукойл",
+    "address": "г. Троицк, Сибирская улица",
+    "city": "Троицк",
+    "regionId": "RU-CHE",
+    "coordinates": [
+      54.0925863,
+      61.552687
+    ],
+    "distanceKm": 1.4,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-201333864",
+    "name": "Лукойл АЗС №20",
+    "brand": "Лукойл",
+    "address": "г. Троицк, Троицк — Золотая Сопка",
+    "city": "Троицк",
+    "regionId": "RU-CHE",
+    "coordinates": [
+      54.0711601,
+      61.5617166
+    ],
+    "distanceKm": 1.4,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-201464317",
+    "name": "Лукойл АЗС №2",
+    "brand": "Лукойл",
+    "address": "г. Троицк, Подгорная улица",
+    "city": "Троицк",
+    "regionId": "RU-CHE",
+    "coordinates": [
+      54.08301,
+      61.5945791
+    ],
+    "distanceKm": 1.8,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-204474984",
+    "name": "Лукойл АЗС №1",
+    "brand": "Лукойл",
+    "address": "г. Троицк, 75К-232",
+    "city": "Троицк",
+    "regionId": "RU-CHE",
+    "coordinates": [
+      54.0989378,
+      61.5301806
+    ],
+    "distanceKm": 2.9,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-201066349",
+    "name": "Лукойл АЗС №16",
+    "brand": "Лукойл",
+    "address": "г. Троицк, улица Тони Меньшениной",
+    "city": "Троицк",
+    "regionId": "RU-CHE",
+    "coordinates": [
+      54.0833357,
+      61.5209564
+    ],
+    "distanceKm": 3,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-201150827",
+    "name": "Лукойл АЗС №22",
+    "brand": "Лукойл",
+    "address": "г. Троицк, 75К-232",
+    "city": "Троицк",
+    "regionId": "RU-CHE",
+    "coordinates": [
+      54.1000356,
+      61.5305963
+    ],
+    "distanceKm": 3,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-201050176",
+    "name": "Газпромнефть АЗС №17",
+    "brand": "Газпромнефть",
+    "address": "г. Троицк, улица Тони Меньшениной",
+    "city": "Троицк",
+    "regionId": "RU-CHE",
+    "coordinates": [
+      54.0825876,
+      61.5191925
+    ],
+    "distanceKm": 3.1,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-201223067",
+    "name": "Лукойл АЗС №24",
+    "brand": "Лукойл",
+    "address": "г. Троицк, Элеваторная улица",
+    "city": "Троицк",
+    "regionId": "RU-CHE",
+    "coordinates": [
+      54.1041954,
+      61.5973109
+    ],
+    "distanceKm": 3.1,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-201106516",
+    "name": "Лукойл АЗС №13",
+    "brand": "Лукойл",
+    "address": "г. Троицк, Троицк — Золотая Сопка",
+    "city": "Троицк",
+    "regionId": "RU-CHE",
+    "coordinates": [
+      54.0570649,
+      61.5869742
+    ],
+    "distanceKm": 3.2,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-201448412",
+    "name": "Лукойл АЗС №25",
+    "brand": "Лукойл",
+    "address": "г. Троицк, Новая Элеваторная улица",
+    "city": "Троицк",
+    "regionId": "RU-CHE",
+    "coordinates": [
+      54.1081228,
+      61.6035537
+    ],
+    "distanceKm": 3.7,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-201295527",
+    "name": "Газпромнефть АЗС №6",
+    "brand": "Газпромнефть",
+    "address": "г. Троицк, Новая Элеваторная улица",
+    "city": "Троицк",
+    "regionId": "RU-CHE",
+    "coordinates": [
+      54.1094507,
+      61.6037585
+    ],
+    "distanceKm": 3.8,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-200976191",
+    "name": "Лукойл АЗС №23",
+    "brand": "Лукойл",
+    "address": "г. Троицк, Новая Элеваторная улица, 14",
+    "city": "Троицк",
+    "regionId": "RU-CHE",
+    "coordinates": [
+      54.1091693,
+      61.6050383
+    ],
+    "distanceKm": 3.8,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-201359493",
+    "name": "Лукойл АЗС №3",
+    "brand": "Лукойл",
+    "address": "г. Троицк, Троицк — ГРЭС",
+    "city": "Троицк",
+    "regionId": "RU-CHE",
+    "coordinates": [
+      54.0739886,
+      61.627062
+    ],
+    "distanceKm": 4.1,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-201222392",
+    "name": "Лукойл АЗС №14",
+    "brand": "Лукойл",
+    "address": "г. Троицк, Троицк — ГРЭС",
+    "city": "Троицк",
+    "regionId": "RU-CHE",
+    "coordinates": [
+      54.0696559,
+      61.6268353
+    ],
+    "distanceKm": 4.2,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-201010078",
+    "name": "Лукойл АЗС №18",
+    "brand": "Лукойл",
+    "address": "г. Троицк, Станичная улица",
+    "city": "Троицк",
+    "regionId": "RU-CHE",
+    "coordinates": [
+      54.0854531,
+      61.5012637
+    ],
+    "distanceKm": 4.3,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-200993107",
+    "name": "Лукойл АЗС №9",
+    "brand": "Лукойл",
+    "address": "г. Троицк, А-310",
+    "city": "Троицк",
+    "regionId": "RU-CHE",
+    "coordinates": [
+      54.0878052,
+      61.4984619
+    ],
+    "distanceKm": 4.5,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-201025754",
+    "name": "Лукойл АЗС №11",
+    "brand": "Лукойл",
+    "address": "г. Троицк, А-310",
+    "city": "Троицк",
+    "regionId": "RU-CHE",
+    "coordinates": [
+      54.0848516,
+      61.4962406
+    ],
+    "distanceKm": 4.6,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-200964229",
+    "name": "Лукойл АЗС №19",
+    "brand": "Лукойл",
+    "address": "г. Троицк, А-310",
+    "city": "Троицк",
+    "regionId": "RU-CHE",
+    "coordinates": [
+      54.0874325,
+      61.4946131
+    ],
+    "distanceKm": 4.7,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-200951592",
+    "name": "Лукойл АЗС №10",
+    "brand": "Лукойл",
+    "address": "г. Троицк, А-310",
+    "city": "Троицк",
+    "regionId": "RU-CHE",
+    "coordinates": [
+      54.0909003,
+      61.4896493
+    ],
+    "distanceKm": 5.1,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-201118746",
+    "name": "Лукойл АЗС №5",
+    "brand": "Лукойл",
+    "address": "г. Троицк, Юбилейная улица",
+    "city": "Троицк",
+    "regionId": "RU-CHE",
+    "coordinates": [
+      54.1209399,
+      61.5023463
+    ],
+    "distanceKm": 5.9,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-200056830",
+    "name": "Татнефть АЗС №2",
+    "brand": "Татнефть",
+    "address": "г. Снежинск, улица Нечая",
+    "city": "Снежинск",
+    "regionId": "RU-CHE",
+    "coordinates": [
+      56.072858,
+      60.7413339
+    ],
+    "distanceKm": 1.3,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-200135407",
+    "name": "Лукойл АЗС №6",
+    "brand": "Лукойл",
+    "address": "г. Снежинск, улица Транспортная",
+    "city": "Снежинск",
+    "regionId": "RU-CHE",
+    "coordinates": [
+      56.0713504,
+      60.7317739
+    ],
+    "distanceKm": 1.3,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-200051802",
+    "name": "Лукойл АЗС №4",
+    "brand": "Лукойл",
+    "address": "г. Снежинск, улица Широкая",
+    "city": "Снежинск",
+    "regionId": "RU-CHE",
+    "coordinates": [
+      56.0644131,
+      60.7294907
+    ],
+    "distanceKm": 2.1,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-200076087",
+    "name": "Газпромнефть АЗС №5",
+    "brand": "Газпромнефть",
+    "address": "г. Снежинск, улица Широкая",
+    "city": "Снежинск",
+    "regionId": "RU-CHE",
+    "coordinates": [
+      56.0646184,
+      60.7326784
+    ],
+    "distanceKm": 2.1,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-200039797",
+    "name": "Лукойл АЗС №1",
+    "brand": "Лукойл",
+    "address": "г. Снежинск, проспект Щёлкина, 4",
+    "city": "Снежинск",
+    "regionId": "RU-CHE",
+    "coordinates": [
+      56.0663056,
+      60.7156284
+    ],
+    "distanceKm": 2.2,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-200025077",
+    "name": "Лукойл АЗС №7",
+    "brand": "Лукойл",
+    "address": "г. Снежинск, улица Транспортная",
+    "city": "Снежинск",
+    "regionId": "RU-CHE",
+    "coordinates": [
+      56.0617637,
+      60.7343042
+    ],
+    "distanceKm": 2.4,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-200132119",
+    "name": "Газпромнефть АЗС №3",
+    "brand": "Газпромнефть",
+    "address": "г. Снежинск, улица Широкая",
+    "city": "Снежинск",
+    "regionId": "RU-CHE",
+    "coordinates": [
+      56.0637145,
+      60.7577333
+    ],
+    "distanceKm": 2.7,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-200659908",
+    "name": "Лукойл АЗС №1",
+    "brand": "Лукойл",
+    "address": "г. Чебаркуль, улица Иванова",
+    "city": "Чебаркуль",
+    "regionId": "RU-CHE",
+    "coordinates": [
+      54.9834592,
+      60.3690888
+    ],
+    "distanceKm": 0.6,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-200616157",
+    "name": "Лукойл АЗС №12",
+    "brand": "Лукойл",
+    "address": "г. Чебаркуль, улица Карпенко",
+    "city": "Чебаркуль",
+    "regionId": "RU-CHE",
+    "coordinates": [
+      54.9742905,
+      60.3609248
+    ],
+    "distanceKm": 0.7,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-200800823",
+    "name": "Лукойл АЗС №9",
+    "brand": "Лукойл",
+    "address": "г. Чебаркуль, улица 1 Мая",
+    "city": "Чебаркуль",
+    "regionId": "RU-CHE",
+    "coordinates": [
+      54.9837382,
+      60.3642803
+    ],
+    "distanceKm": 0.8,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-200675842",
+    "name": "Лукойл АЗС №6",
+    "brand": "Лукойл",
+    "address": "г. Чебаркуль, 75К-277",
+    "city": "Чебаркуль",
+    "regionId": "RU-CHE",
+    "coordinates": [
+      54.9875296,
+      60.3737683
+    ],
+    "distanceKm": 1.1,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-200681787",
+    "name": "Лукойл АЗС №10",
+    "brand": "Лукойл",
+    "address": "г. Чебаркуль, Шоссейная улица",
+    "city": "Чебаркуль",
+    "regionId": "RU-CHE",
+    "coordinates": [
+      54.9873538,
+      60.3694236
+    ],
+    "distanceKm": 1.1,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-198655065",
+    "name": "Лукойл АЗС №11",
+    "brand": "Лукойл",
+    "address": "г. Чебаркуль, улица Куйбышева",
+    "city": "Чебаркуль",
+    "regionId": "RU-CHE",
+    "coordinates": [
+      54.9675984,
+      60.3918788
+    ],
+    "distanceKm": 1.8,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-200672260",
+    "name": "Лукойл АЗС №8",
+    "brand": "Лукойл",
+    "address": "г. Чебаркуль, 75К-277",
+    "city": "Чебаркуль",
+    "regionId": "RU-CHE",
+    "coordinates": [
+      54.9943795,
+      60.3836653
+    ],
+    "distanceKm": 2,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-200796419",
+    "name": "Лукойл АЗС №5",
+    "brand": "Лукойл",
+    "address": "г. Чебаркуль, Станционная улица",
+    "city": "Чебаркуль",
+    "regionId": "RU-CHE",
+    "coordinates": [
+      54.9996578,
+      60.4169237
+    ],
+    "distanceKm": 3.9,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-200652422",
+    "name": "Газпромнефть АЗС №2",
+    "brand": "Газпромнефть",
+    "address": "г. Чебаркуль, улица Энергетиков",
+    "city": "Чебаркуль",
+    "regionId": "RU-CHE",
+    "coordinates": [
+      54.9926954,
+      60.4363897
+    ],
+    "distanceKm": 4.5,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-200648244",
+    "name": "Лукойл АЗС №3",
+    "brand": "Лукойл",
+    "address": "г. Чебаркуль, 75К-277",
+    "city": "Чебаркуль",
+    "regionId": "RU-CHE",
+    "coordinates": [
+      54.9890192,
+      60.4535212
+    ],
+    "distanceKm": 5.5,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-200244176",
+    "name": "Лукойл АЗС №2",
+    "brand": "Лукойл",
+    "address": "г. Южноуральск, улица Победы",
+    "city": "Южноуральск",
+    "regionId": "RU-CHE",
+    "coordinates": [
+      54.4552661,
+      61.2797248
+    ],
+    "distanceKm": 2,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-200529306",
+    "name": "Лукойл АЗС №5",
+    "brand": "Лукойл",
+    "address": "г. Южноуральск, улица Победы",
+    "city": "Южноуральск",
+    "regionId": "RU-CHE",
+    "coordinates": [
+      54.453261,
+      61.2797697
+    ],
+    "distanceKm": 2,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-201071446",
+    "name": "Лукойл АЗС №6",
+    "brand": "Лукойл",
+    "address": "г. Южноуральск, Заводская улица",
+    "city": "Южноуральск",
+    "regionId": "RU-CHE",
+    "coordinates": [
+      54.4581116,
+      61.2782014
+    ],
+    "distanceKm": 2,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-200286567",
+    "name": "Лукойл АЗС №3",
+    "brand": "Лукойл",
+    "address": "г. Южноуральск, Лучистая улица",
+    "city": "Южноуральск",
+    "regionId": "RU-CHE",
+    "coordinates": [
+      54.4541951,
+      61.2823985
+    ],
+    "distanceKm": 2.1,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-203021796",
+    "name": "НОВАТЭК АЗС №7",
+    "brand": "НОВАТЭК",
+    "address": "г. Южноуральск, Заводская улица",
+    "city": "Южноуральск",
+    "regionId": "RU-CHE",
+    "coordinates": [
+      54.4591403,
+      61.2785152
+    ],
+    "distanceKm": 2.1,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-200256137",
+    "name": "Газпромнефть АЗС №4",
+    "brand": "Газпромнефть",
+    "address": "г. Южноуральск, улица Победы",
+    "city": "Южноуральск",
+    "regionId": "RU-CHE",
+    "coordinates": [
+      54.4607885,
+      61.2808411
+    ],
+    "distanceKm": 2.3,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-200649461",
+    "name": "Лукойл АЗС №1",
+    "brand": "Лукойл",
+    "address": "г. Южноуральск, Южноуральск — Увельский",
+    "city": "Южноуральск",
+    "regionId": "RU-CHE",
+    "coordinates": [
+      54.444607,
+      61.2855933
+    ],
+    "distanceKm": 2.4,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-200240303",
+    "name": "Лукойл АЗС №8",
+    "brand": "Лукойл",
+    "address": "г. Южноуральск, Дорожная улица, 16В",
+    "city": "Южноуральск",
+    "regionId": "RU-CHE",
+    "coordinates": [
+      54.4349501,
+      61.2801129
+    ],
+    "distanceKm": 2.6,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-201258277",
+    "name": "Башнефть АЗС №8",
+    "brand": "Башнефть",
+    "address": "г. Коркино, улица Танкистов, 74",
+    "city": "Коркино",
+    "regionId": "RU-CHE",
+    "coordinates": [
+      54.88237,
+      61.3849638
+    ],
+    "distanceKm": 1,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-201251136",
+    "name": "Лукойл АЗС №2",
+    "brand": "Лукойл",
+    "address": "г. Коркино, улица В.Терешковой",
+    "city": "Коркино",
+    "regionId": "RU-CHE",
+    "coordinates": [
+      54.8931585,
+      61.4205976
+    ],
+    "distanceKm": 1.7,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-201109969",
+    "name": "Лукойл АЗС №4",
+    "brand": "Лукойл",
+    "address": "г. Коркино, улица 30 лет ВЛКСМ",
+    "city": "Коркино",
+    "regionId": "RU-CHE",
+    "coordinates": [
+      54.8995149,
+      61.3961816
+    ],
+    "distanceKm": 1.8,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-201482845",
+    "name": "Лукойл АЗС №6",
+    "brand": "Лукойл",
+    "address": "г. Коркино, Заотвальная улица, 1А",
+    "city": "Коркино",
+    "regionId": "RU-CHE",
+    "coordinates": [
+      54.8941941,
+      61.4255299
+    ],
+    "distanceKm": 2,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-200987767",
+    "name": "Лукойл АЗС №5",
+    "brand": "Лукойл",
+    "address": "г. Коркино, Заотвальная улица, 23",
+    "city": "Коркино",
+    "regionId": "RU-CHE",
+    "coordinates": [
+      54.8950316,
+      61.4364646
+    ],
+    "distanceKm": 2.7,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-201094642",
+    "name": "Лукойл АЗС №3",
+    "brand": "Лукойл",
+    "address": "г. Коркино, Железнодорожная улица",
+    "city": "Коркино",
+    "regionId": "RU-CHE",
+    "coordinates": [
+      54.9048482,
+      61.365117
+    ],
+    "distanceKm": 3.3,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-201335661",
+    "name": "Лукойл АЗС №7",
+    "brand": "Лукойл",
+    "address": "г. Коркино, улица Черняховского",
+    "city": "Коркино",
+    "regionId": "RU-CHE",
+    "coordinates": [
+      54.8955361,
+      61.3456346
+    ],
+    "distanceKm": 3.7,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-200961603",
+    "name": "Лукойл АЗС №1",
+    "brand": "Лукойл",
+    "address": "г. Коркино, Староаммональная улица",
+    "city": "Коркино",
+    "regionId": "RU-CHE",
+    "coordinates": [
+      54.899499,
+      61.4517285
+    ],
+    "distanceKm": 3.8,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-201026031",
+    "name": "Лукойл АЗС №9",
+    "brand": "Лукойл",
+    "address": "г. Коркино, Богородская улица",
+    "city": "Коркино",
+    "regionId": "RU-CHE",
+    "coordinates": [
+      54.9119513,
+      61.3379043
+    ],
+    "distanceKm": 5.1,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-201069422",
+    "name": "Лукойл АЗС №11",
+    "brand": "Лукойл",
+    "address": "г. Коркино, А-310",
+    "city": "Коркино",
+    "regionId": "RU-CHE",
+    "coordinates": [
+      54.8720071,
+      61.3216799
+    ],
+    "distanceKm": 5.2,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-200872699",
+    "name": "Лукойл АЗС №12",
+    "brand": "Лукойл",
+    "address": "г. Коркино, А-310",
+    "city": "Коркино",
+    "regionId": "RU-CHE",
+    "coordinates": [
+      54.8731675,
+      61.3203742
+    ],
+    "distanceKm": 5.2,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-201168615",
+    "name": "Татнефть АЗС №10",
+    "brand": "Татнефть",
+    "address": "г. Коркино, улица Тельмана",
+    "city": "Коркино",
+    "regionId": "RU-CHE",
+    "coordinates": [
+      54.9077576,
+      61.3252994
+    ],
+    "distanceKm": 5.5,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-201095739",
+    "name": "Башнефть АЗС №8",
+    "brand": "Башнефть",
+    "address": "г. Кыштым, улица Челюскинцев",
+    "city": "Кыштым",
+    "regionId": "RU-CHE",
+    "coordinates": [
+      55.7001741,
+      60.5614727
+    ],
+    "distanceKm": 0.7,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-202887453",
+    "name": "Лукойл АЗС №9",
+    "brand": "Лукойл",
+    "address": "г. Кыштым, улица Карла Либкнехта, 255",
+    "city": "Кыштым",
+    "regionId": "RU-CHE",
+    "coordinates": [
+      55.6897413,
+      60.5553885
+    ],
+    "distanceKm": 1.2,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-202891973",
+    "name": "Лукойл АЗС №12",
+    "brand": "Лукойл",
+    "address": "г. Кыштым, улица Ленина, 57А",
+    "city": "Кыштым",
+    "regionId": "RU-CHE",
+    "coordinates": [
+      55.7075888,
+      60.5675626
+    ],
+    "distanceKm": 1.4,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-200730921",
+    "name": "Лукойл АЗС №1",
+    "brand": "Лукойл",
+    "address": "г. Кыштым, Каолиновая улица, 17",
+    "city": "Кыштым",
+    "regionId": "RU-CHE",
+    "coordinates": [
+      55.6785225,
+      60.5620582
+    ],
+    "distanceKm": 2.5,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-200756482",
+    "name": "ОПТИ АЗС №3",
+    "brand": "ОПТИ",
+    "address": "г. Кыштым, улица Карла Либкнехта",
+    "city": "Кыштым",
+    "regionId": "RU-CHE",
+    "coordinates": [
+      55.7233496,
+      60.5632453
+    ],
+    "distanceKm": 2.7,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-200830644",
+    "name": "Лукойл АЗС №11",
+    "brand": "Лукойл",
+    "address": "г. Кыштым, улица Карла Либкнехта, 2",
+    "city": "Кыштым",
+    "regionId": "RU-CHE",
+    "coordinates": [
+      55.7238512,
+      60.562576
+    ],
+    "distanceKm": 2.8,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-200744618",
+    "name": "Лукойл АЗС №5",
+    "brand": "Лукойл",
+    "address": "г. Кыштым, Станционная улица, 1А",
+    "city": "Кыштым",
+    "regionId": "RU-CHE",
+    "coordinates": [
+      55.7289694,
+      60.5524269
+    ],
+    "distanceKm": 3.2,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-200919897",
+    "name": "Лукойл АЗС №7",
+    "brand": "Лукойл",
+    "address": "г. Кыштым, Каслинское шоссе",
+    "city": "Кыштым",
+    "regionId": "RU-CHE",
+    "coordinates": [
+      55.718889,
+      60.5112833
+    ],
+    "distanceKm": 3.2,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-200996185",
+    "name": "Лукойл АЗС №4",
+    "brand": "Лукойл",
+    "address": "г. Кыштым, Станционная улица",
+    "city": "Кыштым",
+    "regionId": "RU-CHE",
+    "coordinates": [
+      55.7297834,
+      60.5513894
+    ],
+    "distanceKm": 3.3,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-200930450",
+    "name": "Татнефть АЗС №10",
+    "brand": "Татнефть",
+    "address": "г. Кыштым, 75К-016",
+    "city": "Кыштым",
+    "regionId": "RU-CHE",
+    "coordinates": [
+      55.733944,
+      60.5347566
+    ],
+    "distanceKm": 3.9,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-201306846",
+    "name": "Лукойл АЗС №2",
+    "brand": "Лукойл",
+    "address": "г. Кыштым, улица Союз Молодёжи, 1",
+    "city": "Кыштым",
+    "regionId": "RU-CHE",
+    "coordinates": [
+      55.7352548,
+      60.5741806
+    ],
+    "distanceKm": 4.2,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-201210185",
+    "name": "Лукойл АЗС №5",
+    "brand": "Лукойл",
+    "address": "г. Трёхгорный, улица Мира",
+    "city": "Трёхгорный",
+    "regionId": "RU-CHE",
+    "coordinates": [
+      54.8143263,
+      58.4525524
+    ],
+    "distanceKm": 1.6,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-200664215",
+    "name": "Лукойл АЗС №1",
+    "brand": "Лукойл",
+    "address": "г. Трёхгорный, улица Карла Маркса",
+    "city": "Трёхгорный",
+    "regionId": "RU-CHE",
+    "coordinates": [
+      54.8167093,
+      58.4628374
+    ],
+    "distanceKm": 2,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-200667639",
+    "name": "Газпромнефть АЗС №2",
+    "brand": "Газпромнефть",
+    "address": "г. Трёхгорный, улица Строителей",
+    "city": "Трёхгорный",
+    "regionId": "RU-CHE",
+    "coordinates": [
+      54.8228399,
+      58.4552849
+    ],
+    "distanceKm": 2.6,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-201147047",
+    "name": "Лукойл АЗС №7",
+    "brand": "Лукойл",
+    "address": "г. Трёхгорный, переулок Колобова",
+    "city": "Трёхгорный",
+    "regionId": "RU-CHE",
+    "coordinates": [
+      54.8397715,
+      58.4485922
+    ],
+    "distanceKm": 4.4,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-200669483",
+    "name": "Лукойл АЗС №6",
+    "brand": "Лукойл",
+    "address": "г. Трёхгорный, улица Абражанова",
+    "city": "Трёхгорный",
+    "regionId": "RU-CHE",
+    "coordinates": [
+      54.8466635,
+      58.4433115
+    ],
+    "distanceKm": 5.2,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-201845549",
+    "name": "Лукойл АЗС №4",
+    "brand": "Лукойл",
+    "address": "г. Аша, улица Фурманова, 1",
+    "city": "Аша",
+    "regionId": "RU-CHE",
+    "coordinates": [
+      55.0032563,
+      57.2407432
+    ],
+    "distanceKm": 0.7,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-201313363",
+    "name": "Лукойл АЗС №3",
+    "brand": "Лукойл",
+    "address": "г. Аша, улица Мира, 37А",
+    "city": "Аша",
+    "regionId": "RU-CHE",
+    "coordinates": [
+      54.9948571,
+      57.2663936
+    ],
+    "distanceKm": 1.2,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-201365825",
+    "name": "Лукойл АЗС №2",
+    "brand": "Лукойл",
+    "address": "г. Аша, улица Гагарина",
+    "city": "Аша",
+    "regionId": "RU-CHE",
+    "coordinates": [
+      54.9849391,
+      57.2587481
+    ],
+    "distanceKm": 1.8,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-201512061",
+    "name": "Лукойл АЗС №1",
+    "brand": "Лукойл",
+    "address": "г. Аша, улица Мира",
+    "city": "Аша",
+    "regionId": "RU-CHE",
+    "coordinates": [
+      54.9922907,
+      57.2858297
+    ],
+    "distanceKm": 2.4,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-201672016",
+    "name": "Лукойл АЗС №5",
+    "brand": "Лукойл",
+    "address": "г. Аша, Кирпичная улица",
+    "city": "Аша",
+    "regionId": "RU-CHE",
+    "coordinates": [
+      54.9707954,
+      57.2931828
+    ],
+    "distanceKm": 4.3,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-200660483",
+    "name": "Лукойл АЗС №3",
+    "brand": "Лукойл",
+    "address": "г. Еманжелинск, улица Шахтёра, 1А",
+    "city": "Еманжелинск",
+    "regionId": "RU-CHE",
+    "coordinates": [
+      54.7532399,
+      61.3281883
+    ],
+    "distanceKm": 0.8,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-200655209",
+    "name": "Лукойл АЗС №8",
+    "brand": "Лукойл",
+    "address": "г. Еманжелинск, улица Школенко",
+    "city": "Еманжелинск",
+    "regionId": "RU-CHE",
+    "coordinates": [
+      54.7556346,
+      61.3295826
+    ],
+    "distanceKm": 1,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-200660104",
+    "name": "Газпромнефть АЗС №6",
+    "brand": "Газпромнефть",
+    "address": "г. Еманжелинск, Трактовая улица, 1Б",
+    "city": "Еманжелинск",
+    "regionId": "RU-CHE",
+    "coordinates": [
+      54.7661582,
+      61.3029694
+    ],
+    "distanceKm": 2,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-198608707",
+    "name": "Лукойл АЗС №2",
+    "brand": "Лукойл",
+    "address": "г. Еманжелинск, Трактовая улица, 1А",
+    "city": "Еманжелинск",
+    "regionId": "RU-CHE",
+    "coordinates": [
+      54.7665338,
+      61.3019605
+    ],
+    "distanceKm": 2.1,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-200624178",
+    "name": "Лукойл АЗС №1",
+    "brand": "Лукойл",
+    "address": "г. Еманжелинск, А-310",
+    "city": "Еманжелинск",
+    "regionId": "RU-CHE",
+    "coordinates": [
+      54.7372293,
+      61.2687056
+    ],
+    "distanceKm": 3.4,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-200832555",
+    "name": "Лукойл АЗС №5",
+    "brand": "Лукойл",
+    "address": "г. Еманжелинск, А-310",
+    "city": "Еманжелинск",
+    "regionId": "RU-CHE",
+    "coordinates": [
+      54.7238117,
+      61.2623489
+    ],
+    "distanceKm": 4.5,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-199287624",
+    "name": "Лукойл АЗС №4",
+    "brand": "Лукойл",
+    "address": "г. Еманжелинск, Южная улица, 1",
+    "city": "Еманжелинск",
+    "regionId": "RU-CHE",
+    "coordinates": [
+      54.7951551,
+      61.3028042
+    ],
+    "distanceKm": 5.1,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-198634151",
+    "name": "Лукойл АЗС №7",
+    "brand": "Лукойл",
+    "address": "г. Еманжелинск, Южная улица, 30",
+    "city": "Еманжелинск",
+    "regionId": "RU-CHE",
+    "coordinates": [
+      54.7934913,
+      61.2895409
+    ],
+    "distanceKm": 5.1,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-201329800",
+    "name": "Лукойл АЗС №9",
+    "brand": "Лукойл",
+    "address": "г. Карталы, переулок Хладопункт, 13А",
+    "city": "Карталы",
+    "regionId": "RU-CHE",
+    "coordinates": [
+      53.0439037,
+      60.6373818
+    ],
+    "distanceKm": 1.1,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-201155595",
+    "name": "Лукойл АЗС №8",
+    "brand": "Лукойл",
+    "address": "г. Карталы, Нефтебазный переулок",
+    "city": "Карталы",
+    "regionId": "RU-CHE",
+    "coordinates": [
+      53.062551,
+      60.640265
+    ],
+    "distanceKm": 1.5,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-201423291",
+    "name": "Лукойл АЗС №1",
+    "brand": "Лукойл",
+    "address": "г. Карталы, улица Свердлова, 43",
+    "city": "Карталы",
+    "regionId": "RU-CHE",
+    "coordinates": [
+      53.0650377,
+      60.6549249
+    ],
+    "distanceKm": 1.7,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-201216328",
+    "name": "Лукойл АЗС №2",
+    "brand": "Лукойл",
+    "address": "г. Карталы, улица Славы, 29",
+    "city": "Карталы",
+    "regionId": "RU-CHE",
+    "coordinates": [
+      53.055555,
+      60.6244557
+    ],
+    "distanceKm": 1.8,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-201649312",
+    "name": "Лукойл АЗС №11",
+    "brand": "Лукойл",
+    "address": "г. Карталы, улица Строителей",
+    "city": "Карталы",
+    "regionId": "RU-CHE",
+    "coordinates": [
+      53.0538512,
+      60.6231018
+    ],
+    "distanceKm": 1.8,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-201613785",
+    "name": "Лукойл АЗС №12",
+    "brand": "Лукойл",
+    "address": "г. Карталы, улица Строителей",
+    "city": "Карталы",
+    "regionId": "RU-CHE",
+    "coordinates": [
+      53.0525514,
+      60.6230733
+    ],
+    "distanceKm": 1.8,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-201565158",
+    "name": "Лукойл АЗС №10",
+    "brand": "Лукойл",
+    "address": "г. Карталы, Узкая улица",
+    "city": "Карталы",
+    "regionId": "RU-CHE",
+    "coordinates": [
+      53.0715921,
+      60.6342549
+    ],
+    "distanceKm": 2.6,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-201151108",
+    "name": "Лукойл АЗС №4",
+    "brand": "Лукойл",
+    "address": "г. Карталы, улица Строителей",
+    "city": "Карталы",
+    "regionId": "RU-CHE",
+    "coordinates": [
+      53.0466058,
+      60.6098773
+    ],
+    "distanceKm": 2.7,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-201113662",
+    "name": "Лукойл АЗС №13",
+    "brand": "Лукойл",
+    "address": "г. Карталы, улица Братьев Кашириных",
+    "city": "Карталы",
+    "regionId": "RU-CHE",
+    "coordinates": [
+      53.0686885,
+      60.6222481
+    ],
+    "distanceKm": 2.8,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-201490636",
+    "name": "Лукойл АЗС №5",
+    "brand": "Лукойл",
+    "address": "г. Карталы, посёлок Геологов, 13",
+    "city": "Карталы",
+    "regionId": "RU-CHE",
+    "coordinates": [
+      53.0750287,
+      60.6666572
+    ],
+    "distanceKm": 3,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-201525450",
+    "name": "Лукойл АЗС №3",
+    "brand": "Лукойл",
+    "address": "г. Карталы, посёлок Геологов, 1Г",
+    "city": "Карталы",
+    "regionId": "RU-CHE",
+    "coordinates": [
+      53.0766177,
+      60.6682033
+    ],
+    "distanceKm": 3.2,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-203207232",
+    "name": "Лукойл АЗС №6",
+    "brand": "Лукойл",
+    "address": "г. Карталы, 75К-010",
+    "city": "Карталы",
+    "regionId": "RU-CHE",
+    "coordinates": [
+      53.0791143,
+      60.6846314
+    ],
+    "distanceKm": 4,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-201089845",
+    "name": "Лукойл АЗС №4",
+    "brand": "Лукойл",
+    "address": "г. Усть-Катав, улица Строителей",
+    "city": "Усть-Катав",
+    "regionId": "RU-CHE",
+    "coordinates": [
+      54.923025,
+      58.1279183
+    ],
+    "distanceKm": 2.7,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-201120787",
+    "name": "Лукойл АЗС №3",
+    "brand": "Лукойл",
+    "address": "г. Усть-Катав, Зелёная улица",
+    "city": "Усть-Катав",
+    "regionId": "RU-CHE",
+    "coordinates": [
+      54.90847,
+      58.1546483
+    ],
+    "distanceKm": 2.9,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-201149719",
+    "name": "Лукойл АЗС №9",
+    "brand": "Лукойл",
+    "address": "г. Усть-Катав, 75К-255",
+    "city": "Усть-Катав",
+    "regionId": "RU-CHE",
+    "coordinates": [
+      54.9180149,
+      58.1292211
+    ],
+    "distanceKm": 2.9,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-199022709",
+    "name": "Лукойл АЗС №6",
+    "brand": "Лукойл",
+    "address": "г. Усть-Катав, Автодорожная улица, 32",
+    "city": "Усть-Катав",
+    "regionId": "RU-CHE",
+    "coordinates": [
+      54.9169644,
+      58.128333
+    ],
+    "distanceKm": 3.1,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-201156632",
+    "name": "Лукойл АЗС №5",
+    "brand": "Лукойл",
+    "address": "г. Усть-Катав, 75К-255",
+    "city": "Усть-Катав",
+    "regionId": "RU-CHE",
+    "coordinates": [
+      54.9113827,
+      58.1060444
+    ],
+    "distanceKm": 4.6,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-201183493",
+    "name": "ОПТИ АЗС №2",
+    "brand": "ОПТИ",
+    "address": "г. Усть-Катав, «Урал»",
+    "city": "Усть-Катав",
+    "regionId": "RU-CHE",
+    "coordinates": [
+      54.9083988,
+      58.1044042
+    ],
+    "distanceKm": 4.8,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-201151320",
+    "name": "Газпромнефть АЗС №1",
+    "brand": "Газпромнефть",
+    "address": "г. Усть-Катав, АЗС №1",
+    "city": "Усть-Катав",
+    "regionId": "RU-CHE",
+    "coordinates": [
+      54.9086026,
+      58.099694
+    ],
+    "distanceKm": 5.1,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-200481809",
+    "name": "Лукойл АЗС №3",
+    "brand": "Лукойл",
+    "address": "г. Пласт, Красноармейская улица",
+    "city": "Пласт",
+    "regionId": "RU-CHE",
+    "coordinates": [
+      54.3746908,
+      60.8142456
+    ],
+    "distanceKm": 0.9,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-200311295",
+    "name": "Лукойл АЗС №4",
+    "brand": "Лукойл",
+    "address": "г. Пласт, Гаражный переулок",
+    "city": "Пласт",
+    "regionId": "RU-CHE",
+    "coordinates": [
+      54.3749803,
+      60.816338
+    ],
+    "distanceKm": 0.9,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-200714645",
+    "name": "Лукойл АЗС №2",
+    "brand": "Лукойл",
+    "address": "г. Пласт, улица Ленина",
+    "city": "Пласт",
+    "regionId": "RU-CHE",
+    "coordinates": [
+      54.3766662,
+      60.8084098
+    ],
+    "distanceKm": 1.2,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-200326443",
+    "name": "Лукойл АЗС №1",
+    "brand": "Лукойл",
+    "address": "г. Пласт, 75К-004",
+    "city": "Пласт",
+    "regionId": "RU-CHE",
+    "coordinates": [
+      54.3623799,
+      60.7892185
+    ],
+    "distanceKm": 1.8,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-200523498",
+    "name": "Лукойл АЗС №5",
+    "brand": "Лукойл",
+    "address": "г. Пласт, улица Ленина, 139",
+    "city": "Пласт",
+    "regionId": "RU-CHE",
+    "coordinates": [
+      54.3978962,
+      60.8019193
+    ],
+    "distanceKm": 3.6,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-201219496",
+    "name": "Лукойл АЗС №3",
+    "brand": "Лукойл",
+    "address": "г. Куса, Нижнезаводская улица, 3",
+    "city": "Куса",
+    "regionId": "RU-CHE",
+    "coordinates": [
+      55.3287377,
+      59.4337624
+    ],
+    "distanceKm": 0.5,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-201353094",
+    "name": "Лукойл АЗС №2",
+    "brand": "Лукойл",
+    "address": "г. Куса, улица Андронова",
+    "city": "Куса",
+    "regionId": "RU-CHE",
+    "coordinates": [
+      55.3331975,
+      59.4440794
+    ],
+    "distanceKm": 0.7,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-199153343",
+    "name": "Лукойл АЗС №1",
+    "brand": "Лукойл",
+    "address": "г. Куса, улица Герцена",
+    "city": "Куса",
+    "regionId": "RU-CHE",
+    "coordinates": [
+      55.3537017,
+      59.4558917
+    ],
+    "distanceKm": 2.7,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-201154269",
+    "name": "Лукойл АЗС №4",
+    "brand": "Лукойл",
+    "address": "г. Куса, 75К-154",
+    "city": "Куса",
+    "regionId": "RU-CHE",
+    "coordinates": [
+      55.3540982,
+      59.4618867
+    ],
+    "distanceKm": 2.9,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-201947401",
+    "name": "Лукойл АЗС №2",
+    "brand": "Лукойл",
+    "address": "г. Бакал, улица Октябрьская",
+    "city": "Бакал",
+    "regionId": "RU-CHE",
+    "coordinates": [
+      54.938816,
+      58.8056108
+    ],
+    "distanceKm": 0.7,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-201836454",
+    "name": "НОВАТЭК АЗС №1",
+    "brand": "НОВАТЭК",
+    "address": "г. Бакал, улица Чапаева, 43",
+    "city": "Бакал",
+    "regionId": "RU-CHE",
+    "coordinates": [
+      54.951627,
+      58.8305735
+    ],
+    "distanceKm": 2.8,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-199865694",
+    "name": "Лукойл АЗС №1",
+    "brand": "Лукойл",
+    "address": "г. Касли, улица Коммуны",
+    "city": "Касли",
+    "regionId": "RU-CHE",
+    "coordinates": [
+      55.8677459,
+      60.7557651
+    ],
+    "distanceKm": 1.8,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-207449234",
+    "name": "Лукойл АЗС №3",
+    "brand": "Лукойл",
+    "address": "г. Касли, улица Фрунзе",
+    "city": "Касли",
+    "regionId": "RU-CHE",
+    "coordinates": [
+      55.8667877,
+      60.741316
+    ],
+    "distanceKm": 1.9,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-199263643",
+    "name": "Лукойл АЗС №5",
+    "brand": "Лукойл",
+    "address": "г. Касли, улица 8 Марта, 35",
+    "city": "Касли",
+    "regionId": "RU-CHE",
+    "coordinates": [
+      55.8946471,
+      60.7258493
+    ],
+    "distanceKm": 2,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-199263695",
+    "name": "Лукойл АЗС №2",
+    "brand": "Лукойл",
+    "address": "г. Касли, 75К-016",
+    "city": "Касли",
+    "regionId": "RU-CHE",
+    "coordinates": [
+      55.8974427,
+      60.7286943
+    ],
+    "distanceKm": 2.1,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-200908265",
+    "name": "Лукойл АЗС №4",
+    "brand": "Лукойл",
+    "address": "г. Касли, 75К-016",
+    "city": "Касли",
+    "regionId": "RU-CHE",
+    "coordinates": [
+      55.8982824,
+      60.7287285
+    ],
+    "distanceKm": 2.1,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-203120258",
+    "name": "Лукойл АЗС №1",
+    "brand": "Лукойл",
+    "address": "г. Катав-Ивановск, улица Тарасова",
+    "city": "Катав-Ивановск",
+    "regionId": "RU-CHE",
+    "coordinates": [
+      54.7681204,
+      58.2277704
+    ],
+    "distanceKm": 2.7,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-202287754",
+    "name": "Лукойл АЗС №3",
+    "brand": "Лукойл",
+    "address": "г. Катав-Ивановск, улица Цементников",
+    "city": "Катав-Ивановск",
+    "regionId": "RU-CHE",
+    "coordinates": [
+      54.7810038,
+      58.217701
+    ],
+    "distanceKm": 3.6,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-199917407",
+    "name": "Лукойл АЗС №2",
+    "brand": "Лукойл",
+    "address": "г. Катав-Ивановск, 75К-118",
+    "city": "Катав-Ивановск",
+    "regionId": "RU-CHE",
+    "coordinates": [
+      54.781414,
+      58.2309587
+    ],
+    "distanceKm": 4,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-200000327",
+    "name": "Лукойл АЗС №2",
+    "brand": "Лукойл",
+    "address": "г. Сим, «Урал»",
+    "city": "Сим",
+    "regionId": "RU-CHE",
+    "coordinates": [
+      55.0037873,
+      57.7166426
+    ],
+    "distanceKm": 3.1,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-203046152",
+    "name": "Лукойл АЗС №1",
+    "brand": "Лукойл",
+    "address": "г. Сим, «Урал»",
+    "city": "Сим",
+    "regionId": "RU-CHE",
+    "coordinates": [
+      54.9908296,
+      57.7362763
+    ],
+    "distanceKm": 3.5,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-201008289",
+    "name": "Лукойл АЗС №1",
+    "brand": "Лукойл",
+    "address": "г. Карабаш, Ключевая улица",
+    "city": "Карабаш",
+    "regionId": "RU-CHE",
+    "coordinates": [
+      55.4986108,
+      60.2073326
+    ],
+    "distanceKm": 1.8,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-201012821",
+    "name": "НОВАТЭК АЗС №2",
+    "brand": "НОВАТЭК",
+    "address": "г. Карабаш, улица Пархоменко",
+    "city": "Карабаш",
+    "regionId": "RU-CHE",
+    "coordinates": [
+      55.4839655,
+      60.2329834
+    ],
+    "distanceKm": 2.1,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-201024705",
+    "name": "Лукойл АЗС №3",
+    "brand": "Лукойл",
+    "address": "г. Карабаш, улица Пархоменко",
+    "city": "Карабаш",
+    "regionId": "RU-CHE",
+    "coordinates": [
+      55.4867858,
+      60.2346926
+    ],
+    "distanceKm": 2.2,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-201001411",
+    "name": "Лукойл АЗС №4",
+    "brand": "Лукойл",
+    "address": "г. Карабаш, улица Пархоменко",
+    "city": "Карабаш",
+    "regionId": "RU-CHE",
+    "coordinates": [
+      55.4855026,
+      60.2340254
+    ],
+    "distanceKm": 2.2,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-200967285",
+    "name": "Лукойл АЗС №1",
+    "brand": "Лукойл",
+    "address": "г. Нязепетровск, улица Гагарина, 146",
+    "city": "Нязепетровск",
+    "regionId": "RU-CHE",
+    "coordinates": [
+      56.0499752,
+      59.6221641
+    ],
+    "distanceKm": 1.4,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-199917886",
+    "name": "Лукойл АЗС №4",
+    "brand": "Лукойл",
+    "address": "г. Нязепетровск, Кооперативная улица",
+    "city": "Нязепетровск",
+    "regionId": "RU-CHE",
+    "coordinates": [
+      56.0324555,
+      59.5938651
+    ],
+    "distanceKm": 2,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-199544586",
+    "name": "Лукойл АЗС №3",
+    "brand": "Лукойл",
+    "address": "г. Нязепетровск, улица Свердлова, 196",
+    "city": "Нязепетровск",
+    "regionId": "RU-CHE",
+    "coordinates": [
+      56.0636033,
+      59.6225204
+    ],
+    "distanceKm": 2.1,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-199966492",
+    "name": "Лукойл АЗС №5",
+    "brand": "Лукойл",
+    "address": "г. Нязепетровск, Кооперативная улица, 9/1",
+    "city": "Нязепетровск",
+    "regionId": "RU-CHE",
+    "coordinates": [
+      56.0206179,
+      59.5791635
+    ],
+    "distanceKm": 3.5,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-200212423",
+    "name": "Лукойл АЗС №2",
+    "brand": "Лукойл",
+    "address": "г. Нязепетровск, 75К-011",
+    "city": "Нязепетровск",
+    "regionId": "RU-CHE",
+    "coordinates": [
+      56.0666272,
+      59.6503354
+    ],
+    "distanceKm": 3.6,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-201663362",
+    "name": "Лукойл АЗС №5",
+    "brand": "Лукойл",
+    "address": "г. Юрюзань, улица Сахарова, 28А",
+    "city": "Юрюзань",
+    "regionId": "RU-CHE",
+    "coordinates": [
+      54.8804895,
+      58.4244572
+    ],
+    "distanceKm": 1.6,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-201419736",
+    "name": "Лукойл АЗС №2",
+    "brand": "Лукойл",
+    "address": "г. Юрюзань, улица Сахарова",
+    "city": "Юрюзань",
+    "regionId": "RU-CHE",
+    "coordinates": [
+      54.8814263,
+      58.4251626
+    ],
+    "distanceKm": 1.7,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-201409313",
+    "name": "Лукойл АЗС №1",
+    "brand": "Лукойл",
+    "address": "г. Юрюзань, «Урал»",
+    "city": "Юрюзань",
+    "regionId": "RU-CHE",
+    "coordinates": [
+      54.8875813,
+      58.434452
+    ],
+    "distanceKm": 2.3,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-202203711",
+    "name": "Лукойл АЗС №6",
+    "brand": "Лукойл",
+    "address": "г. Юрюзань, улица Абражанова",
+    "city": "Юрюзань",
+    "regionId": "RU-CHE",
+    "coordinates": [
+      54.8466635,
+      58.4433115
+    ],
+    "distanceKm": 2.3,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-201970168",
+    "name": "Лукойл АЗС №7",
+    "brand": "Лукойл",
+    "address": "г. Юрюзань, переулок Колобова",
+    "city": "Юрюзань",
+    "regionId": "RU-CHE",
+    "coordinates": [
+      54.8397715,
+      58.4485922
+    ],
+    "distanceKm": 3.1,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-201694060",
+    "name": "Лукойл АЗС №8",
+    "brand": "Лукойл",
+    "address": "г. Юрюзань, Советская улица, 162",
+    "city": "Юрюзань",
+    "regionId": "RU-CHE",
+    "coordinates": [
+      54.8442833,
+      58.3936628
+    ],
+    "distanceKm": 3.6,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-201367458",
+    "name": "НОВАТЭК АЗС №3",
+    "brand": "НОВАТЭК",
+    "address": "г. Юрюзань, 75К-118",
+    "city": "Юрюзань",
+    "regionId": "RU-CHE",
+    "coordinates": [
+      54.8386975,
+      58.383647
+    ],
+    "distanceKm": 4.4,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-201514819",
+    "name": "Газпромнефть АЗС №4",
+    "brand": "Газпромнефть",
+    "address": "г. Юрюзань, улица Строителей",
+    "city": "Юрюзань",
+    "regionId": "RU-CHE",
+    "coordinates": [
+      54.8228399,
+      58.4552849
+    ],
+    "distanceKm": 5.1,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-201176671",
+    "name": "Лукойл АЗС №2",
+    "brand": "Лукойл",
+    "address": "г. Верхнеуральск, Южная улица, 19А",
+    "city": "Верхнеуральск",
+    "regionId": "RU-CHE",
+    "coordinates": [
+      53.8561906,
+      59.2077352
+    ],
+    "distanceKm": 3.1,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-201094647",
+    "name": "Лукойл АЗС №1",
+    "brand": "Лукойл",
+    "address": "г. Верхнеуральск, 75К-006",
+    "city": "Верхнеуральск",
+    "regionId": "RU-CHE",
+    "coordinates": [
+      53.8536069,
+      59.2069203
+    ],
+    "distanceKm": 3.4,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-200878990",
+    "name": "Лукойл АЗС №1",
+    "brand": "Лукойл",
+    "address": "г. Миньяр, Вокзальная улица",
+    "city": "Миньяр",
+    "regionId": "RU-CHE",
+    "coordinates": [
+      55.0578836,
+      57.5327604
+    ],
+    "distanceKm": 1.5,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-201429796",
+    "name": "Лукойл АЗС №6",
+    "brand": "Лукойл",
+    "address": "г. Сатка, 75К-533",
+    "city": "Сатка",
+    "regionId": "RU-CHE",
+    "coordinates": [
+      55.0454578,
+      59.0806622
+    ],
+    "distanceKm": 2,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-201520213",
+    "name": "Лукойл АЗС №2",
+    "brand": "Лукойл",
+    "address": "г. Сатка, улица 18 Годовщины Октября, 66",
+    "city": "Сатка",
+    "regionId": "RU-CHE",
+    "coordinates": [
+      55.0339455,
+      58.9864147
+    ],
+    "distanceKm": 4.4,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-201653281",
+    "name": "Лукойл АЗС №4",
+    "brand": "Лукойл",
+    "address": "г. Сатка, улица Орджоникидзе, 10",
+    "city": "Сатка",
+    "regionId": "RU-CHE",
+    "coordinates": [
+      55.0497845,
+      58.9814399
+    ],
+    "distanceKm": 4.4,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-201531141",
+    "name": "Лукойл АЗС №1",
+    "brand": "Лукойл",
+    "address": "г. Сатка, улица 100-летия комбината Магнезит, 4",
+    "city": "Сатка",
+    "regionId": "RU-CHE",
+    "coordinates": [
+      55.0515347,
+      58.978636
+    ],
+    "distanceKm": 4.5,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-204867354",
+    "name": "Лукойл АЗС №3",
+    "brand": "Лукойл",
+    "address": "г. Сатка, улица 100-летия комбината Магнезит, 4А",
+    "city": "Сатка",
+    "regionId": "RU-CHE",
+    "coordinates": [
+      55.0504816,
+      58.9778385
+    ],
+    "distanceKm": 4.6,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-201463428",
+    "name": "Лукойл АЗС №5",
+    "brand": "Лукойл",
+    "address": "г. Сатка, Бакальская улица",
+    "city": "Сатка",
+    "regionId": "RU-CHE",
+    "coordinates": [
+      55.0316981,
+      58.9723676
+    ],
+    "distanceKm": 5.3,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  }
+]

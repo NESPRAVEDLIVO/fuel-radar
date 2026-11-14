@@ -1,0 +1,2306 @@
+[
+  {
+    "id": "osm-6355869544",
+    "name": "АЗС АЗС №25",
+    "brand": "АЗС",
+    "address": "г. Махачкала, улица Буйнакского",
+    "city": "Махачкала",
+    "regionId": "RU-DA",
+    "coordinates": [
+      42.9889963,
+      47.4987164
+    ],
+    "distanceKm": 0.6,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-982405640",
+    "name": "АЗС АЗС №24",
+    "brand": "АЗС",
+    "address": "г. Махачкала, улица Гайдара Гаджиева",
+    "city": "Махачкала",
+    "regionId": "RU-DA",
+    "coordinates": [
+      42.9871666,
+      47.4867427
+    ],
+    "distanceKm": 1.2,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-1359418283",
+    "name": "АЗС АЗС №18",
+    "brand": "АЗС",
+    "address": "г. Махачкала, проспект Имама Шамиля",
+    "city": "Махачкала",
+    "regionId": "RU-DA",
+    "coordinates": [
+      42.9756297,
+      47.4830014
+    ],
+    "distanceKm": 1.6,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-2162424625",
+    "name": "АЗС АЗС №19",
+    "brand": "АЗС",
+    "address": "г. Махачкала, проспект Имама Шамиля",
+    "city": "Махачкала",
+    "regionId": "RU-DA",
+    "coordinates": [
+      42.9769511,
+      47.4810642
+    ],
+    "distanceKm": 1.7,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-968854116",
+    "name": "АЗС АЗС №16",
+    "brand": "АЗС",
+    "address": "г. Махачкала, проспект Имама Шамиля",
+    "city": "Махачкала",
+    "regionId": "RU-DA",
+    "coordinates": [
+      42.9786261,
+      47.4783587
+    ],
+    "distanceKm": 1.8,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-325666157",
+    "name": "АЗС АЗС №71",
+    "brand": "АЗС",
+    "address": "г. Махачкала, проспект Имама Шамиля",
+    "city": "Махачкала",
+    "regionId": "RU-DA",
+    "coordinates": [
+      42.9775079,
+      47.479125
+    ],
+    "distanceKm": 1.8,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-4905264921",
+    "name": "АЗС АЗС №15",
+    "brand": "АЗС",
+    "address": "г. Махачкала, улица Аскерханова, 1В",
+    "city": "Махачкала",
+    "regionId": "RU-DA",
+    "coordinates": [
+      42.9685071,
+      47.4891337
+    ],
+    "distanceKm": 1.9,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-1332529742",
+    "name": "АЗС АЗС №17",
+    "brand": "АЗС",
+    "address": "г. Махачкала, проспект Имама Шамиля",
+    "city": "Махачкала",
+    "regionId": "RU-DA",
+    "coordinates": [
+      42.9808054,
+      47.4750367
+    ],
+    "distanceKm": 2,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-160414224",
+    "name": "АЗС АЗС №70",
+    "brand": "АЗС",
+    "address": "г. Махачкала, проспект Имама Шамиля",
+    "city": "Махачкала",
+    "regionId": "RU-DA",
+    "coordinates": [
+      42.9796837,
+      47.4757516
+    ],
+    "distanceKm": 2,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-4694968389",
+    "name": "АЗС АЗС №43",
+    "brand": "АЗС",
+    "address": "г. Махачкала, улица Ирчи Казака, 10Б",
+    "city": "Махачкала",
+    "regionId": "RU-DA",
+    "coordinates": [
+      42.9647272,
+      47.50542
+    ],
+    "distanceKm": 2.1,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-9655436976",
+    "name": "АЗС АЗС №47",
+    "brand": "АЗС",
+    "address": "г. Махачкала, улица Ахлакова",
+    "city": "Махачкала",
+    "regionId": "RU-DA",
+    "coordinates": [
+      42.9741568,
+      47.5220297
+    ],
+    "distanceKm": 2.1,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-3318615609",
+    "name": "Роснефть АЗС №14",
+    "brand": "Роснефть",
+    "address": "г. Махачкала, АЗС №14",
+    "city": "Махачкала",
+    "regionId": "RU-DA",
+    "coordinates": [
+      42.9817163,
+      47.472624
+    ],
+    "distanceKm": 2.2,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-3856669518",
+    "name": "АЗС АЗС №44",
+    "brand": "АЗС",
+    "address": "г. Махачкала, улица Ирчи Казака, 33Б",
+    "city": "Махачкала",
+    "regionId": "RU-DA",
+    "coordinates": [
+      42.9641853,
+      47.50737
+    ],
+    "distanceKm": 2.2,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-970751602",
+    "name": "АЗС АЗС №21",
+    "brand": "АЗС",
+    "address": "г. Махачкала, АЗС №21",
+    "city": "Махачкала",
+    "regionId": "RU-DA",
+    "coordinates": [
+      42.9830683,
+      47.4715667
+    ],
+    "distanceKm": 2.3,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-3300359240",
+    "name": "АЗС АЗС №45",
+    "brand": "АЗС",
+    "address": "г. Махачкала, проспект Гамидова",
+    "city": "Махачкала",
+    "regionId": "RU-DA",
+    "coordinates": [
+      42.9635113,
+      47.5147014
+    ],
+    "distanceKm": 2.5,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-1253053158",
+    "name": "АЗС АЗС №46",
+    "brand": "АЗС",
+    "address": "г. Махачкала, проспект Петра I",
+    "city": "Махачкала",
+    "regionId": "RU-DA",
+    "coordinates": [
+      42.9727352,
+      47.5265989
+    ],
+    "distanceKm": 2.5,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-1358941390",
+    "name": "АЗС АЗС №42",
+    "brand": "АЗС",
+    "address": "г. Махачкала, АЗС №42",
+    "city": "Махачкала",
+    "regionId": "RU-DA",
+    "coordinates": [
+      42.961904,
+      47.5113975
+    ],
+    "distanceKm": 2.6,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-968144034",
+    "name": "АЗС АЗС №20",
+    "brand": "АЗС",
+    "address": "г. Махачкала, АЗС №20",
+    "city": "Махачкала",
+    "regionId": "RU-DA",
+    "coordinates": [
+      42.981919,
+      47.4656233
+    ],
+    "distanceKm": 2.8,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-4452834090",
+    "name": "АЗС АЗС №13",
+    "brand": "АЗС",
+    "address": "г. Махачкала, АЗС №13",
+    "city": "Махачкала",
+    "regionId": "RU-DA",
+    "coordinates": [
+      42.9817458,
+      47.4642094
+    ],
+    "distanceKm": 2.9,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-1253053135",
+    "name": "АЗС АЗС №49",
+    "brand": "АЗС",
+    "address": "г. Махачкала, проспект Петра I",
+    "city": "Махачкала",
+    "regionId": "RU-DA",
+    "coordinates": [
+      42.9705392,
+      47.5338611
+    ],
+    "distanceKm": 3.1,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-307262889",
+    "name": "АЗС АЗС №69",
+    "brand": "АЗС",
+    "address": "г. Махачкала, АЗС №69",
+    "city": "Махачкала",
+    "regionId": "RU-DA",
+    "coordinates": [
+      42.9815117,
+      47.4614617
+    ],
+    "distanceKm": 3.1,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-2525107164",
+    "name": "АЗС АЗС №2",
+    "brand": "АЗС",
+    "address": "г. Махачкала, улица Омарова",
+    "city": "Махачкала",
+    "regionId": "RU-DA",
+    "coordinates": [
+      42.9542129,
+      47.4980828
+    ],
+    "distanceKm": 3.2,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-1253053149",
+    "name": "АЗС АЗС №48",
+    "brand": "АЗС",
+    "address": "г. Махачкала, АЗС №48",
+    "city": "Махачкала",
+    "regionId": "RU-DA",
+    "coordinates": [
+      42.9678507,
+      47.5391532
+    ],
+    "distanceKm": 3.6,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-164478364",
+    "name": "АЗС АЗС №73",
+    "brand": "АЗС",
+    "address": "г. Махачкала, АЗС №73",
+    "city": "Махачкала",
+    "regionId": "RU-DA",
+    "coordinates": [
+      42.9508162,
+      47.503506
+    ],
+    "distanceKm": 3.6,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-3560684224",
+    "name": "АЗС АЗС №12",
+    "brand": "АЗС",
+    "address": "г. Махачкала, АЗС №12",
+    "city": "Махачкала",
+    "regionId": "RU-DA",
+    "coordinates": [
+      42.9791956,
+      47.4537896
+    ],
+    "distanceKm": 3.8,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-3361555026",
+    "name": "АЗС АЗС №33",
+    "brand": "АЗС",
+    "address": "г. Махачкала, АЗС №33",
+    "city": "Махачкала",
+    "regionId": "RU-DA",
+    "coordinates": [
+      42.9521356,
+      47.5208787
+    ],
+    "distanceKm": 3.9,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-2537081177",
+    "name": "АЗС АЗС №22",
+    "brand": "АЗС",
+    "address": "г. Махачкала, АЗС №22",
+    "city": "Махачкала",
+    "regionId": "RU-DA",
+    "coordinates": [
+      43.0022209,
+      47.4564018
+    ],
+    "distanceKm": 4.1,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-982562940",
+    "name": "АЗС АЗС №32",
+    "brand": "АЗС",
+    "address": "г. Махачкала, АЗС №32",
+    "city": "Махачкала",
+    "regionId": "RU-DA",
+    "coordinates": [
+      42.9511462,
+      47.5259528
+    ],
+    "distanceKm": 4.2,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-6098746258",
+    "name": "АЗС АЗС №10",
+    "brand": "АЗС",
+    "address": "г. Махачкала, проспект Али-Гаджи Акушинского, 34А",
+    "city": "Махачкала",
+    "regionId": "RU-DA",
+    "coordinates": [
+      42.978502,
+      47.4477951
+    ],
+    "distanceKm": 4.3,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-5358513621",
+    "name": "АЗС АЗС №23",
+    "brand": "АЗС",
+    "address": "г. Махачкала, улица Каммаева",
+    "city": "Махачкала",
+    "regionId": "RU-DA",
+    "coordinates": [
+      43.0045533,
+      47.4552387
+    ],
+    "distanceKm": 4.3,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-991467775",
+    "name": "АЗС АЗС №35",
+    "brand": "АЗС",
+    "address": "г. Махачкала, АЗС №35",
+    "city": "Махачкала",
+    "regionId": "RU-DA",
+    "coordinates": [
+      42.9523387,
+      47.5324155
+    ],
+    "distanceKm": 4.3,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-982563194",
+    "name": "АЗС АЗС №34",
+    "brand": "АЗС",
+    "address": "г. Махачкала, АЗС №34",
+    "city": "Махачкала",
+    "regionId": "RU-DA",
+    "coordinates": [
+      42.9500913,
+      47.5289311
+    ],
+    "distanceKm": 4.4,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-4923914421",
+    "name": "АЗС АЗС №9",
+    "brand": "АЗС",
+    "address": "г. Махачкала, АЗС №9",
+    "city": "Махачкала",
+    "regionId": "RU-DA",
+    "coordinates": [
+      42.9772939,
+      47.4447339
+    ],
+    "distanceKm": 4.5,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-3870653503",
+    "name": "АЗС АЗС №31",
+    "brand": "АЗС",
+    "address": "г. Махачкала, проспект Аметхана Султана",
+    "city": "Махачкала",
+    "regionId": "RU-DA",
+    "coordinates": [
+      42.9425738,
+      47.5106055
+    ],
+    "distanceKm": 4.6,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-410002138",
+    "name": "АЗС АЗС №74",
+    "brand": "АЗС",
+    "address": "г. Махачкала, улица Булача, 100А",
+    "city": "Махачкала",
+    "regionId": "RU-DA",
+    "coordinates": [
+      42.9513977,
+      47.5354747
+    ],
+    "distanceKm": 4.6,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-3318370907",
+    "name": "АЗС АЗС №8",
+    "brand": "АЗС",
+    "address": "г. Махачкала, АЗС №8",
+    "city": "Махачкала",
+    "regionId": "RU-DA",
+    "coordinates": [
+      42.9765993,
+      47.4416482
+    ],
+    "distanceKm": 4.8,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-3870653506",
+    "name": "АЗС АЗС №30",
+    "brand": "АЗС",
+    "address": "г. Махачкала, проспект Аметхана Султана",
+    "city": "Махачкала",
+    "regionId": "RU-DA",
+    "coordinates": [
+      42.940508,
+      47.5113205
+    ],
+    "distanceKm": 4.8,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-982574710",
+    "name": "АЗС АЗС №36",
+    "brand": "АЗС",
+    "address": "г. Махачкала, АЗС №36",
+    "city": "Махачкала",
+    "regionId": "RU-DA",
+    "coordinates": [
+      42.952459,
+      47.5405911
+    ],
+    "distanceKm": 4.8,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-1253053152",
+    "name": "АЗС АЗС №37",
+    "brand": "АЗС",
+    "address": "г. Махачкала, АЗС №37",
+    "city": "Махачкала",
+    "regionId": "RU-DA",
+    "coordinates": [
+      42.9550483,
+      47.5437533
+    ],
+    "distanceKm": 4.8,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-3694889248",
+    "name": "АЗС АЗС №57",
+    "brand": "АЗС",
+    "address": "г. Махачкала, АЗС №57",
+    "city": "Махачкала",
+    "regionId": "RU-DA",
+    "coordinates": [
+      43.0088814,
+      47.448876
+    ],
+    "distanceKm": 5,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-4223561915",
+    "name": "АЗС АЗС №58",
+    "brand": "АЗС",
+    "address": "г. Махачкала, АЗС №58",
+    "city": "Махачкала",
+    "regionId": "RU-DA",
+    "coordinates": [
+      43.0141352,
+      47.4521664
+    ],
+    "distanceKm": 5.2,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-982616740",
+    "name": "АЗС АЗС №50",
+    "brand": "АЗС",
+    "address": "г. Махачкала, АЗС №50",
+    "city": "Махачкала",
+    "regionId": "RU-DA",
+    "coordinates": [
+      42.9566418,
+      47.5567137
+    ],
+    "distanceKm": 5.5,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-982616960",
+    "name": "АЗС АЗС №51",
+    "brand": "АЗС",
+    "address": "г. Махачкала, АЗС №51",
+    "city": "Махачкала",
+    "regionId": "RU-DA",
+    "coordinates": [
+      42.9557516,
+      47.5571012
+    ],
+    "distanceKm": 5.6,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-982616155",
+    "name": "АЗС АЗС №39",
+    "brand": "АЗС",
+    "address": "г. Махачкала, АЗС №39",
+    "city": "Махачкала",
+    "regionId": "RU-DA",
+    "coordinates": [
+      42.9547918,
+      47.5591872
+    ],
+    "distanceKm": 5.8,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-1053998271",
+    "name": "АЗС АЗС №68",
+    "brand": "АЗС",
+    "address": "г. Махачкала, проспект Али-Гаджи Акушинского, 90А/1",
+    "city": "Махачкала",
+    "regionId": "RU-DA",
+    "coordinates": [
+      42.9744385,
+      47.4296825
+    ],
+    "distanceKm": 5.8,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-3342039280",
+    "name": "АЗС АЗС №53",
+    "brand": "АЗС",
+    "address": "г. Махачкала, АЗС №53",
+    "city": "Махачкала",
+    "regionId": "RU-DA",
+    "coordinates": [
+      43.0177175,
+      47.4438553
+    ],
+    "distanceKm": 6,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-3318323963",
+    "name": "АЗС АЗС №7",
+    "brand": "АЗС",
+    "address": "г. Махачкала, АЗС №7",
+    "city": "Махачкала",
+    "regionId": "RU-DA",
+    "coordinates": [
+      42.9724147,
+      47.4207667
+    ],
+    "distanceKm": 6.6,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-2480707701",
+    "name": "АЗС АЗС №55",
+    "brand": "АЗС",
+    "address": "г. Махачкала, Трасса Махачкала-Сулак, 100М",
+    "city": "Махачкала",
+    "regionId": "RU-DA",
+    "coordinates": [
+      43.0265757,
+      47.4449201
+    ],
+    "distanceKm": 6.6,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-2480707704",
+    "name": "АЗС АЗС №56",
+    "brand": "АЗС",
+    "address": "г. Махачкала, Трасса Махачкала-Сулак, 450М",
+    "city": "Махачкала",
+    "regionId": "RU-DA",
+    "coordinates": [
+      43.029593,
+      47.446697
+    ],
+    "distanceKm": 6.7,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-669953611",
+    "name": "АЗС АЗС №75",
+    "brand": "АЗС",
+    "address": "г. Махачкала, АЗС №75",
+    "city": "Махачкала",
+    "regionId": "RU-DA",
+    "coordinates": [
+      43.0215115,
+      47.4355607
+    ],
+    "distanceKm": 6.7,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-3560704620",
+    "name": "АЗС АЗС №40",
+    "brand": "АЗС",
+    "address": "г. Махачкала, проспект Петра I",
+    "city": "Махачкала",
+    "regionId": "RU-DA",
+    "coordinates": [
+      42.9468221,
+      47.5701614
+    ],
+    "distanceKm": 7,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-3359075670",
+    "name": "АЗС АЗС №6",
+    "brand": "АЗС",
+    "address": "г. Махачкала, АЗС №6",
+    "city": "Махачкала",
+    "regionId": "RU-DA",
+    "coordinates": [
+      42.9704163,
+      47.4146543
+    ],
+    "distanceKm": 7.1,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-2480707702",
+    "name": "АЗС АЗС №60",
+    "brand": "АЗС",
+    "address": "г. Махачкала, Трасса Махачкала-Сулак, 1200км",
+    "city": "Махачкала",
+    "regionId": "RU-DA",
+    "coordinates": [
+      43.0357187,
+      47.45051
+    ],
+    "distanceKm": 7.1,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-3669819698",
+    "name": "АЗС АЗС №41",
+    "brand": "АЗС",
+    "address": "г. Махачкала, АЗС №41",
+    "city": "Махачкала",
+    "regionId": "RU-DA",
+    "coordinates": [
+      42.944897,
+      47.5713009
+    ],
+    "distanceKm": 7.2,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-2480707700",
+    "name": "АЗС АЗС №59",
+    "brand": "АЗС",
+    "address": "г. Махачкала, Трасса Махачкала-Сулак, 1.5",
+    "city": "Махачкала",
+    "regionId": "RU-DA",
+    "coordinates": [
+      43.0376336,
+      47.451955
+    ],
+    "distanceKm": 7.2,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-768068252",
+    "name": "АЗС АЗС №64",
+    "brand": "АЗС",
+    "address": "г. Махачкала, АЗС №64",
+    "city": "Махачкала",
+    "regionId": "RU-DA",
+    "coordinates": [
+      42.927411,
+      47.4541303
+    ],
+    "distanceKm": 7.3,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-294299434",
+    "name": "АЗС АЗС №67",
+    "brand": "АЗС",
+    "address": "г. Махачкала, АЗС №67",
+    "city": "Махачкала",
+    "regionId": "RU-DA",
+    "coordinates": [
+      42.9700567,
+      47.409728
+    ],
+    "distanceKm": 7.5,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-6569422485",
+    "name": "АЗС АЗС №5",
+    "brand": "АЗС",
+    "address": "г. Махачкала, Газопроводная улица, 107Б к3",
+    "city": "Махачкала",
+    "regionId": "RU-DA",
+    "coordinates": [
+      42.9668668,
+      47.4096605
+    ],
+    "distanceKm": 7.6,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-2647250457",
+    "name": "АЗС АЗС №11",
+    "brand": "АЗС",
+    "address": "г. Махачкала, проспект Казбекова, 160",
+    "city": "Махачкала",
+    "regionId": "RU-DA",
+    "coordinates": [
+      42.9982638,
+      47.4085417
+    ],
+    "distanceKm": 7.6,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-3318840550",
+    "name": "АЗС АЗС №29",
+    "brand": "АЗС",
+    "address": "г. Махачкала, АЗС №29",
+    "city": "Махачкала",
+    "regionId": "RU-DA",
+    "coordinates": [
+      42.9168933,
+      47.5219374
+    ],
+    "distanceKm": 7.6,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-4178841789",
+    "name": "АЗС АЗС №52",
+    "brand": "АЗС",
+    "address": "г. Махачкала, АЗС №52",
+    "city": "Махачкала",
+    "regionId": "RU-DA",
+    "coordinates": [
+      43.0083097,
+      47.4126317
+    ],
+    "distanceKm": 7.6,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-287520472",
+    "name": "Роснефть АЗС №54",
+    "brand": "Роснефть",
+    "address": "г. Махачкала, АЗС №54",
+    "city": "Махачкала",
+    "regionId": "RU-DA",
+    "coordinates": [
+      43.0307897,
+      47.4296229
+    ],
+    "distanceKm": 7.8,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-3831233742",
+    "name": "АЗС АЗС №38",
+    "brand": "АЗС",
+    "address": "г. Махачкала, АЗС №38",
+    "city": "Махачкала",
+    "regionId": "RU-DA",
+    "coordinates": [
+      42.9364569,
+      47.5722749
+    ],
+    "distanceKm": 7.9,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-6248963085",
+    "name": "АЗС АЗС №61",
+    "brand": "АЗС",
+    "address": "г. Махачкала, АЗС №61",
+    "city": "Махачкала",
+    "regionId": "RU-DA",
+    "coordinates": [
+      43.0466124,
+      47.456824
+    ],
+    "distanceKm": 7.9,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-3835567820",
+    "name": "АЗС АЗС №62",
+    "brand": "АЗС",
+    "address": "г. Махачкала, АЗС №62",
+    "city": "Махачкала",
+    "regionId": "RU-DA",
+    "coordinates": [
+      43.04847,
+      47.457387
+    ],
+    "distanceKm": 8,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-674479560",
+    "name": "АЗС АЗС №66",
+    "brand": "АЗС",
+    "address": "г. Махачкала, АЗС №66",
+    "city": "Махачкала",
+    "regionId": "RU-DA",
+    "coordinates": [
+      42.9774317,
+      47.4017425
+    ],
+    "distanceKm": 8,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-1573913891",
+    "name": "АЗС АЗС №4",
+    "brand": "АЗС",
+    "address": "г. Махачкала, АЗС №4",
+    "city": "Махачкала",
+    "regionId": "RU-DA",
+    "coordinates": [
+      42.9683082,
+      47.4024869
+    ],
+    "distanceKm": 8.1,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-4706122492",
+    "name": "АЗС АЗС №28",
+    "brand": "АЗС",
+    "address": "г. Махачкала, проспект Аметхана Султана",
+    "city": "Махачкала",
+    "regionId": "RU-DA",
+    "coordinates": [
+      42.9120868,
+      47.521494
+    ],
+    "distanceKm": 8.1,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-448768462",
+    "name": "АЗС АЗС №65",
+    "brand": "АЗС",
+    "address": "г. Махачкала, Карабудахкентское шоссе, 34/1",
+    "city": "Махачкала",
+    "regionId": "RU-DA",
+    "coordinates": [
+      42.960157,
+      47.4045378
+    ],
+    "distanceKm": 8.2,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-4160569589",
+    "name": "АЗС АЗС №3",
+    "brand": "АЗС",
+    "address": "г. Махачкала, АЗС №3",
+    "city": "Махачкала",
+    "regionId": "RU-DA",
+    "coordinates": [
+      42.9669606,
+      47.3994955
+    ],
+    "distanceKm": 8.4,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-3824171673",
+    "name": "АЗС АЗС №27",
+    "brand": "АЗС",
+    "address": "г. Махачкала, проспект Аметхана Султана",
+    "city": "Махачкала",
+    "regionId": "RU-DA",
+    "coordinates": [
+      42.9088006,
+      47.5209065
+    ],
+    "distanceKm": 8.5,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-9722651403",
+    "name": "АЗС АЗС №26",
+    "brand": "АЗС",
+    "address": "г. Махачкала, АЗС №26",
+    "city": "Махачкала",
+    "regionId": "RU-DA",
+    "coordinates": [
+      42.9068251,
+      47.5196264
+    ],
+    "distanceKm": 8.7,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-676908272",
+    "name": "АЗС АЗС №72",
+    "brand": "АЗС",
+    "address": "г. Махачкала, АЗС №72",
+    "city": "Махачкала",
+    "regionId": "RU-DA",
+    "coordinates": [
+      42.9075196,
+      47.5253597
+    ],
+    "distanceKm": 8.7,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-10166823418",
+    "name": "АЗС АЗС №1",
+    "brand": "АЗС",
+    "address": "г. Махачкала, АЗС №1",
+    "city": "Махачкала",
+    "regionId": "RU-DA",
+    "coordinates": [
+      42.96799,
+      47.3941464
+    ],
+    "distanceKm": 8.8,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-1135619276",
+    "name": "АЗС АЗС №63",
+    "brand": "АЗС",
+    "address": "г. Махачкала, АЗС №63",
+    "city": "Махачкала",
+    "regionId": "RU-DA",
+    "coordinates": [
+      42.9011309,
+      47.5266456
+    ],
+    "distanceKm": 9.4,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-14006557101",
+    "name": "Татнефть АЗС №3",
+    "brand": "Татнефть",
+    "address": "г. Хасавюрт, АЗС №3",
+    "city": "Хасавюрт",
+    "regionId": "RU-DA",
+    "coordinates": [
+      43.236876,
+      46.5841234
+    ],
+    "distanceKm": 1.5,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-5590703834",
+    "name": "АЗС АЗС №2",
+    "brand": "АЗС",
+    "address": "г. Хасавюрт, АЗС №2",
+    "city": "Хасавюрт",
+    "regionId": "RU-DA",
+    "coordinates": [
+      43.2335623,
+      46.5819021
+    ],
+    "distanceKm": 1.8,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-1052617232",
+    "name": "АЗС АЗС №8",
+    "brand": "АЗС",
+    "address": "г. Хасавюрт, АЗС №8",
+    "city": "Хасавюрт",
+    "regionId": "RU-DA",
+    "coordinates": [
+      43.2406219,
+      46.5624698
+    ],
+    "distanceKm": 2,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-3047786489",
+    "name": "АЗС АЗС №4",
+    "brand": "АЗС",
+    "address": "г. Хасавюрт, АЗС №4",
+    "city": "Хасавюрт",
+    "regionId": "RU-DA",
+    "coordinates": [
+      43.2683122,
+      46.6033434
+    ],
+    "distanceKm": 2.6,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-3047791440",
+    "name": "АЗС АЗС №5",
+    "brand": "АЗС",
+    "address": "г. Хасавюрт, АЗС №5",
+    "city": "Хасавюрт",
+    "regionId": "RU-DA",
+    "coordinates": [
+      43.2696793,
+      46.6038927
+    ],
+    "distanceKm": 2.8,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-5570854474",
+    "name": "АЗС АЗС №7",
+    "brand": "АЗС",
+    "address": "г. Хасавюрт, АЗС №7",
+    "city": "Хасавюрт",
+    "regionId": "RU-DA",
+    "coordinates": [
+      43.238442,
+      46.6169191
+    ],
+    "distanceKm": 3,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-5571573636",
+    "name": "АЗС АЗС №6",
+    "brand": "АЗС",
+    "address": "г. Хасавюрт, АЗС №6",
+    "city": "Хасавюрт",
+    "regionId": "RU-DA",
+    "coordinates": [
+      43.2346846,
+      46.6150988
+    ],
+    "distanceKm": 3.1,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-11374979898",
+    "name": "АЗС АЗС №1",
+    "brand": "АЗС",
+    "address": "г. Хасавюрт, АЗС №1",
+    "city": "Хасавюрт",
+    "regionId": "RU-DA",
+    "coordinates": [
+      43.2725204,
+      46.5514943
+    ],
+    "distanceKm": 3.6,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-878114088",
+    "name": "АЗС АЗС №10",
+    "brand": "АЗС",
+    "address": "г. Дербент, улица 345-й Дагестанской Стрелковой Дивизии, 4Б/1",
+    "city": "Дербент",
+    "regionId": "RU-DA",
+    "coordinates": [
+      42.0676721,
+      48.29715
+    ],
+    "distanceKm": 0.3,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-158166275",
+    "name": "АЗС АЗС №11",
+    "brand": "АЗС",
+    "address": "г. Дербент, АЗС №11",
+    "city": "Дербент",
+    "regionId": "RU-DA",
+    "coordinates": [
+      42.0728651,
+      48.3001735
+    ],
+    "distanceKm": 0.5,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-104291303",
+    "name": "АЗС АЗС №9",
+    "brand": "АЗС",
+    "address": "г. Дербент, улица Гагарина, 24/1",
+    "city": "Дербент",
+    "regionId": "RU-DA",
+    "coordinates": [
+      42.065437,
+      48.2878731
+    ],
+    "distanceKm": 0.8,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-876607159",
+    "name": "АЗС АЗС №12",
+    "brand": "АЗС",
+    "address": "г. Дербент, улица Генерала Сеидова",
+    "city": "Дербент",
+    "regionId": "RU-DA",
+    "coordinates": [
+      42.0768665,
+      48.2890191
+    ],
+    "distanceKm": 0.9,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-1184718751",
+    "name": "АЗС АЗС №4",
+    "brand": "АЗС",
+    "address": "г. Дербент, АЗС №4",
+    "city": "Дербент",
+    "regionId": "RU-DA",
+    "coordinates": [
+      42.058204,
+      48.3051276
+    ],
+    "distanceKm": 1.5,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-157359098",
+    "name": "АЗС АЗС №5",
+    "brand": "АЗС",
+    "address": "г. Дербент, АЗС №5",
+    "city": "Дербент",
+    "regionId": "RU-DA",
+    "coordinates": [
+      42.0720113,
+      48.2755169
+    ],
+    "distanceKm": 1.6,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-157359097",
+    "name": "АЗС АЗС №6",
+    "brand": "АЗС",
+    "address": "г. Дербент, АЗС №6",
+    "city": "Дербент",
+    "regionId": "RU-DA",
+    "coordinates": [
+      42.0780429,
+      48.2671483
+    ],
+    "distanceKm": 2.5,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-875138493",
+    "name": "АЗС АЗС №3",
+    "brand": "АЗС",
+    "address": "г. Дербент, улица Сальмана",
+    "city": "Дербент",
+    "regionId": "RU-DA",
+    "coordinates": [
+      42.045281,
+      48.2933236
+    ],
+    "distanceKm": 2.7,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-159019243",
+    "name": "АЗС АЗС №7",
+    "brand": "АЗС",
+    "address": "г. Дербент, АЗС №7",
+    "city": "Дербент",
+    "regionId": "RU-DA",
+    "coordinates": [
+      42.0812076,
+      48.2624999
+    ],
+    "distanceKm": 3,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-882768156",
+    "name": "АЗС АЗС №8",
+    "brand": "АЗС",
+    "address": "г. Дербент, улица Хандадаша Тагиева",
+    "city": "Дербент",
+    "regionId": "RU-DA",
+    "coordinates": [
+      42.0992974,
+      48.2851414
+    ],
+    "distanceKm": 3.4,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-1387888575",
+    "name": "АЗС АЗС №1",
+    "brand": "АЗС",
+    "address": "г. Дербент, АЗС №1",
+    "city": "Дербент",
+    "regionId": "RU-DA",
+    "coordinates": [
+      42.0318726,
+      48.2952593
+    ],
+    "distanceKm": 4.2,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-782179372",
+    "name": "АЗС АЗС №2",
+    "brand": "АЗС",
+    "address": "г. Дербент, ФАД, 6",
+    "city": "Дербент",
+    "regionId": "RU-DA",
+    "coordinates": [
+      42.0297746,
+      48.2959495
+    ],
+    "distanceKm": 4.5,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-367970093",
+    "name": "АЗС АЗС №9",
+    "brand": "АЗС",
+    "address": "г. Каспийск, АЗС №9",
+    "city": "Каспийск",
+    "regionId": "RU-DA",
+    "coordinates": [
+      42.8836121,
+      47.6336354
+    ],
+    "distanceKm": 0,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-236958474",
+    "name": "АЗС АЗС №6",
+    "brand": "АЗС",
+    "address": "г. Каспийск, АЗС №6",
+    "city": "Каспийск",
+    "regionId": "RU-DA",
+    "coordinates": [
+      42.8766503,
+      47.6220864
+    ],
+    "distanceKm": 1.2,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-135462736",
+    "name": "АЗС АЗС №7",
+    "brand": "АЗС",
+    "address": "г. Каспийск, улица Гагарина, 94",
+    "city": "Каспийск",
+    "regionId": "RU-DA",
+    "coordinates": [
+      42.8731954,
+      47.6469329
+    ],
+    "distanceKm": 1.6,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-135462737",
+    "name": "АЗС АЗС №8",
+    "brand": "АЗС",
+    "address": "г. Каспийск, АЗС №8",
+    "city": "Каспийск",
+    "regionId": "RU-DA",
+    "coordinates": [
+      42.8740867,
+      47.6476611
+    ],
+    "distanceKm": 1.6,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-1115413422",
+    "name": "АЗС АЗС №5",
+    "brand": "АЗС",
+    "address": "г. Каспийск, АЗС №5",
+    "city": "Каспийск",
+    "regionId": "RU-DA",
+    "coordinates": [
+      42.8646823,
+      47.6285424
+    ],
+    "distanceKm": 2.1,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-6293323704",
+    "name": "АЗС АЗС №4",
+    "brand": "АЗС",
+    "address": "г. Каспийск, АЗС №4",
+    "city": "Каспийск",
+    "regionId": "RU-DA",
+    "coordinates": [
+      42.9053443,
+      47.6263132
+    ],
+    "distanceKm": 2.5,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-1639219600",
+    "name": "АЗС АЗС №1",
+    "brand": "АЗС",
+    "address": "г. Каспийск, АЗС №1",
+    "city": "Каспийск",
+    "regionId": "RU-DA",
+    "coordinates": [
+      42.8631316,
+      47.6523449
+    ],
+    "distanceKm": 2.7,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-6293263501",
+    "name": "АЗС АЗС №2",
+    "brand": "АЗС",
+    "address": "г. Каспийск, АЗС №2",
+    "city": "Каспийск",
+    "regionId": "RU-DA",
+    "coordinates": [
+      42.90556,
+      47.61354
+    ],
+    "distanceKm": 3,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-7304138328",
+    "name": "АЗС АЗС №3",
+    "brand": "АЗС",
+    "address": "г. Каспийск, АЗС №3",
+    "city": "Каспийск",
+    "regionId": "RU-DA",
+    "coordinates": [
+      42.9134676,
+      47.611848
+    ],
+    "distanceKm": 3.8,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-6447362085",
+    "name": "АЗС АЗС №1",
+    "brand": "АЗС",
+    "address": "г. Буйнакск, АЗС №1",
+    "city": "Буйнакск",
+    "regionId": "RU-DA",
+    "coordinates": [
+      42.8113846,
+      47.1323086
+    ],
+    "distanceKm": 1.4,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-6447361985",
+    "name": "АЗС АЗС №2",
+    "brand": "АЗС",
+    "address": "г. Буйнакск, АЗС №2",
+    "city": "Буйнакск",
+    "regionId": "RU-DA",
+    "coordinates": [
+      42.8107017,
+      47.1342563
+    ],
+    "distanceKm": 1.6,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-763572192",
+    "name": "Роснефть АЗС №4",
+    "brand": "Роснефть",
+    "address": "г. Буйнакск, Шоссейная улица, 39",
+    "city": "Буйнакск",
+    "regionId": "RU-DA",
+    "coordinates": [
+      42.8314432,
+      47.1443285
+    ],
+    "distanceKm": 2.8,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-763572191",
+    "name": "АЗС АЗС №3",
+    "brand": "АЗС",
+    "address": "г. Буйнакск, АЗС №3",
+    "city": "Буйнакск",
+    "regionId": "RU-DA",
+    "coordinates": [
+      42.8334367,
+      47.1438964
+    ],
+    "distanceKm": 2.9,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-763572204",
+    "name": "АЗС АЗС №10",
+    "brand": "АЗС",
+    "address": "г. Буйнакск, АЗС №10",
+    "city": "Буйнакск",
+    "regionId": "RU-DA",
+    "coordinates": [
+      42.835258,
+      47.1460349
+    ],
+    "distanceKm": 3.2,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-2344922034",
+    "name": "АЗС АЗС №2",
+    "brand": "АЗС",
+    "address": "г. Избербаш, АЗС №2",
+    "city": "Избербаш",
+    "regionId": "RU-DA",
+    "coordinates": [
+      42.5744039,
+      47.8530794
+    ],
+    "distanceKm": 1.4,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-4207682004",
+    "name": "Октан АЗС №3",
+    "brand": "Октан",
+    "address": "г. Избербаш, АЗС №3",
+    "city": "Избербаш",
+    "regionId": "RU-DA",
+    "coordinates": [
+      42.5747943,
+      47.8514833
+    ],
+    "distanceKm": 1.5,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-12969181742",
+    "name": "АЗС АЗС №4",
+    "brand": "АЗС",
+    "address": "г. Избербаш, АЗС №4",
+    "city": "Избербаш",
+    "regionId": "RU-DA",
+    "coordinates": [
+      42.570577,
+      47.8481187
+    ],
+    "distanceKm": 1.6,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-12313451432",
+    "name": "Лукойл АЗС №5",
+    "brand": "Лукойл",
+    "address": "г. Избербаш, АЗС №5",
+    "city": "Избербаш",
+    "regionId": "RU-DA",
+    "coordinates": [
+      42.5471155,
+      47.8701594
+    ],
+    "distanceKm": 2.2,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-12969182313",
+    "name": "АЗС АЗС №1",
+    "brand": "АЗС",
+    "address": "г. Избербаш, АЗС №1",
+    "city": "Избербаш",
+    "regionId": "RU-DA",
+    "coordinates": [
+      42.5332294,
+      47.8771673
+    ],
+    "distanceKm": 3.8,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-2162388975",
+    "name": "АЗС АЗС №14",
+    "brand": "АЗС",
+    "address": "г. Кизляр, АЗС №14",
+    "city": "Кизляр",
+    "regionId": "RU-DA",
+    "coordinates": [
+      43.8494494,
+      46.7208657
+    ],
+    "distanceKm": 0.3,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-1236125252",
+    "name": "АЗС АЗС №12",
+    "brand": "АЗС",
+    "address": "г. Кизляр, АЗС №12",
+    "city": "Кизляр",
+    "regionId": "RU-DA",
+    "coordinates": [
+      43.8475854,
+      46.7090009
+    ],
+    "distanceKm": 0.7,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-1291606992",
+    "name": "АЗС АЗС №13",
+    "brand": "АЗС",
+    "address": "г. Кизляр, АЗС №13",
+    "city": "Кизляр",
+    "regionId": "RU-DA",
+    "coordinates": [
+      43.8505954,
+      46.7261185
+    ],
+    "distanceKm": 0.7,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-1291645088",
+    "name": "АЗС АЗС №15",
+    "brand": "АЗС",
+    "address": "г. Кизляр, АЗС №15",
+    "city": "Кизляр",
+    "regionId": "RU-DA",
+    "coordinates": [
+      43.8556015,
+      46.7207526
+    ],
+    "distanceKm": 0.7,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-2092100935",
+    "name": "АЗС АЗС №8",
+    "brand": "АЗС",
+    "address": "г. Кизляр, АЗС №8",
+    "city": "Кизляр",
+    "regionId": "RU-DA",
+    "coordinates": [
+      43.8433253,
+      46.7158088
+    ],
+    "distanceKm": 0.8,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-1236125243",
+    "name": "АЗС АЗС №16",
+    "brand": "АЗС",
+    "address": "г. Кизляр, АЗС №16",
+    "city": "Кизляр",
+    "regionId": "RU-DA",
+    "coordinates": [
+      43.8501678,
+      46.7278448
+    ],
+    "distanceKm": 0.9,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-1236125231",
+    "name": "АЗС АЗС №4",
+    "brand": "АЗС",
+    "address": "г. Кизляр, АЗС №4",
+    "city": "Кизляр",
+    "regionId": "RU-DA",
+    "coordinates": [
+      43.8417964,
+      46.7113391
+    ],
+    "distanceKm": 1,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-13208222135",
+    "name": "АЗС АЗС №18",
+    "brand": "АЗС",
+    "address": "г. Кизляр, АЗС №18",
+    "city": "Кизляр",
+    "regionId": "RU-DA",
+    "coordinates": [
+      43.8616172,
+      46.7263014
+    ],
+    "distanceKm": 1.5,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-1236125254",
+    "name": "АЗС АЗС №1",
+    "brand": "АЗС",
+    "address": "г. Кизляр, АЗС №1",
+    "city": "Кизляр",
+    "regionId": "RU-DA",
+    "coordinates": [
+      43.8449749,
+      46.6981915
+    ],
+    "distanceKm": 1.6,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-1246593301",
+    "name": "АЗС АЗС №17",
+    "brand": "АЗС",
+    "address": "г. Кизляр, АЗС №17",
+    "city": "Кизляр",
+    "regionId": "RU-DA",
+    "coordinates": [
+      43.8494094,
+      46.7385478
+    ],
+    "distanceKm": 1.7,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-5600569512",
+    "name": "АЗС АЗС №19",
+    "brand": "АЗС",
+    "address": "г. Кизляр, АЗС №19",
+    "city": "Кизляр",
+    "regionId": "RU-DA",
+    "coordinates": [
+      43.8644103,
+      46.727938
+    ],
+    "distanceKm": 1.8,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-1291644977",
+    "name": "АЗС АЗС №20",
+    "brand": "АЗС",
+    "address": "г. Кизляр, АЗС №20",
+    "city": "Кизляр",
+    "regionId": "RU-DA",
+    "coordinates": [
+      43.8487996,
+      46.7411084
+    ],
+    "distanceKm": 1.9,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-1253860552",
+    "name": "АЗС АЗС №5",
+    "brand": "АЗС",
+    "address": "г. Кизляр, АЗС №5",
+    "city": "Кизляр",
+    "regionId": "RU-DA",
+    "coordinates": [
+      43.832942,
+      46.7267297
+    ],
+    "distanceKm": 2.1,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-1345739324",
+    "name": "АЗС АЗС №9",
+    "brand": "АЗС",
+    "address": "г. Кизляр, АЗС №9",
+    "city": "Кизляр",
+    "regionId": "RU-DA",
+    "coordinates": [
+      43.8346558,
+      46.730989
+    ],
+    "distanceKm": 2.1,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-1236125248",
+    "name": "АЗС АЗС №7",
+    "brand": "АЗС",
+    "address": "г. Кизляр, АЗС №7",
+    "city": "Кизляр",
+    "regionId": "RU-DA",
+    "coordinates": [
+      43.8335155,
+      46.7310586
+    ],
+    "distanceKm": 2.2,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-1236125234",
+    "name": "АЗС АЗС №10",
+    "brand": "АЗС",
+    "address": "г. Кизляр, АЗС №10",
+    "city": "Кизляр",
+    "regionId": "RU-DA",
+    "coordinates": [
+      43.8379791,
+      46.7384154
+    ],
+    "distanceKm": 2.2,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-1236125233",
+    "name": "АЗС АЗС №11",
+    "brand": "АЗС",
+    "address": "г. Кизляр, АЗС №11",
+    "city": "Кизляр",
+    "regionId": "RU-DA",
+    "coordinates": [
+      43.8381085,
+      46.7402886
+    ],
+    "distanceKm": 2.3,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-1236125232",
+    "name": "АЗС АЗС №1",
+    "brand": "АЗС",
+    "address": "г. Кизляр, АЗС №1",
+    "city": "Кизляр",
+    "regionId": "RU-DA",
+    "coordinates": [
+      43.8366837,
+      46.6861588
+    ],
+    "distanceKm": 2.9,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-1293149192",
+    "name": "АЗС АЗС №2",
+    "brand": "АЗС",
+    "address": "г. Кизляр, АЗС №2",
+    "city": "Кизляр",
+    "regionId": "RU-DA",
+    "coordinates": [
+      43.8361274,
+      46.6834557
+    ],
+    "distanceKm": 3.1,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-4815298503",
+    "name": "АЗС АЗС №6",
+    "brand": "АЗС",
+    "address": "г. Кизляр, АЗС №6",
+    "city": "Кизляр",
+    "regionId": "RU-DA",
+    "coordinates": [
+      43.8225788,
+      46.7281695
+    ],
+    "distanceKm": 3.2,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-4279357790",
+    "name": "АЗС АЗС №3",
+    "brand": "АЗС",
+    "address": "г. Кизилюрт, АЗС №3",
+    "city": "Кизилюрт",
+    "regionId": "RU-DA",
+    "coordinates": [
+      43.1925219,
+      46.8622315
+    ],
+    "distanceKm": 0.9,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-766880358",
+    "name": "АЗС АЗС №5",
+    "brand": "АЗС",
+    "address": "г. Кизилюрт, АЗС №5",
+    "city": "Кизилюрт",
+    "regionId": "RU-DA",
+    "coordinates": [
+      43.2131772,
+      46.8613199
+    ],
+    "distanceKm": 1.5,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-7300210348",
+    "name": "АЗС АЗС №2",
+    "brand": "АЗС",
+    "address": "г. Кизилюрт, АЗС №2",
+    "city": "Кизилюрт",
+    "regionId": "RU-DA",
+    "coordinates": [
+      43.1846862,
+      46.8482267
+    ],
+    "distanceKm": 2.3,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-7300210329",
+    "name": "АЗС АЗС №1",
+    "brand": "АЗС",
+    "address": "г. Кизилюрт, АЗС №1",
+    "city": "Кизилюрт",
+    "regionId": "RU-DA",
+    "coordinates": [
+      43.1852112,
+      46.8325764
+    ],
+    "distanceKm": 3.2,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-770576003",
+    "name": "АЗС АЗС №4",
+    "brand": "АЗС",
+    "address": "г. Кизилюрт, АЗС №4",
+    "city": "Кизилюрт",
+    "regionId": "RU-DA",
+    "coordinates": [
+      43.2099634,
+      46.8299206
+    ],
+    "distanceKm": 3.2,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-768448649",
+    "name": "АЗС АЗС №7",
+    "brand": "АЗС",
+    "address": "г. Кизилюрт, улица Аскерханова",
+    "city": "Кизилюрт",
+    "regionId": "RU-DA",
+    "coordinates": [
+      43.2292231,
+      46.8706329
+    ],
+    "distanceKm": 3.3,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-769455241",
+    "name": "АЗС АЗС №6",
+    "brand": "АЗС",
+    "address": "г. Кизилюрт, Заречная улица, 1А",
+    "city": "Кизилюрт",
+    "regionId": "RU-DA",
+    "coordinates": [
+      43.2271341,
+      46.8443538
+    ],
+    "distanceKm": 3.5,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-1711036158",
+    "name": "АЗС АЗС №2",
+    "brand": "АЗС",
+    "address": "г. Дагестанские Огни, АЗС №2",
+    "city": "Дагестанские Огни",
+    "regionId": "RU-DA",
+    "coordinates": [
+      42.1131744,
+      48.1851637
+    ],
+    "distanceKm": 1.3,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-1710999676",
+    "name": "АЗС АЗС №1",
+    "brand": "АЗС",
+    "address": "г. Дагестанские Огни, АЗС №1",
+    "city": "Дагестанские Огни",
+    "regionId": "RU-DA",
+    "coordinates": [
+      42.1087379,
+      48.1807565
+    ],
+    "distanceKm": 1.8,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-10879363946",
+    "name": "АЗС АЗС №3",
+    "brand": "АЗС",
+    "address": "г. Дагестанские Огни, АЗС №3",
+    "city": "Дагестанские Огни",
+    "regionId": "RU-DA",
+    "coordinates": [
+      42.0999062,
+      48.2111988
+    ],
+    "distanceKm": 2.1,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  }
+]

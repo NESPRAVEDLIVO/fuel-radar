@@ -1,0 +1,1954 @@
+[
+  {
+    "id": "nom-193614401",
+    "name": "РТК АЗС №36",
+    "brand": "РТК",
+    "address": "г. Луганск, улица Павла Сороки",
+    "city": "Луганск",
+    "regionId": "RU-LNR",
+    "coordinates": [
+      48.5731457,
+      39.3203111
+    ],
+    "distanceKm": 0.9,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-192970303",
+    "name": "РТК АЗС №42",
+    "brand": "РТК",
+    "address": "г. Луганск, улица Ленина",
+    "city": "Луганск",
+    "regionId": "RU-LNR",
+    "coordinates": [
+      48.5660604,
+      39.2933736
+    ],
+    "distanceKm": 1.4,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-193194864",
+    "name": "РТК АЗС №11",
+    "brand": "РТК",
+    "address": "г. Луганск, улица Коминтерна",
+    "city": "Луганск",
+    "regionId": "RU-LNR",
+    "coordinates": [
+      48.5816668,
+      39.2870705
+    ],
+    "distanceKm": 1.7,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-193286301",
+    "name": "РТК АЗС №2",
+    "brand": "РТК",
+    "address": "г. Луганск, Советская улица, 120",
+    "city": "Луганск",
+    "regionId": "RU-LNR",
+    "coordinates": [
+      48.569152,
+      39.3346316
+    ],
+    "distanceKm": 2,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-194246190",
+    "name": "РТК АЗС №25",
+    "brand": "РТК",
+    "address": "г. Луганск, улица Газеты Луганской Правды",
+    "city": "Луганск",
+    "regionId": "RU-LNR",
+    "coordinates": [
+      48.5527359,
+      39.3069313
+    ],
+    "distanceKm": 2.4,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-193441860",
+    "name": "РТК АЗС №28",
+    "brand": "РТК",
+    "address": "г. Луганск, Херсонская улица",
+    "city": "Луганск",
+    "regionId": "RU-LNR",
+    "coordinates": [
+      48.5647637,
+      39.3389128
+    ],
+    "distanceKm": 2.5,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-192961982",
+    "name": "РТК АЗС №29",
+    "brand": "РТК",
+    "address": "г. Луганск, улица Фрунзе",
+    "city": "Луганск",
+    "regionId": "RU-LNR",
+    "coordinates": [
+      48.5793733,
+      39.3510967
+    ],
+    "distanceKm": 3.2,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-192962893",
+    "name": "РТК АЗС №8",
+    "brand": "РТК",
+    "address": "г. Луганск, Бахмутский проезд",
+    "city": "Луганск",
+    "regionId": "RU-LNR",
+    "coordinates": [
+      48.5805036,
+      39.2613782
+    ],
+    "distanceKm": 3.5,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-193466906",
+    "name": "РТК АЗС №31",
+    "brand": "РТК",
+    "address": "г. Луганск, улица Ломоносова",
+    "city": "Луганск",
+    "regionId": "RU-LNR",
+    "coordinates": [
+      48.5735299,
+      39.3593225
+    ],
+    "distanceKm": 3.8,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-192953459",
+    "name": "РТК АЗС №14",
+    "brand": "РТК",
+    "address": "г. Луганск, улица Ломоносова",
+    "city": "Луганск",
+    "regionId": "RU-LNR",
+    "coordinates": [
+      48.5741994,
+      39.3606565
+    ],
+    "distanceKm": 3.9,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-197168986",
+    "name": "РТК АЗС №37",
+    "brand": "РТК",
+    "address": "г. Луганск, Объездная дорога",
+    "city": "Луганск",
+    "regionId": "RU-LNR",
+    "coordinates": [
+      48.5392731,
+      39.2987001
+    ],
+    "distanceKm": 3.9,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-192945731",
+    "name": "РТК АЗС №32",
+    "brand": "РТК",
+    "address": "г. Луганск, Краснодонская улица",
+    "city": "Луганск",
+    "regionId": "RU-LNR",
+    "coordinates": [
+      48.5383651,
+      39.3159762
+    ],
+    "distanceKm": 4,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-192931595",
+    "name": "РТК АЗС №15",
+    "brand": "РТК",
+    "address": "г. Луганск, Краснодонская улица",
+    "city": "Луганск",
+    "regionId": "RU-LNR",
+    "coordinates": [
+      48.5403223,
+      39.3307024
+    ],
+    "distanceKm": 4.1,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-195629638",
+    "name": "РТК АЗС №1",
+    "brand": "РТК",
+    "address": "г. Луганск, Тимирязева улица",
+    "city": "Луганск",
+    "regionId": "RU-LNR",
+    "coordinates": [
+      48.5571188,
+      39.2565617
+    ],
+    "distanceKm": 4.2,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-192953275",
+    "name": "РТК АЗС №38",
+    "brand": "РТК",
+    "address": "г. Луганск, Краснодонская улица",
+    "city": "Луганск",
+    "regionId": "RU-LNR",
+    "coordinates": [
+      48.5370633,
+      39.3196382
+    ],
+    "distanceKm": 4.2,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-192959874",
+    "name": "РТК АЗС №4",
+    "brand": "РТК",
+    "address": "г. Луганск, Краснодонская улица, 7е",
+    "city": "Луганск",
+    "regionId": "RU-LNR",
+    "coordinates": [
+      48.5367377,
+      39.3226807
+    ],
+    "distanceKm": 4.3,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-193603720",
+    "name": "РТК АЗС №23",
+    "brand": "РТК",
+    "address": "г. Луганск, Пржевальского улица",
+    "city": "Луганск",
+    "regionId": "RU-LNR",
+    "coordinates": [
+      48.5518617,
+      39.2576261
+    ],
+    "distanceKm": 4.4,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-202014804",
+    "name": "РТК АЗС №35",
+    "brand": "РТК",
+    "address": "г. Луганск, улица 26-ти Бакинских Комиссаров",
+    "city": "Луганск",
+    "regionId": "RU-LNR",
+    "coordinates": [
+      48.548642,
+      39.3535813
+    ],
+    "distanceKm": 4.4,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-193759654",
+    "name": "РТК АЗС №41",
+    "brand": "РТК",
+    "address": "г. Луганск, улица Нечуя-Левицкого",
+    "city": "Луганск",
+    "regionId": "RU-LNR",
+    "coordinates": [
+      48.5429013,
+      39.2707055
+    ],
+    "distanceKm": 4.4,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-193757207",
+    "name": "РТК АЗС №19",
+    "brand": "РТК",
+    "address": "г. Луганск, улица Нечуя-Левицкого",
+    "city": "Луганск",
+    "regionId": "RU-LNR",
+    "coordinates": [
+      48.543236,
+      39.2685564
+    ],
+    "distanceKm": 4.5,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-193294662",
+    "name": "РТК АЗС №40",
+    "brand": "РТК",
+    "address": "г. Луганск, Магистральная улица",
+    "city": "Луганск",
+    "regionId": "RU-LNR",
+    "coordinates": [
+      48.6123334,
+      39.2879068
+    ],
+    "distanceKm": 4.5,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-193544413",
+    "name": "РТК АЗС №44",
+    "brand": "РТК",
+    "address": "г. Луганск, улица 26-ти Бакинских Комиссаров, 170",
+    "city": "Луганск",
+    "regionId": "RU-LNR",
+    "coordinates": [
+      48.5383859,
+      39.3400247
+    ],
+    "distanceKm": 4.6,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-197175724",
+    "name": "РТК АЗС №24",
+    "brand": "РТК",
+    "address": "г. Луганск, улица 26-ти Бакинских Комиссаров",
+    "city": "Луганск",
+    "regionId": "RU-LNR",
+    "coordinates": [
+      48.5445691,
+      39.3529789
+    ],
+    "distanceKm": 4.7,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-192938838",
+    "name": "РТК АЗС №21",
+    "brand": "РТК",
+    "address": "г. Луганск, 2-я Краснознамённая улица",
+    "city": "Луганск",
+    "regionId": "RU-LNR",
+    "coordinates": [
+      48.5361453,
+      39.2776573
+    ],
+    "distanceKm": 4.8,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-193270511",
+    "name": "РТК АЗС №17",
+    "brand": "РТК",
+    "address": "г. Луганск, улица Будённого",
+    "city": "Луганск",
+    "regionId": "RU-LNR",
+    "coordinates": [
+      48.561538,
+      39.3725054
+    ],
+    "distanceKm": 5,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-192947136",
+    "name": "РТК АЗС №22",
+    "brand": "РТК",
+    "address": "г. Луганск, 2-я Краснознамённая улица",
+    "city": "Луганск",
+    "regionId": "RU-LNR",
+    "coordinates": [
+      48.5333497,
+      39.2768741
+    ],
+    "distanceKm": 5.1,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-193171405",
+    "name": "РТК АЗС №5",
+    "brand": "РТК",
+    "address": "г. Луганск, Лутугинская улица",
+    "city": "Луганск",
+    "regionId": "RU-LNR",
+    "coordinates": [
+      48.5283134,
+      39.2946017
+    ],
+    "distanceKm": 5.2,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-193536085",
+    "name": "РТК АЗС №7",
+    "brand": "РТК",
+    "address": "г. Луганск, 2-й Ракетный переулок",
+    "city": "Луганск",
+    "regionId": "RU-LNR",
+    "coordinates": [
+      48.5277675,
+      39.2960283
+    ],
+    "distanceKm": 5.2,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-193825856",
+    "name": "РТК АЗС №3",
+    "brand": "РТК",
+    "address": "г. Луганск, Волгоградская улица",
+    "city": "Луганск",
+    "regionId": "RU-LNR",
+    "coordinates": [
+      48.5562217,
+      39.3738985
+    ],
+    "distanceKm": 5.3,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-193431924",
+    "name": "РТК АЗС №43",
+    "brand": "РТК",
+    "address": "г. Луганск, улица 30 лет Победы",
+    "city": "Луганск",
+    "regionId": "RU-LNR",
+    "coordinates": [
+      48.5563534,
+      39.3752438
+    ],
+    "distanceKm": 5.3,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-193260103",
+    "name": "РТК АЗС №16",
+    "brand": "РТК",
+    "address": "г. Луганск, Победоносная улица",
+    "city": "Луганск",
+    "regionId": "RU-LNR",
+    "coordinates": [
+      48.5344338,
+      39.2654706
+    ],
+    "distanceKm": 5.4,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-193547767",
+    "name": "РТК АЗС №18",
+    "brand": "РТК",
+    "address": "г. Луганск, Победоносная улица",
+    "city": "Луганск",
+    "regionId": "RU-LNR",
+    "coordinates": [
+      48.5349532,
+      39.2631655
+    ],
+    "distanceKm": 5.4,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-192931754",
+    "name": "РТК АЗС №50",
+    "brand": "РТК",
+    "address": "г. Луганск, улица Андрея Линёва",
+    "city": "Луганск",
+    "regionId": "RU-LNR",
+    "coordinates": [
+      48.5635587,
+      39.2359189
+    ],
+    "distanceKm": 5.4,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-193456767",
+    "name": "РТК АЗС №33",
+    "brand": "РТК",
+    "address": "г. Луганск, Оборонная улица",
+    "city": "Луганск",
+    "regionId": "RU-LNR",
+    "coordinates": [
+      48.5250601,
+      39.3546902
+    ],
+    "distanceKm": 6.4,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-193512975",
+    "name": "РТК АЗС №6",
+    "brand": "РТК",
+    "address": "г. Луганск, Лутугинская улица",
+    "city": "Луганск",
+    "regionId": "RU-LNR",
+    "coordinates": [
+      48.5162552,
+      39.2931121
+    ],
+    "distanceKm": 6.5,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-193082745",
+    "name": "РТК АЗС №13",
+    "brand": "РТК",
+    "address": "г. Луганск, Путейская улица",
+    "city": "Луганск",
+    "regionId": "RU-LNR",
+    "coordinates": [
+      48.5797981,
+      39.3971758
+    ],
+    "distanceKm": 6.6,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-193260682",
+    "name": "РТК АЗС №30",
+    "brand": "РТК",
+    "address": "г. Луганск, Черноморская улица",
+    "city": "Луганск",
+    "regionId": "RU-LNR",
+    "coordinates": [
+      48.5302284,
+      39.2461712
+    ],
+    "distanceKm": 6.7,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-193049316",
+    "name": "РТК АЗС №27",
+    "brand": "РТК",
+    "address": "г. Луганск, Монтажная улица",
+    "city": "Луганск",
+    "regionId": "RU-LNR",
+    "coordinates": [
+      48.5834097,
+      39.4046061
+    ],
+    "distanceKm": 7.2,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-193773881",
+    "name": "РТК АЗС №26",
+    "brand": "РТК",
+    "address": "г. Луганск, Монтажная улица",
+    "city": "Луганск",
+    "regionId": "RU-LNR",
+    "coordinates": [
+      48.5817871,
+      39.4073647
+    ],
+    "distanceKm": 7.4,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-193415537",
+    "name": "РТК АЗС №47",
+    "brand": "РТК",
+    "address": "г. Луганск, М-30",
+    "city": "Луганск",
+    "regionId": "RU-LNR",
+    "coordinates": [
+      48.5632629,
+      39.2086943
+    ],
+    "distanceKm": 7.4,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-194259221",
+    "name": "РТК АЗС №39",
+    "brand": "РТК",
+    "address": "г. Луганск, улица Возрождения",
+    "city": "Луганск",
+    "regionId": "RU-LNR",
+    "coordinates": [
+      48.5796829,
+      39.4097907
+    ],
+    "distanceKm": 7.5,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-192958540",
+    "name": "РТК АЗС №9",
+    "brand": "РТК",
+    "address": "г. Луганск, Монолитная улица",
+    "city": "Луганск",
+    "regionId": "RU-LNR",
+    "coordinates": [
+      48.5778605,
+      39.4108241
+    ],
+    "distanceKm": 7.6,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-193559092",
+    "name": "РТК АЗС №34",
+    "brand": "РТК",
+    "address": "г. Луганск, улица Возрождения",
+    "city": "Луганск",
+    "regionId": "RU-LNR",
+    "coordinates": [
+      48.5708983,
+      39.4116923
+    ],
+    "distanceKm": 7.7,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-193585773",
+    "name": "РТК АЗС №45",
+    "brand": "РТК",
+    "address": "г. Луганск, Алчевское шоссе - Артёмовская улица",
+    "city": "Луганск",
+    "regionId": "RU-LNR",
+    "coordinates": [
+      48.5639471,
+      39.1925786
+    ],
+    "distanceKm": 8.6,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-193311511",
+    "name": "РТК АЗС №46",
+    "brand": "РТК",
+    "address": "г. Луганск, Алчевское шоссе - Артёмовская улица",
+    "city": "Луганск",
+    "regionId": "RU-LNR",
+    "coordinates": [
+      48.5634218,
+      39.1892847
+    ],
+    "distanceKm": 8.8,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-192939371",
+    "name": "РТК АЗС №49",
+    "brand": "РТК",
+    "address": "г. Луганск, Цементна вулиця",
+    "city": "Луганск",
+    "regionId": "RU-LNR",
+    "coordinates": [
+      48.5572294,
+      39.1847058
+    ],
+    "distanceKm": 9.2,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-193599930",
+    "name": "РТК АЗС №12",
+    "brand": "РТК",
+    "address": "г. Луганск, Р-22",
+    "city": "Луганск",
+    "regionId": "RU-LNR",
+    "coordinates": [
+      48.5858917,
+      39.4357777
+    ],
+    "distanceKm": 9.5,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-193123650",
+    "name": "РТК АЗС №48",
+    "brand": "РТК",
+    "address": "г. Луганск, Р-22",
+    "city": "Луганск",
+    "regionId": "RU-LNR",
+    "coordinates": [
+      48.6034456,
+      39.4726633
+    ],
+    "distanceKm": 12.6,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-193517667",
+    "name": "РТК АЗС №2",
+    "brand": "РТК",
+    "address": "г. Алчевск, Луганская улица",
+    "city": "Алчевск",
+    "regionId": "RU-LNR",
+    "coordinates": [
+      48.4765843,
+      38.790365
+    ],
+    "distanceKm": 0.6,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-193388126",
+    "name": "РТК АЗС №1",
+    "brand": "РТК",
+    "address": "г. Алчевск, Ленинградская улица",
+    "city": "Алчевск",
+    "regionId": "RU-LNR",
+    "coordinates": [
+      48.4760584,
+      38.8062588
+    ],
+    "distanceKm": 0.7,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-193350417",
+    "name": "РТК АЗС №3",
+    "brand": "РТК",
+    "address": "г. Алчевск, Металлургов проспект, 4",
+    "city": "Алчевск",
+    "regionId": "RU-LNR",
+    "coordinates": [
+      48.4709898,
+      38.8242804
+    ],
+    "distanceKm": 2.1,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-193347047",
+    "name": "РТК АЗС №9",
+    "brand": "РТК",
+    "address": "г. Алчевск, Филатова улица",
+    "city": "Алчевск",
+    "regionId": "RU-LNR",
+    "coordinates": [
+      48.4477339,
+      38.8065328
+    ],
+    "distanceKm": 3.5,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-193355728",
+    "name": "РТК АЗС №5",
+    "brand": "РТК",
+    "address": "г. Алчевск, Сарматская улица",
+    "city": "Алчевск",
+    "regionId": "RU-LNR",
+    "coordinates": [
+      48.4694739,
+      38.845492
+    ],
+    "distanceKm": 3.6,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-193322610",
+    "name": "РТК АЗС №10",
+    "brand": "РТК",
+    "address": "г. Алчевск, Переездная улица",
+    "city": "Алчевск",
+    "regionId": "RU-LNR",
+    "coordinates": [
+      48.4458157,
+      38.8063831
+    ],
+    "distanceKm": 3.7,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-192786930",
+    "name": "РТК АЗС №11",
+    "brand": "РТК",
+    "address": "г. Алчевск, Переездная улица",
+    "city": "Алчевск",
+    "regionId": "RU-LNR",
+    "coordinates": [
+      48.4455273,
+      38.8077351
+    ],
+    "distanceKm": 3.8,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-193365841",
+    "name": "РТК АЗС №15",
+    "brand": "РТК",
+    "address": "г. Алчевск, Переездная улица",
+    "city": "Алчевск",
+    "regionId": "RU-LNR",
+    "coordinates": [
+      48.4488728,
+      38.8261176
+    ],
+    "distanceKm": 3.9,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-193293073",
+    "name": "РТК АЗС №14",
+    "brand": "РТК",
+    "address": "г. Алчевск, Переездная улица",
+    "city": "Алчевск",
+    "regionId": "RU-LNR",
+    "coordinates": [
+      48.4498162,
+      38.8299352
+    ],
+    "distanceKm": 4,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-193368842",
+    "name": "РТК АЗС №13",
+    "brand": "РТК",
+    "address": "г. Алчевск, Волгоградская улица",
+    "city": "Алчевск",
+    "regionId": "RU-LNR",
+    "coordinates": [
+      48.4579143,
+      38.8447511
+    ],
+    "distanceKm": 4.1,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-193383147",
+    "name": "РТК АЗС №12",
+    "brand": "РТК",
+    "address": "г. Алчевск, Победы улица",
+    "city": "Алчевск",
+    "regionId": "RU-LNR",
+    "coordinates": [
+      48.4394892,
+      38.7821577
+    ],
+    "distanceKm": 4.5,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-193387389",
+    "name": "РТК АЗС №7",
+    "brand": "РТК",
+    "address": "г. Алчевск, М-30",
+    "city": "Алчевск",
+    "regionId": "RU-LNR",
+    "coordinates": [
+      48.4390971,
+      38.7690859
+    ],
+    "distanceKm": 4.9,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-193343143",
+    "name": "РТК АЗС №16",
+    "brand": "РТК",
+    "address": "г. Алчевск, М-30",
+    "city": "Алчевск",
+    "regionId": "RU-LNR",
+    "coordinates": [
+      48.4683301,
+      38.8678609
+    ],
+    "distanceKm": 5.3,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-191302055",
+    "name": "РТК АЗС №8",
+    "brand": "РТК",
+    "address": "г. Алчевск, М-30",
+    "city": "Алчевск",
+    "regionId": "RU-LNR",
+    "coordinates": [
+      48.4398353,
+      38.7493156
+    ],
+    "distanceKm": 5.6,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-193372121",
+    "name": "РТК АЗС №4",
+    "brand": "РТК",
+    "address": "г. Алчевск, Николая Щорса улица",
+    "city": "Алчевск",
+    "regionId": "RU-LNR",
+    "coordinates": [
+      48.4407111,
+      38.7412802
+    ],
+    "distanceKm": 6,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-192910470",
+    "name": "РТК АЗС №20",
+    "brand": "РТК",
+    "address": "г. Северодонецк, Химиков проспект",
+    "city": "Северодонецк",
+    "regionId": "RU-LNR",
+    "coordinates": [
+      48.9449019,
+      38.479558
+    ],
+    "distanceKm": 1.1,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-193509180",
+    "name": "РТК АЗС №22",
+    "brand": "РТК",
+    "address": "г. Северодонецк, Богдана Лещины улица",
+    "city": "Северодонецк",
+    "regionId": "RU-LNR",
+    "coordinates": [
+      48.9478699,
+      38.4780076
+    ],
+    "distanceKm": 1.1,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-193141216",
+    "name": "РТК АЗС №16",
+    "brand": "РТК",
+    "address": "г. Северодонецк, Богдана Лещины улица",
+    "city": "Северодонецк",
+    "regionId": "RU-LNR",
+    "coordinates": [
+      48.9380099,
+      38.4846105
+    ],
+    "distanceKm": 1.3,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-192926843",
+    "name": "РТК АЗС №25",
+    "brand": "РТК",
+    "address": "г. Северодонецк, Объездная улица",
+    "city": "Северодонецк",
+    "regionId": "RU-LNR",
+    "coordinates": [
+      48.9545982,
+      38.5087425
+    ],
+    "distanceKm": 1.3,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-192933130",
+    "name": "РТК АЗС №13",
+    "brand": "РТК",
+    "address": "г. Северодонецк, Химиков проспект, 63",
+    "city": "Северодонецк",
+    "regionId": "RU-LNR",
+    "coordinates": [
+      48.9520939,
+      38.5109233
+    ],
+    "distanceKm": 1.4,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-193385971",
+    "name": "РТК АЗС №45",
+    "brand": "РТК",
+    "address": "г. Северодонецк, Объездная улица",
+    "city": "Северодонецк",
+    "regionId": "RU-LNR",
+    "coordinates": [
+      48.9608757,
+      38.4991287
+    ],
+    "distanceKm": 1.5,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-193136580",
+    "name": "РТК АЗС №18",
+    "brand": "РТК",
+    "address": "г. Северодонецк, Молодёжная улица",
+    "city": "Северодонецк",
+    "regionId": "RU-LNR",
+    "coordinates": [
+      48.9335123,
+      38.4915385
+    ],
+    "distanceKm": 1.6,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-193530238",
+    "name": "РТК АЗС №21",
+    "brand": "РТК",
+    "address": "г. Северодонецк, Новикова улица",
+    "city": "Северодонецк",
+    "regionId": "RU-LNR",
+    "coordinates": [
+      48.9340089,
+      38.5022562
+    ],
+    "distanceKm": 1.7,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-197151602",
+    "name": "РТК АЗС №15",
+    "brand": "РТК",
+    "address": "г. Северодонецк, Новикова улица",
+    "city": "Северодонецк",
+    "regionId": "RU-LNR",
+    "coordinates": [
+      48.9353618,
+      38.5095091
+    ],
+    "distanceKm": 1.8,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-192925663",
+    "name": "РТК АЗС №24",
+    "brand": "РТК",
+    "address": "г. Северодонецк, Новикова улица",
+    "city": "Северодонецк",
+    "regionId": "RU-LNR",
+    "coordinates": [
+      48.9347303,
+      38.5073187
+    ],
+    "distanceKm": 1.8,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-192925035",
+    "name": "РТК АЗС №19",
+    "brand": "РТК",
+    "address": "г. Северодонецк, Богдана Лещины улица",
+    "city": "Северодонецк",
+    "regionId": "RU-LNR",
+    "coordinates": [
+      48.9305151,
+      38.4891712
+    ],
+    "distanceKm": 2,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-193214332",
+    "name": "РТК АЗС №38",
+    "brand": "РТК",
+    "address": "г. Северодонецк, Объездная улица",
+    "city": "Северодонецк",
+    "regionId": "RU-LNR",
+    "coordinates": [
+      48.9663776,
+      38.4714615
+    ],
+    "distanceKm": 2.6,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-193570555",
+    "name": "РТК АЗС №37",
+    "brand": "РТК",
+    "address": "г. Северодонецк, Пионерская улица, 2а",
+    "city": "Северодонецк",
+    "regionId": "RU-LNR",
+    "coordinates": [
+      48.9173768,
+      38.5036991
+    ],
+    "distanceKm": 3.5,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-193516173",
+    "name": "РТК АЗС №46",
+    "brand": "РТК",
+    "address": "г. Северодонецк, Промышленная улица",
+    "city": "Северодонецк",
+    "regionId": "RU-LNR",
+    "coordinates": [
+      48.9364815,
+      38.4492174
+    ],
+    "distanceKm": 3.5,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-193039408",
+    "name": "РТК АЗС №44",
+    "brand": "РТК",
+    "address": "г. Северодонецк, Богдана Лещины улица",
+    "city": "Северодонецк",
+    "regionId": "RU-LNR",
+    "coordinates": [
+      48.9735111,
+      38.4556092
+    ],
+    "distanceKm": 3.9,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-193073405",
+    "name": "РТК АЗС №14",
+    "brand": "РТК",
+    "address": "г. Северодонецк, Р-66",
+    "city": "Северодонецк",
+    "regionId": "RU-LNR",
+    "coordinates": [
+      48.9528902,
+      38.4387721
+    ],
+    "distanceKm": 4,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-193512813",
+    "name": "РТК АЗС №41",
+    "brand": "РТК",
+    "address": "г. Северодонецк, Богдана Лещины улица",
+    "city": "Северодонецк",
+    "regionId": "RU-LNR",
+    "coordinates": [
+      48.9746819,
+      38.4548863
+    ],
+    "distanceKm": 4.1,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-192926816",
+    "name": "РТК АЗС №35",
+    "brand": "РТК",
+    "address": "г. Северодонецк, Т-13-06",
+    "city": "Северодонецк",
+    "regionId": "RU-LNR",
+    "coordinates": [
+      48.9400055,
+      38.5564359
+    ],
+    "distanceKm": 4.7,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-192909736",
+    "name": "РТК АЗС №3",
+    "brand": "РТК",
+    "address": "г. Северодонецк, Малиновського вулиця",
+    "city": "Северодонецк",
+    "regionId": "RU-LNR",
+    "coordinates": [
+      48.9141537,
+      38.4381024
+    ],
+    "distanceKm": 5.5,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-192926946",
+    "name": "РТК АЗС №12",
+    "brand": "РТК",
+    "address": "г. Северодонецк, Сосюры улица, 133",
+    "city": "Северодонецк",
+    "regionId": "RU-LNR",
+    "coordinates": [
+      48.8987825,
+      38.4445757
+    ],
+    "distanceKm": 6.5,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-192973670",
+    "name": "РТК АЗС №33",
+    "brand": "РТК",
+    "address": "г. Северодонецк, Р-66",
+    "city": "Северодонецк",
+    "regionId": "RU-LNR",
+    "coordinates": [
+      48.9838378,
+      38.4209736
+    ],
+    "distanceKm": 6.6,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-193732425",
+    "name": "РТК АЗС №2",
+    "brand": "РТК",
+    "address": "г. Северодонецк, Красная улица",
+    "city": "Северодонецк",
+    "regionId": "RU-LNR",
+    "coordinates": [
+      48.8884722,
+      38.4745696
+    ],
+    "distanceKm": 6.8,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-193212478",
+    "name": "РТК АЗС №10",
+    "brand": "РТК",
+    "address": "г. Северодонецк, Первомайская улица",
+    "city": "Северодонецк",
+    "regionId": "RU-LNR",
+    "coordinates": [
+      48.9430812,
+      38.3994991
+    ],
+    "distanceKm": 6.9,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-193236776",
+    "name": "РТК АЗС №1",
+    "brand": "РТК",
+    "address": "г. Северодонецк, Карбышева улица",
+    "city": "Северодонецк",
+    "regionId": "RU-LNR",
+    "coordinates": [
+      48.9068565,
+      38.420601
+    ],
+    "distanceKm": 7,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-193129281",
+    "name": "РТК АЗС №7",
+    "brand": "РТК",
+    "address": "г. Северодонецк, Победы проспект",
+    "city": "Северодонецк",
+    "regionId": "RU-LNR",
+    "coordinates": [
+      48.9218055,
+      38.404987
+    ],
+    "distanceKm": 7.1,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-193736462",
+    "name": "РТК АЗС №4",
+    "brand": "РТК",
+    "address": "г. Северодонецк, Карла Маркса улица",
+    "city": "Северодонецк",
+    "regionId": "RU-LNR",
+    "coordinates": [
+      48.8989526,
+      38.4286447
+    ],
+    "distanceKm": 7.2,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-192918948",
+    "name": "РТК АЗС №6",
+    "brand": "РТК",
+    "address": "г. Северодонецк, Первомайская улица",
+    "city": "Северодонецк",
+    "regionId": "RU-LNR",
+    "coordinates": [
+      48.9273658,
+      38.3957374
+    ],
+    "distanceKm": 7.5,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-193486215",
+    "name": "РТК АЗС №5",
+    "brand": "РТК",
+    "address": "г. Северодонецк, Бахмутская улица",
+    "city": "Северодонецк",
+    "regionId": "RU-LNR",
+    "coordinates": [
+      48.9163257,
+      38.3788763
+    ],
+    "distanceKm": 9.1,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-193110561",
+    "name": "РТК АЗС №9",
+    "brand": "РТК",
+    "address": "г. Северодонецк, Бахмутская улица",
+    "city": "Северодонецк",
+    "regionId": "RU-LNR",
+    "coordinates": [
+      48.9141621,
+      38.3779309
+    ],
+    "distanceKm": 9.2,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-192932810",
+    "name": "РТК АЗС №36",
+    "brand": "РТК",
+    "address": "г. Северодонецк, Красная улица",
+    "city": "Северодонецк",
+    "regionId": "RU-LNR",
+    "coordinates": [
+      48.8553722,
+      38.4935291
+    ],
+    "distanceKm": 10.3,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-193551353",
+    "name": "РТК АЗС №34",
+    "brand": "РТК",
+    "address": "г. Северодонецк, Центральная улица",
+    "city": "Северодонецк",
+    "regionId": "RU-LNR",
+    "coordinates": [
+      48.9588025,
+      38.3515389
+    ],
+    "distanceKm": 10.4,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-192875728",
+    "name": "РТК АЗС №31",
+    "brand": "РТК",
+    "address": "г. Северодонецк, Восточная улица",
+    "city": "Северодонецк",
+    "regionId": "RU-LNR",
+    "coordinates": [
+      49.0272789,
+      38.3907991
+    ],
+    "distanceKm": 11.6,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-195177080",
+    "name": "РТК АЗС №29",
+    "brand": "РТК",
+    "address": "г. Северодонецк, Восточная улица",
+    "city": "Северодонецк",
+    "regionId": "RU-LNR",
+    "coordinates": [
+      49.0307522,
+      38.3811513
+    ],
+    "distanceKm": 12.3,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-193177614",
+    "name": "РТК АЗС №28",
+    "brand": "РТК",
+    "address": "г. Северодонецк, Т-13-02",
+    "city": "Северодонецк",
+    "regionId": "RU-LNR",
+    "coordinates": [
+      49.0377274,
+      38.3821752
+    ],
+    "distanceKm": 12.8,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-192550354",
+    "name": "РТК АЗС №40",
+    "brand": "РТК",
+    "address": "г. Северодонецк, Подборная улица",
+    "city": "Северодонецк",
+    "regionId": "RU-LNR",
+    "coordinates": [
+      49.0510752,
+      38.5710772
+    ],
+    "distanceKm": 12.8,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-201598354",
+    "name": "РТК АЗС №30",
+    "brand": "РТК",
+    "address": "г. Северодонецк, Железнодорожная улица",
+    "city": "Северодонецк",
+    "regionId": "RU-LNR",
+    "coordinates": [
+      49.0215207,
+      38.3517059
+    ],
+    "distanceKm": 13.2,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-193192527",
+    "name": "РТК АЗС №27",
+    "brand": "РТК",
+    "address": "г. Северодонецк, Мира улица",
+    "city": "Северодонецк",
+    "regionId": "RU-LNR",
+    "coordinates": [
+      49.0332907,
+      38.3635566
+    ],
+    "distanceKm": 13.4,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-192983992",
+    "name": "РТК АЗС №32",
+    "brand": "РТК",
+    "address": "г. Северодонецк, Трудовая улица",
+    "city": "Северодонецк",
+    "regionId": "RU-LNR",
+    "coordinates": [
+      49.0248608,
+      38.3481198
+    ],
+    "distanceKm": 13.6,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-192251147",
+    "name": "РТК АЗС №3",
+    "brand": "РТК",
+    "address": "г. Лисичанск, Малиновського вулиця",
+    "city": "Лисичанск",
+    "regionId": "RU-LNR",
+    "coordinates": [
+      48.9141537,
+      38.4381024
+    ],
+    "distanceKm": 0.5,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-192254365",
+    "name": "РТК АЗС №1",
+    "brand": "РТК",
+    "address": "г. Лисичанск, Карбышева улица",
+    "city": "Лисичанск",
+    "regionId": "RU-LNR",
+    "coordinates": [
+      48.9068565,
+      38.420601
+    ],
+    "distanceKm": 1.4,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-192262185",
+    "name": "РТК АЗС №4",
+    "brand": "РТК",
+    "address": "г. Лисичанск, Карла Маркса улица",
+    "city": "Лисичанск",
+    "regionId": "RU-LNR",
+    "coordinates": [
+      48.8989526,
+      38.4286447
+    ],
+    "distanceKm": 2,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-200500796",
+    "name": "РТК АЗС №7",
+    "brand": "РТК",
+    "address": "г. Лисичанск, Победы проспект",
+    "city": "Лисичанск",
+    "regionId": "RU-LNR",
+    "coordinates": [
+      48.9218055,
+      38.404987
+    ],
+    "distanceKm": 2.1,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-192272620",
+    "name": "РТК АЗС №10",
+    "brand": "РТК",
+    "address": "г. Лисичанск, Сосюры улица, 133",
+    "city": "Лисичанск",
+    "regionId": "RU-LNR",
+    "coordinates": [
+      48.8987825,
+      38.4445757
+    ],
+    "distanceKm": 2.2,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-192248801",
+    "name": "РТК АЗС №31",
+    "brand": "РТК",
+    "address": "г. Лисичанск, Промышленная улица",
+    "city": "Лисичанск",
+    "regionId": "RU-LNR",
+    "coordinates": [
+      48.9364815,
+      38.4492174
+    ],
+    "distanceKm": 2.5,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-192788859",
+    "name": "РТК АЗС №6",
+    "brand": "РТК",
+    "address": "г. Лисичанск, Первомайская улица",
+    "city": "Лисичанск",
+    "regionId": "RU-LNR",
+    "coordinates": [
+      48.9273658,
+      38.3957374
+    ],
+    "distanceKm": 3,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-192241777",
+    "name": "РТК АЗС №11",
+    "brand": "РТК",
+    "address": "г. Лисичанск, Первомайская улица",
+    "city": "Лисичанск",
+    "regionId": "RU-LNR",
+    "coordinates": [
+      48.9430812,
+      38.3994991
+    ],
+    "distanceKm": 3.8,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-192254270",
+    "name": "РТК АЗС №5",
+    "brand": "РТК",
+    "address": "г. Лисичанск, Бахмутская улица",
+    "city": "Лисичанск",
+    "regionId": "RU-LNR",
+    "coordinates": [
+      48.9163257,
+      38.3788763
+    ],
+    "distanceKm": 4,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-192251256",
+    "name": "РТК АЗС №9",
+    "brand": "РТК",
+    "address": "г. Лисичанск, Бахмутская улица",
+    "city": "Лисичанск",
+    "regionId": "RU-LNR",
+    "coordinates": [
+      48.9141621,
+      38.3779309
+    ],
+    "distanceKm": 4.1,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-193947138",
+    "name": "РТК АЗС №23",
+    "brand": "РТК",
+    "address": "г. Лисичанск, Р-66",
+    "city": "Лисичанск",
+    "regionId": "RU-LNR",
+    "coordinates": [
+      48.9532403,
+      38.4383487
+    ],
+    "distanceKm": 4.1,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-192263796",
+    "name": "РТК АЗС №2",
+    "brand": "РТК",
+    "address": "г. Лисичанск, Красная улица",
+    "city": "Лисичанск",
+    "regionId": "RU-LNR",
+    "coordinates": [
+      48.8884722,
+      38.4745696
+    ],
+    "distanceKm": 4.4,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-192253765",
+    "name": "РТК АЗС №15",
+    "brand": "РТК",
+    "address": "г. Лисичанск, Богдана Лещины улица",
+    "city": "Лисичанск",
+    "regionId": "RU-LNR",
+    "coordinates": [
+      48.9305151,
+      38.4891712
+    ],
+    "distanceKm": 4.4,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-192249137",
+    "name": "РТК АЗС №20",
+    "brand": "РТК",
+    "address": "г. Лисичанск, Богдана Лещины улица",
+    "city": "Лисичанск",
+    "regionId": "RU-LNR",
+    "coordinates": [
+      48.9380099,
+      38.4846105
+    ],
+    "distanceKm": 4.4,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-192247885",
+    "name": "РТК АЗС №14",
+    "brand": "РТК",
+    "address": "г. Лисичанск, Химиков проспект",
+    "city": "Лисичанск",
+    "regionId": "RU-LNR",
+    "coordinates": [
+      48.9449019,
+      38.479558
+    ],
+    "distanceKm": 4.6,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-192246901",
+    "name": "РТК АЗС №26",
+    "brand": "РТК",
+    "address": "г. Лисичанск, Молодёжная улица",
+    "city": "Лисичанск",
+    "regionId": "RU-LNR",
+    "coordinates": [
+      48.9335123,
+      38.4915385
+    ],
+    "distanceKm": 4.6,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-192252633",
+    "name": "РТК АЗС №16",
+    "brand": "РТК",
+    "address": "г. Лисичанск, Богдана Лещины улица",
+    "city": "Лисичанск",
+    "regionId": "RU-LNR",
+    "coordinates": [
+      48.9478699,
+      38.4780076
+    ],
+    "distanceKm": 4.8,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-192266299",
+    "name": "РТК АЗС №28",
+    "brand": "РТК",
+    "address": "г. Лисичанск, Пионерская улица, 2а",
+    "city": "Лисичанск",
+    "regionId": "RU-LNR",
+    "coordinates": [
+      48.9173768,
+      38.5036991
+    ],
+    "distanceKm": 5.1,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-195558381",
+    "name": "РТК АЗС №19",
+    "brand": "РТК",
+    "address": "г. Лисичанск, Новикова улица",
+    "city": "Лисичанск",
+    "regionId": "RU-LNR",
+    "coordinates": [
+      48.9340089,
+      38.5022562
+    ],
+    "distanceKm": 5.4,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-195552622",
+    "name": "РТК АЗС №18",
+    "brand": "РТК",
+    "address": "г. Лисичанск, Новикова улица",
+    "city": "Лисичанск",
+    "regionId": "RU-LNR",
+    "coordinates": [
+      48.9347303,
+      38.5073187
+    ],
+    "distanceKm": 5.8,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-192274480",
+    "name": "РТК АЗС №17",
+    "brand": "РТК",
+    "address": "г. Лисичанск, Новикова улица",
+    "city": "Лисичанск",
+    "regionId": "RU-LNR",
+    "coordinates": [
+      48.9352933,
+      38.5102353
+    ],
+    "distanceKm": 6,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  }
+]

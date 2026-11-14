@@ -1,0 +1,286 @@
+/* src/components/cards/StationDetails.module.css */
+
+.overlay {
+  position: fixed;
+  inset: 0;
+  background-color: rgba(0, 0, 0, 0.75);
+  backdrop-filter: blur(8px);
+  z-index: 100;
+  display: flex;
+  align-items: flex-end;
+  justify-content: center;
+}
+
+@media (min-width: 768px) {
+  .overlay {
+    align-items: stretch;
+    justify-content: flex-end;
+  }
+}
+
+/* Общий контейнер шторки */
+.drawer {
+  width: 100%;
+  max-height: 90vh;
+  background-color: #121316;
+  border-top: 1px solid #27272a;
+  border-top-left-radius: 1.5rem;
+  border-top-right-radius: 1.5rem;
+  display: flex;
+  flex-direction: column;
+  box-shadow: 0 -12px 40px rgba(0, 0, 0, 0.7);
+  overflow: hidden;
+  touch-action: pan-y;
+}
+
+@media (min-width: 768px) {
+  .drawer {
+    max-width: 440px;
+    max-height: 100vh;
+    height: 100%;
+    border-radius: 0;
+    border-top: none;
+    border-left: 1px solid #27272a;
+    box-shadow: -10px 0 35px rgba(0, 0, 0, 0.7);
+    touch-action: auto;
+  }
+}
+
+/* Драг-хэндл (мобильные экраны) */
+.dragHandleBar {
+  width: 100%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 0.75rem 0 0.25rem 0;
+  cursor: grab;
+}
+
+.dragHandleBar:active {
+  cursor: grabbing;
+}
+
+.dragHandle {
+  width: 36px;
+  height: 4px;
+  border-radius: 9999px;
+  background-color: #3f3f46;
+}
+
+@media (min-width: 768px) {
+  .dragHandleBar {
+    display: none;
+  }
+}
+
+.header {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 1rem;
+  padding: 1.125rem 1.25rem;
+  border-bottom: 1px solid #27272a;
+}
+
+@media (min-width: 768px) {
+  .header {
+    padding: 1.5rem 1.5rem 1.25rem 1.5rem;
+  }
+}
+
+.headerLeft {
+  display: flex;
+  align-items: center;
+  gap: 0.875rem;
+  min-width: 0;
+  flex: 1;
+}
+
+.headerMeta {
+  display: flex;
+  flex-direction: column;
+  gap: 0.2rem;
+  min-width: 0;
+  flex: 1;
+}
+
+.title {
+  font-size: 1.125rem;
+  font-weight: 600;
+  color: #ffffff;
+  letter-spacing: -0.015em;
+  line-height: 1.25;
+  margin: 0;
+}
+
+.addressRow {
+  display: flex;
+  align-items: center;
+  gap: 0.35rem;
+}
+
+.addressRow span {
+  font-size: 0.8125rem;
+  font-weight: 500;
+  color: #a1a1aa;
+  line-height: 1.35;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.closeBtn {
+  background: #18181b;
+  border: 1px solid #27272a;
+  color: #a1a1aa;
+  width: 2rem;
+  height: 2rem;
+  border-radius: 0.5rem;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  transition: all 0.15s ease;
+  flex-shrink: 0;
+}
+
+.closeBtn:hover {
+  border-color: #3f3f46;
+  color: #ffffff;
+  background: #27272a;
+}
+
+.section {
+  padding: 1.125rem 1.25rem;
+  flex: 1;
+  overflow-y: auto;
+  -webkit-overflow-scrolling: touch;
+}
+
+@media (min-width: 768px) {
+  .section {
+    padding: 1.5rem;
+  }
+}
+
+.sectionHeaderRow {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 0.75rem;
+}
+
+.sectionTitle {
+  font-size: 0.6875rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+  color: #71717a;
+  margin: 0;
+}
+
+.fuelsList {
+  display: flex;
+  flex-direction: column;
+  gap: 0.375rem;
+}
+
+.fuelItem {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0.75rem 1rem;
+  background-color: #18181b;
+  border: 1px solid #27272a;
+  border-radius: 0.75rem;
+  transition: border-color 0.15s ease;
+}
+
+.fuelItem:hover {
+  border-color: #3f3f46;
+}
+
+.fuelItemDisabled {
+  opacity: 0.45;
+  background-color: #141416;
+}
+
+.fuelInfo {
+  display: flex;
+  flex-direction: column;
+  gap: 0.15rem;
+}
+
+.fuelName {
+  font-size: 0.9375rem;
+  font-weight: 600;
+  color: #ffffff;
+  line-height: 1.2;
+}
+
+.fuelAvailableTag {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.35rem;
+  font-size: 0.6875rem;
+  font-weight: 500;
+  color: #10b981;
+}
+
+.fuelUnavailableTag {
+  font-size: 0.6875rem;
+  font-weight: 500;
+  color: #71717a;
+}
+
+.fuelPrice {
+  font-family: 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+  font-variant-numeric: tabular-nums;
+  font-size: 1.15rem;
+  font-weight: 700;
+  color: #ffffff;
+  letter-spacing: -0.01em;
+}
+
+.footer {
+  padding: 1rem 1.25rem calc(1rem + env(safe-area-inset-bottom, 0px)) 1.25rem;
+  background-color: #121316;
+  border-top: 1px solid #27272a;
+}
+
+@media (min-width: 768px) {
+  .footer {
+    padding: 1.25rem 1.5rem 1.5rem 1.5rem;
+  }
+}
+
+.routeBtn {
+  width: 100%;
+  background: #ffdd2d;
+  color: #0f172a;
+  border: none;
+  border-radius: 0.625rem;
+  padding: 0.8rem 0.75rem;
+  font-weight: 700;
+  font-size: 0.875rem;
+  cursor: pointer;
+  box-shadow: 0 1px 2px rgba(0, 0, 0, 0.2);
+  transition: all 0.15s ease;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.45rem;
+}
+
+.routeBtn:hover:not(:disabled) {
+  background: #fcc520;
+}
+
+.routeBtn:active:not(:disabled) {
+  transform: scale(0.98);
+}
+
+.routeBtn:disabled {
+  opacity: 0.45;
+  cursor: not-allowed;
+}

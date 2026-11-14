@@ -1,0 +1,1234 @@
+[
+  {
+    "id": "nom-196651829",
+    "name": "Газпромнефть АЗС №6",
+    "brand": "Газпромнефть",
+    "address": "г. Орёл, Заводской переулок",
+    "city": "Орёл",
+    "regionId": "RU-ORL",
+    "coordinates": [
+      52.9762018,
+      36.0964658
+    ],
+    "distanceKm": 1.4,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-196715166",
+    "name": "Роснефть АЗС №28",
+    "brand": "Роснефть",
+    "address": "г. Орёл, Ливенская улица, 7",
+    "city": "Орёл",
+    "regionId": "RU-ORL",
+    "coordinates": [
+      52.9573377,
+      36.1009748
+    ],
+    "distanceKm": 1.6,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-194511361",
+    "name": "Роснефть АЗС №11",
+    "brand": "Роснефть",
+    "address": "г. Орёл, Ливенская улица",
+    "city": "Орёл",
+    "regionId": "RU-ORL",
+    "coordinates": [
+      52.956727,
+      36.1026129
+    ],
+    "distanceKm": 1.7,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-196649234",
+    "name": "Роснефть АЗС №33",
+    "brand": "Роснефть",
+    "address": "г. Орёл, улица Грановского",
+    "city": "Орёл",
+    "regionId": "RU-ORL",
+    "coordinates": [
+      52.9807704,
+      36.057729
+    ],
+    "distanceKm": 2.3,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-194529153",
+    "name": "Газпром АЗС №25",
+    "brand": "Газпром",
+    "address": "г. Орёл, Наугорское шоссе",
+    "city": "Орёл",
+    "regionId": "RU-ORL",
+    "coordinates": [
+      52.9805492,
+      36.0512463
+    ],
+    "distanceKm": 2.6,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-196645362",
+    "name": "Роснефть АЗС №4",
+    "brand": "Роснефть",
+    "address": "г. Орёл, улица Некрасова",
+    "city": "Орёл",
+    "regionId": "RU-ORL",
+    "coordinates": [
+      52.9498364,
+      36.0539586
+    ],
+    "distanceKm": 2.7,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-196583535",
+    "name": "Газпром АЗС №19",
+    "brand": "Газпром",
+    "address": "г. Орёл, Южный переулок",
+    "city": "Орёл",
+    "regionId": "RU-ORL",
+    "coordinates": [
+      52.9698466,
+      36.1241861
+    ],
+    "distanceKm": 2.8,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-196576420",
+    "name": "Газпромнефть АЗС №38",
+    "brand": "Газпромнефть",
+    "address": "г. Орёл, Октябрьская улица",
+    "city": "Орёл",
+    "regionId": "RU-ORL",
+    "coordinates": [
+      52.9913235,
+      36.0767848
+    ],
+    "distanceKm": 2.8,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-196565325",
+    "name": "Роснефть АЗС №1",
+    "brand": "Роснефть",
+    "address": "г. Орёл, Болховское шоссе",
+    "city": "Орёл",
+    "regionId": "RU-ORL",
+    "coordinates": [
+      52.9928117,
+      36.0786285
+    ],
+    "distanceKm": 2.9,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-195342063",
+    "name": "Роснефть АЗС №14",
+    "brand": "Роснефть",
+    "address": "г. Орёл, Городская улица, 84Б",
+    "city": "Орёл",
+    "regionId": "RU-ORL",
+    "coordinates": [
+      52.9416436,
+      36.0702138
+    ],
+    "distanceKm": 2.9,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-196029819",
+    "name": "Роснефть АЗС №29",
+    "brand": "Роснефть",
+    "address": "г. Орёл, Ливенская улица, 39",
+    "city": "Орёл",
+    "regionId": "RU-ORL",
+    "coordinates": [
+      52.9493946,
+      36.1150003
+    ],
+    "distanceKm": 2.9,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-196628629",
+    "name": "Газпром АЗС №31",
+    "brand": "Газпром",
+    "address": "г. Орёл, Залегощенское шоссе, 2",
+    "city": "Орёл",
+    "regionId": "RU-ORL",
+    "coordinates": [
+      52.9491522,
+      36.1207576
+    ],
+    "distanceKm": 3.2,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-194638497",
+    "name": "Роснефть АЗС №40",
+    "brand": "Роснефть",
+    "address": "г. Орёл, Полесская улица",
+    "city": "Орёл",
+    "regionId": "RU-ORL",
+    "coordinates": [
+      52.9800369,
+      36.0411016
+    ],
+    "distanceKm": 3.2,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-196628567",
+    "name": "Газпром АЗС №18",
+    "brand": "Газпром",
+    "address": "г. Орёл, улица Генерала Родина, 75",
+    "city": "Орёл",
+    "regionId": "RU-ORL",
+    "coordinates": [
+      52.9799974,
+      36.0384507
+    ],
+    "distanceKm": 3.4,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-194527515",
+    "name": "Роснефть АЗС №5",
+    "brand": "Роснефть",
+    "address": "г. Орёл, улица Космонавтов",
+    "city": "Орёл",
+    "regionId": "RU-ORL",
+    "coordinates": [
+      52.9929588,
+      36.1154852
+    ],
+    "distanceKm": 3.6,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-196660203",
+    "name": "Газпром АЗС №10",
+    "brand": "Газпром",
+    "address": "г. Орёл, Маслозаводской переулок, 27",
+    "city": "Орёл",
+    "regionId": "RU-ORL",
+    "coordinates": [
+      52.9363215,
+      36.0595911
+    ],
+    "distanceKm": 3.7,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-196825526",
+    "name": "Газпромнефть АЗС №9",
+    "brand": "Газпромнефть",
+    "address": "г. Орёл, Раздольная улица",
+    "city": "Орёл",
+    "regionId": "RU-ORL",
+    "coordinates": [
+      53.0003548,
+      36.0867671
+    ],
+    "distanceKm": 3.8,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-196724219",
+    "name": "Роснефть АЗС №17",
+    "brand": "Роснефть",
+    "address": "г. Орёл, Раздольная улица",
+    "city": "Орёл",
+    "regionId": "RU-ORL",
+    "coordinates": [
+      53.0004134,
+      36.0821252
+    ],
+    "distanceKm": 3.8,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-196594653",
+    "name": "Роснефть АЗС №22",
+    "brand": "Роснефть",
+    "address": "г. Орёл, Городская улица",
+    "city": "Орёл",
+    "regionId": "RU-ORL",
+    "coordinates": [
+      52.9355395,
+      36.0599727
+    ],
+    "distanceKm": 3.8,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-196609605",
+    "name": "Газпром АЗС №7",
+    "brand": "Газпром",
+    "address": "г. Орёл, Новосильское шоссе",
+    "city": "Орёл",
+    "regionId": "RU-ORL",
+    "coordinates": [
+      52.960735,
+      36.1404034
+    ],
+    "distanceKm": 3.9,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-194543678",
+    "name": "Газпром АЗС №26",
+    "brand": "Газпром",
+    "address": "г. Орёл, Раздольная улица",
+    "city": "Орёл",
+    "regionId": "RU-ORL",
+    "coordinates": [
+      53.0013185,
+      36.0843399
+    ],
+    "distanceKm": 3.9,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-196677416",
+    "name": "Роснефть АЗС №27",
+    "brand": "Роснефть",
+    "address": "г. Орёл, Раздольный переулок",
+    "city": "Орёл",
+    "regionId": "RU-ORL",
+    "coordinates": [
+      53.0003796,
+      36.1050982
+    ],
+    "distanceKm": 4,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-196608324",
+    "name": "Роснефть АЗС №20",
+    "brand": "Роснефть",
+    "address": "г. Орёл, Карачевское шоссе, 75А",
+    "city": "Орёл",
+    "regionId": "RU-ORL",
+    "coordinates": [
+      52.9464235,
+      36.0319191
+    ],
+    "distanceKm": 4.1,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-196564533",
+    "name": "Роснефть АЗС №2",
+    "brand": "Роснефть",
+    "address": "г. Орёл, Московское шоссе",
+    "city": "Орёл",
+    "regionId": "RU-ORL",
+    "coordinates": [
+      52.9928765,
+      36.1281522
+    ],
+    "distanceKm": 4.2,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-196608257",
+    "name": "Роснефть АЗС №41",
+    "brand": "Роснефть",
+    "address": "г. Орёл, улица Спивака",
+    "city": "Орёл",
+    "regionId": "RU-ORL",
+    "coordinates": [
+      52.9450608,
+      36.032182
+    ],
+    "distanceKm": 4.2,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-196629052",
+    "name": "Газпром АЗС №24",
+    "brand": "Газпром",
+    "address": "г. Орёл, Яблочная улица",
+    "city": "Орёл",
+    "regionId": "RU-ORL",
+    "coordinates": [
+      52.9294227,
+      36.0650701
+    ],
+    "distanceKm": 4.3,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-195989959",
+    "name": "Роснефть АЗС №15",
+    "brand": "Роснефть",
+    "address": "г. Орёл, Итальянская улица",
+    "city": "Орёл",
+    "regionId": "RU-ORL",
+    "coordinates": [
+      52.9279204,
+      36.0935793
+    ],
+    "distanceKm": 4.4,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-194491650",
+    "name": "Газпром АЗС №13",
+    "brand": "Газпром",
+    "address": "г. Орёл, Итальянская улица",
+    "city": "Орёл",
+    "regionId": "RU-ORL",
+    "coordinates": [
+      52.9273135,
+      36.1006076
+    ],
+    "distanceKm": 4.5,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-196775439",
+    "name": "Газпром АЗС №16",
+    "brand": "Газпром",
+    "address": "г. Орёл, Поселковая улица",
+    "city": "Орёл",
+    "regionId": "RU-ORL",
+    "coordinates": [
+      52.9265327,
+      36.078126
+    ],
+    "distanceKm": 4.5,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-195230261",
+    "name": "Роснефть АЗС №32",
+    "brand": "Роснефть",
+    "address": "г. Орёл, Авиационная улица, 5Б",
+    "city": "Орёл",
+    "regionId": "RU-ORL",
+    "coordinates": [
+      52.9380607,
+      36.0332387
+    ],
+    "distanceKm": 4.6,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-196662997",
+    "name": "Газпром АЗС №8",
+    "brand": "Газпром",
+    "address": "г. Орёл, Карачевское шоссе, 96",
+    "city": "Орёл",
+    "regionId": "RU-ORL",
+    "coordinates": [
+      52.9475235,
+      36.0207872
+    ],
+    "distanceKm": 4.7,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-196695139",
+    "name": "Роснефть АЗС №34",
+    "brand": "Роснефть",
+    "address": "г. Орёл, Авиационная улица",
+    "city": "Орёл",
+    "regionId": "RU-ORL",
+    "coordinates": [
+      52.93815,
+      36.0315357
+    ],
+    "distanceKm": 4.7,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-196807270",
+    "name": "Роснефть АЗС №30",
+    "brand": "Роснефть",
+    "address": "г. Орёл, Итальянская улица, 1А",
+    "city": "Орёл",
+    "regionId": "RU-ORL",
+    "coordinates": [
+      52.9237497,
+      36.0775994
+    ],
+    "distanceKm": 4.8,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-196664606",
+    "name": "Роснефть АЗС №50",
+    "brand": "Роснефть",
+    "address": "г. Орёл, Наугорское шоссе, 110",
+    "city": "Орёл",
+    "regionId": "RU-ORL",
+    "coordinates": [
+      52.9964834,
+      36.0288418
+    ],
+    "distanceKm": 4.9,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-195402743",
+    "name": "Газпромнефть АЗС №21",
+    "brand": "Газпромнефть",
+    "address": "г. Орёл, Московское шоссе",
+    "city": "Орёл",
+    "regionId": "RU-ORL",
+    "coordinates": [
+      53.0000028,
+      36.1372077
+    ],
+    "distanceKm": 5.2,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-194617823",
+    "name": "Роснефть АЗС №46",
+    "brand": "Роснефть",
+    "address": "г. Орёл, Карачевское шоссе",
+    "city": "Орёл",
+    "regionId": "RU-ORL",
+    "coordinates": [
+      52.9480267,
+      36.0102547
+    ],
+    "distanceKm": 5.3,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-195237845",
+    "name": "Роснефть АЗС №37",
+    "brand": "Роснефть",
+    "address": "г. Орёл, Московское шоссе, 124",
+    "city": "Орёл",
+    "regionId": "RU-ORL",
+    "coordinates": [
+      53.0009044,
+      36.1397877
+    ],
+    "distanceKm": 5.4,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-196628266",
+    "name": "Газпромнефть АЗС №23",
+    "brand": "Газпромнефть",
+    "address": "г. Орёл, Комсомольская улица",
+    "city": "Орёл",
+    "regionId": "RU-ORL",
+    "coordinates": [
+      52.9261861,
+      36.0235102
+    ],
+    "distanceKm": 6,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-196761448",
+    "name": "Роснефть АЗС №12",
+    "brand": "Роснефть",
+    "address": "г. Орёл, улица Маринченко",
+    "city": "Орёл",
+    "regionId": "RU-ORL",
+    "coordinates": [
+      53.0105586,
+      36.1386658
+    ],
+    "distanceKm": 6.1,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-194620586",
+    "name": "Роснефть АЗС №49",
+    "brand": "Роснефть",
+    "address": "г. Орёл, Тамбовская улица",
+    "city": "Орёл",
+    "regionId": "RU-ORL",
+    "coordinates": [
+      52.9256118,
+      36.1439635
+    ],
+    "distanceKm": 6.1,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-196654402",
+    "name": "Роснефть АЗС №42",
+    "brand": "Роснефть",
+    "address": "г. Орёл, Автогрейдерная улица, 1А",
+    "city": "Орёл",
+    "regionId": "RU-ORL",
+    "coordinates": [
+      52.9242649,
+      36.0224133
+    ],
+    "distanceKm": 6.2,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-196677784",
+    "name": "Роснефть АЗС №48",
+    "brand": "Роснефть",
+    "address": "г. Орёл, Калуга — Перемышль — Белёв — Орёл",
+    "city": "Орёл",
+    "regionId": "RU-ORL",
+    "coordinates": [
+      53.021918,
+      36.0693932
+    ],
+    "distanceKm": 6.2,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-196618898",
+    "name": "Teboil АЗС №3",
+    "brand": "Teboil",
+    "address": "г. Орёл, «Крым»",
+    "city": "Орёл",
+    "regionId": "RU-ORL",
+    "coordinates": [
+      52.9653232,
+      36.1794372
+    ],
+    "distanceKm": 6.4,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-196606754",
+    "name": "Роснефть АЗС №36",
+    "brand": "Роснефть",
+    "address": "г. Орёл, Московское шоссе",
+    "city": "Орёл",
+    "regionId": "RU-ORL",
+    "coordinates": [
+      53.0144822,
+      36.1585193
+    ],
+    "distanceKm": 7.3,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-196595794",
+    "name": "Роснефть АЗС №43",
+    "brand": "Роснефть",
+    "address": "г. Орёл, Кромское шоссе",
+    "city": "Орёл",
+    "regionId": "RU-ORL",
+    "coordinates": [
+      52.9173684,
+      36.00778
+    ],
+    "distanceKm": 7.5,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-196634654",
+    "name": "Лукойл АЗС №35",
+    "brand": "Лукойл",
+    "address": "г. Орёл, Московское шоссе",
+    "city": "Орёл",
+    "regionId": "RU-ORL",
+    "coordinates": [
+      53.0166806,
+      36.1613585
+    ],
+    "distanceKm": 7.6,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-197101168",
+    "name": "Роснефть АЗС №2",
+    "brand": "Роснефть",
+    "address": "г. Ливны, Октябрьский переулок, 4В",
+    "city": "Ливны",
+    "regionId": "RU-ORL",
+    "coordinates": [
+      52.4155661,
+      37.5869792
+    ],
+    "distanceKm": 1.8,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-197303904",
+    "name": "Роснефть АЗС №9",
+    "brand": "Роснефть",
+    "address": "г. Ливны, улица Хохлова, 69А",
+    "city": "Ливны",
+    "regionId": "RU-ORL",
+    "coordinates": [
+      52.4137377,
+      37.6306075
+    ],
+    "distanceKm": 2,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-197224408",
+    "name": "Роснефть АЗС №6",
+    "brand": "Роснефть",
+    "address": "г. Ливны, улица Гайдара",
+    "city": "Ливны",
+    "regionId": "RU-ORL",
+    "coordinates": [
+      52.4162948,
+      37.5769659
+    ],
+    "distanceKm": 2.3,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-197356824",
+    "name": "Роснефть АЗС №1",
+    "brand": "Роснефть",
+    "address": "г. Ливны, улица Гайдара, 1З",
+    "city": "Ливны",
+    "regionId": "RU-ORL",
+    "coordinates": [
+      52.4127416,
+      37.5799939
+    ],
+    "distanceKm": 2.4,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-196811088",
+    "name": "Роснефть АЗС №7",
+    "brand": "Роснефть",
+    "address": "г. Ливны, 54К-200",
+    "city": "Ливны",
+    "regionId": "RU-ORL",
+    "coordinates": [
+      52.4208341,
+      37.5736265
+    ],
+    "distanceKm": 2.4,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-196999547",
+    "name": "Роснефть АЗС №8",
+    "brand": "Роснефть",
+    "address": "г. Ливны, Орёл — Ливны — Елец — Липецк — Тамбов, 5",
+    "city": "Ливны",
+    "regionId": "RU-ORL",
+    "coordinates": [
+      52.4473624,
+      37.5998893
+    ],
+    "distanceKm": 2.5,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-196854883",
+    "name": "Роснефть АЗС №10",
+    "brand": "Роснефть",
+    "address": "г. Ливны, Орловская улица, 140",
+    "city": "Ливны",
+    "regionId": "RU-ORL",
+    "coordinates": [
+      52.4305832,
+      37.5721868
+    ],
+    "distanceKm": 2.5,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-197159447",
+    "name": "Роснефть АЗС №12",
+    "brand": "Роснефть",
+    "address": "г. Ливны, Заливенская улица, 130А",
+    "city": "Ливны",
+    "regionId": "RU-ORL",
+    "coordinates": [
+      52.420194,
+      37.6441653
+    ],
+    "distanceKm": 2.5,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-197121640",
+    "name": "Роснефть АЗС №13",
+    "brand": "Роснефть",
+    "address": "г. Ливны, Орёл — Ливны — Елец — Липецк — Тамбов",
+    "city": "Ливны",
+    "regionId": "RU-ORL",
+    "coordinates": [
+      52.4226035,
+      37.6485176
+    ],
+    "distanceKm": 2.7,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-196822062",
+    "name": "Роснефть АЗС №11",
+    "brand": "Роснефть",
+    "address": "г. Ливны, Орёл — Ливны — Елец — Липецк — Тамбов",
+    "city": "Ливны",
+    "regionId": "RU-ORL",
+    "coordinates": [
+      52.4408363,
+      37.5703274
+    ],
+    "distanceKm": 3.1,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-197295756",
+    "name": "Роснефть АЗС №3",
+    "brand": "Роснефть",
+    "address": "г. Ливны, улица Фрунзе, 194А",
+    "city": "Ливны",
+    "regionId": "RU-ORL",
+    "coordinates": [
+      52.4461434,
+      37.5762276
+    ],
+    "distanceKm": 3.2,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-197241626",
+    "name": "Роснефть АЗС №5",
+    "brand": "Роснефть",
+    "address": "г. Ливны, Индустриальная улица, 40",
+    "city": "Ливны",
+    "regionId": "RU-ORL",
+    "coordinates": [
+      52.4101582,
+      37.5642237
+    ],
+    "distanceKm": 3.4,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-196796695",
+    "name": "Роснефть АЗС №14",
+    "brand": "Роснефть",
+    "address": "г. Ливны, Орёл — Ливны — Елец — Липецк — Тамбов",
+    "city": "Ливны",
+    "regionId": "RU-ORL",
+    "coordinates": [
+      52.4185874,
+      37.6681462
+    ],
+    "distanceKm": 4.1,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-196887252",
+    "name": "Роснефть АЗС №4",
+    "brand": "Роснефть",
+    "address": "г. Мценск, улица Машиностроителей, 1А с1",
+    "city": "Мценск",
+    "regionId": "RU-ORL",
+    "coordinates": [
+      53.2896373,
+      36.5965451
+    ],
+    "distanceKm": 1.9,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-196830166",
+    "name": "Роснефть АЗС №6",
+    "brand": "Роснефть",
+    "address": "г. Мценск, Болховская улица",
+    "city": "Мценск",
+    "regionId": "RU-ORL",
+    "coordinates": [
+      53.2819654,
+      36.547512
+    ],
+    "distanceKm": 1.9,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-196862806",
+    "name": "Роснефть АЗС №8",
+    "brand": "Роснефть",
+    "address": "г. Мценск, Стрелецкий переулок",
+    "city": "Мценск",
+    "regionId": "RU-ORL",
+    "coordinates": [
+      53.2715719,
+      36.5484968
+    ],
+    "distanceKm": 1.9,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-197252758",
+    "name": "Роснефть АЗС №5",
+    "brand": "Роснефть",
+    "address": "г. Мценск, Болховская улица",
+    "city": "Мценск",
+    "regionId": "RU-ORL",
+    "coordinates": [
+      53.2804459,
+      36.5454036
+    ],
+    "distanceKm": 2,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-196886684",
+    "name": "Роснефть АЗС №1",
+    "brand": "Роснефть",
+    "address": "г. Мценск, 54К-218",
+    "city": "Мценск",
+    "regionId": "RU-ORL",
+    "coordinates": [
+      53.2637907,
+      36.5980674
+    ],
+    "distanceKm": 2.2,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-196924335",
+    "name": "Роснефть АЗС №2",
+    "brand": "Роснефть",
+    "address": "г. Мценск, улица Кузьмина",
+    "city": "Мценск",
+    "regionId": "RU-ORL",
+    "coordinates": [
+      53.2954662,
+      36.5948259
+    ],
+    "distanceKm": 2.3,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-196899867",
+    "name": "Газпром АЗС №3",
+    "brand": "Газпром",
+    "address": "г. Мценск, 54К-218",
+    "city": "Мценск",
+    "regionId": "RU-ORL",
+    "coordinates": [
+      53.2634163,
+      36.5988546
+    ],
+    "distanceKm": 2.3,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-196862779",
+    "name": "Газпромнефть АЗС №12",
+    "brand": "Газпромнефть",
+    "address": "г. Мценск, улица Автомагистраль",
+    "city": "Мценск",
+    "regionId": "RU-ORL",
+    "coordinates": [
+      53.2647018,
+      36.5354396
+    ],
+    "distanceKm": 3,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-197343764",
+    "name": "Роснефть АЗС №11",
+    "brand": "Роснефть",
+    "address": "г. Мценск, «Крым»",
+    "city": "Мценск",
+    "regionId": "RU-ORL",
+    "coordinates": [
+      53.2621335,
+      36.6283143
+    ],
+    "distanceKm": 4,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-196846245",
+    "name": "Роснефть АЗС №7",
+    "brand": "Роснефть",
+    "address": "г. Мценск, улица Автомагистраль",
+    "city": "Мценск",
+    "regionId": "RU-ORL",
+    "coordinates": [
+      53.2560093,
+      36.5225527
+    ],
+    "distanceKm": 4.3,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-197193225",
+    "name": "Роснефть АЗС №10",
+    "brand": "Роснефть",
+    "address": "г. Мценск, «Крым»",
+    "city": "Мценск",
+    "regionId": "RU-ORL",
+    "coordinates": [
+      53.2716394,
+      36.6391808
+    ],
+    "distanceKm": 4.3,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-197050033",
+    "name": "Газпром АЗС №9",
+    "brand": "Газпром",
+    "address": "г. Мценск, «Крым»",
+    "city": "Мценск",
+    "regionId": "RU-ORL",
+    "coordinates": [
+      53.2850321,
+      36.6536631
+    ],
+    "distanceKm": 5.3,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-196274186",
+    "name": "Газпромнефть АЗС №1",
+    "brand": "Газпромнефть",
+    "address": "г. Болхов, улица Свердлова",
+    "city": "Болхов",
+    "regionId": "RU-ORL",
+    "coordinates": [
+      53.4502799,
+      35.9877909
+    ],
+    "distanceKm": 0.8,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-196150671",
+    "name": "Роснефть АЗС №2",
+    "brand": "Роснефть",
+    "address": "г. Болхов, Калуга — Перемышль — Белёв — Орёл",
+    "city": "Болхов",
+    "regionId": "RU-ORL",
+    "coordinates": [
+      53.4727108,
+      36.0090192
+    ],
+    "distanceKm": 2.6,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-196149257",
+    "name": "Роснефть АЗС №3",
+    "brand": "Роснефть",
+    "address": "г. Болхов, Калуга — Перемышль — Белёв — Орёл",
+    "city": "Болхов",
+    "regionId": "RU-ORL",
+    "coordinates": [
+      53.4224116,
+      36.0394874
+    ],
+    "distanceKm": 4,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-196671964",
+    "name": "Роснефть АЗС №1",
+    "brand": "Роснефть",
+    "address": "г. Дмитровск, улица Братьев Овинниковых",
+    "city": "Дмитровск",
+    "regionId": "RU-ORL",
+    "coordinates": [
+      52.5154338,
+      35.1417411
+    ],
+    "distanceKm": 1.1,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-196269816",
+    "name": "Роснефть АЗС №2",
+    "brand": "Роснефть",
+    "address": "г. Дмитровск, Советская улица",
+    "city": "Дмитровск",
+    "regionId": "RU-ORL",
+    "coordinates": [
+      52.509781,
+      35.169943
+    ],
+    "distanceKm": 2,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-197218237",
+    "name": "Роснефть АЗС №1",
+    "brand": "Роснефть",
+    "address": "г. Малоархангельск, улица Калинина, 15Г",
+    "city": "Малоархангельск",
+    "regionId": "RU-ORL",
+    "coordinates": [
+      52.4072862,
+      36.4952852
+    ],
+    "distanceKm": 0.9,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  }
+]

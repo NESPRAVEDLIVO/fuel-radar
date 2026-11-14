@@ -1,0 +1,1186 @@
+[
+  {
+    "id": "nom-198550963",
+    "name": "Лукойл АЗС №2",
+    "brand": "Лукойл",
+    "address": "г. Кострома, Галичская улица",
+    "city": "Кострома",
+    "regionId": "RU-KOS",
+    "coordinates": [
+      57.7798579,
+      40.963431
+    ],
+    "distanceKm": 2.3,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-197753005",
+    "name": "Роснефть АЗС №14",
+    "brand": "Роснефть",
+    "address": "г. Кострома, Галичская улица",
+    "city": "Кострома",
+    "regionId": "RU-KOS",
+    "coordinates": [
+      57.7799855,
+      40.9660093
+    ],
+    "distanceKm": 2.4,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-198082366",
+    "name": "Лукойл АЗС №40",
+    "brand": "Лукойл",
+    "address": "г. Кострома, улица Коммунаров, 1А",
+    "city": "Кострома",
+    "regionId": "RU-KOS",
+    "coordinates": [
+      57.7855649,
+      40.9134189
+    ],
+    "distanceKm": 2.4,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-197925249",
+    "name": "Газпромнефть АЗС №9",
+    "brand": "Газпромнефть",
+    "address": "г. Кострома, улица Юрия Смирнова",
+    "city": "Кострома",
+    "regionId": "RU-KOS",
+    "coordinates": [
+      57.7813007,
+      40.9647666
+    ],
+    "distanceKm": 2.5,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-198266906",
+    "name": "Лукойл АЗС №42",
+    "brand": "Лукойл",
+    "address": "г. Кострома, Магистральная улица, 8",
+    "city": "Кострома",
+    "regionId": "RU-KOS",
+    "coordinates": [
+      57.7446548,
+      40.9240035
+    ],
+    "distanceKm": 2.5,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-197742971",
+    "name": "Лукойл АЗС №23",
+    "brand": "Лукойл",
+    "address": "г. Кострома, улица Юрия Смирнова",
+    "city": "Кострома",
+    "regionId": "RU-KOS",
+    "coordinates": [
+      57.7773431,
+      40.9724563
+    ],
+    "distanceKm": 2.6,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-197734505",
+    "name": "Лукойл АЗС №3",
+    "brand": "Лукойл",
+    "address": "г. Кострома, улица Юрия Смирнова",
+    "city": "Кострома",
+    "regionId": "RU-KOS",
+    "coordinates": [
+      57.7715634,
+      40.9815042
+    ],
+    "distanceKm": 2.9,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-197737371",
+    "name": "Лукойл АЗС №1",
+    "brand": "Лукойл",
+    "address": "г. Кострома, Галичская улица",
+    "city": "Кострома",
+    "regionId": "RU-KOS",
+    "coordinates": [
+      57.7798692,
+      40.9781412
+    ],
+    "distanceKm": 3,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-197763443",
+    "name": "Газпромнефть АЗС №38",
+    "brand": "Газпромнефть",
+    "address": "г. Кострома, улица Ленина",
+    "city": "Кострома",
+    "regionId": "RU-KOS",
+    "coordinates": [
+      57.79303,
+      40.94784
+    ],
+    "distanceKm": 3.1,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-197770673",
+    "name": "Лукойл АЗС №25",
+    "brand": "Лукойл",
+    "address": "г. Кострома, Октябрьская улица, 54",
+    "city": "Кострома",
+    "regionId": "RU-KOS",
+    "coordinates": [
+      57.7431549,
+      40.9656264
+    ],
+    "distanceKm": 3.2,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-197794681",
+    "name": "Лукойл АЗС №4",
+    "brand": "Лукойл",
+    "address": "г. Кострома, 2-я Волжская улица",
+    "city": "Кострома",
+    "regionId": "RU-KOS",
+    "coordinates": [
+      57.7487496,
+      40.9787101
+    ],
+    "distanceKm": 3.3,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-198128863",
+    "name": "Лукойл АЗС №29",
+    "brand": "Лукойл",
+    "address": "г. Кострома, Кинешемское шоссе",
+    "city": "Кострома",
+    "regionId": "RU-KOS",
+    "coordinates": [
+      57.7552195,
+      40.9875602
+    ],
+    "distanceKm": 3.5,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-197756848",
+    "name": "Лукойл АЗС №31",
+    "brand": "Лукойл",
+    "address": "г. Кострома, Береговая улица",
+    "city": "Кострома",
+    "regionId": "RU-KOS",
+    "coordinates": [
+      57.7825264,
+      40.8800196
+    ],
+    "distanceKm": 3.6,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-197765641",
+    "name": "Роснефть АЗС №18",
+    "brand": "Роснефть",
+    "address": "г. Кострома, 2-я Волжская улица",
+    "city": "Кострома",
+    "regionId": "RU-KOS",
+    "coordinates": [
+      57.7437206,
+      40.9786815
+    ],
+    "distanceKm": 3.7,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-197745243",
+    "name": "Лукойл АЗС №21",
+    "brand": "Лукойл",
+    "address": "г. Кострома, Галичская улица",
+    "city": "Кострома",
+    "regionId": "RU-KOS",
+    "coordinates": [
+      57.7814141,
+      40.9906476
+    ],
+    "distanceKm": 3.8,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-197735785",
+    "name": "Лукойл АЗС №33",
+    "brand": "Лукойл",
+    "address": "г. Кострома, Галичская улица",
+    "city": "Кострома",
+    "regionId": "RU-KOS",
+    "coordinates": [
+      57.7816928,
+      40.9934059
+    ],
+    "distanceKm": 3.9,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-197805560",
+    "name": "Лукойл АЗС №15",
+    "brand": "Лукойл",
+    "address": "г. Кострома, улица Георгия Димитрова",
+    "city": "Кострома",
+    "regionId": "RU-KOS",
+    "coordinates": [
+      57.7449365,
+      40.9883824
+    ],
+    "distanceKm": 4.1,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-197747314",
+    "name": "ОПТИ АЗС №30",
+    "brand": "ОПТИ",
+    "address": "г. Кострома, Галичская улица, 126 к1",
+    "city": "Кострома",
+    "regionId": "RU-KOS",
+    "coordinates": [
+      57.7815542,
+      40.9974653
+    ],
+    "distanceKm": 4.1,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-198004230",
+    "name": "ОПТИ АЗС №17",
+    "brand": "ОПТИ",
+    "address": "г. Кострома, Профсоюзная улица, 9А",
+    "city": "Кострома",
+    "regionId": "RU-KOS",
+    "coordinates": [
+      57.7403928,
+      40.9857323
+    ],
+    "distanceKm": 4.3,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-431655044",
+    "name": "Лукойл АЗС №5",
+    "brand": "Лукойл",
+    "address": "г. Кострома, АЗС №5",
+    "city": "Кострома",
+    "regionId": "RU-KOS",
+    "coordinates": [
+      57.7771258,
+      41.0043637
+    ],
+    "distanceKm": 4.4,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-198365319",
+    "name": "ОПТИ АЗС №12",
+    "brand": "ОПТИ",
+    "address": "г. Кострома, Галичская улица",
+    "city": "Кострома",
+    "regionId": "RU-KOS",
+    "coordinates": [
+      57.7828508,
+      41.0090046
+    ],
+    "distanceKm": 4.8,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-198296440",
+    "name": "Лукойл АЗС №41",
+    "brand": "Лукойл",
+    "address": "г. Кострома, Костромская улица",
+    "city": "Кострома",
+    "regionId": "RU-KOS",
+    "coordinates": [
+      57.8006271,
+      40.9854121
+    ],
+    "distanceKm": 4.9,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-198570810",
+    "name": "Роснефть АЗС №8",
+    "brand": "Роснефть",
+    "address": "г. Кострома, Профсоюзная улица",
+    "city": "Кострома",
+    "regionId": "RU-KOS",
+    "coordinates": [
+      57.7357458,
+      40.9947826
+    ],
+    "distanceKm": 5,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-197895918",
+    "name": "ОПТИ АЗС №11",
+    "brand": "ОПТИ",
+    "address": "г. Кострома, Магистральная улица",
+    "city": "Кострома",
+    "regionId": "RU-KOS",
+    "coordinates": [
+      57.7273065,
+      40.8939981
+    ],
+    "distanceKm": 5,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-198318694",
+    "name": "Татнефть АЗС №35",
+    "brand": "Татнефть",
+    "address": "г. Кострома, Магистральная улица",
+    "city": "Кострома",
+    "regionId": "RU-KOS",
+    "coordinates": [
+      57.7373777,
+      40.8666521
+    ],
+    "distanceKm": 5.1,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-198254901",
+    "name": "Роснефть АЗС №36",
+    "brand": "Роснефть",
+    "address": "г. Кострома, «Золотое кольцо»",
+    "city": "Кострома",
+    "regionId": "RU-KOS",
+    "coordinates": [
+      57.7254088,
+      40.8967758
+    ],
+    "distanceKm": 5.1,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-198165139",
+    "name": "ОПТИ АЗС №19",
+    "brand": "ОПТИ",
+    "address": "г. Кострома, Кинешемское шоссе",
+    "city": "Кострома",
+    "regionId": "RU-KOS",
+    "coordinates": [
+      57.743985,
+      41.0098609
+    ],
+    "distanceKm": 5.2,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-197835240",
+    "name": "Лукойл АЗС №22",
+    "brand": "Лукойл",
+    "address": "г. Кострома, Ярославская улица",
+    "city": "Кострома",
+    "regionId": "RU-KOS",
+    "coordinates": [
+      57.729317,
+      40.881173
+    ],
+    "distanceKm": 5.2,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-198597092",
+    "name": "Лукойл АЗС №27",
+    "brand": "Лукойл",
+    "address": "г. Кострома, Московская улица, 100",
+    "city": "Кострома",
+    "regionId": "RU-KOS",
+    "coordinates": [
+      57.7430323,
+      40.8571698
+    ],
+    "distanceKm": 5.2,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-202057434",
+    "name": "Лукойл АЗС №34",
+    "brand": "Лукойл",
+    "address": "г. Кострома, Индустриальная улица",
+    "city": "Кострома",
+    "regionId": "RU-KOS",
+    "coordinates": [
+      57.7706273,
+      41.0206356
+    ],
+    "distanceKm": 5.2,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-197772247",
+    "name": "Лукойл АЗС №24",
+    "brand": "Лукойл",
+    "address": "г. Кострома, Магистральная улица, 40А/1",
+    "city": "Кострома",
+    "regionId": "RU-KOS",
+    "coordinates": [
+      57.7414546,
+      40.8582638
+    ],
+    "distanceKm": 5.3,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-197740141",
+    "name": "Лукойл АЗС №32",
+    "brand": "Лукойл",
+    "address": "г. Кострома, Промышленная улица",
+    "city": "Кострома",
+    "regionId": "RU-KOS",
+    "coordinates": [
+      57.7518467,
+      41.0174766
+    ],
+    "distanceKm": 5.3,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-197738603",
+    "name": "Лукойл АЗС №6",
+    "brand": "Лукойл",
+    "address": "г. Кострома, АЗС №6",
+    "city": "Кострома",
+    "regionId": "RU-KOS",
+    "coordinates": [
+      57.7716871,
+      41.0246107
+    ],
+    "distanceKm": 5.4,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-197735115",
+    "name": "Лукойл АЗС №7",
+    "brand": "Лукойл",
+    "address": "г. Кострома, Индустриальная улица",
+    "city": "Кострома",
+    "regionId": "RU-KOS",
+    "coordinates": [
+      57.7751993,
+      41.0267659
+    ],
+    "distanceKm": 5.6,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-198065065",
+    "name": "Лукойл АЗС №20",
+    "brand": "Лукойл",
+    "address": "г. Кострома, улица Маршала Устинова",
+    "city": "Кострома",
+    "regionId": "RU-KOS",
+    "coordinates": [
+      57.7422561,
+      41.0154518
+    ],
+    "distanceKm": 5.6,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-198167357",
+    "name": "Лукойл АЗС №37",
+    "brand": "Лукойл",
+    "address": "г. Кострома, Галичская улица, 131",
+    "city": "Кострома",
+    "regionId": "RU-KOS",
+    "coordinates": [
+      57.784074,
+      41.0228601
+    ],
+    "distanceKm": 5.7,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-198616903",
+    "name": "Лукойл АЗС №16",
+    "brand": "Лукойл",
+    "address": "г. Кострома, Кинешемское шоссе",
+    "city": "Кострома",
+    "regionId": "RU-KOS",
+    "coordinates": [
+      57.7414197,
+      41.0180961
+    ],
+    "distanceKm": 5.8,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-198410106",
+    "name": "Роснефть АЗС №28",
+    "brand": "Роснефть",
+    "address": "г. Кострома, Костромская улица",
+    "city": "Кострома",
+    "regionId": "RU-KOS",
+    "coordinates": [
+      57.8046541,
+      41.0027204
+    ],
+    "distanceKm": 5.9,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-198529376",
+    "name": "Газпромнефть АЗС №10",
+    "brand": "Газпромнефть",
+    "address": "г. Кострома, Профсоюзная улица",
+    "city": "Кострома",
+    "regionId": "RU-KOS",
+    "coordinates": [
+      57.7378302,
+      41.0187503
+    ],
+    "distanceKm": 6,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-198062054",
+    "name": "ОПТИ АЗС №39",
+    "brand": "ОПТИ",
+    "address": "г. Кострома, Центральная улица",
+    "city": "Кострома",
+    "regionId": "RU-KOS",
+    "coordinates": [
+      57.7857495,
+      41.0422683
+    ],
+    "distanceKm": 6.8,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-198273403",
+    "name": "Лукойл АЗС №44",
+    "brand": "Лукойл",
+    "address": "г. Кострома, Центральная улица",
+    "city": "Кострома",
+    "regionId": "RU-KOS",
+    "coordinates": [
+      57.7850215,
+      41.049117
+    ],
+    "distanceKm": 7.2,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-197731235",
+    "name": "Лукойл АЗС №13",
+    "brand": "Лукойл",
+    "address": "г. Кострома, 34К-107",
+    "city": "Кострома",
+    "regionId": "RU-KOS",
+    "coordinates": [
+      57.8363218,
+      40.9687128
+    ],
+    "distanceKm": 8,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-198544019",
+    "name": "Роснефть АЗС №2",
+    "brand": "Роснефть",
+    "address": "г. Буй, улица Коммунистов, 26",
+    "city": "Буй",
+    "regionId": "RU-KOS",
+    "coordinates": [
+      58.4748006,
+      41.5296297
+    ],
+    "distanceKm": 1.2,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-198361180",
+    "name": "Лукойл АЗС №1",
+    "brand": "Лукойл",
+    "address": "г. Буй, Производственный проезд, 3",
+    "city": "Буй",
+    "regionId": "RU-KOS",
+    "coordinates": [
+      58.4707233,
+      41.5336997
+    ],
+    "distanceKm": 1.7,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-198977159",
+    "name": "Лукойл АЗС №3",
+    "brand": "Лукойл",
+    "address": "г. Буй, 34Н-3",
+    "city": "Буй",
+    "regionId": "RU-KOS",
+    "coordinates": [
+      58.4474109,
+      41.5683241
+    ],
+    "distanceKm": 5,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-197620393",
+    "name": "Движение АЗС №1",
+    "brand": "Движение",
+    "address": "г. Шарья, улица Адмирала Виноградова",
+    "city": "Шарья",
+    "regionId": "RU-KOS",
+    "coordinates": [
+      58.3726854,
+      45.4986301
+    ],
+    "distanceKm": 0.7,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-197626183",
+    "name": "Роснефть АЗС №5",
+    "brand": "Роснефть",
+    "address": "г. Шарья, улица Ивана Шатрова",
+    "city": "Шарья",
+    "regionId": "RU-KOS",
+    "coordinates": [
+      58.3806918,
+      45.5104903
+    ],
+    "distanceKm": 1.7,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-197639758",
+    "name": "Роснефть АЗС №3",
+    "brand": "Роснефть",
+    "address": "г. Шарья, улица Орджоникидзе",
+    "city": "Шарья",
+    "regionId": "RU-KOS",
+    "coordinates": [
+      58.3885727,
+      45.5195293
+    ],
+    "distanceKm": 2.7,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-197637894",
+    "name": "Роснефть АЗС №6",
+    "brand": "Роснефть",
+    "address": "г. Шарья, улица Ленина",
+    "city": "Шарья",
+    "regionId": "RU-KOS",
+    "coordinates": [
+      58.3903819,
+      45.4787815
+    ],
+    "distanceKm": 2.9,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-198039882",
+    "name": "Лукойл АЗС №4",
+    "brand": "Лукойл",
+    "address": "г. Шарья, Р-243",
+    "city": "Шарья",
+    "regionId": "RU-KOS",
+    "coordinates": [
+      58.3267472,
+      45.5090161
+    ],
+    "distanceKm": 4.5,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-197746130",
+    "name": "Лукойл АЗС №2",
+    "brand": "Лукойл",
+    "address": "г. Шарья, Старая Ивановская дорога",
+    "city": "Шарья",
+    "regionId": "RU-KOS",
+    "coordinates": [
+      58.3256206,
+      45.5093853
+    ],
+    "distanceKm": 4.6,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-198787756",
+    "name": "Лукойл АЗС №1",
+    "brand": "Лукойл",
+    "address": "г. Нерехта, улица Терешковой",
+    "city": "Нерехта",
+    "regionId": "RU-KOS",
+    "coordinates": [
+      57.4692408,
+      40.5792758
+    ],
+    "distanceKm": 2.2,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-199918469",
+    "name": "Роснефть АЗС №2",
+    "brand": "Роснефть",
+    "address": "г. Нерехта, улица Терешковой",
+    "city": "Нерехта",
+    "regionId": "RU-KOS",
+    "coordinates": [
+      57.472084,
+      40.5810764
+    ],
+    "distanceKm": 2.5,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-198298200",
+    "name": "Роснефть АЗС №2",
+    "brand": "Роснефть",
+    "address": "г. Волгореченск, «Золотое кольцо»",
+    "city": "Волгореченск",
+    "regionId": "RU-KOS",
+    "coordinates": [
+      57.4445292,
+      41.1684678
+    ],
+    "distanceKm": 1.2,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-198250083",
+    "name": "Лукойл АЗС №1",
+    "brand": "Лукойл",
+    "address": "г. Волгореченск, «Золотое кольцо»",
+    "city": "Волгореченск",
+    "regionId": "RU-KOS",
+    "coordinates": [
+      57.4525309,
+      41.1381183
+    ],
+    "distanceKm": 2.7,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-198517358",
+    "name": "ОПТИ АЗС №3",
+    "brand": "ОПТИ",
+    "address": "г. Волгореченск, «Золотое кольцо»",
+    "city": "Волгореченск",
+    "regionId": "RU-KOS",
+    "coordinates": [
+      57.4526533,
+      41.1365531
+    ],
+    "distanceKm": 2.8,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-198211623",
+    "name": "Роснефть АЗС №1",
+    "brand": "Роснефть",
+    "address": "г. Мантурово, улица Ленина, 138",
+    "city": "Мантурово",
+    "regionId": "RU-KOS",
+    "coordinates": [
+      58.3168017,
+      44.7483533
+    ],
+    "distanceKm": 2.1,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-418212282",
+    "name": "Лукойл АЗС №3",
+    "brand": "Лукойл",
+    "address": "г. Мантурово, Р-243",
+    "city": "Мантурово",
+    "regionId": "RU-KOS",
+    "coordinates": [
+      58.3261511,
+      44.7219998
+    ],
+    "distanceKm": 2.7,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-196854984",
+    "name": "Роснефть АЗС №2",
+    "brand": "Роснефть",
+    "address": "г. Мантурово, Р-243",
+    "city": "Мантурово",
+    "regionId": "RU-KOS",
+    "coordinates": [
+      58.3784853,
+      44.7954043
+    ],
+    "distanceKm": 5.3,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-198017412",
+    "name": "Роснефть АЗС №1",
+    "brand": "Роснефть",
+    "address": "г. Галич, Костромское шоссе",
+    "city": "Галич",
+    "regionId": "RU-KOS",
+    "coordinates": [
+      58.370778,
+      42.333864
+    ],
+    "distanceKm": 1.7,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-198572294",
+    "name": "Лукойл АЗС №3",
+    "brand": "Лукойл",
+    "address": "г. Галич, Костромское шоссе",
+    "city": "Галич",
+    "regionId": "RU-KOS",
+    "coordinates": [
+      58.3635807,
+      42.3280578
+    ],
+    "distanceKm": 2.5,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-198226759",
+    "name": "Лукойл АЗС №2",
+    "brand": "Лукойл",
+    "address": "г. Галич, 34Н-15",
+    "city": "Галич",
+    "regionId": "RU-KOS",
+    "coordinates": [
+      58.3791692,
+      42.3939714
+    ],
+    "distanceKm": 2.6,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-197689665",
+    "name": "Лукойл АЗС №2",
+    "brand": "Лукойл",
+    "address": "г. Нея, Советская улица, 26",
+    "city": "Нея",
+    "regionId": "RU-KOS",
+    "coordinates": [
+      58.2917078,
+      43.8710421
+    ],
+    "distanceKm": 0.5,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-197714665",
+    "name": "Лукойл АЗС №1",
+    "brand": "Лукойл",
+    "address": "г. Нея, улица Ленина",
+    "city": "Нея",
+    "regionId": "RU-KOS",
+    "coordinates": [
+      58.300943,
+      43.8381476
+    ],
+    "distanceKm": 2.4,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-202023338",
+    "name": "Роснефть АЗС №3",
+    "brand": "Роснефть",
+    "address": "г. Нея, улица Ленина, 138",
+    "city": "Нея",
+    "regionId": "RU-KOS",
+    "coordinates": [
+      58.3010922,
+      43.8244765
+    ],
+    "distanceKm": 3.2,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-196072554",
+    "name": "Роснефть АЗС №2",
+    "brand": "Роснефть",
+    "address": "г. Солигалич, Первомайская улица",
+    "city": "Солигалич",
+    "regionId": "RU-KOS",
+    "coordinates": [
+      59.0861379,
+      42.2731198
+    ],
+    "distanceKm": 0.7,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-196170236",
+    "name": "Лукойл АЗС №1",
+    "brand": "Лукойл",
+    "address": "г. Солигалич, 34Н-16",
+    "city": "Солигалич",
+    "regionId": "RU-KOS",
+    "coordinates": [
+      59.0680811,
+      42.2805825
+    ],
+    "distanceKm": 1.7,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-198533764",
+    "name": "Лукойл АЗС №3",
+    "brand": "Лукойл",
+    "address": "г. Макарьев, Р-243",
+    "city": "Макарьев",
+    "regionId": "RU-KOS",
+    "coordinates": [
+      57.894574,
+      43.803926
+    ],
+    "distanceKm": 1.3,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-198467875",
+    "name": "Роснефть АЗС №2",
+    "brand": "Роснефть",
+    "address": "г. Макарьев, Р-243",
+    "city": "Макарьев",
+    "regionId": "RU-KOS",
+    "coordinates": [
+      57.9018696,
+      43.8168223
+    ],
+    "distanceKm": 2.3,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-198467975",
+    "name": "Лукойл АЗС №1",
+    "brand": "Лукойл",
+    "address": "г. Макарьев, Р-243, 36",
+    "city": "Макарьев",
+    "regionId": "RU-KOS",
+    "coordinates": [
+      57.9040347,
+      43.8204299
+    ],
+    "distanceKm": 2.6,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-198865371",
+    "name": "Лукойл АЗС №3",
+    "brand": "Лукойл",
+    "address": "г. Чухлома, Аэродромная улица",
+    "city": "Чухлома",
+    "regionId": "RU-KOS",
+    "coordinates": [
+      58.7475032,
+      42.7039467
+    ],
+    "distanceKm": 0.4,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-198801619",
+    "name": "Лукойл АЗС №1",
+    "brand": "Лукойл",
+    "address": "г. Чухлома, 34К-260",
+    "city": "Чухлома",
+    "regionId": "RU-KOS",
+    "coordinates": [
+      58.7511436,
+      42.7080001
+    ],
+    "distanceKm": 0.5,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-204814400",
+    "name": "Роснефть АЗС №2",
+    "brand": "Роснефть",
+    "address": "г. Чухлома, 34Н-16",
+    "city": "Чухлома",
+    "regionId": "RU-KOS",
+    "coordinates": [
+      58.7516729,
+      42.7079738
+    ],
+    "distanceKm": 0.5,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-197625670",
+    "name": "Роснефть АЗС №1",
+    "brand": "Роснефть",
+    "address": "г. Кологрив, 34Н-14",
+    "city": "Кологрив",
+    "regionId": "RU-KOS",
+    "coordinates": [
+      58.8251136,
+      44.3444166
+    ],
+    "distanceKm": 1.9,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  }
+]

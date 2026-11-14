@@ -1,0 +1,1330 @@
+[
+  {
+    "id": "osm-1985354058",
+    "name": "Роснефть АЗС №4",
+    "brand": "Роснефть",
+    "address": "г. Владикавказ, Красногвардейская улица",
+    "city": "Владикавказ",
+    "regionId": "RU-SE",
+    "coordinates": [
+      43.001931,
+      44.6814756
+    ],
+    "distanceKm": 1.6,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-1985352691",
+    "name": "Газпром АЗС №3",
+    "brand": "Газпром",
+    "address": "г. Владикавказ, Красногвардейская улица",
+    "city": "Владикавказ",
+    "regionId": "RU-SE",
+    "coordinates": [
+      43.001358,
+      44.6817707
+    ],
+    "distanceKm": 1.7,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-1804736218",
+    "name": "Роснефть АЗС №12",
+    "brand": "Роснефть",
+    "address": "г. Владикавказ, улица Бориса Лакути",
+    "city": "Владикавказ",
+    "regionId": "RU-SE",
+    "coordinates": [
+      43.0122465,
+      44.6637733
+    ],
+    "distanceKm": 1.7,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-2655307960",
+    "name": "Роснефть АЗС №13",
+    "brand": "Роснефть",
+    "address": "г. Владикавказ, улица Дзержинского",
+    "city": "Владикавказ",
+    "regionId": "RU-SE",
+    "coordinates": [
+      43.0200734,
+      44.6612398
+    ],
+    "distanceKm": 1.8,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-1871270040",
+    "name": "Газпром АЗС №36",
+    "brand": "Газпром",
+    "address": "г. Владикавказ, Бакинская улица",
+    "city": "Владикавказ",
+    "regionId": "RU-SE",
+    "coordinates": [
+      43.0275538,
+      44.7081059
+    ],
+    "distanceKm": 2.4,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-2362667476",
+    "name": "Роснефть АЗС №37",
+    "brand": "Роснефть",
+    "address": "г. Владикавказ, улица Титова",
+    "city": "Владикавказ",
+    "regionId": "RU-SE",
+    "coordinates": [
+      43.0382216,
+      44.6709532
+    ],
+    "distanceKm": 2.6,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-2059784726",
+    "name": "Роснефть АЗС №45",
+    "brand": "Роснефть",
+    "address": "г. Владикавказ, Пушкинская улица",
+    "city": "Владикавказ",
+    "regionId": "RU-SE",
+    "coordinates": [
+      43.0372123,
+      44.6981302
+    ],
+    "distanceKm": 2.6,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-1805785200",
+    "name": "Роснефть АЗС №2",
+    "brand": "Роснефть",
+    "address": "г. Владикавказ, улица Защитников Осетии",
+    "city": "Владикавказ",
+    "regionId": "RU-SE",
+    "coordinates": [
+      42.9909024,
+      44.6851186
+    ],
+    "distanceKm": 2.9,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-2379754949",
+    "name": "Роснефть АЗС №11",
+    "brand": "Роснефть",
+    "address": "г. Владикавказ, улица Цомака Гадиева",
+    "city": "Владикавказ",
+    "regionId": "RU-SE",
+    "coordinates": [
+      43.0099843,
+      44.6494012
+    ],
+    "distanceKm": 2.9,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-3186399129",
+    "name": "Лукойл АЗС №15281",
+    "brand": "Лукойл",
+    "address": "г. Владикавказ, улица Ватутина",
+    "city": "Владикавказ",
+    "regionId": "RU-SE",
+    "coordinates": [
+      43.0416058,
+      44.6934851
+    ],
+    "distanceKm": 2.9,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-1202821540",
+    "name": "Роснефть АЗС №14",
+    "brand": "Роснефть",
+    "address": "г. Владикавказ, улица Барбашова",
+    "city": "Владикавказ",
+    "regionId": "RU-SE",
+    "coordinates": [
+      43.0256875,
+      44.6482849
+    ],
+    "distanceKm": 3,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-2571118838",
+    "name": "Газпром АЗС №46",
+    "brand": "Газпром",
+    "address": "г. Владикавказ, Карцинское шоссе",
+    "city": "Владикавказ",
+    "regionId": "RU-SE",
+    "coordinates": [
+      43.0406838,
+      44.6990729
+    ],
+    "distanceKm": 3,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-3186399128",
+    "name": "Газпром АЗС №38",
+    "brand": "Газпром",
+    "address": "г. Владикавказ, улица Ватутина",
+    "city": "Владикавказ",
+    "regionId": "RU-SE",
+    "coordinates": [
+      43.0433437,
+      44.6925758
+    ],
+    "distanceKm": 3.1,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-1205480124",
+    "name": "Роснефть АЗС №15",
+    "brand": "Роснефть",
+    "address": "г. Владикавказ, Западный проезд",
+    "city": "Владикавказ",
+    "regionId": "RU-SE",
+    "coordinates": [
+      43.0223825,
+      44.6445972
+    ],
+    "distanceKm": 3.2,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-2271335028",
+    "name": "Роснефть АЗС №47",
+    "brand": "Роснефть",
+    "address": "г. Владикавказ, Карцинское шоссе",
+    "city": "Владикавказ",
+    "regionId": "RU-SE",
+    "coordinates": [
+      43.0407951,
+      44.7044852
+    ],
+    "distanceKm": 3.2,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-1205480245",
+    "name": "Роснефть АЗС №9",
+    "brand": "Роснефть",
+    "address": "г. Владикавказ, АЗС №9",
+    "city": "Владикавказ",
+    "regionId": "RU-SE",
+    "coordinates": [
+      43.0258107,
+      44.6416991
+    ],
+    "distanceKm": 3.5,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-3191179985",
+    "name": "Роснефть АЗС №48",
+    "brand": "Роснефть",
+    "address": "г. Владикавказ, АЗС №48",
+    "city": "Владикавказ",
+    "regionId": "RU-SE",
+    "coordinates": [
+      43.0416879,
+      44.7097075
+    ],
+    "distanceKm": 3.5,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-2425351036",
+    "name": "Роснефть АЗС №23",
+    "brand": "Роснефть",
+    "address": "г. Владикавказ, АЗС №23",
+    "city": "Владикавказ",
+    "regionId": "RU-SE",
+    "coordinates": [
+      43.0462596,
+      44.6654198
+    ],
+    "distanceKm": 3.6,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-2554090339",
+    "name": "Роснефть АЗС №24",
+    "brand": "Роснефть",
+    "address": "г. Владикавказ, АЗС №24",
+    "city": "Владикавказ",
+    "regionId": "RU-SE",
+    "coordinates": [
+      43.0451927,
+      44.6630806
+    ],
+    "distanceKm": 3.6,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-6745624026",
+    "name": "Роснефть АЗС №1",
+    "brand": "Роснефть",
+    "address": "г. Владикавказ, АЗС №1",
+    "city": "Владикавказ",
+    "regionId": "RU-SE",
+    "coordinates": [
+      42.9860118,
+      44.6645833
+    ],
+    "distanceKm": 3.7,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-1359149904",
+    "name": "Роснефть АЗС №10",
+    "brand": "Роснефть",
+    "address": "г. Владикавказ, АЗС №10",
+    "city": "Владикавказ",
+    "regionId": "RU-SE",
+    "coordinates": [
+      43.0340721,
+      44.6412008
+    ],
+    "distanceKm": 3.9,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-2104677751",
+    "name": "Роснефть АЗС №50",
+    "brand": "Роснефть",
+    "address": "г. Владикавказ, АЗС №50",
+    "city": "Владикавказ",
+    "regionId": "RU-SE",
+    "coordinates": [
+      43.0500212,
+      44.7011347
+    ],
+    "distanceKm": 4,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-1205480246",
+    "name": "Роснефть АЗС №8",
+    "brand": "Роснефть",
+    "address": "г. Владикавказ, АЗС №8",
+    "city": "Владикавказ",
+    "regionId": "RU-SE",
+    "coordinates": [
+      43.0249457,
+      44.6336153
+    ],
+    "distanceKm": 4.1,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-2104613822",
+    "name": "Газпром АЗС №43",
+    "brand": "Газпром",
+    "address": "г. Владикавказ, АЗС №43",
+    "city": "Владикавказ",
+    "regionId": "RU-SE",
+    "coordinates": [
+      43.0527274,
+      44.6918126
+    ],
+    "distanceKm": 4.1,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-2071130287",
+    "name": "Газпром АЗС №49",
+    "brand": "Газпром",
+    "address": "г. Владикавказ, АЗС №49",
+    "city": "Владикавказ",
+    "regionId": "RU-SE",
+    "coordinates": [
+      43.0432184,
+      44.7194858
+    ],
+    "distanceKm": 4.2,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-3898603813",
+    "name": "Роснефть АЗС №41",
+    "brand": "Роснефть",
+    "address": "г. Владикавказ, АЗС №41",
+    "city": "Владикавказ",
+    "regionId": "RU-SE",
+    "coordinates": [
+      43.0553544,
+      44.6749726
+    ],
+    "distanceKm": 4.4,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-1205480397",
+    "name": "Роснефть АЗС №16",
+    "brand": "Роснефть",
+    "address": "г. Владикавказ, АЗС №16",
+    "city": "Владикавказ",
+    "regionId": "RU-SE",
+    "coordinates": [
+      43.0425708,
+      44.6412867
+    ],
+    "distanceKm": 4.5,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-6745582908",
+    "name": "Роснефть АЗС №42",
+    "brand": "Роснефть",
+    "address": "г. Владикавказ, АЗС №42",
+    "city": "Владикавказ",
+    "regionId": "RU-SE",
+    "coordinates": [
+      43.058064,
+      44.6779815
+    ],
+    "distanceKm": 4.6,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-2104609254",
+    "name": "Роснефть АЗС №44",
+    "brand": "Роснефть",
+    "address": "г. Владикавказ, АЗС №44",
+    "city": "Владикавказ",
+    "regionId": "RU-SE",
+    "coordinates": [
+      43.0581352,
+      44.6928199
+    ],
+    "distanceKm": 4.7,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-2556885941",
+    "name": "Роснефть АЗС №7",
+    "brand": "Роснефть",
+    "address": "г. Владикавказ, АЗС №7",
+    "city": "Владикавказ",
+    "regionId": "RU-SE",
+    "coordinates": [
+      43.025718,
+      44.6260457
+    ],
+    "distanceKm": 4.8,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-1205481374",
+    "name": "Роснефть АЗС №27",
+    "brand": "Роснефть",
+    "address": "г. Владикавказ, АЗС №27",
+    "city": "Владикавказ",
+    "regionId": "RU-SE",
+    "coordinates": [
+      43.0570044,
+      44.6617243
+    ],
+    "distanceKm": 4.8,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-1916770925",
+    "name": "Роснефть АЗС №40",
+    "brand": "Роснефть",
+    "address": "г. Владикавказ, АЗС №40",
+    "city": "Владикавказ",
+    "regionId": "RU-SE",
+    "coordinates": [
+      43.0590643,
+      44.6720441
+    ],
+    "distanceKm": 4.8,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-2043693054",
+    "name": "Роснефть АЗС №28",
+    "brand": "Роснефть",
+    "address": "г. Владикавказ, АЗС №28",
+    "city": "Владикавказ",
+    "regionId": "RU-SE",
+    "coordinates": [
+      43.0580756,
+      44.6626378
+    ],
+    "distanceKm": 4.9,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-1205481326",
+    "name": "Газпром АЗС №26",
+    "brand": "Газпром",
+    "address": "г. Владикавказ, АЗС №26",
+    "city": "Владикавказ",
+    "regionId": "RU-SE",
+    "coordinates": [
+      43.0580393,
+      44.6566073
+    ],
+    "distanceKm": 5.1,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-2379903683",
+    "name": "Роснефть АЗС №29",
+    "brand": "Роснефть",
+    "address": "г. Владикавказ, АЗС №29",
+    "city": "Владикавказ",
+    "regionId": "RU-SE",
+    "coordinates": [
+      43.0586741,
+      44.6577293
+    ],
+    "distanceKm": 5.1,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-1205480626",
+    "name": "Роснефть АЗС №20",
+    "brand": "Роснефть",
+    "address": "г. Владикавказ, АЗС №20",
+    "city": "Владикавказ",
+    "regionId": "RU-SE",
+    "coordinates": [
+      43.0542365,
+      44.6398315
+    ],
+    "distanceKm": 5.5,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-2574063432",
+    "name": "Роснефть АЗС №33",
+    "brand": "Роснефть",
+    "address": "г. Владикавказ, АЗС №33",
+    "city": "Владикавказ",
+    "regionId": "RU-SE",
+    "coordinates": [
+      43.0621291,
+      44.6555456
+    ],
+    "distanceKm": 5.5,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-1807078839",
+    "name": "Лукойл АЗС №15280",
+    "brand": "Лукойл",
+    "address": "г. Владикавказ, АЗС №15280",
+    "city": "Владикавказ",
+    "regionId": "RU-SE",
+    "coordinates": [
+      43.0571919,
+      44.6413891
+    ],
+    "distanceKm": 5.6,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-2367716818",
+    "name": "Роснефть АЗС №25",
+    "brand": "Роснефть",
+    "address": "г. Владикавказ, АЗС №25",
+    "city": "Владикавказ",
+    "regionId": "RU-SE",
+    "coordinates": [
+      43.0595065,
+      44.6437042
+    ],
+    "distanceKm": 5.7,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-4816610121",
+    "name": "Роснефть АЗС №51",
+    "brand": "Роснефть",
+    "address": "г. Владикавказ, Карцинская улица",
+    "city": "Владикавказ",
+    "regionId": "RU-SE",
+    "coordinates": [
+      43.0468902,
+      44.7397089
+    ],
+    "distanceKm": 5.7,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-2895142542",
+    "name": "Роснефть АЗС №6",
+    "brand": "Роснефть",
+    "address": "г. Владикавказ, АЗС №6",
+    "city": "Владикавказ",
+    "regionId": "RU-SE",
+    "coordinates": [
+      43.0270144,
+      44.6139954
+    ],
+    "distanceKm": 5.8,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-3820174848",
+    "name": "Роснефть АЗС №19",
+    "brand": "Роснефть",
+    "address": "г. Владикавказ, АЗС №19",
+    "city": "Владикавказ",
+    "regionId": "RU-SE",
+    "coordinates": [
+      43.0552145,
+      44.6359894
+    ],
+    "distanceKm": 5.8,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-1205481242",
+    "name": "Роснефть АЗС №18",
+    "brand": "Роснефть",
+    "address": "г. Владикавказ, АЗС №18",
+    "city": "Владикавказ",
+    "regionId": "RU-SE",
+    "coordinates": [
+      43.0542901,
+      44.6321351
+    ],
+    "distanceKm": 5.9,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-13205628653",
+    "name": "Роснефть АЗС №32",
+    "brand": "Роснефть",
+    "address": "г. Владикавказ, АЗС №32",
+    "city": "Владикавказ",
+    "regionId": "RU-SE",
+    "coordinates": [
+      43.0609966,
+      44.6435988
+    ],
+    "distanceKm": 5.9,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-2047981066",
+    "name": "Роснефть АЗС №22",
+    "brand": "Роснефть",
+    "address": "г. Владикавказ, АЗС №22",
+    "city": "Владикавказ",
+    "regionId": "RU-SE",
+    "coordinates": [
+      43.0594704,
+      44.6390561
+    ],
+    "distanceKm": 6,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-2047975491",
+    "name": "Роснефть АЗС №31",
+    "brand": "Роснефть",
+    "address": "г. Владикавказ, АЗС №31",
+    "city": "Владикавказ",
+    "regionId": "RU-SE",
+    "coordinates": [
+      43.0605991,
+      44.6370257
+    ],
+    "distanceKm": 6.2,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-4710104705",
+    "name": "Роснефть АЗС №52",
+    "brand": "Роснефть",
+    "address": "г. Владикавказ, АЗС №52",
+    "city": "Владикавказ",
+    "regionId": "RU-SE",
+    "coordinates": [
+      43.0720326,
+      44.6840778
+    ],
+    "distanceKm": 6.2,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-12967336431",
+    "name": "Роснефть АЗС №17",
+    "brand": "Роснефть",
+    "address": "г. Владикавказ, АЗС №17",
+    "city": "Владикавказ",
+    "regionId": "RU-SE",
+    "coordinates": [
+      43.0488068,
+      44.6201688
+    ],
+    "distanceKm": 6.3,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-415776646",
+    "name": "Газпром АЗС №53",
+    "brand": "Газпром",
+    "address": "г. Владикавказ, АЗС №53",
+    "city": "Владикавказ",
+    "regionId": "RU-SE",
+    "coordinates": [
+      43.0785859,
+      44.6943977
+    ],
+    "distanceKm": 6.9,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-2047971840",
+    "name": "Роснефть АЗС №30",
+    "brand": "Роснефть",
+    "address": "г. Владикавказ, АЗС №30",
+    "city": "Владикавказ",
+    "regionId": "RU-SE",
+    "coordinates": [
+      43.0644969,
+      44.6264846
+    ],
+    "distanceKm": 7,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-4196741556",
+    "name": "Роснефть АЗС №35",
+    "brand": "Роснефть",
+    "address": "г. Владикавказ, АЗС №35",
+    "city": "Владикавказ",
+    "regionId": "RU-SE",
+    "coordinates": [
+      43.077352,
+      44.6565498
+    ],
+    "distanceKm": 7.1,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-2894963769",
+    "name": "Роснефть АЗС №5",
+    "brand": "Роснефть",
+    "address": "г. Владикавказ, АЗС №5",
+    "city": "Владикавказ",
+    "regionId": "RU-SE",
+    "coordinates": [
+      43.0283736,
+      44.589429
+    ],
+    "distanceKm": 7.7,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-4210712567",
+    "name": "Роснефть АЗС №34",
+    "brand": "Роснефть",
+    "address": "г. Владикавказ, АЗС №34",
+    "city": "Владикавказ",
+    "regionId": "RU-SE",
+    "coordinates": [
+      43.0831724,
+      44.6507362
+    ],
+    "distanceKm": 7.9,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-741747587",
+    "name": "Роснефть АЗС №57",
+    "brand": "Роснефть",
+    "address": "г. Владикавказ, АЗС №57",
+    "city": "Владикавказ",
+    "regionId": "RU-SE",
+    "coordinates": [
+      43.0535513,
+      44.7659826
+    ],
+    "distanceKm": 7.9,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-741747528",
+    "name": "Роснефть АЗС №58",
+    "brand": "Роснефть",
+    "address": "г. Владикавказ, АЗС №58",
+    "city": "Владикавказ",
+    "regionId": "RU-SE",
+    "coordinates": [
+      43.0557571,
+      44.775192
+    ],
+    "distanceKm": 8.6,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-906824903",
+    "name": "Роснефть АЗС №56",
+    "brand": "Роснефть",
+    "address": "г. Владикавказ, Бесланское шоссе, 17",
+    "city": "Владикавказ",
+    "regionId": "RU-SE",
+    "coordinates": [
+      43.0887895,
+      44.6433557
+    ],
+    "distanceKm": 8.7,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-906824906",
+    "name": "Роснефть АЗС №55",
+    "brand": "Роснефть",
+    "address": "г. Владикавказ, АЗС №55",
+    "city": "Владикавказ",
+    "regionId": "RU-SE",
+    "coordinates": [
+      43.0906724,
+      44.6406291
+    ],
+    "distanceKm": 8.9,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-229762059",
+    "name": "Роснефть АЗС №54",
+    "brand": "Роснефть",
+    "address": "г. Владикавказ, АЗС №54",
+    "city": "Владикавказ",
+    "regionId": "RU-SE",
+    "coordinates": [
+      43.0906092,
+      44.6392733
+    ],
+    "distanceKm": 9,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-4743746437",
+    "name": "Роснефть АЗС №3",
+    "brand": "Роснефть",
+    "address": "г. Моздок, Юбилейная улица",
+    "city": "Моздок",
+    "regionId": "RU-SE",
+    "coordinates": [
+      43.7419936,
+      44.6608697
+    ],
+    "distanceKm": 0.9,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-5274140654",
+    "name": "Роснефть АЗС №4",
+    "brand": "Роснефть",
+    "address": "г. Моздок, Транспортная улица",
+    "city": "Моздок",
+    "regionId": "RU-SE",
+    "coordinates": [
+      43.7478209,
+      44.6512063
+    ],
+    "distanceKm": 1.3,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-372364560",
+    "name": "Роснефть АЗС №8",
+    "brand": "Роснефть",
+    "address": "г. Моздок, Юбилейная улица",
+    "city": "Моздок",
+    "regionId": "RU-SE",
+    "coordinates": [
+      43.7392764,
+      44.6684889
+    ],
+    "distanceKm": 1.3,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-4944247191",
+    "name": "Роснефть АЗС №2",
+    "brand": "Роснефть",
+    "address": "г. Моздок, Прогонная улица",
+    "city": "Моздок",
+    "regionId": "RU-SE",
+    "coordinates": [
+      43.7393828,
+      44.6356124
+    ],
+    "distanceKm": 1.4,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-490554244",
+    "name": "Лукойл АЗС №15279",
+    "brand": "Лукойл",
+    "address": "г. Моздок, Транспортная улица, 9",
+    "city": "Моздок",
+    "regionId": "RU-SE",
+    "coordinates": [
+      43.7487862,
+      44.6505013
+    ],
+    "distanceKm": 1.4,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-5581441473",
+    "name": "Роснефть АЗС №5",
+    "brand": "Роснефть",
+    "address": "г. Моздок, улица Кирова",
+    "city": "Моздок",
+    "regionId": "RU-SE",
+    "coordinates": [
+      43.7508252,
+      44.646432
+    ],
+    "distanceKm": 1.7,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-5262446311",
+    "name": "Роснефть АЗС №7",
+    "brand": "Роснефть",
+    "address": "г. Моздок, Коммунальная улица",
+    "city": "Моздок",
+    "regionId": "RU-SE",
+    "coordinates": [
+      43.7311548,
+      44.6775125
+    ],
+    "distanceKm": 2.1,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-4773626116",
+    "name": "Роснефть АЗС №6",
+    "brand": "Роснефть",
+    "address": "г. Моздок, улица Победы, 25",
+    "city": "Моздок",
+    "regionId": "RU-SE",
+    "coordinates": [
+      43.7277253,
+      44.6928653
+    ],
+    "distanceKm": 3.4,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-4779231510",
+    "name": "Роснефть АЗС №1",
+    "brand": "Роснефть",
+    "address": "г. Моздок, Первомайская улица",
+    "city": "Моздок",
+    "regionId": "RU-SE",
+    "coordinates": [
+      43.6983605,
+      44.6135058
+    ],
+    "distanceKm": 5.3,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-4617672402",
+    "name": "Роснефть АЗС №2",
+    "brand": "Роснефть",
+    "address": "г. Беслан, Окружная улица",
+    "city": "Беслан",
+    "regionId": "RU-SE",
+    "coordinates": [
+      43.1864847,
+      44.522865
+    ],
+    "distanceKm": 0.3,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-4059211228",
+    "name": "Роснефть АЗС №1",
+    "brand": "Роснефть",
+    "address": "г. Беслан, Окружная улица",
+    "city": "Беслан",
+    "regionId": "RU-SE",
+    "coordinates": [
+      43.1902137,
+      44.5076242
+    ],
+    "distanceKm": 1.1,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-6975778990",
+    "name": "Роснефть АЗС №4",
+    "brand": "Роснефть",
+    "address": "г. Беслан, улица Фриева, 21Б",
+    "city": "Беслан",
+    "regionId": "RU-SE",
+    "coordinates": [
+      43.1929974,
+      44.5500554
+    ],
+    "distanceKm": 2.3,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-7024418848",
+    "name": "Роснефть АЗС №5",
+    "brand": "Роснефть",
+    "address": "г. Беслан, улица Победы",
+    "city": "Беслан",
+    "regionId": "RU-SE",
+    "coordinates": [
+      43.2058425,
+      44.5392099
+    ],
+    "distanceKm": 2.4,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-3400215370",
+    "name": "Роснефть АЗС №3",
+    "brand": "Роснефть",
+    "address": "г. Беслан, улица Победы",
+    "city": "Беслан",
+    "regionId": "RU-SE",
+    "coordinates": [
+      43.2098458,
+      44.5362363
+    ],
+    "distanceKm": 2.6,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-745205575",
+    "name": "Роснефть АЗС №6",
+    "brand": "Роснефть",
+    "address": "г. Беслан, Р-217",
+    "city": "Беслан",
+    "regionId": "RU-SE",
+    "coordinates": [
+      43.1849423,
+      44.5592889
+    ],
+    "distanceKm": 3.1,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-2943222740",
+    "name": "Газпром АЗС №2",
+    "brand": "Газпром",
+    "address": "г. Алагир, «Транскам»",
+    "city": "Алагир",
+    "regionId": "RU-SE",
+    "coordinates": [
+      43.0226531,
+      44.2277426
+    ],
+    "distanceKm": 2.5,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-449097049",
+    "name": "Роснефть АЗС №1",
+    "brand": "Роснефть",
+    "address": "г. Алагир, АЗС №1",
+    "city": "Алагир",
+    "regionId": "RU-SE",
+    "coordinates": [
+      43.0214885,
+      44.2271327
+    ],
+    "distanceKm": 2.6,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-6273763686",
+    "name": "Лукойл АЗС №15372",
+    "brand": "Лукойл",
+    "address": "г. Алагир, А-162",
+    "city": "Алагир",
+    "regionId": "RU-SE",
+    "coordinates": [
+      43.02679,
+      44.2384135
+    ],
+    "distanceKm": 2.8,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-3862444296",
+    "name": "Роснефть АЗС №4",
+    "brand": "Роснефть",
+    "address": "г. Алагир, А-162",
+    "city": "Алагир",
+    "regionId": "RU-SE",
+    "coordinates": [
+      43.0412143,
+      44.2573106
+    ],
+    "distanceKm": 3.8,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-748917924",
+    "name": "Роснефть АЗС №3",
+    "brand": "Роснефть",
+    "address": "г. Ардон, улица Хосроева",
+    "city": "Ардон",
+    "regionId": "RU-SE",
+    "coordinates": [
+      43.1730449,
+      44.2906493
+    ],
+    "distanceKm": 0.1,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-412837685",
+    "name": "Газпром АЗС №1",
+    "brand": "Газпром",
+    "address": "г. Ардон, Алагирское шоссе",
+    "city": "Ардон",
+    "regionId": "RU-SE",
+    "coordinates": [
+      43.173217,
+      44.2745971
+    ],
+    "distanceKm": 1.4,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-1287974366",
+    "name": "Роснефть АЗС №4",
+    "brand": "Роснефть",
+    "address": "г. Ардон, 90К-001",
+    "city": "Ардон",
+    "regionId": "RU-SE",
+    "coordinates": [
+      43.1796444,
+      44.3168344
+    ],
+    "distanceKm": 2.1,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-4178148387",
+    "name": "Роснефть АЗС №2",
+    "brand": "Роснефть",
+    "address": "г. Ардон, «Транскам»",
+    "city": "Ардон",
+    "regionId": "RU-SE",
+    "coordinates": [
+      43.2061563,
+      44.2863059
+    ],
+    "distanceKm": 3.7,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-5713321223",
+    "name": "Роснефть АЗС №1",
+    "brand": "Роснефть",
+    "address": "г. Дигора, 90К-001",
+    "city": "Дигора",
+    "regionId": "RU-SE",
+    "coordinates": [
+      43.1592832,
+      44.1682285
+    ],
+    "distanceKm": 1.8,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-5713320322",
+    "name": "Роснефть АЗС №2",
+    "brand": "Роснефть",
+    "address": "г. Дигора, 90К-001",
+    "city": "Дигора",
+    "regionId": "RU-SE",
+    "coordinates": [
+      43.1607868,
+      44.1727456
+    ],
+    "distanceKm": 2.2,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  }
+]

@@ -1,0 +1,1666 @@
+[
+  {
+    "id": "nom-202216258",
+    "name": "Башнефть АЗС №15",
+    "brand": "Башнефть",
+    "address": "г. Ульяновск, улица Карла Маркса",
+    "city": "Ульяновск",
+    "regionId": "RU-ULY",
+    "coordinates": [
+      54.3261991,
+      48.3629372
+    ],
+    "distanceKm": 1.1,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-201710447",
+    "name": "Лукойл АЗС №21",
+    "brand": "Лукойл",
+    "address": "г. Ульяновск, улица Шевченко",
+    "city": "Ульяновск",
+    "regionId": "RU-ULY",
+    "coordinates": [
+      54.3167864,
+      48.3849636
+    ],
+    "distanceKm": 1.2,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-201835837",
+    "name": "Роснефть АЗС №31",
+    "brand": "Роснефть",
+    "address": "г. Ульяновск, Азовская улица, 70",
+    "city": "Ульяновск",
+    "regionId": "RU-ULY",
+    "coordinates": [
+      54.3224585,
+      48.3512564
+    ],
+    "distanceKm": 1.2,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-201753079",
+    "name": "Роснефть АЗС №38",
+    "brand": "Роснефть",
+    "address": "г. Ульяновск, Азовская улица",
+    "city": "Ульяновск",
+    "regionId": "RU-ULY",
+    "coordinates": [
+      54.322766,
+      48.3484399
+    ],
+    "distanceKm": 1.4,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-204205398",
+    "name": "Роснефть АЗС №7",
+    "brand": "Роснефть",
+    "address": "г. Ульяновск, улица Кирова",
+    "city": "Ульяновск",
+    "regionId": "RU-ULY",
+    "coordinates": [
+      54.2935957,
+      48.374518
+    ],
+    "distanceKm": 2.6,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-205622618",
+    "name": "Татнефть АЗС №24",
+    "brand": "Татнефть",
+    "address": "г. Ульяновск, Московское шоссе",
+    "city": "Ульяновск",
+    "regionId": "RU-ULY",
+    "coordinates": [
+      54.3086295,
+      48.3284486
+    ],
+    "distanceKm": 2.6,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-201551643",
+    "name": "Роснефть АЗС №27",
+    "brand": "Роснефть",
+    "address": "г. Ульяновск, Московское шоссе",
+    "city": "Ульяновск",
+    "regionId": "RU-ULY",
+    "coordinates": [
+      54.3098336,
+      48.327825
+    ],
+    "distanceKm": 2.6,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-204204768",
+    "name": "Роснефть АЗС №44",
+    "brand": "Роснефть",
+    "address": "г. Ульяновск, Локомотивная улица",
+    "city": "Ульяновск",
+    "regionId": "RU-ULY",
+    "coordinates": [
+      54.283146,
+      48.3512794
+    ],
+    "distanceKm": 3.9,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-202045281",
+    "name": "Татнефть АЗС №4",
+    "brand": "Татнефть",
+    "address": "г. Ульяновск, Ипподромная улица",
+    "city": "Ульяновск",
+    "regionId": "RU-ULY",
+    "coordinates": [
+      54.3553154,
+      48.3592866
+    ],
+    "distanceKm": 4.3,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-201476055",
+    "name": "Роснефть АЗС №36",
+    "brand": "Роснефть",
+    "address": "г. Ульяновск, Локомотивная улица, 19",
+    "city": "Ульяновск",
+    "regionId": "RU-ULY",
+    "coordinates": [
+      54.2788176,
+      48.3440312
+    ],
+    "distanceKm": 4.5,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-201990723",
+    "name": "Роснефть АЗС №30",
+    "brand": "Роснефть",
+    "address": "г. Ульяновск, Старосельдинская улица",
+    "city": "Ульяновск",
+    "regionId": "RU-ULY",
+    "coordinates": [
+      54.3271052,
+      48.2937055
+    ],
+    "distanceKm": 4.9,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-201513876",
+    "name": "Татнефть АЗС №11",
+    "brand": "Татнефть",
+    "address": "г. Ульяновск, проспект Нариманова",
+    "city": "Ульяновск",
+    "regionId": "RU-ULY",
+    "coordinates": [
+      54.3608489,
+      48.3411088
+    ],
+    "distanceKm": 5.2,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-201485581",
+    "name": "Роснефть АЗС №17",
+    "brand": "Роснефть",
+    "address": "г. Ульяновск, проспект Нариманова",
+    "city": "Ульяновск",
+    "regionId": "RU-ULY",
+    "coordinates": [
+      54.3616072,
+      48.3386974
+    ],
+    "distanceKm": 5.3,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-202003489",
+    "name": "Татнефть АЗС №12",
+    "brand": "Татнефть",
+    "address": "г. Ульяновск, Московское шоссе",
+    "city": "Ульяновск",
+    "regionId": "RU-ULY",
+    "coordinates": [
+      54.299891,
+      48.288396
+    ],
+    "distanceKm": 5.4,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-202052017",
+    "name": "Роснефть АЗС №20",
+    "brand": "Роснефть",
+    "address": "г. Ульяновск, Промышленная улица",
+    "city": "Ульяновск",
+    "regionId": "RU-ULY",
+    "coordinates": [
+      54.2842377,
+      48.3028072
+    ],
+    "distanceKm": 5.5,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-201482975",
+    "name": "Татнефть АЗС №19",
+    "brand": "Татнефть",
+    "address": "г. Ульяновск, Олимпийский проспект",
+    "city": "Ульяновск",
+    "regionId": "RU-ULY",
+    "coordinates": [
+      54.2857072,
+      48.2820777
+    ],
+    "distanceKm": 6.5,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-202236079",
+    "name": "Роснефть АЗС №33",
+    "brand": "Роснефть",
+    "address": "г. Ульяновск, Московское шоссе, 16А",
+    "city": "Ульяновск",
+    "regionId": "RU-ULY",
+    "coordinates": [
+      54.2944373,
+      48.2718076
+    ],
+    "distanceKm": 6.6,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-201671920",
+    "name": "Роснефть АЗС №49",
+    "brand": "Роснефть",
+    "address": "г. Ульяновск, Московское шоссе",
+    "city": "Ульяновск",
+    "regionId": "RU-ULY",
+    "coordinates": [
+      54.2930505,
+      48.2739955
+    ],
+    "distanceKm": 6.6,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-201481839",
+    "name": "Лукойл АЗС №18",
+    "brand": "Лукойл",
+    "address": "г. Ульяновск, Олимпийский проспект",
+    "city": "Ульяновск",
+    "regionId": "RU-ULY",
+    "coordinates": [
+      54.292468,
+      48.2699069
+    ],
+    "distanceKm": 6.8,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-202797724",
+    "name": "Роснефть АЗС №1",
+    "brand": "Роснефть",
+    "address": "г. Ульяновск, Локомотивная улица",
+    "city": "Ульяновск",
+    "regionId": "RU-ULY",
+    "coordinates": [
+      54.2621945,
+      48.3169498
+    ],
+    "distanceKm": 6.9,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-202191056",
+    "name": "Роснефть АЗС №5",
+    "brand": "Роснефть",
+    "address": "г. Ульяновск, Р-241",
+    "city": "Ульяновск",
+    "regionId": "RU-ULY",
+    "coordinates": [
+      54.3736041,
+      48.3096646
+    ],
+    "distanceKm": 7.3,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-201516268",
+    "name": "Роснефть АЗС №43",
+    "brand": "Роснефть",
+    "address": "г. Ульяновск, Московское шоссе, 6В",
+    "city": "Ульяновск",
+    "regionId": "RU-ULY",
+    "coordinates": [
+      54.2923851,
+      48.2613913
+    ],
+    "distanceKm": 7.3,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-201483482",
+    "name": "Газпром АЗС №50",
+    "brand": "Газпром",
+    "address": "г. Ульяновск, Московское шоссе, 6Д",
+    "city": "Ульяновск",
+    "regionId": "RU-ULY",
+    "coordinates": [
+      54.292645,
+      48.2616122
+    ],
+    "distanceKm": 7.3,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-201516255",
+    "name": "Роснефть АЗС №2",
+    "brand": "Роснефть",
+    "address": "г. Ульяновск, Димитровградское шоссе",
+    "city": "Ульяновск",
+    "regionId": "RU-ULY",
+    "coordinates": [
+      54.3216058,
+      48.4821072
+    ],
+    "distanceKm": 7.5,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-201492019",
+    "name": "Роснефть АЗС №14",
+    "brand": "Роснефть",
+    "address": "г. Ульяновск, Хрустальная улица",
+    "city": "Ульяновск",
+    "regionId": "RU-ULY",
+    "coordinates": [
+      54.2520363,
+      48.3347269
+    ],
+    "distanceKm": 7.5,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-201736415",
+    "name": "Роснефть АЗС №48",
+    "brand": "Роснефть",
+    "address": "г. Ульяновск, Хрустальная улица",
+    "city": "Ульяновск",
+    "regionId": "RU-ULY",
+    "coordinates": [
+      54.2512244,
+      48.3374731
+    ],
+    "distanceKm": 7.5,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-201518379",
+    "name": "Башнефть АЗС №9",
+    "brand": "Башнефть",
+    "address": "г. Ульяновск, А-151",
+    "city": "Ульяновск",
+    "regionId": "RU-ULY",
+    "coordinates": [
+      54.2944442,
+      48.2520881
+    ],
+    "distanceKm": 7.8,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-201979032",
+    "name": "Роснефть АЗС №10",
+    "brand": "Роснефть",
+    "address": "г. Ульяновск, улица Автомобилистов",
+    "city": "Ульяновск",
+    "regionId": "RU-ULY",
+    "coordinates": [
+      54.2528801,
+      48.3184987
+    ],
+    "distanceKm": 7.8,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-201482230",
+    "name": "Татнефть АЗС №47",
+    "brand": "Татнефть",
+    "address": "г. Ульяновск, Московское шоссе, 1Е",
+    "city": "Ульяновск",
+    "regionId": "RU-ULY",
+    "coordinates": [
+      54.2891515,
+      48.2565055
+    ],
+    "distanceKm": 7.8,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-202229293",
+    "name": "Роснефть АЗС №28",
+    "brand": "Роснефть",
+    "address": "г. Ульяновск, Центральная улица",
+    "city": "Ульяновск",
+    "regionId": "RU-ULY",
+    "coordinates": [
+      54.3787353,
+      48.3085032
+    ],
+    "distanceKm": 7.9,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-201834569",
+    "name": "Роснефть АЗС №29",
+    "brand": "Роснефть",
+    "address": "г. Ульяновск, Крефельдская улица",
+    "city": "Ульяновск",
+    "regionId": "RU-ULY",
+    "coordinates": [
+      54.2750113,
+      48.2620758
+    ],
+    "distanceKm": 8.2,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-201589144",
+    "name": "Роснефть АЗС №16",
+    "brand": "Роснефть",
+    "address": "г. Ульяновск, проспект Гая",
+    "city": "Ульяновск",
+    "regionId": "RU-ULY",
+    "coordinates": [
+      54.2475446,
+      48.3125332
+    ],
+    "distanceKm": 8.5,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-201848521",
+    "name": "Татнефть АЗС №34",
+    "brand": "Татнефть",
+    "address": "г. Ульяновск, проспект Гая",
+    "city": "Ульяновск",
+    "regionId": "RU-ULY",
+    "coordinates": [
+      54.2469117,
+      48.313552
+    ],
+    "distanceKm": 8.5,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-201493399",
+    "name": "Роснефть АЗС №25",
+    "brand": "Роснефть",
+    "address": "г. Ульяновск, Центральная улица",
+    "city": "Ульяновск",
+    "regionId": "RU-ULY",
+    "coordinates": [
+      54.2327233,
+      48.301421
+    ],
+    "distanceKm": 10.3,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-201529111",
+    "name": "Газпром АЗС №45",
+    "brand": "Газпром",
+    "address": "г. Ульяновск, Ключевая улица",
+    "city": "Ульяновск",
+    "regionId": "RU-ULY",
+    "coordinates": [
+      54.2312871,
+      48.2985125
+    ],
+    "distanceKm": 10.5,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-201524520",
+    "name": "Татнефть АЗС №46",
+    "brand": "Татнефть",
+    "address": "г. Ульяновск, Ключевая улица",
+    "city": "Ульяновск",
+    "regionId": "RU-ULY",
+    "coordinates": [
+      54.2305153,
+      48.2993027
+    ],
+    "distanceKm": 10.5,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-201443841",
+    "name": "Роснефть АЗС №42",
+    "brand": "Роснефть",
+    "address": "г. Ульяновск, Димитровградское шоссе, 16 к2",
+    "city": "Ульяновск",
+    "regionId": "RU-ULY",
+    "coordinates": [
+      54.3354172,
+      48.5290694
+    ],
+    "distanceKm": 10.7,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-201794894",
+    "name": "Роснефть АЗС №6",
+    "brand": "Роснефть",
+    "address": "г. Ульяновск, Димитровградское шоссе",
+    "city": "Ульяновск",
+    "regionId": "RU-ULY",
+    "coordinates": [
+      54.3362381,
+      48.5295112
+    ],
+    "distanceKm": 10.8,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-201451115",
+    "name": "Татнефть АЗС №37",
+    "brand": "Татнефть",
+    "address": "г. Ульяновск, Привокзальная улица",
+    "city": "Ульяновск",
+    "regionId": "RU-ULY",
+    "coordinates": [
+      54.336882,
+      48.544998
+    ],
+    "distanceKm": 11.8,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-201474916",
+    "name": "Роснефть АЗС №8",
+    "brand": "Роснефть",
+    "address": "г. Ульяновск, 73К-1435",
+    "city": "Ульяновск",
+    "regionId": "RU-ULY",
+    "coordinates": [
+      54.4177876,
+      48.2854291
+    ],
+    "distanceKm": 12.4,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-201487545",
+    "name": "Роснефть АЗС №32",
+    "brand": "Роснефть",
+    "address": "г. Ульяновск, переулок Шурова",
+    "city": "Ульяновск",
+    "regionId": "RU-ULY",
+    "coordinates": [
+      54.3601894,
+      48.5565221
+    ],
+    "distanceKm": 13.2,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-201464439",
+    "name": "Лукойл АЗС №35",
+    "brand": "Лукойл",
+    "address": "г. Ульяновск, проспект Созидателей",
+    "city": "Ульяновск",
+    "regionId": "RU-ULY",
+    "coordinates": [
+      54.3587413,
+      48.5617821
+    ],
+    "distanceKm": 13.5,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-210682186",
+    "name": "Татнефть АЗС №3",
+    "brand": "Татнефть",
+    "address": "г. Ульяновск, проспект Созидателей",
+    "city": "Ульяновск",
+    "regionId": "RU-ULY",
+    "coordinates": [
+      54.3579373,
+      48.5686483
+    ],
+    "distanceKm": 13.9,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-204185529",
+    "name": "Татнефть АЗС №13",
+    "brand": "Татнефть",
+    "address": "г. Ульяновск, проспект Туполева",
+    "city": "Ульяновск",
+    "regionId": "RU-ULY",
+    "coordinates": [
+      54.3723581,
+      48.5712755
+    ],
+    "distanceKm": 14.6,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-201531505",
+    "name": "Башнефть АЗС №39",
+    "brand": "Башнефть",
+    "address": "г. Ульяновск, проспект Созидателей, 104",
+    "city": "Ульяновск",
+    "regionId": "RU-ULY",
+    "coordinates": [
+      54.3636589,
+      48.5773211
+    ],
+    "distanceKm": 14.6,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-202210071",
+    "name": "Роснефть АЗС №41",
+    "brand": "Роснефть",
+    "address": "г. Ульяновск, 10-й Инженерный проезд",
+    "city": "Ульяновск",
+    "regionId": "RU-ULY",
+    "coordinates": [
+      54.3639772,
+      48.5819388
+    ],
+    "distanceKm": 14.9,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-201777811",
+    "name": "Роснефть АЗС №40",
+    "brand": "Роснефть",
+    "address": "г. Ульяновск, проспект Генерала Маргелова, 16",
+    "city": "Ульяновск",
+    "regionId": "RU-ULY",
+    "coordinates": [
+      54.3618997,
+      48.5839556
+    ],
+    "distanceKm": 15,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-201531060",
+    "name": "Роснефть АЗС №23",
+    "brand": "Роснефть",
+    "address": "г. Ульяновск, проспект Созидателей",
+    "city": "Ульяновск",
+    "regionId": "RU-ULY",
+    "coordinates": [
+      54.3673413,
+      48.5892288
+    ],
+    "distanceKm": 15.5,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-202499138",
+    "name": "Роснефть АЗС №10",
+    "brand": "Роснефть",
+    "address": "г. Димитровград, улица Гоголя",
+    "city": "Димитровград",
+    "regionId": "RU-ULY",
+    "coordinates": [
+      54.2302111,
+      49.5878073
+    ],
+    "distanceKm": 0.5,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-202485426",
+    "name": "Татнефть АЗС №6",
+    "brand": "Татнефть",
+    "address": "г. Димитровград, Свирская улица, 34",
+    "city": "Димитровград",
+    "regionId": "RU-ULY",
+    "coordinates": [
+      54.2215505,
+      49.5822011
+    ],
+    "distanceKm": 1.3,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-202316319",
+    "name": "IRBIS АЗС №1",
+    "brand": "IRBIS",
+    "address": "г. Димитровград, улица Юнг Северного Флота, 1А",
+    "city": "Димитровград",
+    "regionId": "RU-ULY",
+    "coordinates": [
+      54.2241963,
+      49.567467
+    ],
+    "distanceKm": 1.4,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-202486739",
+    "name": "Роснефть АЗС №20",
+    "brand": "Роснефть",
+    "address": "г. Димитровград, Гвардейская улица, 47Б",
+    "city": "Димитровград",
+    "regionId": "RU-ULY",
+    "coordinates": [
+      54.2432301,
+      49.5706887
+    ],
+    "distanceKm": 1.4,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-202207478",
+    "name": "Лукойл АЗС №18",
+    "brand": "Лукойл",
+    "address": "г. Димитровград, Свирская улица",
+    "city": "Димитровград",
+    "regionId": "RU-ULY",
+    "coordinates": [
+      54.2184711,
+      49.5878559
+    ],
+    "distanceKm": 1.7,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-202308296",
+    "name": "Роснефть АЗС №9",
+    "brand": "Роснефть",
+    "address": "г. Димитровград, улица Л. Толстого, 96",
+    "city": "Димитровград",
+    "regionId": "RU-ULY",
+    "coordinates": [
+      54.2212769,
+      49.6009874
+    ],
+    "distanceKm": 1.8,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-202283425",
+    "name": "Лукойл АЗС №19",
+    "brand": "Лукойл",
+    "address": "г. Димитровград, Мулловское шоссе, 30",
+    "city": "Димитровград",
+    "regionId": "RU-ULY",
+    "coordinates": [
+      54.2233649,
+      49.5596073
+    ],
+    "distanceKm": 1.9,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-202320425",
+    "name": "Татнефть АЗС №21",
+    "brand": "Татнефть",
+    "address": "г. Димитровград, улица Куйбышева, 334",
+    "city": "Димитровград",
+    "regionId": "RU-ULY",
+    "coordinates": [
+      54.2495731,
+      49.5955358
+    ],
+    "distanceKm": 2,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-202703283",
+    "name": "Роснефть АЗС №17",
+    "brand": "Роснефть",
+    "address": "г. Димитровград, Ульяновская улица",
+    "city": "Димитровград",
+    "regionId": "RU-ULY",
+    "coordinates": [
+      54.2194971,
+      49.6089722
+    ],
+    "distanceKm": 2.3,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-202317582",
+    "name": "Роснефть АЗС №5",
+    "brand": "Роснефть",
+    "address": "г. Димитровград, улица Курчатова",
+    "city": "Димитровград",
+    "regionId": "RU-ULY",
+    "coordinates": [
+      54.2298276,
+      49.5448016
+    ],
+    "distanceKm": 2.5,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-202228859",
+    "name": "Роснефть АЗС №7",
+    "brand": "Роснефть",
+    "address": "г. Димитровград, Мулловское шоссе",
+    "city": "Димитровград",
+    "regionId": "RU-ULY",
+    "coordinates": [
+      54.2188189,
+      49.5545461
+    ],
+    "distanceKm": 2.5,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-202315569",
+    "name": "Роснефть АЗС №2",
+    "brand": "Роснефть",
+    "address": "г. Димитровград, улица Куйбышева, 229",
+    "city": "Димитровград",
+    "regionId": "RU-ULY",
+    "coordinates": [
+      54.2225988,
+      49.6189976
+    ],
+    "distanceKm": 2.6,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-202343915",
+    "name": "Татнефть АЗС №12",
+    "brand": "Татнефть",
+    "address": "г. Димитровград, проспект Автостроителей, 118",
+    "city": "Димитровград",
+    "regionId": "RU-ULY",
+    "coordinates": [
+      54.2101992,
+      49.5695978
+    ],
+    "distanceKm": 2.7,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-202193288",
+    "name": "Роснефть АЗС №11",
+    "brand": "Роснефть",
+    "address": "г. Димитровград, Речное шоссе",
+    "city": "Димитровград",
+    "regionId": "RU-ULY",
+    "coordinates": [
+      54.2056519,
+      49.5637718
+    ],
+    "distanceKm": 3.3,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-202296467",
+    "name": "Роснефть АЗС №16",
+    "brand": "Роснефть",
+    "address": "г. Димитровград, проспект Автостроителей",
+    "city": "Димитровград",
+    "regionId": "RU-ULY",
+    "coordinates": [
+      54.209362,
+      49.6150123
+    ],
+    "distanceKm": 3.4,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-202670440",
+    "name": "Татнефть АЗС №13",
+    "brand": "Татнефть",
+    "address": "г. Димитровград, Мулловское шоссе, 1Б",
+    "city": "Димитровград",
+    "regionId": "RU-ULY",
+    "coordinates": [
+      54.2126402,
+      49.5403701
+    ],
+    "distanceKm": 3.6,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-202234782",
+    "name": "Газпром АЗС №15",
+    "brand": "Газпром",
+    "address": "г. Димитровград, Мулловское шоссе, 1Г",
+    "city": "Димитровград",
+    "regionId": "RU-ULY",
+    "coordinates": [
+      54.2127366,
+      49.5350338
+    ],
+    "distanceKm": 3.9,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-202477564",
+    "name": "Роснефть АЗС №14",
+    "brand": "Роснефть",
+    "address": "г. Димитровград, Р-241",
+    "city": "Димитровград",
+    "regionId": "RU-ULY",
+    "coordinates": [
+      54.2126131,
+      49.5337201
+    ],
+    "distanceKm": 4,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-202202638",
+    "name": "Роснефть АЗС №8",
+    "brand": "Роснефть",
+    "address": "г. Димитровград, Черемшанская улица",
+    "city": "Димитровград",
+    "regionId": "RU-ULY",
+    "coordinates": [
+      54.2147743,
+      49.6512431
+    ],
+    "distanceKm": 4.9,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-202185283",
+    "name": "Лукойл АЗС №3",
+    "brand": "Лукойл",
+    "address": "г. Димитровград, улица Куйбышева, 4А",
+    "city": "Димитровград",
+    "regionId": "RU-ULY",
+    "coordinates": [
+      54.1932768,
+      49.6395755
+    ],
+    "distanceKm": 5.8,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-202169471",
+    "name": "Роснефть АЗС №4",
+    "brand": "Роснефть",
+    "address": "г. Димитровград, улица Куйбышева",
+    "city": "Димитровград",
+    "regionId": "RU-ULY",
+    "coordinates": [
+      54.1908918,
+      49.646439
+    ],
+    "distanceKm": 6.3,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-194691969",
+    "name": "Роснефть АЗС №1",
+    "brand": "Роснефть",
+    "address": "г. Инза, 73Р-049",
+    "city": "Инза",
+    "regionId": "RU-ULY",
+    "coordinates": [
+      53.8458455,
+      46.3363797
+    ],
+    "distanceKm": 1,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-194674683",
+    "name": "Роснефть АЗС №4",
+    "brand": "Роснефть",
+    "address": "г. Инза, Вокзальная улица",
+    "city": "Инза",
+    "regionId": "RU-ULY",
+    "coordinates": [
+      53.8534851,
+      46.3707488
+    ],
+    "distanceKm": 1.4,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-194588004",
+    "name": "Роснефть АЗС №3",
+    "brand": "Роснефть",
+    "address": "г. Инза, Шоссейная улица",
+    "city": "Инза",
+    "regionId": "RU-ULY",
+    "coordinates": [
+      53.8691061,
+      46.3622819
+    ],
+    "distanceKm": 2.3,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-196864145",
+    "name": "Роснефть АЗС №5",
+    "brand": "Роснефть",
+    "address": "г. Инза, 73Р-049",
+    "city": "Инза",
+    "regionId": "RU-ULY",
+    "coordinates": [
+      53.8464889,
+      46.312684
+    ],
+    "distanceKm": 2.5,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-194674814",
+    "name": "Роснефть АЗС №2",
+    "brand": "Роснефть",
+    "address": "г. Инза, улица Дружбы",
+    "city": "Инза",
+    "regionId": "RU-ULY",
+    "coordinates": [
+      53.8435842,
+      46.3047279
+    ],
+    "distanceKm": 3.1,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-194397881",
+    "name": "Роснефть АЗС №1",
+    "brand": "Роснефть",
+    "address": "г. Барыш, улица Гоголя",
+    "city": "Барыш",
+    "regionId": "RU-ULY",
+    "coordinates": [
+      53.6537818,
+      47.1170604
+    ],
+    "distanceKm": 0.4,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-194339716",
+    "name": "Роснефть АЗС №2",
+    "brand": "Роснефть",
+    "address": "г. Барыш, 73К-1434",
+    "city": "Барыш",
+    "regionId": "RU-ULY",
+    "coordinates": [
+      53.6398121,
+      47.0894558
+    ],
+    "distanceKm": 2.1,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-202145752",
+    "name": "Роснефть АЗС №30",
+    "brand": "Роснефть",
+    "address": "г. Новоульяновск, 73К-0151",
+    "city": "Новоульяновск",
+    "regionId": "RU-ULY",
+    "coordinates": [
+      54.1570099,
+      48.3686656
+    ],
+    "distanceKm": 1.2,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-199872920",
+    "name": "Роснефть АЗС №17",
+    "brand": "Роснефть",
+    "address": "г. Новоульяновск, 73К-0151",
+    "city": "Новоульяновск",
+    "regionId": "RU-ULY",
+    "coordinates": [
+      54.1632815,
+      48.3623082
+    ],
+    "distanceKm": 2,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-202007617",
+    "name": "Роснефть АЗС №35",
+    "brand": "Роснефть",
+    "address": "г. Новоульяновск, «Урал»",
+    "city": "Новоульяновск",
+    "regionId": "RU-ULY",
+    "coordinates": [
+      54.141448,
+      48.2619578
+    ],
+    "distanceKm": 8,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-199914031",
+    "name": "Татнефть АЗС №33",
+    "brand": "Татнефть",
+    "address": "г. Новоульяновск, М-5",
+    "city": "Новоульяновск",
+    "regionId": "RU-ULY",
+    "coordinates": [
+      54.1957625,
+      48.2852288
+    ],
+    "distanceKm": 8.2,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-200700442",
+    "name": "Роснефть АЗС №2",
+    "brand": "Роснефть",
+    "address": "г. Новоульяновск, М-5",
+    "city": "Новоульяновск",
+    "regionId": "RU-ULY",
+    "coordinates": [
+      54.2136547,
+      48.2964456
+    ],
+    "distanceKm": 9.1,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-201006555",
+    "name": "Роснефть АЗС №1",
+    "brand": "Роснефть",
+    "address": "г. Новоульяновск, М-5",
+    "city": "Новоульяновск",
+    "regionId": "RU-ULY",
+    "coordinates": [
+      54.2165515,
+      48.2807279
+    ],
+    "distanceKm": 10,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-201890923",
+    "name": "Роснефть АЗС №32",
+    "brand": "Роснефть",
+    "address": "г. Новоульяновск, 73К-1441",
+    "city": "Новоульяновск",
+    "regionId": "RU-ULY",
+    "coordinates": [
+      54.0612991,
+      48.3425821
+    ],
+    "distanceKm": 10.2,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-201991023",
+    "name": "Татнефть АЗС №24",
+    "brand": "Татнефть",
+    "address": "г. Новоульяновск, Ключевая улица",
+    "city": "Новоульяновск",
+    "regionId": "RU-ULY",
+    "coordinates": [
+      54.2305153,
+      48.2993027
+    ],
+    "distanceKm": 10.5,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-201007463",
+    "name": "Роснефть АЗС №14",
+    "brand": "Роснефть",
+    "address": "г. Новоульяновск, Центральная улица",
+    "city": "Новоульяновск",
+    "regionId": "RU-ULY",
+    "coordinates": [
+      54.2327233,
+      48.301421
+    ],
+    "distanceKm": 10.6,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-201918164",
+    "name": "Газпром АЗС №27",
+    "brand": "Газпром",
+    "address": "г. Новоульяновск, Ключевая улица",
+    "city": "Новоульяновск",
+    "regionId": "RU-ULY",
+    "coordinates": [
+      54.2312871,
+      48.2985125
+    ],
+    "distanceKm": 10.6,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-201896186",
+    "name": "Лукойл АЗС №22",
+    "brand": "Лукойл",
+    "address": "г. Новоульяновск, проспект Гая",
+    "city": "Новоульяновск",
+    "regionId": "RU-ULY",
+    "coordinates": [
+      54.2353475,
+      48.3033
+    ],
+    "distanceKm": 10.8,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-201951007",
+    "name": "Роснефть АЗС №21",
+    "brand": "Роснефть",
+    "address": "г. Новоульяновск, Хрустальная улица",
+    "city": "Новоульяновск",
+    "regionId": "RU-ULY",
+    "coordinates": [
+      54.2512244,
+      48.3374731
+    ],
+    "distanceKm": 11.6,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-201936373",
+    "name": "Татнефть АЗС №16",
+    "brand": "Татнефть",
+    "address": "г. Новоульяновск, проспект Гая",
+    "city": "Новоульяновск",
+    "regionId": "RU-ULY",
+    "coordinates": [
+      54.2469117,
+      48.313552
+    ],
+    "distanceKm": 11.7,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-202102130",
+    "name": "Роснефть АЗС №7",
+    "brand": "Роснефть",
+    "address": "г. Новоульяновск, Хрустальная улица",
+    "city": "Новоульяновск",
+    "regionId": "RU-ULY",
+    "coordinates": [
+      54.2520363,
+      48.3347269
+    ],
+    "distanceKm": 11.8,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-201877352",
+    "name": "Роснефть АЗС №8",
+    "brand": "Роснефть",
+    "address": "г. Новоульяновск, проспект Гая",
+    "city": "Новоульяновск",
+    "regionId": "RU-ULY",
+    "coordinates": [
+      54.2475446,
+      48.3125332
+    ],
+    "distanceKm": 11.8,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-201858489",
+    "name": "Роснефть АЗС №6",
+    "brand": "Роснефть",
+    "address": "г. Новоульяновск, улица Автомобилистов",
+    "city": "Новоульяновск",
+    "regionId": "RU-ULY",
+    "coordinates": [
+      54.2528801,
+      48.3184987
+    ],
+    "distanceKm": 12.2,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-202041095",
+    "name": "Роснефть АЗС №3",
+    "brand": "Роснефть",
+    "address": "г. Новоульяновск, Локомотивная улица",
+    "city": "Новоульяновск",
+    "regionId": "RU-ULY",
+    "coordinates": [
+      54.2621945,
+      48.3169498
+    ],
+    "distanceKm": 13.2,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-201893420",
+    "name": "Татнефть АЗС №23",
+    "brand": "Татнефть",
+    "address": "г. Новоульяновск, улица Хваткова",
+    "city": "Новоульяновск",
+    "regionId": "RU-ULY",
+    "coordinates": [
+      54.263963,
+      48.2799075
+    ],
+    "distanceKm": 14.3,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-199926895",
+    "name": "Роснефть АЗС №18",
+    "brand": "Роснефть",
+    "address": "г. Новоульяновск, Локомотивная улица, 19",
+    "city": "Новоульяновск",
+    "regionId": "RU-ULY",
+    "coordinates": [
+      54.2788176,
+      48.3440312
+    ],
+    "distanceKm": 14.5,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-201974852",
+    "name": "Роснефть АЗС №34",
+    "brand": "Роснефть",
+    "address": "г. Новоульяновск, М-5, 1",
+    "city": "Новоульяновск",
+    "regionId": "RU-ULY",
+    "coordinates": [
+      54.2559038,
+      48.2465632
+    ],
+    "distanceKm": 14.8,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-201882604",
+    "name": "Башнефть АЗС №13",
+    "brand": "Башнефть",
+    "address": "г. Новоульяновск, М-5",
+    "city": "Новоульяновск",
+    "regionId": "RU-ULY",
+    "coordinates": [
+      54.2619301,
+      48.2541832
+    ],
+    "distanceKm": 15,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-202123195",
+    "name": "Роснефть АЗС №19",
+    "brand": "Роснефть",
+    "address": "г. Новоульяновск, Локомотивная улица",
+    "city": "Новоульяновск",
+    "regionId": "RU-ULY",
+    "coordinates": [
+      54.283146,
+      48.3512794
+    ],
+    "distanceKm": 15,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-199843687",
+    "name": "Татнефть АЗС №29",
+    "brand": "Татнефть",
+    "address": "г. Новоульяновск, Локомотивная улица",
+    "city": "Новоульяновск",
+    "regionId": "RU-ULY",
+    "coordinates": [
+      54.2860425,
+      48.3599877
+    ],
+    "distanceKm": 15.2,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-201881560",
+    "name": "Роснефть АЗС №11",
+    "brand": "Роснефть",
+    "address": "г. Новоульяновск, Промышленная улица",
+    "city": "Новоульяновск",
+    "regionId": "RU-ULY",
+    "coordinates": [
+      54.2842377,
+      48.3028072
+    ],
+    "distanceKm": 15.8,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-202123573",
+    "name": "Роснефть АЗС №5",
+    "brand": "Роснефть",
+    "address": "г. Новоульяновск, переулок Аношина",
+    "city": "Новоульяновск",
+    "regionId": "RU-ULY",
+    "coordinates": [
+      54.2935957,
+      48.374518
+    ],
+    "distanceKm": 16,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-200668054",
+    "name": "Роснефть АЗС №15",
+    "brand": "Роснефть",
+    "address": "г. Новоульяновск, Крефельдская улица",
+    "city": "Новоульяновск",
+    "regionId": "RU-ULY",
+    "coordinates": [
+      54.2750113,
+      48.2620758
+    ],
+    "distanceKm": 16,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-201041302",
+    "name": "Роснефть АЗС №2",
+    "brand": "Роснефть",
+    "address": "г. Сенгилей, Сенгилеевская улица",
+    "city": "Сенгилей",
+    "regionId": "RU-ULY",
+    "coordinates": [
+      53.9588923,
+      48.7599388
+    ],
+    "distanceKm": 2.8,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-202645535",
+    "name": "Роснефть АЗС №1",
+    "brand": "Роснефть",
+    "address": "г. Сенгилей, 73К-1441",
+    "city": "Сенгилей",
+    "regionId": "RU-ULY",
+    "coordinates": [
+      53.9603079,
+      48.7544687
+    ],
+    "distanceKm": 3.1,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  }
+]

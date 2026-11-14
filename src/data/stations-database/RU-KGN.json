@@ -1,0 +1,1570 @@
+[
+  {
+    "id": "nom-215648035",
+    "name": "Башнефть АЗС №22",
+    "brand": "Башнефть",
+    "address": "г. Курган, Омская улица, 107",
+    "city": "Курган",
+    "regionId": "RU-KGN",
+    "coordinates": [
+      55.4534242,
+      65.3526283
+    ],
+    "distanceKm": 1.6,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-216058344",
+    "name": "Башнефть АЗС №50",
+    "brand": "Башнефть",
+    "address": "г. Курган, улица Бурова-Петрова",
+    "city": "Курган",
+    "regionId": "RU-KGN",
+    "coordinates": [
+      55.4575821,
+      65.3523282
+    ],
+    "distanceKm": 2,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-215680188",
+    "name": "Роснефть АЗС №29",
+    "brand": "Роснефть",
+    "address": "г. Курган, улица Баумана",
+    "city": "Курган",
+    "regionId": "RU-KGN",
+    "coordinates": [
+      55.4567087,
+      65.3150357
+    ],
+    "distanceKm": 2.4,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-215681676",
+    "name": "Роснефть АЗС №30",
+    "brand": "Роснефть",
+    "address": "г. Курган, улица Дзержинского",
+    "city": "Курган",
+    "regionId": "RU-KGN",
+    "coordinates": [
+      55.4611779,
+      65.3526809
+    ],
+    "distanceKm": 2.4,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-216068618",
+    "name": "Роснефть АЗС №49",
+    "brand": "Роснефть",
+    "address": "г. Курган, улица Дзержинского",
+    "city": "Курган",
+    "regionId": "RU-KGN",
+    "coordinates": [
+      55.4608134,
+      65.3559217
+    ],
+    "distanceKm": 2.4,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-215658089",
+    "name": "Роснефть АЗС №21",
+    "brand": "Роснефть",
+    "address": "г. Курган, бульвар Мира, 28",
+    "city": "Курган",
+    "regionId": "RU-KGN",
+    "coordinates": [
+      55.4566134,
+      65.3689229
+    ],
+    "distanceKm": 2.5,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-215848201",
+    "name": "Роснефть АЗС №23",
+    "brand": "Роснефть",
+    "address": "г. Курган, Омская улица",
+    "city": "Курган",
+    "regionId": "RU-KGN",
+    "coordinates": [
+      55.4588688,
+      65.3654405
+    ],
+    "distanceKm": 2.5,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-215704533",
+    "name": "Роснефть АЗС №40",
+    "brand": "Роснефть",
+    "address": "г. Курган, бульвар Мира",
+    "city": "Курган",
+    "regionId": "RU-KGN",
+    "coordinates": [
+      55.4564653,
+      65.3715317
+    ],
+    "distanceKm": 2.6,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-215634048",
+    "name": "Роснефть АЗС №39",
+    "brand": "Роснефть",
+    "address": "г. Курган, улица Бурова-Петрова",
+    "city": "Курган",
+    "regionId": "RU-KGN",
+    "coordinates": [
+      55.4253333,
+      65.3797006
+    ],
+    "distanceKm": 3,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-215804565",
+    "name": "Роснефть АЗС №41",
+    "brand": "Роснефть",
+    "address": "г. Курган, Омская улица",
+    "city": "Курган",
+    "regionId": "RU-KGN",
+    "coordinates": [
+      55.4649331,
+      65.3742665
+    ],
+    "distanceKm": 3.4,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-215688316",
+    "name": "Башнефть АЗС №10",
+    "brand": "Башнефть",
+    "address": "г. Курган, улица Коли Мяготина, 14",
+    "city": "Курган",
+    "regionId": "RU-KGN",
+    "coordinates": [
+      55.428708,
+      65.2857641
+    ],
+    "distanceKm": 3.7,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-215890613",
+    "name": "Газпромнефть АЗС №33",
+    "brand": "Газпромнефть",
+    "address": "г. Курган, улица Бурова-Петрова, 111А",
+    "city": "Курган",
+    "regionId": "RU-KGN",
+    "coordinates": [
+      55.4752612,
+      65.3367133
+    ],
+    "distanceKm": 3.8,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-215681545",
+    "name": "Башнефть АЗС №18",
+    "brand": "Башнефть",
+    "address": "г. Курган, проспект Машиностроителей",
+    "city": "Курган",
+    "regionId": "RU-KGN",
+    "coordinates": [
+      55.4747736,
+      65.323565
+    ],
+    "distanceKm": 3.9,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-215685213",
+    "name": "Роснефть АЗС №19",
+    "brand": "Роснефть",
+    "address": "г. Курган, Промышленная улица",
+    "city": "Курган",
+    "regionId": "RU-KGN",
+    "coordinates": [
+      55.4763895,
+      65.3377772
+    ],
+    "distanceKm": 4,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-215699201",
+    "name": "Роснефть АЗС №42",
+    "brand": "Роснефть",
+    "address": "г. Курган, бульвар Мира",
+    "city": "Курган",
+    "regionId": "RU-KGN",
+    "coordinates": [
+      55.4560382,
+      65.397721
+    ],
+    "distanceKm": 4,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-215707303",
+    "name": "Башнефть АЗС №36",
+    "brand": "Башнефть",
+    "address": "г. Курган, улица Мостостроителей, 6",
+    "city": "Курган",
+    "regionId": "RU-KGN",
+    "coordinates": [
+      55.4432286,
+      65.2765072
+    ],
+    "distanceKm": 4.1,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-215699149",
+    "name": "Роснефть АЗС №3",
+    "brand": "Роснефть",
+    "address": "г. Курган, улица Коли Мяготина, 4",
+    "city": "Курган",
+    "regionId": "RU-KGN",
+    "coordinates": [
+      55.4268377,
+      65.2784302
+    ],
+    "distanceKm": 4.2,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-215688817",
+    "name": "Роснефть АЗС №9",
+    "brand": "Роснефть",
+    "address": "г. Курган, улица Мостостроителей",
+    "city": "Курган",
+    "regionId": "RU-KGN",
+    "coordinates": [
+      55.4448769,
+      65.2734372
+    ],
+    "distanceKm": 4.3,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-215681338",
+    "name": "Роснефть АЗС №26",
+    "brand": "Роснефть",
+    "address": "г. Курган, улица Гагарина",
+    "city": "Курган",
+    "regionId": "RU-KGN",
+    "coordinates": [
+      55.4573561,
+      65.4048878
+    ],
+    "distanceKm": 4.4,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-215687956",
+    "name": "Лукойл АЗС №7",
+    "brand": "Лукойл",
+    "address": "г. Курган, Автозаводская улица, 4 к4",
+    "city": "Курган",
+    "regionId": "RU-KGN",
+    "coordinates": [
+      55.4299094,
+      65.2722141
+    ],
+    "distanceKm": 4.5,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-215875479",
+    "name": "Роснефть АЗС №16",
+    "brand": "Роснефть",
+    "address": "г. Курган, улица Родькина, 1",
+    "city": "Курган",
+    "regionId": "RU-KGN",
+    "coordinates": [
+      55.4708947,
+      65.2923283
+    ],
+    "distanceKm": 4.5,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-220394395",
+    "name": "Роснефть АЗС №32",
+    "brand": "Роснефть",
+    "address": "г. Курган, улица Гагарина",
+    "city": "Курган",
+    "regionId": "RU-KGN",
+    "coordinates": [
+      55.4579693,
+      65.406511
+    ],
+    "distanceKm": 4.5,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-215914915",
+    "name": "Башнефть АЗС №17",
+    "brand": "Башнефть",
+    "address": "г. Курган, проспект Маршала Голикова",
+    "city": "Курган",
+    "regionId": "RU-KGN",
+    "coordinates": [
+      55.4788807,
+      65.3112697
+    ],
+    "distanceKm": 4.6,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-215683777",
+    "name": "Роснефть АЗС №44",
+    "brand": "Роснефть",
+    "address": "г. Курган, Омская улица, 175Б",
+    "city": "Курган",
+    "regionId": "RU-KGN",
+    "coordinates": [
+      55.4771914,
+      65.3744347
+    ],
+    "distanceKm": 4.6,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-215808447",
+    "name": "Роснефть АЗС №2",
+    "brand": "Роснефть",
+    "address": "г. Курган, 7-й микрорайон",
+    "city": "Курган",
+    "regionId": "RU-KGN",
+    "coordinates": [
+      55.4717767,
+      65.2859376
+    ],
+    "distanceKm": 4.9,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-215666878",
+    "name": "Роснефть АЗС №34",
+    "brand": "Роснефть",
+    "address": "г. Курган, проспект Машиностроителей",
+    "city": "Курган",
+    "regionId": "RU-KGN",
+    "coordinates": [
+      55.4837047,
+      65.3160832
+    ],
+    "distanceKm": 5,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-215670316",
+    "name": "Роснефть АЗС №6",
+    "brand": "Роснефть",
+    "address": "г. Курган, улица Гагарина",
+    "city": "Курган",
+    "regionId": "RU-KGN",
+    "coordinates": [
+      55.4627391,
+      65.4166925
+    ],
+    "distanceKm": 5.4,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-215657730",
+    "name": "Роснефть АЗС №20",
+    "brand": "Роснефть",
+    "address": "г. Курган, Омская улица, 148Б",
+    "city": "Курган",
+    "regionId": "RU-KGN",
+    "coordinates": [
+      55.4845039,
+      65.3804934
+    ],
+    "distanceKm": 5.5,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-216230407",
+    "name": "Газпром АЗС №11",
+    "brand": "Газпром",
+    "address": "г. Курган, улица Федота Елисеева, 4",
+    "city": "Курган",
+    "regionId": "RU-KGN",
+    "coordinates": [
+      55.4831122,
+      65.2898154
+    ],
+    "distanceKm": 5.7,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-216149363",
+    "name": "Роснефть АЗС №45",
+    "brand": "Роснефть",
+    "address": "г. Курган, Омская улица, 179Б к2",
+    "city": "Курган",
+    "regionId": "RU-KGN",
+    "coordinates": [
+      55.4879145,
+      65.3820665
+    ],
+    "distanceKm": 5.8,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-215705281",
+    "name": "Лукойл АЗС №1",
+    "brand": "Лукойл",
+    "address": "г. Курган, Ботаническое шоссе",
+    "city": "Курган",
+    "regionId": "RU-KGN",
+    "coordinates": [
+      55.396157,
+      65.3935453
+    ],
+    "distanceKm": 6,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-215692559",
+    "name": "Башнефть АЗС №8",
+    "brand": "Башнефть",
+    "address": "г. Курган, шоссе имени Героя России Тюнина А. В.",
+    "city": "Курган",
+    "regionId": "RU-KGN",
+    "coordinates": [
+      55.3949976,
+      65.3912543
+    ],
+    "distanceKm": 6,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-215635792",
+    "name": "Роснефть АЗС №15",
+    "brand": "Роснефть",
+    "address": "г. Курган, Омская улица, 158",
+    "city": "Курган",
+    "regionId": "RU-KGN",
+    "coordinates": [
+      55.4899937,
+      65.3851906
+    ],
+    "distanceKm": 6.1,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-215684741",
+    "name": "Газпром АЗС №31",
+    "brand": "Газпром",
+    "address": "г. Курган, Омская улица, 160",
+    "city": "Курган",
+    "regionId": "RU-KGN",
+    "coordinates": [
+      55.4914722,
+      65.386582
+    ],
+    "distanceKm": 6.3,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-215889475",
+    "name": "Роснефть АЗС №14",
+    "brand": "Роснефть",
+    "address": "г. Курган, улица Мостостроителей",
+    "city": "Курган",
+    "regionId": "RU-KGN",
+    "coordinates": [
+      55.474099,
+      65.2446632
+    ],
+    "distanceKm": 7.1,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-215791318",
+    "name": "Роснефть АЗС №27",
+    "brand": "Роснефть",
+    "address": "г. Курган, улица Дружбы",
+    "city": "Курган",
+    "regionId": "RU-KGN",
+    "coordinates": [
+      55.5008632,
+      65.385031
+    ],
+    "distanceKm": 7.2,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-215678863",
+    "name": "Роснефть АЗС №4",
+    "brand": "Роснефть",
+    "address": "г. Курган, Автодорога Курган-Звериноголовское, 8-й километр",
+    "city": "Курган",
+    "regionId": "RU-KGN",
+    "coordinates": [
+      55.3790921,
+      65.3904771
+    ],
+    "distanceKm": 7.5,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-216187255",
+    "name": "Роснефть АЗС №28",
+    "brand": "Роснефть",
+    "address": "г. Курган, «Иртыш»",
+    "city": "Курган",
+    "regionId": "RU-KGN",
+    "coordinates": [
+      55.5082368,
+      65.3515156
+    ],
+    "distanceKm": 7.5,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-215918913",
+    "name": "Роснефть АЗС №43",
+    "brand": "Роснефть",
+    "address": "г. Курган, АЗС №43",
+    "city": "Курган",
+    "regionId": "RU-KGN",
+    "coordinates": [
+      55.5022376,
+      65.390976
+    ],
+    "distanceKm": 7.5,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-215655758",
+    "name": "Роснефть АЗС №5",
+    "brand": "Роснефть",
+    "address": "г. Курган, 37А-0004",
+    "city": "Курган",
+    "regionId": "RU-KGN",
+    "coordinates": [
+      55.3792101,
+      65.3922709
+    ],
+    "distanceKm": 7.6,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-215684743",
+    "name": "Газпром АЗС №37",
+    "brand": "Газпром",
+    "address": "г. Курган, улица Белинского, 19А",
+    "city": "Курган",
+    "regionId": "RU-KGN",
+    "coordinates": [
+      55.4045002,
+      65.2383967
+    ],
+    "distanceKm": 7.6,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-215692676",
+    "name": "Роснефть АЗС №35",
+    "brand": "Роснефть",
+    "address": "г. Курган, проспект Конституции",
+    "city": "Курган",
+    "regionId": "RU-KGN",
+    "coordinates": [
+      55.4038561,
+      65.2300148
+    ],
+    "distanceKm": 8.1,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-215700512",
+    "name": "Башнефть АЗС №47",
+    "brand": "Башнефть",
+    "address": "г. Курган, Шадринский тракт 11 км",
+    "city": "Курган",
+    "regionId": "RU-KGN",
+    "coordinates": [
+      55.4983203,
+      65.2542734
+    ],
+    "distanceKm": 8.4,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-215970413",
+    "name": "Роснефть АЗС №48",
+    "brand": "Роснефть",
+    "address": "г. Курган, Шадринский тракт 11 км",
+    "city": "Курган",
+    "regionId": "RU-KGN",
+    "coordinates": [
+      55.4998091,
+      65.2528707
+    ],
+    "distanceKm": 8.6,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-218826087",
+    "name": "Газпромнефть АЗС №13",
+    "brand": "Газпромнефть",
+    "address": "г. Курган, «Иртыш», 1",
+    "city": "Курган",
+    "regionId": "RU-KGN",
+    "coordinates": [
+      55.5059087,
+      65.2638448
+    ],
+    "distanceKm": 8.7,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-215670795",
+    "name": "Роснефть АЗС №25",
+    "brand": "Роснефть",
+    "address": "г. Курган, «Иртыш»",
+    "city": "Курган",
+    "regionId": "RU-KGN",
+    "coordinates": [
+      55.4673383,
+      65.4755795
+    ],
+    "distanceKm": 9,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-216057690",
+    "name": "Башнефть АЗС №38",
+    "brand": "Башнефть",
+    "address": "г. Курган, проспект Конституции",
+    "city": "Курган",
+    "regionId": "RU-KGN",
+    "coordinates": [
+      55.4003443,
+      65.2183039
+    ],
+    "distanceKm": 9,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-215655691",
+    "name": "Роснефть АЗС №46",
+    "brand": "Роснефть",
+    "address": "г. Курган, Р-354, 2",
+    "city": "Курган",
+    "regionId": "RU-KGN",
+    "coordinates": [
+      55.5036427,
+      65.2513804
+    ],
+    "distanceKm": 9,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-200412165",
+    "name": "Роснефть АЗС №7",
+    "brand": "Роснефть",
+    "address": "г. Шадринск, улица Луначарского, 54",
+    "city": "Шадринск",
+    "regionId": "RU-KGN",
+    "coordinates": [
+      56.0924007,
+      63.623846
+    ],
+    "distanceKm": 1.2,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-200570171",
+    "name": "Роснефть АЗС №5",
+    "brand": "Роснефть",
+    "address": "г. Шадринск, Курганская улица, 6",
+    "city": "Шадринск",
+    "regionId": "RU-KGN",
+    "coordinates": [
+      56.0945923,
+      63.6496162
+    ],
+    "distanceKm": 1.6,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-200613783",
+    "name": "Роснефть АЗС №2",
+    "brand": "Роснефть",
+    "address": "г. Шадринск, Красноармейская улица, 67",
+    "city": "Шадринск",
+    "regionId": "RU-KGN",
+    "coordinates": [
+      56.0877038,
+      63.6061516
+    ],
+    "distanceKm": 1.8,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-199131234",
+    "name": "Роснефть АЗС №6",
+    "brand": "Роснефть",
+    "address": "г. Шадринск, Михайловская улица",
+    "city": "Шадринск",
+    "regionId": "RU-KGN",
+    "coordinates": [
+      56.0833946,
+      63.6651667
+    ],
+    "distanceKm": 2,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-203056801",
+    "name": "Роснефть АЗС №14",
+    "brand": "Роснефть",
+    "address": "г. Шадринск, улица Куйбышева",
+    "city": "Шадринск",
+    "regionId": "RU-KGN",
+    "coordinates": [
+      56.0660834,
+      63.6272593
+    ],
+    "distanceKm": 2,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-200488474",
+    "name": "Роснефть АЗС №13",
+    "brand": "Роснефть",
+    "address": "г. Шадринск, переулок Кольцова",
+    "city": "Шадринск",
+    "regionId": "RU-KGN",
+    "coordinates": [
+      56.0646305,
+      63.6302318
+    ],
+    "distanceKm": 2.1,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-200419491",
+    "name": "Роснефть АЗС №10",
+    "brand": "Роснефть",
+    "address": "г. Шадринск, улица Свердлова",
+    "city": "Шадринск",
+    "regionId": "RU-KGN",
+    "coordinates": [
+      56.0898536,
+      63.6671955
+    ],
+    "distanceKm": 2.2,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-198412425",
+    "name": "Роснефть АЗС №8",
+    "brand": "Роснефть",
+    "address": "г. Шадринск, улица Свердлова, 144C1",
+    "city": "Шадринск",
+    "regionId": "RU-KGN",
+    "coordinates": [
+      56.0887196,
+      63.6688661
+    ],
+    "distanceKm": 2.3,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-199660308",
+    "name": "Роснефть АЗС №1",
+    "brand": "Роснефть",
+    "address": "г. Шадринск, Первомайская улица, 9",
+    "city": "Шадринск",
+    "regionId": "RU-KGN",
+    "coordinates": [
+      56.0875462,
+      63.6714423
+    ],
+    "distanceKm": 2.4,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-200504026",
+    "name": "Роснефть АЗС №12",
+    "brand": "Роснефть",
+    "address": "г. Шадринск, улица Автомобилистов",
+    "city": "Шадринск",
+    "regionId": "RU-KGN",
+    "coordinates": [
+      56.1076374,
+      63.6596995
+    ],
+    "distanceKm": 3.2,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-200521630",
+    "name": "Роснефть АЗС №9",
+    "brand": "Роснефть",
+    "address": "г. Шадринск, 37А-0006",
+    "city": "Шадринск",
+    "regionId": "RU-KGN",
+    "coordinates": [
+      56.0594584,
+      63.5941313
+    ],
+    "distanceKm": 3.6,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-200402769",
+    "name": "Роснефть АЗС №4",
+    "brand": "Роснефть",
+    "address": "г. Шадринск, улица Герцена, 28",
+    "city": "Шадринск",
+    "regionId": "RU-KGN",
+    "coordinates": [
+      56.101085,
+      63.6863916
+    ],
+    "distanceKm": 3.8,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-198327436",
+    "name": "Роснефть АЗС №3",
+    "brand": "Роснефть",
+    "address": "г. Шадринск, Тюменская улица, 5",
+    "city": "Шадринск",
+    "regionId": "RU-KGN",
+    "coordinates": [
+      56.100658,
+      63.6884916
+    ],
+    "distanceKm": 3.9,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-200462273",
+    "name": "Роснефть АЗС №11",
+    "brand": "Роснефть",
+    "address": "г. Шадринск, Курганский тракт",
+    "city": "Шадринск",
+    "regionId": "RU-KGN",
+    "coordinates": [
+      56.0938903,
+      63.6931838
+    ],
+    "distanceKm": 3.9,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-200388773",
+    "name": "Роснефть АЗС №16",
+    "brand": "Роснефть",
+    "address": "г. Шадринск, Курганский тракт",
+    "city": "Шадринск",
+    "regionId": "RU-KGN",
+    "coordinates": [
+      56.0940961,
+      63.6998749
+    ],
+    "distanceKm": 4.3,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-200434965",
+    "name": "Роснефть АЗС №17",
+    "brand": "Роснефть",
+    "address": "г. Шадринск, Курганский тракт",
+    "city": "Шадринск",
+    "regionId": "RU-KGN",
+    "coordinates": [
+      56.0950437,
+      63.7137333
+    ],
+    "distanceKm": 5.2,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-200534059",
+    "name": "Роснефть АЗС №5",
+    "brand": "Роснефть",
+    "address": "г. Шумиха, улица Гоголя, 160",
+    "city": "Шумиха",
+    "regionId": "RU-KGN",
+    "coordinates": [
+      55.242642,
+      63.2791811
+    ],
+    "distanceKm": 1.1,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-199998002",
+    "name": "Башнефть АЗС №1",
+    "brand": "Башнефть",
+    "address": "г. Шумиха, улица Гоголя",
+    "city": "Шумиха",
+    "regionId": "RU-KGN",
+    "coordinates": [
+      55.2433581,
+      63.2756656
+    ],
+    "distanceKm": 1.2,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-200013753",
+    "name": "Роснефть АЗС №4",
+    "brand": "Роснефть",
+    "address": "г. Шумиха, улица Гоголя, 164",
+    "city": "Шумиха",
+    "regionId": "RU-KGN",
+    "coordinates": [
+      55.2439255,
+      63.2752317
+    ],
+    "distanceKm": 1.3,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-200540660",
+    "name": "Роснефть АЗС №2",
+    "brand": "Роснефть",
+    "address": "г. Шумиха, 37А-0003",
+    "city": "Шумиха",
+    "regionId": "RU-KGN",
+    "coordinates": [
+      55.2534894,
+      63.2563322
+    ],
+    "distanceKm": 2.8,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-209012386",
+    "name": "Роснефть АЗС №6",
+    "brand": "Роснефть",
+    "address": "г. Шумиха, «Иртыш»",
+    "city": "Шумиха",
+    "regionId": "RU-KGN",
+    "coordinates": [
+      55.2553878,
+      63.261177
+    ],
+    "distanceKm": 2.8,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-200617805",
+    "name": "Роснефть АЗС №3",
+    "brand": "Роснефть",
+    "address": "г. Шумиха, «Иртыш»",
+    "city": "Шумиха",
+    "regionId": "RU-KGN",
+    "coordinates": [
+      55.2528618,
+      63.2451922
+    ],
+    "distanceKm": 3.2,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-216465228",
+    "name": "Роснефть АЗС №2",
+    "brand": "Роснефть",
+    "address": "г. Куртамыш, 37А-0011",
+    "city": "Куртамыш",
+    "regionId": "RU-KGN",
+    "coordinates": [
+      54.9242905,
+      64.4513758
+    ],
+    "distanceKm": 2.9,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-216651939",
+    "name": "Роснефть АЗС №1",
+    "brand": "Роснефть",
+    "address": "г. Куртамыш, 37А-0005",
+    "city": "Куртамыш",
+    "regionId": "RU-KGN",
+    "coordinates": [
+      54.908073,
+      64.3875017
+    ],
+    "distanceKm": 3.1,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-200716334",
+    "name": "Роснефть АЗС №2",
+    "brand": "Роснефть",
+    "address": "г. Катайск, 37Н-0720",
+    "city": "Катайск",
+    "regionId": "RU-KGN",
+    "coordinates": [
+      56.3134157,
+      62.559261
+    ],
+    "distanceKm": 1.6,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-200642070",
+    "name": "Роснефть АЗС №1",
+    "brand": "Роснефть",
+    "address": "г. Катайск, улица Шумилова, 51",
+    "city": "Катайск",
+    "regionId": "RU-KGN",
+    "coordinates": [
+      56.2848749,
+      62.5990087
+    ],
+    "distanceKm": 2.6,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-200853989",
+    "name": "Роснефть АЗС №4",
+    "brand": "Роснефть",
+    "address": "г. Катайск, Р-354",
+    "city": "Катайск",
+    "regionId": "RU-KGN",
+    "coordinates": [
+      56.3095835,
+      62.6094025
+    ],
+    "distanceKm": 2.8,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-200726440",
+    "name": "Роснефть АЗС №3",
+    "brand": "Роснефть",
+    "address": "г. Катайск, 37Н-0722",
+    "city": "Катайск",
+    "regionId": "RU-KGN",
+    "coordinates": [
+      56.3116453,
+      62.6151475
+    ],
+    "distanceKm": 3.3,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-200853077",
+    "name": "Роснефть АЗС №4",
+    "brand": "Роснефть",
+    "address": "г. Далматово, улица Устинова",
+    "city": "Далматово",
+    "regionId": "RU-KGN",
+    "coordinates": [
+      56.2649343,
+      62.938373
+    ],
+    "distanceKm": 1.4,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-199414442",
+    "name": "Роснефть АЗС №5",
+    "brand": "Роснефть",
+    "address": "г. Далматово, улица Гагарина, 90",
+    "city": "Далматово",
+    "regionId": "RU-KGN",
+    "coordinates": [
+      56.2723059,
+      62.9469515
+    ],
+    "distanceKm": 2,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-199414475",
+    "name": "Роснефть АЗС №2",
+    "brand": "Роснефть",
+    "address": "г. Далматово, Р-354",
+    "city": "Далматово",
+    "regionId": "RU-KGN",
+    "coordinates": [
+      56.275523,
+      62.9595345
+    ],
+    "distanceKm": 2.8,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-201297480",
+    "name": "Роснефть АЗС №1",
+    "brand": "Роснефть",
+    "address": "г. Далматово, Р-354",
+    "city": "Далматово",
+    "regionId": "RU-KGN",
+    "coordinates": [
+      56.2894031,
+      62.8839273
+    ],
+    "distanceKm": 3.2,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-199204421",
+    "name": "Роснефть АЗС №3",
+    "brand": "Роснефть",
+    "address": "г. Далматово, Далматово — Уксянское",
+    "city": "Далматово",
+    "regionId": "RU-KGN",
+    "coordinates": [
+      56.2288515,
+      62.9211329
+    ],
+    "distanceKm": 4.2,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-199213262",
+    "name": "Роснефть АЗС №6",
+    "brand": "Роснефть",
+    "address": "г. Далматово, Р-354",
+    "city": "Далматово",
+    "regionId": "RU-KGN",
+    "coordinates": [
+      56.2612441,
+      63.0033788
+    ],
+    "distanceKm": 5.4,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-214654346",
+    "name": "Роснефть АЗС №4",
+    "brand": "Роснефть",
+    "address": "г. Петухово, улица Ленина",
+    "city": "Петухово",
+    "regionId": "RU-KGN",
+    "coordinates": [
+      55.0710472,
+      67.8965444
+    ],
+    "distanceKm": 1,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-214657240",
+    "name": "Роснефть АЗС №2",
+    "brand": "Роснефть",
+    "address": "г. Петухово, Красная улица",
+    "city": "Петухово",
+    "regionId": "RU-KGN",
+    "coordinates": [
+      55.0678689,
+      67.9017152
+    ],
+    "distanceKm": 1.2,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-381840426",
+    "name": "Роснефть АЗС №1",
+    "brand": "Роснефть",
+    "address": "г. Петухово, Красная улица",
+    "city": "Петухово",
+    "regionId": "RU-KGN",
+    "coordinates": [
+      55.0631918,
+      67.9164651
+    ],
+    "distanceKm": 2.1,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-217264179",
+    "name": "Роснефть АЗС №5",
+    "brand": "Роснефть",
+    "address": "г. Петухово, 37Н-1410",
+    "city": "Петухово",
+    "regionId": "RU-KGN",
+    "coordinates": [
+      55.0831569,
+      67.9192997
+    ],
+    "distanceKm": 2.9,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-214655878",
+    "name": "Роснефть АЗС №6",
+    "brand": "Роснефть",
+    "address": "г. Петухово, «Иртыш»",
+    "city": "Петухово",
+    "regionId": "RU-KGN",
+    "coordinates": [
+      55.0931312,
+      67.924297
+    ],
+    "distanceKm": 3.9,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-214663663",
+    "name": "Роснефть АЗС №3",
+    "brand": "Роснефть",
+    "address": "г. Петухово, «Иртыш»",
+    "city": "Петухово",
+    "regionId": "RU-KGN",
+    "coordinates": [
+      55.0999623,
+      67.8590428
+    ],
+    "distanceKm": 4,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-200491227",
+    "name": "Роснефть АЗС №1",
+    "brand": "Роснефть",
+    "address": "г. Щучье, «Иртыш»",
+    "city": "Щучье",
+    "regionId": "RU-KGN",
+    "coordinates": [
+      55.2345794,
+      62.7678566
+    ],
+    "distanceKm": 2,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-200417483",
+    "name": "Роснефть АЗС №2",
+    "brand": "Роснефть",
+    "address": "г. Щучье, 37А-0012",
+    "city": "Щучье",
+    "regionId": "RU-KGN",
+    "coordinates": [
+      55.2344833,
+      62.7664108
+    ],
+    "distanceKm": 2,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-200660805",
+    "name": "Роснефть АЗС №4",
+    "brand": "Роснефть",
+    "address": "г. Щучье, «Иртыш»",
+    "city": "Щучье",
+    "regionId": "RU-KGN",
+    "coordinates": [
+      55.2340965,
+      62.7805688
+    ],
+    "distanceKm": 2.1,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-198315376",
+    "name": "Роснефть АЗС №5",
+    "brand": "Роснефть",
+    "address": "г. Щучье, 37Н-2306",
+    "city": "Щучье",
+    "regionId": "RU-KGN",
+    "coordinates": [
+      55.236105,
+      62.7880376
+    ],
+    "distanceKm": 2.6,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-200406652",
+    "name": "Башнефть АЗС №6",
+    "brand": "Башнефть",
+    "address": "г. Щучье, Пролетарская улица",
+    "city": "Щучье",
+    "regionId": "RU-KGN",
+    "coordinates": [
+      55.1949097,
+      62.7355086
+    ],
+    "distanceKm": 3.1,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-200670713",
+    "name": "Роснефть АЗС №3",
+    "brand": "Роснефть",
+    "address": "г. Щучье, 37А-0012",
+    "city": "Щучье",
+    "regionId": "RU-KGN",
+    "coordinates": [
+      55.1908641,
+      62.7335425
+    ],
+    "distanceKm": 3.6,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-216170726",
+    "name": "Роснефть АЗС №1",
+    "brand": "Роснефть",
+    "address": "г. Макушино, улица Гоголя, 22",
+    "city": "Макушино",
+    "regionId": "RU-KGN",
+    "coordinates": [
+      55.2225207,
+      67.2604564
+    ],
+    "distanceKm": 2.6,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-216474044",
+    "name": "Роснефть АЗС №2",
+    "brand": "Роснефть",
+    "address": "г. Макушино, Сибирская улица",
+    "city": "Макушино",
+    "regionId": "RU-KGN",
+    "coordinates": [
+      55.2263925,
+      67.2602232
+    ],
+    "distanceKm": 3,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-216219746",
+    "name": "Роснефть АЗС №3",
+    "brand": "Роснефть",
+    "address": "г. Макушино, 37Н-1101",
+    "city": "Макушино",
+    "regionId": "RU-KGN",
+    "coordinates": [
+      55.2380423,
+      67.2588303
+    ],
+    "distanceKm": 4.3,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-216639692",
+    "name": "Роснефть АЗС №4",
+    "brand": "Роснефть",
+    "address": "г. Макушино, «Иртыш», 200 м",
+    "city": "Макушино",
+    "regionId": "RU-KGN",
+    "coordinates": [
+      55.2465809,
+      67.2675481
+    ],
+    "distanceKm": 5.3,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  }
+]

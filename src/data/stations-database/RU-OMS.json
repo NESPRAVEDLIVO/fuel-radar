@@ -1,0 +1,1122 @@
+[
+  {
+    "id": "nom-215999006",
+    "name": "Газпромнефть АЗС №49",
+    "brand": "Газпромнефть",
+    "address": "г. Омск, улица Маршала Жукова, 154/1",
+    "city": "Омск",
+    "regionId": "RU-OMS",
+    "coordinates": [
+      54.964279,
+      73.3931016
+    ],
+    "distanceKm": 0.7,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-215385682",
+    "name": "Газпромнефть АЗС №9",
+    "brand": "Газпромнефть",
+    "address": "г. Омск, улица Панфилова, 3/1",
+    "city": "Омск",
+    "regionId": "RU-OMS",
+    "coordinates": [
+      54.9606829,
+      73.3990425
+    ],
+    "distanceKm": 1.2,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-220115202",
+    "name": "Газпромнефть АЗС №21",
+    "brand": "Газпромнефть",
+    "address": "г. Омск, улица 60 лет Победы",
+    "city": "Омск",
+    "regionId": "RU-OMS",
+    "coordinates": [
+      54.9630099,
+      73.3476385
+    ],
+    "distanceKm": 2.3,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-215414821",
+    "name": "Топлайн АЗС №32",
+    "brand": "Топлайн",
+    "address": "г. Омск, Хабаровская улица",
+    "city": "Омск",
+    "regionId": "RU-OMS",
+    "coordinates": [
+      54.9487334,
+      73.4050862
+    ],
+    "distanceKm": 2.4,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-215649566",
+    "name": "Газпромнефть АЗС №12",
+    "brand": "Газпромнефть",
+    "address": "г. Омск, Хабаровская улица",
+    "city": "Омск",
+    "regionId": "RU-OMS",
+    "coordinates": [
+      54.9441628,
+      73.4114364
+    ],
+    "distanceKm": 3.1,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-215705409",
+    "name": "Топлайн АЗС №27",
+    "brand": "Топлайн",
+    "address": "г. Омск, 1-я Индустриальная улица, 4Б",
+    "city": "Омск",
+    "regionId": "RU-OMS",
+    "coordinates": [
+      54.9644058,
+      73.4373431
+    ],
+    "distanceKm": 3.5,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-215769775",
+    "name": "Топлайн АЗС №5",
+    "brand": "Топлайн",
+    "address": "г. Омск, улица Герцена, 60/2",
+    "city": "Омск",
+    "regionId": "RU-OMS",
+    "coordinates": [
+      55.0046206,
+      73.3746817
+    ],
+    "distanceKm": 4.3,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-215771992",
+    "name": "Топлайн АЗС №25",
+    "brand": "Топлайн",
+    "address": "г. Омск, Омская улица",
+    "city": "Омск",
+    "regionId": "RU-OMS",
+    "coordinates": [
+      54.9922265,
+      73.4347618
+    ],
+    "distanceKm": 4.3,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-215796555",
+    "name": "Газпромнефть АЗС №20",
+    "brand": "Газпромнефть",
+    "address": "г. Омск, 7-я Красноармейская улица, 1/2",
+    "city": "Омск",
+    "regionId": "RU-OMS",
+    "coordinates": [
+      54.9284636,
+      73.3571713
+    ],
+    "distanceKm": 4.6,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-215796722",
+    "name": "Топлайн АЗС №14",
+    "brand": "Топлайн",
+    "address": "г. Омск, 7-я Красноармейская улица",
+    "city": "Омск",
+    "regionId": "RU-OMS",
+    "coordinates": [
+      54.9274061,
+      73.3559519
+    ],
+    "distanceKm": 4.7,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-218575606",
+    "name": "Газпромнефть АЗС №42",
+    "brand": "Газпромнефть",
+    "address": "г. Омск, улица Крупской, 19/5",
+    "city": "Омск",
+    "regionId": "RU-OMS",
+    "coordinates": [
+      54.9890183,
+      73.3204213
+    ],
+    "distanceKm": 4.7,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-215521285",
+    "name": "Газпромнефть АЗС №4",
+    "brand": "Газпромнефть",
+    "address": "г. Омск, улица Конева",
+    "city": "Омск",
+    "regionId": "RU-OMS",
+    "coordinates": [
+      54.9738439,
+      73.3094741
+    ],
+    "distanceKm": 4.8,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-215485906",
+    "name": "Газпромнефть АЗС №23",
+    "brand": "Газпромнефть",
+    "address": "г. Омск, 8-я Восточная улица, 21А",
+    "city": "Омск",
+    "regionId": "RU-OMS",
+    "coordinates": [
+      55.010014,
+      73.4072925
+    ],
+    "distanceKm": 5.1,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-215420227",
+    "name": "Газпромнефть АЗС №1",
+    "brand": "Газпромнефть",
+    "address": "г. Омск, улица Конева (дублёр)",
+    "city": "Омск",
+    "regionId": "RU-OMS",
+    "coordinates": [
+      54.9715872,
+      73.3016021
+    ],
+    "distanceKm": 5.2,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-215618188",
+    "name": "Газпромнефть АЗС №2",
+    "brand": "Газпромнефть",
+    "address": "г. Омск, Пролетарская улица",
+    "city": "Омск",
+    "regionId": "RU-OMS",
+    "coordinates": [
+      54.9223987,
+      73.3519559
+    ],
+    "distanceKm": 5.3,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-215403434",
+    "name": "Газпромнефть АЗС №13",
+    "brand": "Газпромнефть",
+    "address": "г. Омск, Новосортировочная улица",
+    "city": "Омск",
+    "regionId": "RU-OMS",
+    "coordinates": [
+      54.9181295,
+      73.3952866
+    ],
+    "distanceKm": 5.5,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-215590240",
+    "name": "Лукойл АЗС №18",
+    "brand": "Лукойл",
+    "address": "г. Омск, Семиреченская улица, 18А",
+    "city": "Омск",
+    "regionId": "RU-OMS",
+    "coordinates": [
+      54.9319815,
+      73.3228858
+    ],
+    "distanceKm": 5.5,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-215488420",
+    "name": "Газпромнефть АЗС №8",
+    "brand": "Газпромнефть",
+    "address": "г. Омск, 4-я улица Челюскинцев, 6В",
+    "city": "Омск",
+    "regionId": "RU-OMS",
+    "coordinates": [
+      55.0120989,
+      73.4202822
+    ],
+    "distanceKm": 5.6,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-215439891",
+    "name": "ЕКА АЗС №33",
+    "brand": "ЕКА",
+    "address": "г. Омск, улица 22 Декабря, 85",
+    "city": "Омск",
+    "regionId": "RU-OMS",
+    "coordinates": [
+      54.9465589,
+      73.2957861
+    ],
+    "distanceKm": 6,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-215396827",
+    "name": "Октан АЗС №39",
+    "brand": "Октан",
+    "address": "г. Омск, Космический проспект, 107",
+    "city": "Омск",
+    "regionId": "RU-OMS",
+    "coordinates": [
+      54.9843735,
+      73.4785012
+    ],
+    "distanceKm": 6.4,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-218529426",
+    "name": "Газпромнефть АЗС №40",
+    "brand": "Газпромнефть",
+    "address": "г. Омск, улица 10 лет Октября, 213",
+    "city": "Омск",
+    "regionId": "RU-OMS",
+    "coordinates": [
+      54.9920589,
+      73.475384
+    ],
+    "distanceKm": 6.5,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-215428487",
+    "name": "Газпромнефть АЗС №48",
+    "brand": "Газпромнефть",
+    "address": "г. Омск, улица Воровского",
+    "city": "Омск",
+    "regionId": "RU-OMS",
+    "coordinates": [
+      54.9100859,
+      73.3565451
+    ],
+    "distanceKm": 6.5,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-215385459",
+    "name": "Газпромнефть АЗС №38",
+    "brand": "Газпромнефть",
+    "address": "г. Омск, Космический проспект, 109/3",
+    "city": "Омск",
+    "regionId": "RU-OMS",
+    "coordinates": [
+      54.9878368,
+      73.4805471
+    ],
+    "distanceKm": 6.6,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-215407494",
+    "name": "Газпромнефть АЗС №50",
+    "brand": "Газпромнефть",
+    "address": "г. Омск, Космический проспект, 109 к2",
+    "city": "Омск",
+    "regionId": "RU-OMS",
+    "coordinates": [
+      54.9866572,
+      73.4818626
+    ],
+    "distanceKm": 6.7,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-215778370",
+    "name": "Газпромнефть АЗС №15",
+    "brand": "Газпромнефть",
+    "address": "г. Омск, улица 22-го Партсъезда, 104А",
+    "city": "Омск",
+    "regionId": "RU-OMS",
+    "coordinates": [
+      55.0188984,
+      73.4418858
+    ],
+    "distanceKm": 6.9,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-215435221",
+    "name": "Лукойл АЗС №46",
+    "brand": "Лукойл",
+    "address": "г. Омск, улица Перелёта, 5Б",
+    "city": "Омск",
+    "regionId": "RU-OMS",
+    "coordinates": [
+      54.9906403,
+      73.2835802
+    ],
+    "distanceKm": 6.9,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-215422823",
+    "name": "Газпромнефть АЗС №24",
+    "brand": "Газпромнефть",
+    "address": "г. Омск, Машиностроительная улица",
+    "city": "Омск",
+    "regionId": "RU-OMS",
+    "coordinates": [
+      54.9092509,
+      73.4424848
+    ],
+    "distanceKm": 7.4,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-215334431",
+    "name": "Газпромнефть АЗС №41",
+    "brand": "Газпромнефть",
+    "address": "г. Омск, Сыропятский тракт, 223",
+    "city": "Омск",
+    "regionId": "RU-OMS",
+    "coordinates": [
+      54.9947435,
+      73.4883355
+    ],
+    "distanceKm": 7.4,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-215946696",
+    "name": "Газпромнефть АЗС №3",
+    "brand": "Газпромнефть",
+    "address": "г. Омск, Машиностроительная улица",
+    "city": "Омск",
+    "regionId": "RU-OMS",
+    "coordinates": [
+      54.9067696,
+      73.4412831
+    ],
+    "distanceKm": 7.6,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-215525668",
+    "name": "Газпромнефть АЗС №26",
+    "brand": "Газпромнефть",
+    "address": "г. Омск, Барабинская улица",
+    "city": "Омск",
+    "regionId": "RU-OMS",
+    "coordinates": [
+      54.9384242,
+      73.4924373
+    ],
+    "distanceKm": 7.6,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-225508854",
+    "name": "Топлайн АЗС №37",
+    "brand": "Топлайн",
+    "address": "г. Омск, улица Лукашевича",
+    "city": "Омск",
+    "regionId": "RU-OMS",
+    "coordinates": [
+      54.9895171,
+      73.2672584
+    ],
+    "distanceKm": 7.8,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-215888116",
+    "name": "Лукойл АЗС №47",
+    "brand": "Лукойл",
+    "address": "г. Омск, улица Воровского, 117",
+    "city": "Омск",
+    "regionId": "RU-OMS",
+    "coordinates": [
+      54.8953487,
+      73.35108
+    ],
+    "distanceKm": 8.2,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-215904115",
+    "name": "Газпромнефть АЗС №22",
+    "brand": "Газпромнефть",
+    "address": "г. Омск, улица Завертяева",
+    "city": "Омск",
+    "regionId": "RU-OMS",
+    "coordinates": [
+      55.0336525,
+      73.4393569
+    ],
+    "distanceKm": 8.3,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-215405640",
+    "name": "Топлайн АЗС №17",
+    "brand": "Топлайн",
+    "address": "г. Омск, Мельничная улица, 128/1",
+    "city": "Омск",
+    "regionId": "RU-OMS",
+    "coordinates": [
+      54.9044808,
+      73.3079825
+    ],
+    "distanceKm": 8.4,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-424014667",
+    "name": "Газпромнефть АЗС №11",
+    "brand": "Газпромнефть",
+    "address": "г. Омск, Мельничная улица",
+    "city": "Омск",
+    "regionId": "RU-OMS",
+    "coordinates": [
+      54.9020602,
+      73.307206
+    ],
+    "distanceKm": 8.7,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-215378051",
+    "name": "Газпромнефть АЗС №16",
+    "brand": "Газпромнефть",
+    "address": "г. Омск, 107-й Военный городок",
+    "city": "Омск",
+    "regionId": "RU-OMS",
+    "coordinates": [
+      54.998654,
+      73.5102838
+    ],
+    "distanceKm": 8.8,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-215631363",
+    "name": "Газпромнефть АЗС №19",
+    "brand": "Газпромнефть",
+    "address": "г. Омск, Центральная улица",
+    "city": "Омск",
+    "regionId": "RU-OMS",
+    "coordinates": [
+      54.8833969,
+      73.3728548
+    ],
+    "distanceKm": 9.3,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-215612579",
+    "name": "Газпромнефть АЗС №7",
+    "brand": "Газпромнефть",
+    "address": "г. Омск, Пушкинский тракт",
+    "city": "Омск",
+    "regionId": "RU-OMS",
+    "coordinates": [
+      55.058817,
+      73.4168516
+    ],
+    "distanceKm": 10.5,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-215594623",
+    "name": "Топлайн АЗС №44",
+    "brand": "Топлайн",
+    "address": "г. Омск, проспект Мира",
+    "city": "Омск",
+    "regionId": "RU-OMS",
+    "coordinates": [
+      55.0281832,
+      73.2516225
+    ],
+    "distanceKm": 10.8,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-215813585",
+    "name": "Газпромнефть АЗС №45",
+    "brand": "Газпромнефть",
+    "address": "г. Омск, 2-я Солнечная улица, 40/1",
+    "city": "Омск",
+    "regionId": "RU-OMS",
+    "coordinates": [
+      54.9989194,
+      73.2112546
+    ],
+    "distanceKm": 11.6,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-215452367",
+    "name": "Газпромнефть АЗС №35",
+    "brand": "Газпромнефть",
+    "address": "г. Омск, Красноярский тракт",
+    "city": "Омск",
+    "regionId": "RU-OMS",
+    "coordinates": [
+      55.0645662,
+      73.3143709
+    ],
+    "distanceKm": 11.7,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-215471376",
+    "name": "Топлайн АЗС №6",
+    "brand": "Топлайн",
+    "address": "г. Омск, Красноярский тракт, 89 к1",
+    "city": "Омск",
+    "regionId": "RU-OMS",
+    "coordinates": [
+      55.0659119,
+      73.3130212
+    ],
+    "distanceKm": 11.9,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-215488165",
+    "name": "Газпромнефть АЗС №31",
+    "brand": "Газпромнефть",
+    "address": "г. Омск, Заводская улица, 12",
+    "city": "Омск",
+    "regionId": "RU-OMS",
+    "coordinates": [
+      55.0497278,
+      73.2657449
+    ],
+    "distanceKm": 11.9,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-215479648",
+    "name": "Газпромнефть АЗС №10",
+    "brand": "Газпромнефть",
+    "address": "г. Омск, 52К-1",
+    "city": "Омск",
+    "regionId": "RU-OMS",
+    "coordinates": [
+      55.0721702,
+      73.4270252
+    ],
+    "distanceKm": 12.1,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-215775440",
+    "name": "Газпромнефть АЗС №29",
+    "brand": "Газпромнефть",
+    "address": "г. Омск, Комбинатская улица",
+    "city": "Омск",
+    "regionId": "RU-OMS",
+    "coordinates": [
+      55.0616819,
+      73.2879105
+    ],
+    "distanceKm": 12.2,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-215710016",
+    "name": "Газпромнефть АЗС №36",
+    "brand": "Газпромнефть",
+    "address": "г. Омск, проспект Мира",
+    "city": "Омск",
+    "regionId": "RU-OMS",
+    "coordinates": [
+      55.0343964,
+      73.2132991
+    ],
+    "distanceKm": 13.2,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-215472176",
+    "name": "Газпромнефть АЗС №43",
+    "brand": "Газпромнефть",
+    "address": "г. Омск, проспект Мира, 122",
+    "city": "Омск",
+    "regionId": "RU-OMS",
+    "coordinates": [
+      55.0374158,
+      73.2130191
+    ],
+    "distanceKm": 13.4,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-215989622",
+    "name": "Газпромнефть АЗС №28",
+    "brand": "Газпромнефть",
+    "address": "г. Омск, Доковская улица",
+    "city": "Омск",
+    "regionId": "RU-OMS",
+    "coordinates": [
+      55.0531454,
+      73.222244
+    ],
+    "distanceKm": 14.1,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-215465324",
+    "name": "Топлайн АЗС №34",
+    "brand": "Топлайн",
+    "address": "г. Омск, 2-я Солнечная улица, 75",
+    "city": "Омск",
+    "regionId": "RU-OMS",
+    "coordinates": [
+      55.0097212,
+      73.1735349
+    ],
+    "distanceKm": 14.2,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-217199212",
+    "name": "Газпромнефть АЗС №30",
+    "brand": "Газпромнефть",
+    "address": "г. Омск, Доковская улица, 29",
+    "city": "Омск",
+    "regionId": "RU-OMS",
+    "coordinates": [
+      55.0583027,
+      73.2034871
+    ],
+    "distanceKm": 15.3,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-216521850",
+    "name": "Газпромнефть АЗС №1",
+    "brand": "Газпромнефть",
+    "address": "г. Тара, Транспортная улица",
+    "city": "Тара",
+    "regionId": "RU-OMS",
+    "coordinates": [
+      56.902649,
+      74.3350752
+    ],
+    "distanceKm": 2.2,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-215944567",
+    "name": "Топлайн АЗС №5",
+    "brand": "Топлайн",
+    "address": "г. Тара, улица Радищева, 4А",
+    "city": "Тара",
+    "regionId": "RU-OMS",
+    "coordinates": [
+      56.8804917,
+      74.3939486
+    ],
+    "distanceKm": 2.8,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-219376535",
+    "name": "Газпромнефть АЗС №3",
+    "brand": "Газпромнефть",
+    "address": "г. Тара, улица Радищева",
+    "city": "Тара",
+    "regionId": "RU-OMS",
+    "coordinates": [
+      56.8790378,
+      74.4056422
+    ],
+    "distanceKm": 3.3,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-216604261",
+    "name": "Газпромнефть АЗС №2",
+    "brand": "Газпромнефть",
+    "address": "г. Тара, улица Радищева, 18В",
+    "city": "Тара",
+    "regionId": "RU-OMS",
+    "coordinates": [
+      56.8778558,
+      74.4084036
+    ],
+    "distanceKm": 3.6,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-214239943",
+    "name": "Газпромнефть АЗС №4",
+    "brand": "Газпромнефть",
+    "address": "г. Тара, Пригородная улица, 1В",
+    "city": "Тара",
+    "regionId": "RU-OMS",
+    "coordinates": [
+      56.8704262,
+      74.4363149
+    ],
+    "distanceKm": 5.3,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-215835776",
+    "name": "Газпромнефть АЗС №2",
+    "brand": "Газпромнефть",
+    "address": "г. Калачинск, Вокзальная улица, 35",
+    "city": "Калачинск",
+    "regionId": "RU-OMS",
+    "coordinates": [
+      55.0453151,
+      74.5831545
+    ],
+    "distanceKm": 0.5,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-215340609",
+    "name": "Газпромнефть АЗС №3",
+    "brand": "Газпромнефть",
+    "address": "г. Калачинск, улица 30 лет Победы",
+    "city": "Калачинск",
+    "regionId": "RU-OMS",
+    "coordinates": [
+      55.0433049,
+      74.5673639
+    ],
+    "distanceKm": 1.3,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-215364479",
+    "name": "Газпромнефть АЗС №4",
+    "brand": "Газпромнефть",
+    "address": "г. Калачинск, улица 30 лет Победы, 132",
+    "city": "Калачинск",
+    "regionId": "RU-OMS",
+    "coordinates": [
+      55.0427012,
+      74.5482101
+    ],
+    "distanceKm": 2.4,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-215745735",
+    "name": "Газпромнефть АЗС №5",
+    "brand": "Газпромнефть",
+    "address": "г. Калачинск, «Иртыш»",
+    "city": "Калачинск",
+    "regionId": "RU-OMS",
+    "coordinates": [
+      55.00269,
+      74.6024744
+    ],
+    "distanceKm": 5.4,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-215850580",
+    "name": "Газпромнефть АЗС №5",
+    "brand": "Газпромнефть",
+    "address": "г. Исилькуль, Коммунистическая улица, 95",
+    "city": "Исилькуль",
+    "regionId": "RU-OMS",
+    "coordinates": [
+      54.929404,
+      71.2677504
+    ],
+    "distanceKm": 2.3,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-216030799",
+    "name": "Газпромнефть АЗС №6",
+    "brand": "Газпромнефть",
+    "address": "г. Исилькуль, 4-я Северная улица",
+    "city": "Исилькуль",
+    "regionId": "RU-OMS",
+    "coordinates": [
+      54.9288035,
+      71.2693428
+    ],
+    "distanceKm": 2.3,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-215593359",
+    "name": "Газпромнефть АЗС №7",
+    "brand": "Газпромнефть",
+    "address": "г. Исилькуль, улица Деповская",
+    "city": "Исилькуль",
+    "regionId": "RU-OMS",
+    "coordinates": [
+      54.9047218,
+      71.2990577
+    ],
+    "distanceKm": 2.5,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-215948417",
+    "name": "Газпромнефть АЗС №1",
+    "brand": "Газпромнефть",
+    "address": "г. Исилькуль, 52К-18",
+    "city": "Исилькуль",
+    "regionId": "RU-OMS",
+    "coordinates": [
+      54.9017132,
+      71.299311
+    ],
+    "distanceKm": 2.6,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-216108071",
+    "name": "Газпромнефть АЗС №3",
+    "brand": "Газпромнефть",
+    "address": "г. Исилькуль, «Иртыш»",
+    "city": "Исилькуль",
+    "regionId": "RU-OMS",
+    "coordinates": [
+      54.9555337,
+      71.2869177
+    ],
+    "distanceKm": 5.5,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-215453966",
+    "name": "Газпромнефть АЗС №1",
+    "brand": "Газпромнефть",
+    "address": "г. Называевск, 52К-10",
+    "city": "Называевск",
+    "regionId": "RU-OMS",
+    "coordinates": [
+      55.5777769,
+      71.3370931
+    ],
+    "distanceKm": 1.5,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-214511153",
+    "name": "Газпромнефть АЗС №5",
+    "brand": "Газпромнефть",
+    "address": "г. Тюкалинск, Р-402, 53",
+    "city": "Тюкалинск",
+    "regionId": "RU-OMS",
+    "coordinates": [
+      55.8642616,
+      72.2124329
+    ],
+    "distanceKm": 0.8,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-214624806",
+    "name": "Газпромнефть АЗС №3",
+    "brand": "Газпромнефть",
+    "address": "г. Тюкалинск, улица Кирова",
+    "city": "Тюкалинск",
+    "regionId": "RU-OMS",
+    "coordinates": [
+      55.8765795,
+      72.2112769
+    ],
+    "distanceKm": 1.3,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-224562274",
+    "name": "Газпромнефть АЗС №4",
+    "brand": "Газпромнефть",
+    "address": "г. Тюкалинск, 52Н-557",
+    "city": "Тюкалинск",
+    "regionId": "RU-OMS",
+    "coordinates": [
+      55.8786248,
+      72.2143886
+    ],
+    "distanceKm": 1.6,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-214517471",
+    "name": "Топлайн АЗС №2",
+    "brand": "Топлайн",
+    "address": "г. Тюкалинск, 2-я Магистральная улица, 9",
+    "city": "Тюкалинск",
+    "regionId": "RU-OMS",
+    "coordinates": [
+      55.8798951,
+      72.2150587
+    ],
+    "distanceKm": 1.7,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-427271291",
+    "name": "Газпромнефть АЗС №1",
+    "brand": "Газпромнефть",
+    "address": "г. Тюкалинск, Р-402",
+    "city": "Тюкалинск",
+    "regionId": "RU-OMS",
+    "coordinates": [
+      55.8942242,
+      72.1922027
+    ],
+    "distanceKm": 3.1,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  }
+]

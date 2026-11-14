@@ -1,0 +1,1474 @@
+[
+  {
+    "id": "nom-196371793",
+    "name": "Teboil АЗС №5",
+    "brand": "Teboil",
+    "address": "г. Липецк, площадь Петра Великого, 3",
+    "city": "Липецк",
+    "regionId": "RU-LIP",
+    "coordinates": [
+      52.6001979,
+      39.6071251
+    ],
+    "distanceKm": 1.9,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-196537982",
+    "name": "Лукойл АЗС №26",
+    "brand": "Лукойл",
+    "address": "г. Липецк, улица Валентины Терешковой, 41",
+    "city": "Липецк",
+    "regionId": "RU-LIP",
+    "coordinates": [
+      52.6101021,
+      39.5738931
+    ],
+    "distanceKm": 1.9,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-196048095",
+    "name": "Роснефть АЗС №32",
+    "brand": "Роснефть",
+    "address": "г. Липецк, улица Неделина, 1",
+    "city": "Липецк",
+    "regionId": "RU-LIP",
+    "coordinates": [
+      52.595636,
+      39.593524
+    ],
+    "distanceKm": 2.4,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-196276465",
+    "name": "Teboil АЗС №2",
+    "brand": "Teboil",
+    "address": "г. Липецк, Студёновская улица",
+    "city": "Липецк",
+    "regionId": "RU-LIP",
+    "coordinates": [
+      52.6249723,
+      39.6407257
+    ],
+    "distanceKm": 2.9,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-196173924",
+    "name": "Teboil АЗС №3",
+    "brand": "Teboil",
+    "address": "г. Липецк, улица Циолковского, 33А",
+    "city": "Липецк",
+    "regionId": "RU-LIP",
+    "coordinates": [
+      52.6108319,
+      39.5567182
+    ],
+    "distanceKm": 3,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-196021643",
+    "name": "Роснефть АЗС №19",
+    "brand": "Роснефть",
+    "address": "г. Липецк, улица Гагарина",
+    "city": "Липецк",
+    "regionId": "RU-LIP",
+    "coordinates": [
+      52.6227562,
+      39.5570001
+    ],
+    "distanceKm": 3,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-196026714",
+    "name": "Роснефть АЗС №22",
+    "brand": "Роснефть",
+    "address": "г. Липецк, Студёновская улица",
+    "city": "Липецк",
+    "regionId": "RU-LIP",
+    "coordinates": [
+      52.6255197,
+      39.6415626
+    ],
+    "distanceKm": 3,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-196031363",
+    "name": "Роснефть АЗС №34",
+    "brand": "Роснефть",
+    "address": "г. Липецк, улица Ковалёва",
+    "city": "Липецк",
+    "regionId": "RU-LIP",
+    "coordinates": [
+      52.6466113,
+      39.6308389
+    ],
+    "distanceKm": 3.9,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-196489350",
+    "name": "Роснефть АЗС №25",
+    "brand": "Роснефть",
+    "address": "г. Липецк, Трубный проезд",
+    "city": "Липецк",
+    "regionId": "RU-LIP",
+    "coordinates": [
+      52.62435,
+      39.5424066
+    ],
+    "distanceKm": 4,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-196640020",
+    "name": "Роснефть АЗС №35",
+    "brand": "Роснефть",
+    "address": "г. Липецк, Лебедянское шоссе",
+    "city": "Липецк",
+    "regionId": "RU-LIP",
+    "coordinates": [
+      52.6289292,
+      39.5357666
+    ],
+    "distanceKm": 4.5,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-196033226",
+    "name": "Роснефть АЗС №23",
+    "brand": "Роснефть",
+    "address": "г. Липецк, 2-я Индустриальная улица, вл19",
+    "city": "Липецк",
+    "regionId": "RU-LIP",
+    "coordinates": [
+      52.5857776,
+      39.5556916
+    ],
+    "distanceKm": 4.6,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-196212467",
+    "name": "Газпром АЗС №24",
+    "brand": "Газпром",
+    "address": "г. Липецк, улица Металлургов, вл8",
+    "city": "Липецк",
+    "regionId": "RU-LIP",
+    "coordinates": [
+      52.5748981,
+      39.602483
+    ],
+    "distanceKm": 4.6,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-196033078",
+    "name": "Газпром АЗС №46",
+    "brand": "Газпром",
+    "address": "г. Липецк, улица Ковалёва, 109И",
+    "city": "Липецк",
+    "regionId": "RU-LIP",
+    "coordinates": [
+      52.6552068,
+      39.6293964
+    ],
+    "distanceKm": 4.7,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-196019146",
+    "name": "Роснефть АЗС №31",
+    "brand": "Роснефть",
+    "address": "г. Липецк, улица Вермишева",
+    "city": "Липецк",
+    "regionId": "RU-LIP",
+    "coordinates": [
+      52.6061797,
+      39.531431
+    ],
+    "distanceKm": 4.8,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-196016009",
+    "name": "Лукойл АЗС №37",
+    "brand": "Лукойл",
+    "address": "г. Липецк, улица Адмирала Макарова, с23",
+    "city": "Липецк",
+    "regionId": "RU-LIP",
+    "coordinates": [
+      52.5760831,
+      39.6249181
+    ],
+    "distanceKm": 4.8,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-196025930",
+    "name": "Лукойл АЗС №36",
+    "brand": "Лукойл",
+    "address": "г. Липецк, улица Пожарского",
+    "city": "Липецк",
+    "regionId": "RU-LIP",
+    "coordinates": [
+      52.6351152,
+      39.6654333
+    ],
+    "distanceKm": 4.9,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-196637584",
+    "name": "Роснефть АЗС №41",
+    "brand": "Роснефть",
+    "address": "г. Липецк, улица Ковалёва",
+    "city": "Липецк",
+    "regionId": "RU-LIP",
+    "coordinates": [
+      52.6572511,
+      39.6286998
+    ],
+    "distanceKm": 4.9,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-196338374",
+    "name": "Роснефть АЗС №21",
+    "brand": "Роснефть",
+    "address": "г. Липецк, улица Меркулова",
+    "city": "Липецк",
+    "regionId": "RU-LIP",
+    "coordinates": [
+      52.5898994,
+      39.5413379
+    ],
+    "distanceKm": 5,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-196796276",
+    "name": "Роснефть АЗС №39",
+    "brand": "Роснефть",
+    "address": "г. Липецк, Орёл — Ливны — Елец — Липецк — Тамбов",
+    "city": "Липецк",
+    "regionId": "RU-LIP",
+    "coordinates": [
+      52.6603734,
+      39.6346968
+    ],
+    "distanceKm": 5.4,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-196283470",
+    "name": "Роснефть АЗС №30",
+    "brand": "Роснефть",
+    "address": "г. Липецк, улица Металлургов, с20",
+    "city": "Липецк",
+    "regionId": "RU-LIP",
+    "coordinates": [
+      52.5671304,
+      39.5960475
+    ],
+    "distanceKm": 5.5,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-196585984",
+    "name": "Лукойл АЗС №8",
+    "brand": "Лукойл",
+    "address": "г. Липецк, Ферросплавная улица, 43",
+    "city": "Липецк",
+    "regionId": "RU-LIP",
+    "coordinates": [
+      52.5779074,
+      39.6545851
+    ],
+    "distanceKm": 5.7,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-196117416",
+    "name": "Газпром АЗС №13",
+    "brand": "Газпром",
+    "address": "г. Липецк, Ферросплавная улица, 38А",
+    "city": "Липецк",
+    "regionId": "RU-LIP",
+    "coordinates": [
+      52.5771838,
+      39.6546475
+    ],
+    "distanceKm": 5.7,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-196627229",
+    "name": "Роснефть АЗС №49",
+    "brand": "Роснефть",
+    "address": "г. Липецк, улица Металлургов, с22А",
+    "city": "Липецк",
+    "regionId": "RU-LIP",
+    "coordinates": [
+      52.565579,
+      39.5932173
+    ],
+    "distanceKm": 5.7,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-196038704",
+    "name": "Роснефть АЗС №12",
+    "brand": "Роснефть",
+    "address": "г. Липецк, Алмазная улица",
+    "city": "Липецк",
+    "regionId": "RU-LIP",
+    "coordinates": [
+      52.5764823,
+      39.6540152
+    ],
+    "distanceKm": 5.8,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-196040160",
+    "name": "Роснефть АЗС №11",
+    "brand": "Роснефть",
+    "address": "г. Липецк, Ферросплавная улица",
+    "city": "Липецк",
+    "regionId": "RU-LIP",
+    "coordinates": [
+      52.5735363,
+      39.6502137
+    ],
+    "distanceKm": 5.9,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-196488854",
+    "name": "Роснефть АЗС №18",
+    "brand": "Роснефть",
+    "address": "г. Липецк, проспект Победы",
+    "city": "Липецк",
+    "regionId": "RU-LIP",
+    "coordinates": [
+      52.5797874,
+      39.536431
+    ],
+    "distanceKm": 5.9,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-196629079",
+    "name": "Газпромнефть АЗС №45",
+    "brand": "Газпромнефть",
+    "address": "г. Липецк, Орёл — Ливны — Елец — Липецк — Тамбов",
+    "city": "Липецк",
+    "regionId": "RU-LIP",
+    "coordinates": [
+      52.6460764,
+      39.6731249
+    ],
+    "distanceKm": 5.9,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-196030335",
+    "name": "Роснефть АЗС №43",
+    "brand": "Роснефть",
+    "address": "г. Липецк, улица Металлургов",
+    "city": "Липецк",
+    "regionId": "RU-LIP",
+    "coordinates": [
+      52.5632566,
+      39.5891201
+    ],
+    "distanceKm": 6,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-196362405",
+    "name": "Роснефть АЗС №7",
+    "brand": "Роснефть",
+    "address": "г. Липецк, улица Катукова",
+    "city": "Липецк",
+    "regionId": "RU-LIP",
+    "coordinates": [
+      52.5790441,
+      39.5324905
+    ],
+    "distanceKm": 6.2,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-196262164",
+    "name": "Газпромнефть АЗС №17",
+    "brand": "Газпромнефть",
+    "address": "г. Липецк, улица Катукова",
+    "city": "Липецк",
+    "regionId": "RU-LIP",
+    "coordinates": [
+      52.5788154,
+      39.5326534
+    ],
+    "distanceKm": 6.2,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-196474900",
+    "name": "Роснефть АЗС №50",
+    "brand": "Роснефть",
+    "address": "г. Липецк, улица Зои Космодемьянской, 259",
+    "city": "Липецк",
+    "regionId": "RU-LIP",
+    "coordinates": [
+      52.5752537,
+      39.6666229
+    ],
+    "distanceKm": 6.4,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-204847798",
+    "name": "Teboil АЗС №4",
+    "brand": "Teboil",
+    "address": "г. Липецк, улица Зои Космодемьянской",
+    "city": "Липецк",
+    "regionId": "RU-LIP",
+    "coordinates": [
+      52.5746564,
+      39.6669037
+    ],
+    "distanceKm": 6.5,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-196024536",
+    "name": "Роснефть АЗС №27",
+    "brand": "Роснефть",
+    "address": "г. Липецк, Политехническая улица",
+    "city": "Липецк",
+    "regionId": "RU-LIP",
+    "coordinates": [
+      52.5986224,
+      39.5063809
+    ],
+    "distanceKm": 6.6,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-197344924",
+    "name": "Роснефть АЗС №40",
+    "brand": "Роснефть",
+    "address": "г. Липецк, улица Баумана",
+    "city": "Липецк",
+    "regionId": "RU-LIP",
+    "coordinates": [
+      52.6435938,
+      39.6874563
+    ],
+    "distanceKm": 6.6,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-196338437",
+    "name": "Роснефть АЗС №38",
+    "brand": "Роснефть",
+    "address": "г. Липецк, Орёл — Ливны — Елец — Липецк — Тамбов",
+    "city": "Липецк",
+    "regionId": "RU-LIP",
+    "coordinates": [
+      52.645447,
+      39.6869751
+    ],
+    "distanceKm": 6.7,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-196355383",
+    "name": "Teboil АЗС №1",
+    "brand": "Teboil",
+    "address": "г. Липецк, улица Катукова, 56",
+    "city": "Липецк",
+    "regionId": "RU-LIP",
+    "coordinates": [
+      52.5942211,
+      39.5068633
+    ],
+    "distanceKm": 6.8,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-196355279",
+    "name": "Лукойл АЗС №16",
+    "brand": "Лукойл",
+    "address": "г. Липецк, улица Катукова",
+    "city": "Липецк",
+    "regionId": "RU-LIP",
+    "coordinates": [
+      52.5944672,
+      39.5042596
+    ],
+    "distanceKm": 6.9,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-196004648",
+    "name": "Роснефть АЗС №48",
+    "brand": "Роснефть",
+    "address": "г. Липецк, Грязинское шоссе",
+    "city": "Липецк",
+    "regionId": "RU-LIP",
+    "coordinates": [
+      52.5723058,
+      39.6742185
+    ],
+    "distanceKm": 7,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-196830803",
+    "name": "Роснефть АЗС №42",
+    "brand": "Роснефть",
+    "address": "г. Липецк, Елецкое шоссе",
+    "city": "Липецк",
+    "regionId": "RU-LIP",
+    "coordinates": [
+      52.5980935,
+      39.494357
+    ],
+    "distanceKm": 7.4,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-196038792",
+    "name": "Лукойл АЗС №44",
+    "brand": "Лукойл",
+    "address": "г. Липецк, Краснозаводская улица",
+    "city": "Липецк",
+    "regionId": "RU-LIP",
+    "coordinates": [
+      52.5516405,
+      39.5630846
+    ],
+    "distanceKm": 7.6,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-196031049",
+    "name": "Роснефть АЗС №33",
+    "brand": "Роснефть",
+    "address": "г. Липецк, улица Баумана",
+    "city": "Липецк",
+    "regionId": "RU-LIP",
+    "coordinates": [
+      52.6556491,
+      39.6944307
+    ],
+    "distanceKm": 7.7,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-196354297",
+    "name": "Роснефть АЗС №10",
+    "brand": "Роснефть",
+    "address": "г. Липецк, Минская улица",
+    "city": "Липецк",
+    "regionId": "RU-LIP",
+    "coordinates": [
+      52.5722592,
+      39.5104545
+    ],
+    "distanceKm": 7.8,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-196031458",
+    "name": "Роснефть АЗС №6",
+    "brand": "Роснефть",
+    "address": "г. Липецк, Воронежское шоссе",
+    "city": "Липецк",
+    "regionId": "RU-LIP",
+    "coordinates": [
+      52.570026,
+      39.5126354
+    ],
+    "distanceKm": 7.9,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-196006927",
+    "name": "Роснефть АЗС №14",
+    "brand": "Роснефть",
+    "address": "г. Липецк, Орёл — Ливны — Елец — Липецк — Тамбов",
+    "city": "Липецк",
+    "regionId": "RU-LIP",
+    "coordinates": [
+      52.6122921,
+      39.4830977
+    ],
+    "distanceKm": 7.9,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-196038589",
+    "name": "Роснефть АЗС №29",
+    "brand": "Роснефть",
+    "address": "г. Липецк, улица 3-е Сентября, 6Б",
+    "city": "Липецк",
+    "regionId": "RU-LIP",
+    "coordinates": [
+      52.5431299,
+      39.5931109
+    ],
+    "distanceKm": 8.2,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-196002330",
+    "name": "Роснефть АЗС №28",
+    "brand": "Роснефть",
+    "address": "г. Липецк, Волгоградская улица, 17А",
+    "city": "Липецк",
+    "regionId": "RU-LIP",
+    "coordinates": [
+      52.540327,
+      39.5925971
+    ],
+    "distanceKm": 8.5,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-195994823",
+    "name": "Роснефть АЗС №20",
+    "brand": "Роснефть",
+    "address": "г. Липецк, Паровозная улица",
+    "city": "Липецк",
+    "regionId": "RU-LIP",
+    "coordinates": [
+      52.5662143,
+      39.4986095
+    ],
+    "distanceKm": 8.9,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-196087826",
+    "name": "Лукойл АЗС №14",
+    "brand": "Лукойл",
+    "address": "г. Елец, Орловское шоссе",
+    "city": "Елец",
+    "regionId": "RU-LIP",
+    "coordinates": [
+      52.6295295,
+      38.4499313
+    ],
+    "distanceKm": 1.8,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-196120696",
+    "name": "Роснефть АЗС №2",
+    "brand": "Роснефть",
+    "address": "г. Елец, улица Генерала Костенко",
+    "city": "Елец",
+    "regionId": "RU-LIP",
+    "coordinates": [
+      52.5992771,
+      38.4731368
+    ],
+    "distanceKm": 2,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-196079156",
+    "name": "Роснефть АЗС №5",
+    "brand": "Роснефть",
+    "address": "г. Елец, Московское шоссе",
+    "city": "Елец",
+    "regionId": "RU-LIP",
+    "coordinates": [
+      52.6329157,
+      38.4539147
+    ],
+    "distanceKm": 2,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-196069467",
+    "name": "Лукойл АЗС №13",
+    "brand": "Лукойл",
+    "address": "г. Елец, Московское шоссе",
+    "city": "Елец",
+    "regionId": "RU-LIP",
+    "coordinates": [
+      52.6332988,
+      38.4522173
+    ],
+    "distanceKm": 2.1,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-196078992",
+    "name": "Роснефть АЗС №10",
+    "brand": "Роснефть",
+    "address": "г. Елец, улица Электриков",
+    "city": "Елец",
+    "regionId": "RU-LIP",
+    "coordinates": [
+      52.5989588,
+      38.4987044
+    ],
+    "distanceKm": 2.9,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-196090562",
+    "name": "Teboil АЗС №1",
+    "brand": "Teboil",
+    "address": "г. Елец, Окружная улица",
+    "city": "Елец",
+    "regionId": "RU-LIP",
+    "coordinates": [
+      52.5924107,
+      38.4874604
+    ],
+    "distanceKm": 3,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-197387175",
+    "name": "Роснефть АЗС №8",
+    "brand": "Роснефть",
+    "address": "г. Елец, Чернавская улица",
+    "city": "Елец",
+    "regionId": "RU-LIP",
+    "coordinates": [
+      52.6412049,
+      38.445418
+    ],
+    "distanceKm": 3.1,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-200365885",
+    "name": "Роснефть АЗС №6",
+    "brand": "Роснефть",
+    "address": "г. Елец, Промышленная улица",
+    "city": "Елец",
+    "regionId": "RU-LIP",
+    "coordinates": [
+      52.5927756,
+      38.4965096
+    ],
+    "distanceKm": 3.3,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-196076757",
+    "name": "Роснефть АЗС №11",
+    "brand": "Роснефть",
+    "address": "г. Елец, 42К-295",
+    "city": "Елец",
+    "regionId": "RU-LIP",
+    "coordinates": [
+      52.6317928,
+      38.5322279
+    ],
+    "distanceKm": 4.7,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-196867517",
+    "name": "Лукойл АЗС №12",
+    "brand": "Лукойл",
+    "address": "г. Елец, 42К-295",
+    "city": "Елец",
+    "regionId": "RU-LIP",
+    "coordinates": [
+      52.6329988,
+      38.5324967
+    ],
+    "distanceKm": 4.8,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-196103036",
+    "name": "Лукойл АЗС №9",
+    "brand": "Лукойл",
+    "address": "г. Елец, Известковая улица",
+    "city": "Елец",
+    "regionId": "RU-LIP",
+    "coordinates": [
+      52.6059171,
+      38.5428964
+    ],
+    "distanceKm": 5.3,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-196172106",
+    "name": "Роснефть АЗС №3",
+    "brand": "Роснефть",
+    "address": "г. Елец, Полевая улица",
+    "city": "Елец",
+    "regionId": "RU-LIP",
+    "coordinates": [
+      52.6562939,
+      38.4174145
+    ],
+    "distanceKm": 5.5,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-197292309",
+    "name": "Роснефть АЗС №4",
+    "brand": "Роснефть",
+    "address": "г. Грязи, 2-я улица Чапаева",
+    "city": "Грязи",
+    "regionId": "RU-LIP",
+    "coordinates": [
+      52.4959942,
+      39.9204266
+    ],
+    "distanceKm": 1,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-196753250",
+    "name": "Роснефть АЗС №1",
+    "brand": "Роснефть",
+    "address": "г. Грязи, Набережная улица",
+    "city": "Грязи",
+    "regionId": "RU-LIP",
+    "coordinates": [
+      52.4994088,
+      39.9559023
+    ],
+    "distanceKm": 1.5,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-196747686",
+    "name": "Роснефть АЗС №3",
+    "brand": "Роснефть",
+    "address": "г. Грязи, Советская улица",
+    "city": "Грязи",
+    "regionId": "RU-LIP",
+    "coordinates": [
+      52.4903638,
+      39.9732843
+    ],
+    "distanceKm": 2.9,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-196831679",
+    "name": "Роснефть АЗС №2",
+    "brand": "Роснефть",
+    "address": "г. Грязи, улица Гагарина",
+    "city": "Грязи",
+    "regionId": "RU-LIP",
+    "coordinates": [
+      52.4730149,
+      39.9587927
+    ],
+    "distanceKm": 3.5,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-197161053",
+    "name": "Роснефть АЗС №5",
+    "brand": "Роснефть",
+    "address": "г. Грязи, Грязинское шоссе",
+    "city": "Грязи",
+    "regionId": "RU-LIP",
+    "coordinates": [
+      52.4966304,
+      39.8637452
+    ],
+    "distanceKm": 4.7,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-196650172",
+    "name": "Роснефть АЗС №5",
+    "brand": "Роснефть",
+    "address": "г. Лебедянь, Елецкая улица",
+    "city": "Лебедянь",
+    "regionId": "RU-LIP",
+    "coordinates": [
+      53.0005658,
+      39.1235429
+    ],
+    "distanceKm": 1.3,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-197100886",
+    "name": "Роснефть АЗС №7",
+    "brand": "Роснефть",
+    "address": "г. Лебедянь, Привокзальная улица, 15",
+    "city": "Лебедянь",
+    "regionId": "RU-LIP",
+    "coordinates": [
+      53.0142182,
+      39.1675313
+    ],
+    "distanceKm": 2.7,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-196706538",
+    "name": "Газпромнефть АЗС №4",
+    "brand": "Газпромнефть",
+    "address": "г. Лебедянь, Шоссейный проезд, 63А",
+    "city": "Лебедянь",
+    "regionId": "RU-LIP",
+    "coordinates": [
+      53.0233348,
+      39.1746973
+    ],
+    "distanceKm": 3.4,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-196634281",
+    "name": "Роснефть АЗС №1",
+    "brand": "Роснефть",
+    "address": "г. Лебедянь, улица 1-е Пушкари",
+    "city": "Лебедянь",
+    "regionId": "RU-LIP",
+    "coordinates": [
+      53.0089155,
+      39.1812396
+    ],
+    "distanceKm": 3.6,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-196654718",
+    "name": "Роснефть АЗС №6",
+    "brand": "Роснефть",
+    "address": "г. Лебедянь, улица Льва Толстого, 72",
+    "city": "Лебедянь",
+    "regionId": "RU-LIP",
+    "coordinates": [
+      53.0185913,
+      39.1800147
+    ],
+    "distanceKm": 3.6,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-197248860",
+    "name": "Роснефть АЗС №3",
+    "brand": "Роснефть",
+    "address": "г. Лебедянь, улица Льва Толстого, 78",
+    "city": "Лебедянь",
+    "regionId": "RU-LIP",
+    "coordinates": [
+      53.0200794,
+      39.1859078
+    ],
+    "distanceKm": 4,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-196011303",
+    "name": "Роснефть АЗС №2",
+    "brand": "Роснефть",
+    "address": "г. Данков, улица Мира, 75/4",
+    "city": "Данков",
+    "regionId": "RU-LIP",
+    "coordinates": [
+      53.248719,
+      39.1691529
+    ],
+    "distanceKm": 1.3,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-196309579",
+    "name": "Роснефть АЗС №3",
+    "brand": "Роснефть",
+    "address": "г. Данков, улица Зайцева",
+    "city": "Данков",
+    "regionId": "RU-LIP",
+    "coordinates": [
+      53.2609842,
+      39.1592115
+    ],
+    "distanceKm": 1.4,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-204819507",
+    "name": "Роснефть АЗС №5",
+    "brand": "Роснефть",
+    "address": "г. Данков, Дорожная улица, 2",
+    "city": "Данков",
+    "regionId": "RU-LIP",
+    "coordinates": [
+      53.2361924,
+      39.143971
+    ],
+    "distanceKm": 1.6,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-196145243",
+    "name": "Роснефть АЗС №1",
+    "brand": "Роснефть",
+    "address": "г. Данков, улица Мира, 77 к3",
+    "city": "Данков",
+    "regionId": "RU-LIP",
+    "coordinates": [
+      53.2491717,
+      39.1749756
+    ],
+    "distanceKm": 1.7,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-196540718",
+    "name": "Роснефть АЗС №1",
+    "brand": "Роснефть",
+    "address": "г. Усмань, улица Ленина",
+    "city": "Усмань",
+    "regionId": "RU-LIP",
+    "coordinates": [
+      52.0563851,
+      39.7352576
+    ],
+    "distanceKm": 0.7,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-196557795",
+    "name": "Роснефть АЗС №2",
+    "brand": "Роснефть",
+    "address": "г. Усмань, улица К. Маркса",
+    "city": "Усмань",
+    "regionId": "RU-LIP",
+    "coordinates": [
+      52.0625394,
+      39.7422109
+    ],
+    "distanceKm": 1.5,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-422884985",
+    "name": "Роснефть АЗС №5",
+    "brand": "Роснефть",
+    "address": "г. Усмань, улица Некрасова, 2в",
+    "city": "Усмань",
+    "regionId": "RU-LIP",
+    "coordinates": [
+      52.0374616,
+      39.7155958
+    ],
+    "distanceKm": 1.8,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-194446658",
+    "name": "Роснефть АЗС №3",
+    "brand": "Роснефть",
+    "address": "г. Усмань, 42К-738",
+    "city": "Усмань",
+    "regionId": "RU-LIP",
+    "coordinates": [
+      52.0320937,
+      39.7431619
+    ],
+    "distanceKm": 2.1,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-196367771",
+    "name": "Роснефть АЗС №4",
+    "brand": "Роснефть",
+    "address": "г. Усмань, улица Маяковского",
+    "city": "Усмань",
+    "regionId": "RU-LIP",
+    "coordinates": [
+      52.0729096,
+      39.7221507
+    ],
+    "distanceKm": 2.7,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-196579818",
+    "name": "Роснефть АЗС №7",
+    "brand": "Роснефть",
+    "address": "г. Усмань, Центральная",
+    "city": "Усмань",
+    "regionId": "RU-LIP",
+    "coordinates": [
+      52.0821363,
+      39.753994
+    ],
+    "distanceKm": 3.8,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-194424202",
+    "name": "Роснефть АЗС №10",
+    "brand": "Роснефть",
+    "address": "г. Усмань, Центральная, 53б",
+    "city": "Усмань",
+    "regionId": "RU-LIP",
+    "coordinates": [
+      52.082189,
+      39.7515024
+    ],
+    "distanceKm": 3.8,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-196017394",
+    "name": "Роснефть АЗС №4",
+    "brand": "Роснефть",
+    "address": "г. Чаплыгин, Строительная улица, 3",
+    "city": "Чаплыгин",
+    "regionId": "RU-LIP",
+    "coordinates": [
+      53.2491057,
+      39.973069
+    ],
+    "distanceKm": 0.9,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-196603795",
+    "name": "Роснефть АЗС №2",
+    "brand": "Роснефть",
+    "address": "г. Чаплыгин, улица Максима Горького",
+    "city": "Чаплыгин",
+    "regionId": "RU-LIP",
+    "coordinates": [
+      53.2516897,
+      39.9826192
+    ],
+    "distanceKm": 1.5,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-195994027",
+    "name": "Роснефть АЗС №5",
+    "brand": "Роснефть",
+    "address": "г. Чаплыгин, улица Максима Горького",
+    "city": "Чаплыгин",
+    "regionId": "RU-LIP",
+    "coordinates": [
+      53.2526163,
+      39.9816745
+    ],
+    "distanceKm": 1.6,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-196015459",
+    "name": "Роснефть АЗС №3",
+    "brand": "Роснефть",
+    "address": "г. Чаплыгин, 42К-809, 2А",
+    "city": "Чаплыгин",
+    "regionId": "RU-LIP",
+    "coordinates": [
+      53.2574694,
+      39.9855542
+    ],
+    "distanceKm": 2.2,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-196170195",
+    "name": "Роснефть АЗС №1",
+    "brand": "Роснефть",
+    "address": "г. Чаплыгин, Чаплыгинское шоссе",
+    "city": "Чаплыгин",
+    "regionId": "RU-LIP",
+    "coordinates": [
+      53.2020673,
+      39.9392592
+    ],
+    "distanceKm": 4.8,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-195968797",
+    "name": "Роснефть АЗС №1",
+    "brand": "Роснефть",
+    "address": "г. Задонск, улица Коммуны",
+    "city": "Задонск",
+    "regionId": "RU-LIP",
+    "coordinates": [
+      52.3893589,
+      38.9304212
+    ],
+    "distanceKm": 1.1,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-196586395",
+    "name": "Роснефть АЗС №4",
+    "brand": "Роснефть",
+    "address": "г. Задонск, АЗС №4",
+    "city": "Задонск",
+    "regionId": "RU-LIP",
+    "coordinates": [
+      52.3761057,
+      38.8942489
+    ],
+    "distanceKm": 1.7,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-196556267",
+    "name": "Роснефть АЗС №3",
+    "brand": "Роснефть",
+    "address": "г. Задонск, «Дон»",
+    "city": "Задонск",
+    "regionId": "RU-LIP",
+    "coordinates": [
+      52.3752533,
+      38.8938695
+    ],
+    "distanceKm": 1.8,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-196638067",
+    "name": "Роснефть АЗС №2",
+    "brand": "Роснефть",
+    "address": "г. Задонск, 42К-345",
+    "city": "Задонск",
+    "regionId": "RU-LIP",
+    "coordinates": [
+      52.4180556,
+      38.9328968
+    ],
+    "distanceKm": 4,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-196591364",
+    "name": "Газпромнефть АЗС №5",
+    "brand": "Газпромнефть",
+    "address": "г. Задонск, АЗС №5",
+    "city": "Задонск",
+    "regionId": "RU-LIP",
+    "coordinates": [
+      52.3448837,
+      38.9562024
+    ],
+    "distanceKm": 5,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-196631376",
+    "name": "Роснефть АЗС №6",
+    "brand": "Роснефть",
+    "address": "г. Задонск, «Дон»",
+    "city": "Задонск",
+    "regionId": "RU-LIP",
+    "coordinates": [
+      52.3435876,
+      38.9556299
+    ],
+    "distanceKm": 5.2,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  }
+]

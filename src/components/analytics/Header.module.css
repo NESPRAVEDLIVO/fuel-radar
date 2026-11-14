@@ -1,0 +1,132 @@
+/* src/components/analytics/Header.module.css */
+
+.header {
+  width: 100%;
+  border-bottom: 1px solid var(--border-color, #27272a);
+  background-color: var(--bg-primary, #0a0a0c);
+  transition: background-color 0.2s ease, border-color 0.2s ease;
+  padding: 0 1rem;
+}
+
+@media (min-width: 768px) {
+  .header {
+    padding: 0 1.5rem;
+  }
+}
+
+.container {
+  max-width: 84rem;
+  margin: 0 auto;
+  padding: 0.875rem 0;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1.25rem;
+}
+
+/* Левый блок */
+.brandBlock {
+  display: flex;
+  flex-direction: column;
+  gap: 0.2rem;
+  min-width: 0;
+}
+
+.titleRow {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.title {
+  font-size: 1.15rem;
+  font-weight: 800;
+  color: var(--text-primary, #ffffff);
+  letter-spacing: -0.02em;
+  line-height: 1.2;
+  margin: 0;
+}
+
+.subtitle {
+  font-size: 0.75rem;
+  color: var(--text-secondary, #a1a1aa);
+  margin: 0;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+/* Правый блок */
+.rightBlock {
+  display: flex;
+  align-items: center;
+  gap: 0.875rem;
+  flex-shrink: 0;
+}
+
+/* Строка с источником и датой в одну строку */
+.metaRow {
+  display: flex;
+  align-items: center;
+  white-space: nowrap;
+}
+
+.metaText {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.35rem;
+  font-size: 0.75rem;
+  font-weight: 500;
+  color: var(--text-secondary, #a1a1aa);
+  white-space: nowrap;
+}
+
+.link {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.2rem;
+  color: #10b981;
+  font-weight: 600;
+  text-decoration: none;
+  transition: color 0.15s ease;
+}
+
+.link:hover {
+  color: #34d399;
+  text-decoration: underline;
+}
+
+.linkIcon {
+  width: 0.75rem;
+  height: 0.75rem;
+  flex-shrink: 0;
+}
+
+.sourceText {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.35rem;
+}
+
+.separator {
+  color: var(--text-secondary, #71717a);
+  margin-left: 0.15rem;
+}
+
+.dateText {
+  font-size: 0.75rem;
+  font-weight: 500;
+  color: var(--text-secondary, #a1a1aa);
+  white-space: nowrap;
+}
+
+.dateDot {
+  color: var(--text-secondary, #71717a);
+}
+
+/* При нехватке места на узком окне ПК или на мобилке скрываем длинный источник, оставляя только текущую дату */
+@media (max-width: 860px) {
+  .sourceText {
+    display: none;
+  }
+}

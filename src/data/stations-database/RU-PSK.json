@@ -1,0 +1,1506 @@
+[
+  {
+    "id": "nom-171226702",
+    "name": "Сургутнефтегаз АЗС №21",
+    "brand": "Сургутнефтегаз",
+    "address": "г. Псков, улица Труда",
+    "city": "Псков",
+    "regionId": "RU-PSK",
+    "coordinates": [
+      57.8298579,
+      28.3405231
+    ],
+    "distanceKm": 1.5,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-170520205",
+    "name": "Сургутнефтегаз АЗС №5",
+    "brand": "Сургутнефтегаз",
+    "address": "г. Псков, Инженерная улица",
+    "city": "Псков",
+    "regionId": "RU-PSK",
+    "coordinates": [
+      57.8208098,
+      28.3652539
+    ],
+    "distanceKm": 1.9,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-171088125",
+    "name": "Лукойл АЗС №29",
+    "brand": "Лукойл",
+    "address": "г. Псков, Юбилейная улица",
+    "city": "Псков",
+    "regionId": "RU-PSK",
+    "coordinates": [
+      57.809301,
+      28.3039889
+    ],
+    "distanceKm": 1.9,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-170946110",
+    "name": "Роснефть АЗС №14",
+    "brand": "Роснефть",
+    "address": "г. Псков, Инженерная улица",
+    "city": "Псков",
+    "regionId": "RU-PSK",
+    "coordinates": [
+      57.8234734,
+      28.3654803
+    ],
+    "distanceKm": 2,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-170517240",
+    "name": "Сургутнефтегаз АЗС №19",
+    "brand": "Сургутнефтегаз",
+    "address": "г. Псков, Краcногорская набережная",
+    "city": "Псков",
+    "regionId": "RU-PSK",
+    "coordinates": [
+      57.8187973,
+      28.3678646
+    ],
+    "distanceKm": 2.1,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-171394520",
+    "name": "Сургутнефтегаз АЗС №22",
+    "brand": "Сургутнефтегаз",
+    "address": "г. Псков, Вокзальная улица",
+    "city": "Псков",
+    "regionId": "RU-PSK",
+    "coordinates": [
+      57.8010308,
+      28.3536898
+    ],
+    "distanceKm": 2.1,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-170966890",
+    "name": "Лукойл АЗС №10",
+    "brand": "Лукойл",
+    "address": "г. Псков, улица Леона Поземского",
+    "city": "Псков",
+    "regionId": "RU-PSK",
+    "coordinates": [
+      57.8334105,
+      28.3144445
+    ],
+    "distanceKm": 2.2,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-171060736",
+    "name": "Сургутнефтегаз АЗС №20",
+    "brand": "Сургутнефтегаз",
+    "address": "г. Псков, Вокзальная улица",
+    "city": "Псков",
+    "regionId": "RU-PSK",
+    "coordinates": [
+      57.801805,
+      28.3575752
+    ],
+    "distanceKm": 2.2,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-170507404",
+    "name": "Татнефть АЗС №11",
+    "brand": "Татнефть",
+    "address": "г. Псков, проезд Леона Поземского",
+    "city": "Псков",
+    "regionId": "RU-PSK",
+    "coordinates": [
+      57.8370688,
+      28.3090508
+    ],
+    "distanceKm": 2.7,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-171210834",
+    "name": "Сургутнефтегаз АЗС №8",
+    "brand": "Сургутнефтегаз",
+    "address": "г. Псков, Алмазная улица",
+    "city": "Псков",
+    "regionId": "RU-PSK",
+    "coordinates": [
+      57.8301963,
+      28.2938785
+    ],
+    "distanceKm": 2.8,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-170507354",
+    "name": "Сургутнефтегаз АЗС №32",
+    "brand": "Сургутнефтегаз",
+    "address": "г. Псков, улица Леона Поземского, 115",
+    "city": "Псков",
+    "regionId": "RU-PSK",
+    "coordinates": [
+      57.8382943,
+      28.3084168
+    ],
+    "distanceKm": 2.8,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-170516328",
+    "name": "Роснефть АЗС №15",
+    "brand": "Роснефть",
+    "address": "г. Псков, Чудская улица",
+    "city": "Псков",
+    "regionId": "RU-PSK",
+    "coordinates": [
+      57.8321449,
+      28.2943173
+    ],
+    "distanceKm": 2.9,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-170505245",
+    "name": "Сургутнефтегаз АЗС №18",
+    "brand": "Сургутнефтегаз",
+    "address": "г. Псков, Рижский проспект",
+    "city": "Псков",
+    "regionId": "RU-PSK",
+    "coordinates": [
+      57.8105246,
+      28.2852156
+    ],
+    "distanceKm": 2.9,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-170514806",
+    "name": "Роснефть АЗС №26",
+    "brand": "Роснефть",
+    "address": "г. Псков, улица Труда, 79А",
+    "city": "Псков",
+    "regionId": "RU-PSK",
+    "coordinates": [
+      57.8407463,
+      28.3530085
+    ],
+    "distanceKm": 2.9,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-171218603",
+    "name": "Татнефть АЗС №16",
+    "brand": "Татнефть",
+    "address": "г. Псков, Чудская улица",
+    "city": "Псков",
+    "regionId": "RU-PSK",
+    "coordinates": [
+      57.8341538,
+      28.2945603
+    ],
+    "distanceKm": 3,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-170520654",
+    "name": "Сургутнефтегаз АЗС №4",
+    "brand": "Сургутнефтегаз",
+    "address": "г. Псков, Рижский проспект",
+    "city": "Псков",
+    "regionId": "RU-PSK",
+    "coordinates": [
+      57.8108234,
+      28.2829545
+    ],
+    "distanceKm": 3.1,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-170525598",
+    "name": "Сургутнефтегаз АЗС №28",
+    "brand": "Сургутнефтегаз",
+    "address": "г. Псков, Инженерная улица",
+    "city": "Псков",
+    "regionId": "RU-PSK",
+    "coordinates": [
+      57.8426045,
+      28.353936
+    ],
+    "distanceKm": 3.1,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-171558278",
+    "name": "Сургутнефтегаз АЗС №27",
+    "brand": "Сургутнефтегаз",
+    "address": "г. Псков, Ваулиногорское шоссе",
+    "city": "Псков",
+    "regionId": "RU-PSK",
+    "coordinates": [
+      57.8433593,
+      28.3037479
+    ],
+    "distanceKm": 3.4,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-171593813",
+    "name": "Роснефть АЗС №23",
+    "brand": "Роснефть",
+    "address": "г. Псков, улица Декабристов",
+    "city": "Псков",
+    "regionId": "RU-PSK",
+    "coordinates": [
+      57.7974062,
+      28.3802622
+    ],
+    "distanceKm": 3.5,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-171238016",
+    "name": "Газпромнефть АЗС №13",
+    "brand": "Газпромнефть",
+    "address": "г. Псков, Крестовское шоссе",
+    "city": "Псков",
+    "regionId": "RU-PSK",
+    "coordinates": [
+      57.8019145,
+      28.3925614
+    ],
+    "distanceKm": 3.9,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-171266229",
+    "name": "Сургутнефтегаз АЗС №35",
+    "brand": "Сургутнефтегаз",
+    "address": "г. Псков, 58К-096",
+    "city": "Псков",
+    "regionId": "RU-PSK",
+    "coordinates": [
+      57.8461456,
+      28.2941015
+    ],
+    "distanceKm": 4,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-170532904",
+    "name": "Газпромнефть АЗС №9",
+    "brand": "Газпромнефть",
+    "address": "г. Псков, Рижский проспект",
+    "city": "Псков",
+    "regionId": "RU-PSK",
+    "coordinates": [
+      57.8060775,
+      28.266702
+    ],
+    "distanceKm": 4.1,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-170523125",
+    "name": "Татнефть АЗС №17",
+    "brand": "Татнефть",
+    "address": "г. Псков, Балтийская улица",
+    "city": "Псков",
+    "regionId": "RU-PSK",
+    "coordinates": [
+      57.8075888,
+      28.2663513
+    ],
+    "distanceKm": 4.1,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-170536214",
+    "name": "Сургутнефтегаз АЗС №33",
+    "brand": "Сургутнефтегаз",
+    "address": "г. Псков, улица Экипажа Гудина",
+    "city": "Псков",
+    "regionId": "RU-PSK",
+    "coordinates": [
+      57.810566,
+      28.4014304
+    ],
+    "distanceKm": 4.1,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-170517377",
+    "name": "Сургутнефтегаз АЗС №31",
+    "brand": "Сургутнефтегаз",
+    "address": "г. Псков, Ваулиногорское шоссе",
+    "city": "Псков",
+    "regionId": "RU-PSK",
+    "coordinates": [
+      57.8520129,
+      28.3085971
+    ],
+    "distanceKm": 4.2,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-170506257",
+    "name": "Сургутнефтегаз АЗС №6",
+    "brand": "Сургутнефтегаз",
+    "address": "г. Псков, Рижский проспект",
+    "city": "Псков",
+    "regionId": "RU-PSK",
+    "coordinates": [
+      57.8052208,
+      28.261465
+    ],
+    "distanceKm": 4.4,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-170532520",
+    "name": "Сургутнефтегаз АЗС №30",
+    "brand": "Сургутнефтегаз",
+    "address": "г. Псков, Гаражный проезд",
+    "city": "Псков",
+    "regionId": "RU-PSK",
+    "coordinates": [
+      57.8021769,
+      28.2643111
+    ],
+    "distanceKm": 4.4,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-171160705",
+    "name": "Сургутнефтегаз АЗС №3",
+    "brand": "Сургутнефтегаз",
+    "address": "г. Псков, улица Николая Васильева",
+    "city": "Псков",
+    "regionId": "RU-PSK",
+    "coordinates": [
+      57.8277388,
+      28.4130195
+    ],
+    "distanceKm": 4.9,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-170979600",
+    "name": "Сургутнефтегаз АЗС №25",
+    "brand": "Сургутнефтегаз",
+    "address": "г. Псков, Крестовское шоссе",
+    "city": "Псков",
+    "regionId": "RU-PSK",
+    "coordinates": [
+      57.7977559,
+      28.4085279
+    ],
+    "distanceKm": 4.9,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-171573875",
+    "name": "Сургутнефтегаз АЗС №7",
+    "brand": "Сургутнефтегаз",
+    "address": "г. Псков, Зональное шоссе",
+    "city": "Псков",
+    "regionId": "RU-PSK",
+    "coordinates": [
+      57.8047983,
+      28.4226907
+    ],
+    "distanceKm": 5.5,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-170526155",
+    "name": "Татнефть АЗС №24",
+    "brand": "Татнефть",
+    "address": "г. Псков, Ленинградский переулок",
+    "city": "Псков",
+    "regionId": "RU-PSK",
+    "coordinates": [
+      57.7957409,
+      28.4168139
+    ],
+    "distanceKm": 5.5,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-171101579",
+    "name": "Роснефть АЗС №1",
+    "brand": "Роснефть",
+    "address": "г. Псков, Ленинградское шоссе",
+    "city": "Псков",
+    "regionId": "RU-PSK",
+    "coordinates": [
+      57.782246,
+      28.4067581
+    ],
+    "distanceKm": 5.8,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-173962710",
+    "name": "Сургутнефтегаз АЗС №12",
+    "brand": "Сургутнефтегаз",
+    "address": "г. Псков, Пограничная улица",
+    "city": "Псков",
+    "regionId": "RU-PSK",
+    "coordinates": [
+      57.8104708,
+      28.4313376
+    ],
+    "distanceKm": 5.8,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-170503618",
+    "name": "Роснефть АЗС №2",
+    "brand": "Роснефть",
+    "address": "г. Псков, Ленинградское шоссе",
+    "city": "Псков",
+    "regionId": "RU-PSK",
+    "coordinates": [
+      57.8312375,
+      28.4424166
+    ],
+    "distanceKm": 6.7,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-170510264",
+    "name": "Сургутнефтегаз АЗС №34",
+    "brand": "Сургутнефтегаз",
+    "address": "г. Псков, Юбилейная улица",
+    "city": "Псков",
+    "regionId": "RU-PSK",
+    "coordinates": [
+      57.7939211,
+      28.2174431
+    ],
+    "distanceKm": 7.3,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-420228450",
+    "name": "Сургутнефтегаз АЗС №1",
+    "brand": "Сургутнефтегаз",
+    "address": "г. Великие Луки, Холмская улица",
+    "city": "Великие Луки",
+    "regionId": "RU-PSK",
+    "coordinates": [
+      56.3565696,
+      30.5135902
+    ],
+    "distanceKm": 0.8,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-171674895",
+    "name": "Сургутнефтегаз АЗС №10",
+    "brand": "Сургутнефтегаз",
+    "address": "г. Великие Луки, Горицкая улица",
+    "city": "Великие Луки",
+    "regionId": "RU-PSK",
+    "coordinates": [
+      56.351467,
+      30.4982451
+    ],
+    "distanceKm": 1.1,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-171616530",
+    "name": "Сургутнефтегаз АЗС №5",
+    "brand": "Сургутнефтегаз",
+    "address": "г. Великие Луки, улица Дружбы",
+    "city": "Великие Луки",
+    "regionId": "RU-PSK",
+    "coordinates": [
+      56.3531537,
+      30.5450283
+    ],
+    "distanceKm": 1.8,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-171554852",
+    "name": "Роснефть АЗС №8",
+    "brand": "Роснефть",
+    "address": "г. Великие Луки, улица Дружбы",
+    "city": "Великие Луки",
+    "regionId": "RU-PSK",
+    "coordinates": [
+      56.353005,
+      30.546194
+    ],
+    "distanceKm": 1.8,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-171752304",
+    "name": "Роснефть АЗС №9",
+    "brand": "Роснефть",
+    "address": "г. Великие Луки, улица Яна Арно, 1Б",
+    "city": "Великие Луки",
+    "regionId": "RU-PSK",
+    "coordinates": [
+      56.337225,
+      30.534993
+    ],
+    "distanceKm": 1.8,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-171346313",
+    "name": "Роснефть АЗС №6",
+    "brand": "Роснефть",
+    "address": "г. Великие Луки, Новоселенинская улица, 1",
+    "city": "Великие Луки",
+    "regionId": "RU-PSK",
+    "coordinates": [
+      56.3357987,
+      30.550667
+    ],
+    "distanceKm": 2.6,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-171143214",
+    "name": "Татнефть АЗС №13",
+    "brand": "Татнефть",
+    "address": "г. Великие Луки, проспект Гагарина, 82",
+    "city": "Великие Луки",
+    "regionId": "RU-PSK",
+    "coordinates": [
+      56.3409356,
+      30.5613028
+    ],
+    "distanceKm": 2.9,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-171756800",
+    "name": "Сургутнефтегаз АЗС №12",
+    "brand": "Сургутнефтегаз",
+    "address": "г. Великие Луки, улица Дружбы",
+    "city": "Великие Луки",
+    "regionId": "RU-PSK",
+    "coordinates": [
+      56.3545312,
+      30.5680124
+    ],
+    "distanceKm": 3.2,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-430310249",
+    "name": "Сургутнефтегаз АЗС №3",
+    "brand": "Сургутнефтегаз",
+    "address": "г. Великие Луки, улица Матвея Кузьмина",
+    "city": "Великие Луки",
+    "regionId": "RU-PSK",
+    "coordinates": [
+      56.3346097,
+      30.5618901
+    ],
+    "distanceKm": 3.3,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-171173806",
+    "name": "Сургутнефтегаз АЗС №14",
+    "brand": "Сургутнефтегаз",
+    "address": "г. Великие Луки, Октябрьский проспект",
+    "city": "Великие Луки",
+    "regionId": "RU-PSK",
+    "coordinates": [
+      56.3107796,
+      30.5147068
+    ],
+    "distanceKm": 4.4,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-171222536",
+    "name": "Сургутнефтегаз АЗС №4",
+    "brand": "Сургутнефтегаз",
+    "address": "г. Великие Луки, проспект Гагарина",
+    "city": "Великие Луки",
+    "regionId": "RU-PSK",
+    "coordinates": [
+      56.3495439,
+      30.5927816
+    ],
+    "distanceKm": 4.7,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-171443854",
+    "name": "Сургутнефтегаз АЗС №11",
+    "brand": "Сургутнефтегаз",
+    "address": "г. Великие Луки, Р-51",
+    "city": "Великие Луки",
+    "regionId": "RU-PSK",
+    "coordinates": [
+      56.3042613,
+      30.5153631
+    ],
+    "distanceKm": 5.1,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-171582969",
+    "name": "Лукойл АЗС №2",
+    "brand": "Лукойл",
+    "address": "г. Великие Луки, Р-51",
+    "city": "Великие Луки",
+    "regionId": "RU-PSK",
+    "coordinates": [
+      56.3011774,
+      30.5154084
+    ],
+    "distanceKm": 5.4,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-171793570",
+    "name": "Татнефть АЗС №7",
+    "brand": "Татнефть",
+    "address": "г. Великие Луки, А-122",
+    "city": "Великие Луки",
+    "regionId": "RU-PSK",
+    "coordinates": [
+      56.2992362,
+      30.5139258
+    ],
+    "distanceKm": 5.6,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-170085300",
+    "name": "Татнефть АЗС №4",
+    "brand": "Татнефть",
+    "address": "г. Остров, Р-23",
+    "city": "Остров",
+    "regionId": "RU-PSK",
+    "coordinates": [
+      57.334881,
+      28.3693902
+    ],
+    "distanceKm": 1.2,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-170090858",
+    "name": "Сургутнефтегаз АЗС №5",
+    "brand": "Сургутнефтегаз",
+    "address": "г. Остров, Р-23",
+    "city": "Остров",
+    "regionId": "RU-PSK",
+    "coordinates": [
+      57.3311186,
+      28.3700361
+    ],
+    "distanceKm": 1.2,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-170115308",
+    "name": "Сургутнефтегаз АЗС №6",
+    "brand": "Сургутнефтегаз",
+    "address": "г. Остров, Р-23",
+    "city": "Остров",
+    "regionId": "RU-PSK",
+    "coordinates": [
+      57.3321307,
+      28.3703614
+    ],
+    "distanceKm": 1.2,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-170109160",
+    "name": "Лукойл АЗС №7",
+    "brand": "Лукойл",
+    "address": "г. Остров, Р-23",
+    "city": "Остров",
+    "regionId": "RU-PSK",
+    "coordinates": [
+      57.3511069,
+      28.3706324
+    ],
+    "distanceKm": 2.3,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-171665891",
+    "name": "Газпромнефть АЗС №2",
+    "brand": "Газпромнефть",
+    "address": "г. Остров, Р-23",
+    "city": "Остров",
+    "regionId": "RU-PSK",
+    "coordinates": [
+      57.3548475,
+      28.3660797
+    ],
+    "distanceKm": 2.6,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-170108313",
+    "name": "Сургутнефтегаз АЗС №10",
+    "brand": "Сургутнефтегаз",
+    "address": "г. Остров, улица Освобождения, 58Б",
+    "city": "Остров",
+    "regionId": "RU-PSK",
+    "coordinates": [
+      57.354979,
+      28.3280983
+    ],
+    "distanceKm": 2.7,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-178140318",
+    "name": "Сургутнефтегаз АЗС №3",
+    "brand": "Сургутнефтегаз",
+    "address": "г. Остров, Р-23",
+    "city": "Остров",
+    "regionId": "RU-PSK",
+    "coordinates": [
+      57.3573364,
+      28.3647479
+    ],
+    "distanceKm": 2.8,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-171665973",
+    "name": "Сургутнефтегаз АЗС №1",
+    "brand": "Сургутнефтегаз",
+    "address": "г. Остров, Р-23",
+    "city": "Остров",
+    "regionId": "RU-PSK",
+    "coordinates": [
+      57.3591178,
+      28.3657873
+    ],
+    "distanceKm": 3,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-169841485",
+    "name": "Сургутнефтегаз АЗС №9",
+    "brand": "Сургутнефтегаз",
+    "address": "г. Остров, Р-23",
+    "city": "Остров",
+    "regionId": "RU-PSK",
+    "coordinates": [
+      57.363369,
+      28.3604628
+    ],
+    "distanceKm": 3.4,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-170221884",
+    "name": "Сургутнефтегаз АЗС №8",
+    "brand": "Сургутнефтегаз",
+    "address": "г. Остров, улица Карла Маркса",
+    "city": "Остров",
+    "regionId": "RU-PSK",
+    "coordinates": [
+      57.3660663,
+      28.3593967
+    ],
+    "distanceKm": 3.7,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-170472137",
+    "name": "Сургутнефтегаз АЗС №1",
+    "brand": "Сургутнефтегаз",
+    "address": "г. Невель, улица Ленкоммуны",
+    "city": "Невель",
+    "regionId": "RU-PSK",
+    "coordinates": [
+      56.0380205,
+      29.8899732
+    ],
+    "distanceKm": 3.6,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-171405651",
+    "name": "Сургутнефтегаз АЗС №7",
+    "brand": "Сургутнефтегаз",
+    "address": "г. Невель, на Невель",
+    "city": "Невель",
+    "regionId": "RU-PSK",
+    "coordinates": [
+      55.9870688,
+      29.9572051
+    ],
+    "distanceKm": 3.6,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-170839045",
+    "name": "Сургутнефтегаз АЗС №4",
+    "brand": "Сургутнефтегаз",
+    "address": "г. Невель, Р-23",
+    "city": "Невель",
+    "regionId": "RU-PSK",
+    "coordinates": [
+      56.0360858,
+      29.8827563
+    ],
+    "distanceKm": 3.8,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-170474008",
+    "name": "Сургутнефтегаз АЗС №2",
+    "brand": "Сургутнефтегаз",
+    "address": "г. Невель, улица Ленкоммуны, 87А",
+    "city": "Невель",
+    "regionId": "RU-PSK",
+    "coordinates": [
+      56.0395825,
+      29.8859947
+    ],
+    "distanceKm": 3.9,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-170461227",
+    "name": "Роснефть АЗС №3",
+    "brand": "Роснефть",
+    "address": "г. Невель, 58К-199",
+    "city": "Невель",
+    "regionId": "RU-PSK",
+    "coordinates": [
+      56.0387327,
+      29.879876
+    ],
+    "distanceKm": 4.1,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-170695493",
+    "name": "Сургутнефтегаз АЗС №5",
+    "brand": "Сургутнефтегаз",
+    "address": "г. Невель, Великолукское шоссе",
+    "city": "Невель",
+    "regionId": "RU-PSK",
+    "coordinates": [
+      55.988863,
+      29.9958964
+    ],
+    "distanceKm": 5,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-171114680",
+    "name": "Сургутнефтегаз АЗС №6",
+    "brand": "Сургутнефтегаз",
+    "address": "г. Невель, Р-23",
+    "city": "Невель",
+    "regionId": "RU-PSK",
+    "coordinates": [
+      56.049022,
+      29.8701923
+    ],
+    "distanceKm": 5.3,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-170577190",
+    "name": "Сургутнефтегаз АЗС №4",
+    "brand": "Сургутнефтегаз",
+    "address": "г. Печоры, Юрьевская улица, 29Б",
+    "city": "Печоры",
+    "regionId": "RU-PSK",
+    "coordinates": [
+      57.8314221,
+      27.6012421
+    ],
+    "distanceKm": 1.6,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-170556748",
+    "name": "Лукойл АЗС №2",
+    "brand": "Лукойл",
+    "address": "г. Печоры, Прибалтийское шоссе",
+    "city": "Печоры",
+    "regionId": "RU-PSK",
+    "coordinates": [
+      57.8307343,
+      27.6289956
+    ],
+    "distanceKm": 2.3,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-171021811",
+    "name": "Сургутнефтегаз АЗС №1",
+    "brand": "Сургутнефтегаз",
+    "address": "г. Печоры, 58К-333",
+    "city": "Печоры",
+    "regionId": "RU-PSK",
+    "coordinates": [
+      57.8218654,
+      27.6425797
+    ],
+    "distanceKm": 2.6,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-170841476",
+    "name": "Сургутнефтегаз АЗС №3",
+    "brand": "Сургутнефтегаз",
+    "address": "г. Печоры, улица Водников",
+    "city": "Печоры",
+    "regionId": "RU-PSK",
+    "coordinates": [
+      57.8188632,
+      27.6469038
+    ],
+    "distanceKm": 2.8,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-171547575",
+    "name": "Сургутнефтегаз АЗС №2",
+    "brand": "Сургутнефтегаз",
+    "address": "г. Опочка, улица Механизаторов",
+    "city": "Опочка",
+    "regionId": "RU-PSK",
+    "coordinates": [
+      56.729629,
+      28.6764853
+    ],
+    "distanceKm": 2.2,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-171332787",
+    "name": "Сургутнефтегаз АЗС №7",
+    "brand": "Сургутнефтегаз",
+    "address": "г. Опочка, улица Гагарина",
+    "city": "Опочка",
+    "regionId": "RU-PSK",
+    "coordinates": [
+      56.6960523,
+      28.6503908
+    ],
+    "distanceKm": 2.3,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-171791860",
+    "name": "Сургутнефтегаз АЗС №3",
+    "brand": "Сургутнефтегаз",
+    "address": "г. Опочка, улица Механизаторов",
+    "city": "Опочка",
+    "regionId": "RU-PSK",
+    "coordinates": [
+      56.710903,
+      28.691205
+    ],
+    "distanceKm": 2.6,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-171423290",
+    "name": "Татнефть АЗС №1",
+    "brand": "Татнефть",
+    "address": "г. Опочка, Р-23",
+    "city": "Опочка",
+    "regionId": "RU-PSK",
+    "coordinates": [
+      56.7355436,
+      28.6768488
+    ],
+    "distanceKm": 2.7,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-171741111",
+    "name": "Сургутнефтегаз АЗС №6",
+    "brand": "Сургутнефтегаз",
+    "address": "г. Опочка, Шоссейная улица",
+    "city": "Опочка",
+    "regionId": "RU-PSK",
+    "coordinates": [
+      56.7026629,
+      28.6905284
+    ],
+    "distanceKm": 2.9,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-171313839",
+    "name": "Сургутнефтегаз АЗС №1",
+    "brand": "Сургутнефтегаз",
+    "address": "г. Дно, Порхов — Дно",
+    "city": "Дно",
+    "regionId": "RU-PSK",
+    "coordinates": [
+      57.8140767,
+      29.9344545
+    ],
+    "distanceKm": 2.9,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-169255496",
+    "name": "Сургутнефтегаз АЗС №1",
+    "brand": "Сургутнефтегаз",
+    "address": "г. Порхов, АГЗС",
+    "city": "Порхов",
+    "regionId": "RU-PSK",
+    "coordinates": [
+      57.7577812,
+      29.5362366
+    ],
+    "distanceKm": 1.3,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-169719063",
+    "name": "Сургутнефтегаз АЗС №2",
+    "brand": "Сургутнефтегаз",
+    "address": "г. Порхов, Великий Новгород — Сольцы — Порхов — Псков",
+    "city": "Порхов",
+    "regionId": "RU-PSK",
+    "coordinates": [
+      57.7563895,
+      29.5263951
+    ],
+    "distanceKm": 1.8,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-171170340",
+    "name": "Сургутнефтегаз АЗС №4",
+    "brand": "Сургутнефтегаз",
+    "address": "г. Порхов, Великий Новгород — Сольцы — Порхов — Псков",
+    "city": "Порхов",
+    "regionId": "RU-PSK",
+    "coordinates": [
+      57.7859081,
+      29.5345024
+    ],
+    "distanceKm": 2.3,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-171770620",
+    "name": "Сургутнефтегаз АЗС №2",
+    "brand": "Сургутнефтегаз",
+    "address": "г. Новосокольники, «Балтия»",
+    "city": "Новосокольники",
+    "regionId": "RU-PSK",
+    "coordinates": [
+      56.3211995,
+      30.1346849
+    ],
+    "distanceKm": 1.6,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-171223493",
+    "name": "Сургутнефтегаз АЗС №3",
+    "brand": "Сургутнефтегаз",
+    "address": "г. Новосокольники, «Балтия»",
+    "city": "Новосокольники",
+    "regionId": "RU-PSK",
+    "coordinates": [
+      56.3213912,
+      30.1317874
+    ],
+    "distanceKm": 1.7,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-171687750",
+    "name": "Сургутнефтегаз АЗС №1",
+    "brand": "Сургутнефтегаз",
+    "address": "г. Новосокольники, Шоссейный переулок",
+    "city": "Новосокольники",
+    "regionId": "RU-PSK",
+    "coordinates": [
+      56.3531618,
+      30.1664737
+    ],
+    "distanceKm": 2.4,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-170951825",
+    "name": "Сургутнефтегаз АЗС №1",
+    "brand": "Сургутнефтегаз",
+    "address": "г. Себеж, улица Строителей",
+    "city": "Себеж",
+    "regionId": "RU-PSK",
+    "coordinates": [
+      56.2890332,
+      28.4919431
+    ],
+    "distanceKm": 0.8,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-170986827",
+    "name": "Сургутнефтегаз АЗС №3",
+    "brand": "Сургутнефтегаз",
+    "address": "г. Себеж, Толкачево — Себеж — Заситино",
+    "city": "Себеж",
+    "regionId": "RU-PSK",
+    "coordinates": [
+      56.286756,
+      28.4476376
+    ],
+    "distanceKm": 2.2,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-170311758",
+    "name": "Сургутнефтегаз АЗС №2",
+    "brand": "Сургутнефтегаз",
+    "address": "г. Себеж, Толкачево — Себеж — Заситино",
+    "city": "Себеж",
+    "regionId": "RU-PSK",
+    "coordinates": [
+      56.2873594,
+      28.439395
+    ],
+    "distanceKm": 2.7,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-170225925",
+    "name": "Сургутнефтегаз АЗС №1",
+    "brand": "Сургутнефтегаз",
+    "address": "г. Пыталово, Белорусская улица, 7",
+    "city": "Пыталово",
+    "regionId": "RU-PSK",
+    "coordinates": [
+      57.0666676,
+      27.9348618
+    ],
+    "distanceKm": 1.1,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-168656830",
+    "name": "Сургутнефтегаз АЗС №2",
+    "brand": "Сургутнефтегаз",
+    "address": "г. Пыталово, Красноармейская улица, 63",
+    "city": "Пыталово",
+    "regionId": "RU-PSK",
+    "coordinates": [
+      57.0621174,
+      27.9391733
+    ],
+    "distanceKm": 1.5,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-170091641",
+    "name": "Сургутнефтегаз АЗС №1",
+    "brand": "Сургутнефтегаз",
+    "address": "г. Пустошка, Р-23",
+    "city": "Пустошка",
+    "regionId": "RU-PSK",
+    "coordinates": [
+      56.317873,
+      29.3906826
+    ],
+    "distanceKm": 2.3,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-171865183",
+    "name": "Сургутнефтегаз АЗС №3",
+    "brand": "Сургутнефтегаз",
+    "address": "г. Пустошка, «Балтия»",
+    "city": "Пустошка",
+    "regionId": "RU-PSK",
+    "coordinates": [
+      56.3194426,
+      29.4021297
+    ],
+    "distanceKm": 2.7,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-170081180",
+    "name": "Татнефть АЗС №2",
+    "brand": "Татнефть",
+    "address": "г. Пустошка, «Балтия», 540 км М-9",
+    "city": "Пустошка",
+    "regionId": "RU-PSK",
+    "coordinates": [
+      56.3188879,
+      29.4029713
+    ],
+    "distanceKm": 2.8,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-171633373",
+    "name": "Сургутнефтегаз АЗС №4",
+    "brand": "Сургутнефтегаз",
+    "address": "г. Пустошка, «Балтия»",
+    "city": "Пустошка",
+    "regionId": "RU-PSK",
+    "coordinates": [
+      56.3194838,
+      29.4044433
+    ],
+    "distanceKm": 2.8,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-170168179",
+    "name": "Сургутнефтегаз АЗС №2",
+    "brand": "Сургутнефтегаз",
+    "address": "г. Гдов, Гдов — Хохлово",
+    "city": "Гдов",
+    "regionId": "RU-PSK",
+    "coordinates": [
+      58.7582479,
+      27.8394435
+    ],
+    "distanceKm": 3.1,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-169938084",
+    "name": "Сургутнефтегаз АЗС №1",
+    "brand": "Сургутнефтегаз",
+    "address": "г. Гдов, 58К-096",
+    "city": "Гдов",
+    "regionId": "RU-PSK",
+    "coordinates": [
+      58.7623515,
+      27.8417928
+    ],
+    "distanceKm": 3.5,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-169890493",
+    "name": "Сургутнефтегаз АЗС №1",
+    "brand": "Сургутнефтегаз",
+    "address": "г. Новоржев, улица Пушкина, 149",
+    "city": "Новоржев",
+    "regionId": "RU-PSK",
+    "coordinates": [
+      57.0285144,
+      29.3670316
+    ],
+    "distanceKm": 2.1,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  }
+]

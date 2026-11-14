@@ -1,0 +1,418 @@
+[
+  {
+    "id": "nom-205615940",
+    "name": "Роснефть АЗС №5",
+    "brand": "Роснефть",
+    "address": "г. Новая Каховка, Соборная улица",
+    "city": "Новая Каховка",
+    "regionId": "RU-KHE",
+    "coordinates": [
+      46.7477205,
+      33.3509949
+    ],
+    "distanceKm": 1.2,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-205720251",
+    "name": "Роснефть АЗС №6",
+    "brand": "Роснефть",
+    "address": "г. Новая Каховка, Французская улица",
+    "city": "Новая Каховка",
+    "regionId": "RU-KHE",
+    "coordinates": [
+      46.7564672,
+      33.3810068
+    ],
+    "distanceKm": 1.3,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-206186779",
+    "name": "Роснефть АЗС №1",
+    "brand": "Роснефть",
+    "address": "г. Новая Каховка, Р-47",
+    "city": "Новая Каховка",
+    "regionId": "RU-KHE",
+    "coordinates": [
+      46.758126,
+      33.3892235
+    ],
+    "distanceKm": 1.9,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-205951605",
+    "name": "Роснефть АЗС №7",
+    "brand": "Роснефть",
+    "address": "г. Новая Каховка, Р-47",
+    "city": "Новая Каховка",
+    "regionId": "RU-KHE",
+    "coordinates": [
+      46.7561676,
+      33.3895849
+    ],
+    "distanceKm": 1.9,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-205763320",
+    "name": "Роснефть АЗС №8",
+    "brand": "Роснефть",
+    "address": "г. Новая Каховка, Объездная дорога, 1д",
+    "city": "Новая Каховка",
+    "regionId": "RU-KHE",
+    "coordinates": [
+      46.7468369,
+      33.3973239
+    ],
+    "distanceKm": 2.4,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-205766012",
+    "name": "Роснефть АЗС №10",
+    "brand": "Роснефть",
+    "address": "г. Новая Каховка, Первомайская улица",
+    "city": "Новая Каховка",
+    "regionId": "RU-KHE",
+    "coordinates": [
+      46.7877861,
+      33.3499122
+    ],
+    "distanceKm": 4.4,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-205878960",
+    "name": "Роснефть АЗС №9",
+    "brand": "Роснефть",
+    "address": "г. Новая Каховка, Р-47",
+    "city": "Новая Каховка",
+    "regionId": "RU-KHE",
+    "coordinates": [
+      46.7899821,
+      33.3485067
+    ],
+    "distanceKm": 4.7,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-205720287",
+    "name": "Роснефть АЗС №3",
+    "brand": "Роснефть",
+    "address": "г. Новая Каховка, Независимости улица",
+    "city": "Новая Каховка",
+    "regionId": "RU-KHE",
+    "coordinates": [
+      46.759061,
+      33.4283167
+    ],
+    "distanceKm": 4.8,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-205764254",
+    "name": "Роснефть АЗС №4",
+    "brand": "Роснефть",
+    "address": "г. Новая Каховка, Магистральная улица",
+    "city": "Новая Каховка",
+    "regionId": "RU-KHE",
+    "coordinates": [
+      46.7443205,
+      33.2899913
+    ],
+    "distanceKm": 5.9,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-204115792",
+    "name": "Роснефть АЗС №1",
+    "brand": "Роснефть",
+    "address": "г. Алёшки, Р-57",
+    "city": "Алёшки",
+    "regionId": "RU-KHE",
+    "coordinates": [
+      46.5995052,
+      32.7146084
+    ],
+    "distanceKm": 1.9,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-204858508",
+    "name": "Роснефть АЗС №9",
+    "brand": "Роснефть",
+    "address": "г. Алёшки, Казацкая улица",
+    "city": "Алёшки",
+    "regionId": "RU-KHE",
+    "coordinates": [
+      46.6224141,
+      32.7397301
+    ],
+    "distanceKm": 1.9,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-204764249",
+    "name": "Роснефть АЗС №4",
+    "brand": "Роснефть",
+    "address": "г. Алёшки, Арктическая улица",
+    "city": "Алёшки",
+    "regionId": "RU-KHE",
+    "coordinates": [
+      46.6135527,
+      32.7419664
+    ],
+    "distanceKm": 2,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-205539332",
+    "name": "Роснефть АЗС №7",
+    "brand": "Роснефть",
+    "address": "г. Алёшки, Совхозна вулиця",
+    "city": "Алёшки",
+    "regionId": "RU-KHE",
+    "coordinates": [
+      46.625299,
+      32.738969
+    ],
+    "distanceKm": 2,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-205217670",
+    "name": "Роснефть АЗС №8",
+    "brand": "Роснефть",
+    "address": "г. Алёшки, Р-57",
+    "city": "Алёшки",
+    "regionId": "RU-KHE",
+    "coordinates": [
+      46.5987998,
+      32.7263087
+    ],
+    "distanceKm": 2.1,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-203429171",
+    "name": "Роснефть АЗС №5",
+    "brand": "Роснефть",
+    "address": "г. Алёшки, Первомайская улица, 119",
+    "city": "Алёшки",
+    "regionId": "RU-KHE",
+    "coordinates": [
+      46.6282556,
+      32.7497058
+    ],
+    "distanceKm": 2.8,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-205447528",
+    "name": "Роснефть АЗС №3",
+    "brand": "Роснефть",
+    "address": "г. Алёшки, М-14",
+    "city": "Алёшки",
+    "regionId": "RU-KHE",
+    "coordinates": [
+      46.6260348,
+      32.7614276
+    ],
+    "distanceKm": 3.6,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-204229868",
+    "name": "Роснефть АЗС №6",
+    "brand": "Роснефть",
+    "address": "г. Алёшки, М-14",
+    "city": "Алёшки",
+    "regionId": "RU-KHE",
+    "coordinates": [
+      46.6251671,
+      32.7655004
+    ],
+    "distanceKm": 3.8,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-205510945",
+    "name": "Роснефть АЗС №2",
+    "brand": "Роснефть",
+    "address": "г. Геническ, Т-22-09",
+    "city": "Геническ",
+    "regionId": "RU-KHE",
+    "coordinates": [
+      46.1864145,
+      34.8215422
+    ],
+    "distanceKm": 1.7,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-205496051",
+    "name": "Роснефть АЗС №6",
+    "brand": "Роснефть",
+    "address": "г. Геническ, Т-22-09",
+    "city": "Геническ",
+    "regionId": "RU-KHE",
+    "coordinates": [
+      46.1891137,
+      34.8212535
+    ],
+    "distanceKm": 1.9,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-205414019",
+    "name": "Роснефть АЗС №4",
+    "brand": "Роснефть",
+    "address": "г. Геническ, Центральная улица",
+    "city": "Геническ",
+    "regionId": "RU-KHE",
+    "coordinates": [
+      46.1710961,
+      34.7802106
+    ],
+    "distanceKm": 2,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-203458779",
+    "name": "Роснефть АЗС №3",
+    "brand": "Роснефть",
+    "address": "г. Геническ, Р-47",
+    "city": "Геническ",
+    "regionId": "RU-KHE",
+    "coordinates": [
+      46.174042,
+      34.7750608
+    ],
+    "distanceKm": 2.3,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-205453621",
+    "name": "Роснефть АЗС №1",
+    "brand": "Роснефть",
+    "address": "г. Геническ, Р-47",
+    "city": "Геническ",
+    "regionId": "RU-KHE",
+    "coordinates": [
+      46.1743993,
+      34.7737424
+    ],
+    "distanceKm": 2.4,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-205483381",
+    "name": "Роснефть АЗС №5",
+    "brand": "Роснефть",
+    "address": "г. Геническ, Р-47",
+    "city": "Геническ",
+    "regionId": "RU-KHE",
+    "coordinates": [
+      46.177703,
+      34.766374
+    ],
+    "distanceKm": 3,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-205749255",
+    "name": "Роснефть АЗС №3",
+    "brand": "Роснефть",
+    "address": "г. Скадовск, Пасечника улица",
+    "city": "Скадовск",
+    "regionId": "RU-KHE",
+    "coordinates": [
+      46.1255901,
+      32.9016516
+    ],
+    "distanceKm": 1.5,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-205748419",
+    "name": "Роснефть АЗС №1",
+    "brand": "Роснефть",
+    "address": "г. Скадовск, Р-57",
+    "city": "Скадовск",
+    "regionId": "RU-KHE",
+    "coordinates": [
+      46.1266731,
+      32.8962558
+    ],
+    "distanceKm": 1.9,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-205779602",
+    "name": "Роснефть АЗС №2",
+    "brand": "Роснефть",
+    "address": "г. Скадовск, Джарилгацкая улица",
+    "city": "Скадовск",
+    "regionId": "RU-KHE",
+    "coordinates": [
+      46.1248565,
+      32.8844889
+    ],
+    "distanceKm": 2.6,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  }
+]

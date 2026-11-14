@@ -1,0 +1,6834 @@
+[
+  {
+    "id": "nom-206135075",
+    "name": "Газпромнефть АЗС №39",
+    "brand": "Газпромнефть",
+    "address": "г. Краснодар, улица Суворова, 2/1",
+    "city": "Краснодар",
+    "regionId": "RU-KDA",
+    "coordinates": [
+      45.0144,
+      38.97758
+    ],
+    "distanceKm": 2.2,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-206245920",
+    "name": "Лукойл АЗС №6",
+    "brand": "Лукойл",
+    "address": "г. Краснодар, улица Кубанская Набережная",
+    "city": "Краснодар",
+    "regionId": "RU-KDA",
+    "coordinates": [
+      45.0365515,
+      38.953065
+    ],
+    "distanceKm": 2.4,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-206492557",
+    "name": "Лукойл АЗС №23",
+    "brand": "Лукойл",
+    "address": "г. Краснодар, Новороссийская улица, 104/1",
+    "city": "Краснодар",
+    "regionId": "RU-KDA",
+    "coordinates": [
+      45.0281198,
+      39.0150763
+    ],
+    "distanceKm": 2.6,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-206497183",
+    "name": "Лукойл АЗС №22",
+    "brand": "Лукойл",
+    "address": "г. Краснодар, Таманская улица",
+    "city": "Краснодар",
+    "regionId": "RU-KDA",
+    "coordinates": [
+      45.025161,
+      39.0153838
+    ],
+    "distanceKm": 2.7,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-206524184",
+    "name": "Лукойл АЗС №15",
+    "brand": "Лукойл",
+    "address": "г. Краснодар, Восточно-Кругликовская улица, 35",
+    "city": "Краснодар",
+    "regionId": "RU-KDA",
+    "coordinates": [
+      45.0415419,
+      39.026569
+    ],
+    "distanceKm": 3.5,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-206444586",
+    "name": "Газпромнефть АЗС №38",
+    "brand": "Газпромнефть",
+    "address": "г. Краснодар, Восточно-Кругликовская улица, 6А",
+    "city": "Краснодар",
+    "regionId": "RU-KDA",
+    "coordinates": [
+      45.0378539,
+      39.028598
+    ],
+    "distanceKm": 3.6,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-206064311",
+    "name": "Татнефть АЗС №41",
+    "brand": "Татнефть",
+    "address": "г. Краснодар, Ростовское шоссе, 12/13",
+    "city": "Краснодар",
+    "regionId": "RU-KDA",
+    "coordinates": [
+      45.0702869,
+      38.9872042
+    ],
+    "distanceKm": 4.1,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-206204205",
+    "name": "Лукойл АЗС №28",
+    "brand": "Лукойл",
+    "address": "г. Краснодар, Тургеневское шоссе, 32",
+    "city": "Краснодар",
+    "regionId": "RU-KDA",
+    "coordinates": [
+      45.0073695,
+      38.9318607
+    ],
+    "distanceKm": 5,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-206248951",
+    "name": "Лукойл АЗС №7",
+    "brand": "Лукойл",
+    "address": "г. Краснодар, Шоссейная улица, 83/1",
+    "city": "Краснодар",
+    "regionId": "RU-KDA",
+    "coordinates": [
+      45.0027965,
+      38.9311998
+    ],
+    "distanceKm": 5.3,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-206344326",
+    "name": "Лукойл АЗС №29",
+    "brand": "Лукойл",
+    "address": "г. Краснодар, Старокубанская улица, 131",
+    "city": "Краснодар",
+    "regionId": "RU-KDA",
+    "coordinates": [
+      45.0224594,
+      39.0490316
+    ],
+    "distanceKm": 5.3,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-206499547",
+    "name": "Лукойл АЗС №3",
+    "brand": "Лукойл",
+    "address": "г. Краснодар, улица Селезнёва, 193/2",
+    "city": "Краснодар",
+    "regionId": "RU-KDA",
+    "coordinates": [
+      45.0210134,
+      39.051173
+    ],
+    "distanceKm": 5.5,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-206530372",
+    "name": "Teboil АЗС №1",
+    "brand": "Teboil",
+    "address": "г. Краснодар, Ангарская улица",
+    "city": "Краснодар",
+    "regionId": "RU-KDA",
+    "coordinates": [
+      45.0822758,
+      39.0142939
+    ],
+    "distanceKm": 6,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-206495895",
+    "name": "Роснефть АЗС №19",
+    "brand": "Роснефть",
+    "address": "г. Краснодар, улица Лизы Чайкиной, 32",
+    "city": "Краснодар",
+    "regionId": "RU-KDA",
+    "coordinates": [
+      45.0362673,
+      39.0591319
+    ],
+    "distanceKm": 6,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-206855257",
+    "name": "Роснефть АЗС №33",
+    "brand": "Роснефть",
+    "address": "г. Краснодар, Дорожная улица",
+    "city": "Краснодар",
+    "regionId": "RU-KDA",
+    "coordinates": [
+      44.9845668,
+      38.950245
+    ],
+    "distanceKm": 6,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-420051554",
+    "name": "Роснефть АЗС №31",
+    "brand": "Роснефть",
+    "address": "г. Краснодар, улица Академика Лукьяненко, 6",
+    "city": "Краснодар",
+    "regionId": "RU-KDA",
+    "coordinates": [
+      45.0624624,
+      38.9180181
+    ],
+    "distanceKm": 6.1,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-206201289",
+    "name": "Лукойл АЗС №37",
+    "brand": "Лукойл",
+    "address": "г. Краснодар, улица Дзержинского, 80",
+    "city": "Краснодар",
+    "regionId": "RU-KDA",
+    "coordinates": [
+      45.0909668,
+      38.9776722
+    ],
+    "distanceKm": 6.4,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-206783673",
+    "name": "Газпромнефть АЗС №26",
+    "brand": "Газпромнефть",
+    "address": "г. Краснодар, А-146",
+    "city": "Краснодар",
+    "regionId": "RU-KDA",
+    "coordinates": [
+      44.9891492,
+      38.9253844
+    ],
+    "distanceKm": 6.7,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-206588615",
+    "name": "Лукойл АЗС №24",
+    "brand": "Лукойл",
+    "address": "г. Краснодар, улица Автолюбителей",
+    "city": "Краснодар",
+    "regionId": "RU-KDA",
+    "coordinates": [
+      45.0117088,
+      39.0659411
+    ],
+    "distanceKm": 6.9,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-206233439",
+    "name": "Газпром АЗС №32",
+    "brand": "Газпром",
+    "address": "г. Краснодар, улица Красных Партизан",
+    "city": "Краснодар",
+    "regionId": "RU-KDA",
+    "coordinates": [
+      45.0702389,
+      38.905319
+    ],
+    "distanceKm": 7.4,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-206278128",
+    "name": "Teboil АЗС №2",
+    "brand": "Teboil",
+    "address": "г. Краснодар, улица Красных Партизан, 2/23",
+    "city": "Краснодар",
+    "regionId": "RU-KDA",
+    "coordinates": [
+      45.0724685,
+      38.9019461
+    ],
+    "distanceKm": 7.7,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-206398362",
+    "name": "Лукойл АЗС №5",
+    "brand": "Лукойл",
+    "address": "г. Краснодар, улица Дзержинского, 227",
+    "city": "Краснодар",
+    "regionId": "RU-KDA",
+    "coordinates": [
+      45.1023245,
+      38.9814336
+    ],
+    "distanceKm": 7.7,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-206709744",
+    "name": "Лукойл АЗС №9",
+    "brand": "Лукойл",
+    "address": "г. Краснодар, улица Александра Покрышкина, 25",
+    "city": "Краснодар",
+    "regionId": "RU-KDA",
+    "coordinates": [
+      45.1030169,
+      38.9762679
+    ],
+    "distanceKm": 7.8,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-206445677",
+    "name": "Роснефть АЗС №40",
+    "brand": "Роснефть",
+    "address": "г. Краснодар, улица Западный Обход",
+    "city": "Краснодар",
+    "regionId": "RU-KDA",
+    "coordinates": [
+      45.0845206,
+      38.9009984
+    ],
+    "distanceKm": 8.6,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-206489267",
+    "name": "Лукойл АЗС №21",
+    "brand": "Лукойл",
+    "address": "г. Краснодар, Уральская улица",
+    "city": "Краснодар",
+    "regionId": "RU-KDA",
+    "coordinates": [
+      45.0412796,
+      39.0960501
+    ],
+    "distanceKm": 8.9,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-206214711",
+    "name": "Газпромнефть АЗС №30",
+    "brand": "Газпромнефть",
+    "address": "г. Краснодар, Семёновская улица, 10/1",
+    "city": "Краснодар",
+    "regionId": "RU-KDA",
+    "coordinates": [
+      45.1075695,
+      38.938104
+    ],
+    "distanceKm": 9,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-206299047",
+    "name": "Газпромнефть АЗС №12",
+    "brand": "Газпромнефть",
+    "address": "г. Краснодар, Крылатская улица, 36",
+    "city": "Краснодар",
+    "regionId": "RU-KDA",
+    "coordinates": [
+      45.098344,
+      38.9114775
+    ],
+    "distanceKm": 9.2,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-206206519",
+    "name": "Роснефть АЗС №36",
+    "brand": "Роснефть",
+    "address": "г. Краснодар, улица Дзержинского, 108",
+    "city": "Краснодар",
+    "regionId": "RU-KDA",
+    "coordinates": [
+      45.1164419,
+      38.9859013
+    ],
+    "distanceKm": 9.2,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-206269185",
+    "name": "Лукойл АЗС №10",
+    "brand": "Лукойл",
+    "address": "г. Краснодар, Ростовское шоссе, 40",
+    "city": "Краснодар",
+    "regionId": "RU-KDA",
+    "coordinates": [
+      45.1214128,
+      39.0020853
+    ],
+    "distanceKm": 9.9,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-206677779",
+    "name": "Лукойл АЗС №8",
+    "brand": "Лукойл",
+    "address": "г. Краснодар, Ростовское шоссе, 27",
+    "city": "Краснодар",
+    "regionId": "RU-KDA",
+    "coordinates": [
+      45.1229992,
+      39.0015796
+    ],
+    "distanceKm": 10.1,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-206468344",
+    "name": "Лукойл АЗС №34",
+    "brand": "Лукойл",
+    "address": "г. Краснодар, 1-я Дорожная улица, 2",
+    "city": "Краснодар",
+    "regionId": "RU-KDA",
+    "coordinates": [
+      45.1280947,
+      38.9973472
+    ],
+    "distanceKm": 10.6,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-206487588",
+    "name": "Лукойл АЗС №18",
+    "brand": "Лукойл",
+    "address": "г. Краснодар, 79Н-148",
+    "city": "Краснодар",
+    "regionId": "RU-KDA",
+    "coordinates": [
+      44.9354587,
+      38.9841475
+    ],
+    "distanceKm": 10.9,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-206755259",
+    "name": "Teboil АЗС №4",
+    "brand": "Teboil",
+    "address": "г. Краснодар, А-146",
+    "city": "Краснодар",
+    "regionId": "RU-KDA",
+    "coordinates": [
+      44.9451559,
+      38.9205953
+    ],
+    "distanceKm": 11,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-206845977",
+    "name": "Лукойл АЗС №27",
+    "brand": "Лукойл",
+    "address": "г. Краснодар, Горячеключевская улица",
+    "city": "Краснодар",
+    "regionId": "RU-KDA",
+    "coordinates": [
+      45.0091078,
+      39.1219156
+    ],
+    "distanceKm": 11.2,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-206377389",
+    "name": "Газпромнефть АЗС №16",
+    "brand": "Газпромнефть",
+    "address": "г. Краснодар, Евдокимовская улица, 2",
+    "city": "Краснодар",
+    "regionId": "RU-KDA",
+    "coordinates": [
+      45.0976342,
+      39.0945492
+    ],
+    "distanceKm": 11.3,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-382922118",
+    "name": "Роснефть АЗС №25",
+    "brand": "Роснефть",
+    "address": "г. Краснодар, улица Крупской",
+    "city": "Краснодар",
+    "regionId": "RU-KDA",
+    "coordinates": [
+      45.0295187,
+      39.1295605
+    ],
+    "distanceKm": 11.5,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-206170556",
+    "name": "Роснефть АЗС №35",
+    "brand": "Роснефть",
+    "address": "г. Краснодар, А-289",
+    "city": "Краснодар",
+    "regionId": "RU-KDA",
+    "coordinates": [
+      45.0526256,
+      38.8396376
+    ],
+    "distanceKm": 11.5,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-206369098",
+    "name": "Роснефть АЗС №14",
+    "brand": "Роснефть",
+    "address": "г. Краснодар, АЗС №14",
+    "city": "Краснодар",
+    "regionId": "RU-KDA",
+    "coordinates": [
+      45.0304883,
+      39.1306066
+    ],
+    "distanceKm": 11.6,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-206629878",
+    "name": "Лукойл АЗС №20",
+    "brand": "Лукойл",
+    "address": "г. Краснодар, Ростовское шоссе, 43/1",
+    "city": "Краснодар",
+    "regionId": "RU-KDA",
+    "coordinates": [
+      45.1338199,
+      39.0244543
+    ],
+    "distanceKm": 11.6,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-206550233",
+    "name": "Лукойл АЗС №43",
+    "brand": "Лукойл",
+    "address": "г. Краснодар, «Дон»",
+    "city": "Краснодар",
+    "regionId": "RU-KDA",
+    "coordinates": [
+      45.0582203,
+      39.1315685
+    ],
+    "distanceKm": 12,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-206852098",
+    "name": "Лукойл АЗС №13",
+    "brand": "Лукойл",
+    "address": "г. Краснодар, улица Перова",
+    "city": "Краснодар",
+    "regionId": "RU-KDA",
+    "coordinates": [
+      44.9366282,
+      38.9140197
+    ],
+    "distanceKm": 12.1,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-206569304",
+    "name": "Лукойл АЗС №11",
+    "brand": "Лукойл",
+    "address": "г. Краснодар, АЗС №11",
+    "city": "Краснодар",
+    "regionId": "RU-KDA",
+    "coordinates": [
+      44.9727965,
+      39.1127995
+    ],
+    "distanceKm": 12.2,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-206759023",
+    "name": "Лукойл АЗС №17",
+    "brand": "Лукойл",
+    "address": "г. Краснодар, Южный обход, 2",
+    "city": "Краснодар",
+    "regionId": "RU-KDA",
+    "coordinates": [
+      44.9458487,
+      39.1070009
+    ],
+    "distanceKm": 13.8,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-206419237",
+    "name": "Газпром АЗС №42",
+    "brand": "Газпром",
+    "address": "г. Краснодар, Ростовское шоссе",
+    "city": "Краснодар",
+    "regionId": "RU-KDA",
+    "coordinates": [
+      45.1505614,
+      39.0583943
+    ],
+    "distanceKm": 14.3,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-206639688",
+    "name": "Лукойл АЗС №45",
+    "brand": "Лукойл",
+    "address": "г. Краснодар, Краснодар — Новороссийск",
+    "city": "Краснодар",
+    "regionId": "RU-KDA",
+    "coordinates": [
+      44.9086875,
+      38.8823037
+    ],
+    "distanceKm": 16,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-206451904",
+    "name": "Лукойл АЗС №46",
+    "brand": "Лукойл",
+    "address": "г. Краснодар, А-146",
+    "city": "Краснодар",
+    "regionId": "RU-KDA",
+    "coordinates": [
+      44.9016225,
+      38.8705626
+    ],
+    "distanceKm": 17.1,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-206643474",
+    "name": "Газпромнефть АЗС №47",
+    "brand": "Газпромнефть",
+    "address": "г. Краснодар, А-146",
+    "city": "Краснодар",
+    "regionId": "RU-KDA",
+    "coordinates": [
+      44.9014965,
+      38.8702514
+    ],
+    "distanceKm": 17.1,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-422140520",
+    "name": "Газпромнефть АЗС №48",
+    "brand": "Газпромнефть",
+    "address": "г. Краснодар, А-146",
+    "city": "Краснодар",
+    "regionId": "RU-KDA",
+    "coordinates": [
+      44.8984419,
+      38.8662386
+    ],
+    "distanceKm": 17.6,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-206682304",
+    "name": "Лукойл АЗС №9",
+    "brand": "Лукойл",
+    "address": "г. Сочи, Параллельная улица, 2",
+    "city": "Сочи",
+    "regionId": "RU-KDA",
+    "coordinates": [
+      43.5900476,
+      39.7324667
+    ],
+    "distanceKm": 1.1,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-206875345",
+    "name": "Лукойл АЗС №14",
+    "brand": "Лукойл",
+    "address": "г. Сочи, улица Горького",
+    "city": "Сочи",
+    "regionId": "RU-KDA",
+    "coordinates": [
+      43.5949684,
+      39.7297322
+    ],
+    "distanceKm": 1.3,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-206880339",
+    "name": "Лукойл АЗС №6",
+    "brand": "Лукойл",
+    "address": "г. Сочи, Пластунская улица, 68",
+    "city": "Сочи",
+    "regionId": "RU-KDA",
+    "coordinates": [
+      43.6070651,
+      39.7367052
+    ],
+    "distanceKm": 2.8,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-207252744",
+    "name": "Лукойл АЗС №10",
+    "brand": "Лукойл",
+    "address": "г. Сочи, Транспортная улица, 1Б",
+    "city": "Сочи",
+    "regionId": "RU-KDA",
+    "coordinates": [
+      43.5914333,
+      39.7545865
+    ],
+    "distanceKm": 2.8,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-206815042",
+    "name": "Лукойл АЗС №21",
+    "brand": "Лукойл",
+    "address": "г. Сочи, Транспортная улица, 57",
+    "city": "Сочи",
+    "regionId": "RU-KDA",
+    "coordinates": [
+      43.5919901,
+      39.753331
+    ],
+    "distanceKm": 2.8,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-206906736",
+    "name": "Лукойл АЗС №20",
+    "brand": "Лукойл",
+    "address": "г. Сочи, Транспортная улица, 145",
+    "city": "Сочи",
+    "regionId": "RU-KDA",
+    "coordinates": [
+      43.5861504,
+      39.7606907
+    ],
+    "distanceKm": 3.3,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-207166006",
+    "name": "Лукойл АЗС №12",
+    "brand": "Лукойл",
+    "address": "г. Сочи, Транспортная улица, 183",
+    "city": "Сочи",
+    "regionId": "RU-KDA",
+    "coordinates": [
+      43.5692794,
+      39.756043
+    ],
+    "distanceKm": 3.4,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-206804104",
+    "name": "Лукойл АЗС №26",
+    "brand": "Лукойл",
+    "address": "г. Сочи, Транспортная улица, 61",
+    "city": "Сочи",
+    "regionId": "RU-KDA",
+    "coordinates": [
+      43.6050428,
+      39.7521722
+    ],
+    "distanceKm": 3.4,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-206714471",
+    "name": "Роснефть АЗС №13",
+    "brand": "Роснефть",
+    "address": "г. Сочи, Транспортная улица, 90",
+    "city": "Сочи",
+    "regionId": "RU-KDA",
+    "coordinates": [
+      43.5776561,
+      39.7629237
+    ],
+    "distanceKm": 3.5,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-206861906",
+    "name": "Роснефть АЗС №18",
+    "brand": "Роснефть",
+    "address": "г. Сочи, Тепличная улица",
+    "city": "Сочи",
+    "regionId": "RU-KDA",
+    "coordinates": [
+      43.6008149,
+      39.7600469
+    ],
+    "distanceKm": 3.6,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-206839683",
+    "name": "Лукойл АЗС №17",
+    "brand": "Лукойл",
+    "address": "г. Сочи, улица Макаренко",
+    "city": "Сочи",
+    "regionId": "RU-KDA",
+    "coordinates": [
+      43.618725,
+      39.7417959
+    ],
+    "distanceKm": 4.1,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-206876754",
+    "name": "Роснефть АЗС №35",
+    "brand": "Роснефть",
+    "address": "г. Сочи, Пластунская улица, 157/5",
+    "city": "Сочи",
+    "regionId": "RU-KDA",
+    "coordinates": [
+      43.6240214,
+      39.7452586
+    ],
+    "distanceKm": 4.8,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-206788573",
+    "name": "Лукойл АЗС №31",
+    "brand": "Лукойл",
+    "address": "г. Сочи, Виноградная улица",
+    "city": "Сочи",
+    "regionId": "RU-KDA",
+    "coordinates": [
+      43.6320257,
+      39.7131013
+    ],
+    "distanceKm": 5.2,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-206829456",
+    "name": "Роснефть АЗС №33",
+    "brand": "Роснефть",
+    "address": "г. Сочи, Виноградная улица",
+    "city": "Сочи",
+    "regionId": "RU-KDA",
+    "coordinates": [
+      43.633247,
+      39.7080935
+    ],
+    "distanceKm": 5.4,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-206977918",
+    "name": "Лукойл АЗС №32",
+    "brand": "Лукойл",
+    "address": "г. Сочи, Виноградная улица",
+    "city": "Сочи",
+    "regionId": "RU-KDA",
+    "coordinates": [
+      43.6337413,
+      39.7062758
+    ],
+    "distanceKm": 5.5,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-206643256",
+    "name": "Газпромнефть АЗС №2",
+    "brand": "Газпромнефть",
+    "address": "г. Сочи, Курортный проспект, 101Г",
+    "city": "Сочи",
+    "regionId": "RU-KDA",
+    "coordinates": [
+      43.5526342,
+      39.7759055
+    ],
+    "distanceKm": 5.8,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-207010905",
+    "name": "Роснефть АЗС №29",
+    "brand": "Роснефть",
+    "address": "г. Сочи, Виноградная улица, 272",
+    "city": "Сочи",
+    "regionId": "RU-KDA",
+    "coordinates": [
+      43.6400372,
+      39.6990812
+    ],
+    "distanceKm": 6.3,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-208874406",
+    "name": "Лукойл АЗС №38",
+    "brand": "Лукойл",
+    "address": "г. Сочи, Обход Сочи",
+    "city": "Сочи",
+    "regionId": "RU-KDA",
+    "coordinates": [
+      43.640723,
+      39.6999149
+    ],
+    "distanceKm": 6.4,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-206808755",
+    "name": "Лукойл АЗС №30",
+    "brand": "Лукойл",
+    "address": "г. Сочи, Тропа здоровья",
+    "city": "Сочи",
+    "regionId": "RU-KDA",
+    "coordinates": [
+      43.5462037,
+      39.7933844
+    ],
+    "distanceKm": 7.3,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-207045257",
+    "name": "Газпромнефть АЗС №39",
+    "brand": "Газпромнефть",
+    "address": "г. Сочи, Батумское шоссе, 34Б",
+    "city": "Сочи",
+    "regionId": "RU-KDA",
+    "coordinates": [
+      43.6616523,
+      39.6720775
+    ],
+    "distanceKm": 9.3,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-206761477",
+    "name": "Лукойл АЗС №19",
+    "brand": "Лукойл",
+    "address": "г. Сочи, Батумское шоссе, 69/3",
+    "city": "Сочи",
+    "regionId": "RU-KDA",
+    "coordinates": [
+      43.662261,
+      39.673053
+    ],
+    "distanceKm": 9.4,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-206689956",
+    "name": "Лукойл АЗС №15",
+    "brand": "Лукойл",
+    "address": "г. Сочи, Батумское шоссе, 30Б",
+    "city": "Сочи",
+    "regionId": "RU-KDA",
+    "coordinates": [
+      43.6614731,
+      39.6679851
+    ],
+    "distanceKm": 9.5,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-206610476",
+    "name": "Лукойл АЗС №3",
+    "brand": "Лукойл",
+    "address": "г. Сочи, Шоссейная улица, 1",
+    "city": "Сочи",
+    "regionId": "RU-KDA",
+    "coordinates": [
+      43.5188016,
+      39.8539086
+    ],
+    "distanceKm": 13.1,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-206831160",
+    "name": "Роснефть АЗС №5",
+    "brand": "Роснефть",
+    "address": "г. Сочи, А-147",
+    "city": "Сочи",
+    "regionId": "RU-KDA",
+    "coordinates": [
+      43.517376,
+      39.8553714
+    ],
+    "distanceKm": 13.2,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-206739693",
+    "name": "Роснефть АЗС №16",
+    "brand": "Роснефть",
+    "address": "г. Сочи, улица Володарского, 4",
+    "city": "Сочи",
+    "regionId": "RU-KDA",
+    "coordinates": [
+      43.5168415,
+      39.8730611
+    ],
+    "distanceKm": 14.5,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-206871468",
+    "name": "Газпромнефть АЗС №23",
+    "brand": "Газпромнефть",
+    "address": "г. Сочи, улица Декабристов, 20/7",
+    "city": "Сочи",
+    "regionId": "RU-KDA",
+    "coordinates": [
+      43.68801,
+      39.5952316
+    ],
+    "distanceKm": 15.2,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-206927420",
+    "name": "Роснефть АЗС №24",
+    "brand": "Роснефть",
+    "address": "г. Сочи, Магнитогорская улица",
+    "city": "Сочи",
+    "regionId": "RU-KDA",
+    "coordinates": [
+      43.7177171,
+      39.5752613
+    ],
+    "distanceKm": 18.8,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-206801821",
+    "name": "Роснефть АЗС №8",
+    "brand": "Роснефть",
+    "address": "г. Сочи, улица Ленина",
+    "city": "Сочи",
+    "regionId": "RU-KDA",
+    "coordinates": [
+      43.4747697,
+      39.8983082
+    ],
+    "distanceKm": 18.9,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-207311829",
+    "name": "Лукойл АЗС №25",
+    "brand": "Лукойл",
+    "address": "г. Сочи, Кирпичная улица",
+    "city": "Сочи",
+    "regionId": "RU-KDA",
+    "coordinates": [
+      43.4431524,
+      39.9128842
+    ],
+    "distanceKm": 22.2,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-206750590",
+    "name": "Роснефть АЗС №4",
+    "brand": "Роснефть",
+    "address": "г. Сочи, улица Мира",
+    "city": "Сочи",
+    "regionId": "RU-KDA",
+    "coordinates": [
+      43.4443837,
+      39.9266627
+    ],
+    "distanceKm": 22.9,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-207046715",
+    "name": "Лукойл АЗС №11",
+    "brand": "Лукойл",
+    "address": "г. Сочи, улица Мира",
+    "city": "Сочи",
+    "regionId": "RU-KDA",
+    "coordinates": [
+      43.4431929,
+      39.9297102
+    ],
+    "distanceKm": 23.1,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-207058630",
+    "name": "Лукойл АЗС №22",
+    "brand": "Лукойл",
+    "address": "г. Сочи, Авиационная улица",
+    "city": "Сочи",
+    "regionId": "RU-KDA",
+    "coordinates": [
+      43.4373336,
+      39.935519
+    ],
+    "distanceKm": 23.9,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-207022072",
+    "name": "Лукойл АЗС №28",
+    "brand": "Лукойл",
+    "address": "г. Сочи, Авиационная улица, 24А",
+    "city": "Сочи",
+    "regionId": "RU-KDA",
+    "coordinates": [
+      43.4351068,
+      39.9395927
+    ],
+    "distanceKm": 24.3,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-206916621",
+    "name": "Роснефть АЗС №36",
+    "brand": "Роснефть",
+    "address": "г. Сочи, Авиационная улица, 17/13",
+    "city": "Сочи",
+    "regionId": "RU-KDA",
+    "coordinates": [
+      43.4351126,
+      39.9387896
+    ],
+    "distanceKm": 24.3,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-207268243",
+    "name": "Лукойл АЗС №37",
+    "brand": "Лукойл",
+    "address": "г. Сочи, Авиационная улица",
+    "city": "Сочи",
+    "regionId": "RU-KDA",
+    "coordinates": [
+      43.4330469,
+      39.937242
+    ],
+    "distanceKm": 24.3,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-204319175",
+    "name": "Октан АЗС №7",
+    "brand": "Октан",
+    "address": "г. Новороссийск, Шиллеровская улица, 2А",
+    "city": "Новороссийск",
+    "regionId": "RU-KDA",
+    "coordinates": [
+      44.7288282,
+      37.7616234
+    ],
+    "distanceKm": 1.4,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-203640263",
+    "name": "Роснефть АЗС №9",
+    "brand": "Роснефть",
+    "address": "г. Новороссийск, Мысхакское шоссе, 53Д",
+    "city": "Новороссийск",
+    "regionId": "RU-KDA",
+    "coordinates": [
+      44.6955243,
+      37.7622346
+    ],
+    "distanceKm": 2.4,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-205706646",
+    "name": "Лукойл АЗС №8",
+    "brand": "Лукойл",
+    "address": "г. Новороссийск, Анапское шоссе",
+    "city": "Новороссийск",
+    "regionId": "RU-KDA",
+    "coordinates": [
+      44.7367221,
+      37.7418156
+    ],
+    "distanceKm": 3,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-205060155",
+    "name": "Лукойл АЗС №17",
+    "brand": "Лукойл",
+    "address": "г. Новороссийск, Суворовская улица, 54",
+    "city": "Новороссийск",
+    "regionId": "RU-KDA",
+    "coordinates": [
+      44.6946096,
+      37.787784
+    ],
+    "distanceKm": 3,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-208450928",
+    "name": "Лукойл АЗС №19",
+    "brand": "Лукойл",
+    "address": "г. Новороссийск, Малоземельская улица",
+    "city": "Новороссийск",
+    "regionId": "RU-KDA",
+    "coordinates": [
+      44.6898219,
+      37.7677251
+    ],
+    "distanceKm": 3,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-205705975",
+    "name": "Лукойл АЗС №29",
+    "brand": "Лукойл",
+    "address": "г. Новороссийск, Сухумское шоссе",
+    "city": "Новороссийск",
+    "regionId": "RU-KDA",
+    "coordinates": [
+      44.7373079,
+      37.7950271
+    ],
+    "distanceKm": 3.2,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-204221769",
+    "name": "Лукойл АЗС №1",
+    "brand": "Лукойл",
+    "address": "г. Новороссийск, Сухумское шоссе",
+    "city": "Новороссийск",
+    "regionId": "RU-KDA",
+    "coordinates": [
+      44.7362749,
+      37.7979123
+    ],
+    "distanceKm": 3.3,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-205598754",
+    "name": "Лукойл АЗС №25",
+    "brand": "Лукойл",
+    "address": "г. Новороссийск, Променад по набережной",
+    "city": "Новороссийск",
+    "regionId": "RU-KDA",
+    "coordinates": [
+      44.689798,
+      37.7938258
+    ],
+    "distanceKm": 3.7,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-205619265",
+    "name": "Лукойл АЗС №5",
+    "brand": "Лукойл",
+    "address": "г. Новороссийск, Сухумское шоссе, 64В",
+    "city": "Новороссийск",
+    "regionId": "RU-KDA",
+    "coordinates": [
+      44.7328902,
+      37.8085046
+    ],
+    "distanceKm": 3.8,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-205530035",
+    "name": "Роснефть АЗС №15",
+    "brand": "Роснефть",
+    "address": "г. Новороссийск, проспект Дзержинского, 188",
+    "city": "Новороссийск",
+    "regionId": "RU-KDA",
+    "coordinates": [
+      44.6840221,
+      37.7808623
+    ],
+    "distanceKm": 3.8,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-204437209",
+    "name": "Лукойл АЗС №23",
+    "brand": "Лукойл",
+    "address": "г. Новороссийск, Мефодиевская улица",
+    "city": "Новороссийск",
+    "regionId": "RU-KDA",
+    "coordinates": [
+      44.7507958,
+      37.7520663
+    ],
+    "distanceKm": 4,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-205627650",
+    "name": "Лукойл АЗС №27",
+    "brand": "Лукойл",
+    "address": "г. Новороссийск, улица Хворостянского",
+    "city": "Новороссийск",
+    "regionId": "RU-KDA",
+    "coordinates": [
+      44.6810085,
+      37.7794278
+    ],
+    "distanceKm": 4.1,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-205454052",
+    "name": "Лукойл АЗС №20",
+    "brand": "Лукойл",
+    "address": "г. Новороссийск, улица Горького",
+    "city": "Новороссийск",
+    "regionId": "RU-KDA",
+    "coordinates": [
+      44.7439527,
+      37.7257017
+    ],
+    "distanceKm": 4.4,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-205763819",
+    "name": "Роснефть АЗС №10",
+    "brand": "Роснефть",
+    "address": "г. Новороссийск, улица Ленина",
+    "city": "Новороссийск",
+    "regionId": "RU-KDA",
+    "coordinates": [
+      44.7473288,
+      37.7262206
+    ],
+    "distanceKm": 4.7,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-203612605",
+    "name": "Лукойл АЗС №21",
+    "brand": "Лукойл",
+    "address": "г. Новороссийск, проспект Дзержинского, 227",
+    "city": "Новороссийск",
+    "regionId": "RU-KDA",
+    "coordinates": [
+      44.6753746,
+      37.7795633
+    ],
+    "distanceKm": 4.7,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-205727875",
+    "name": "Лукойл АЗС №12",
+    "brand": "Лукойл",
+    "address": "г. Новороссийск, улица Ленина",
+    "city": "Новороссийск",
+    "regionId": "RU-KDA",
+    "coordinates": [
+      44.7495446,
+      37.727408
+    ],
+    "distanceKm": 4.8,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-205750273",
+    "name": "Лукойл АЗС №24",
+    "brand": "Лукойл",
+    "address": "г. Новороссийск, улица Ж/д петля",
+    "city": "Новороссийск",
+    "regionId": "RU-KDA",
+    "coordinates": [
+      44.759599,
+      37.7404779
+    ],
+    "distanceKm": 5.2,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-204664406",
+    "name": "Газпромнефть АЗС №26",
+    "brand": "Газпромнефть",
+    "address": "г. Новороссийск, Сухумское шоссе, 57А",
+    "city": "Новороссийск",
+    "regionId": "RU-KDA",
+    "coordinates": [
+      44.7182302,
+      37.8367417
+    ],
+    "distanceKm": 5.5,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-205672663",
+    "name": "Роснефть АЗС №4",
+    "brand": "Роснефть",
+    "address": "г. Новороссийск, улица Ж/д петля, 10",
+    "city": "Новороссийск",
+    "regionId": "RU-KDA",
+    "coordinates": [
+      44.7627196,
+      37.7373721
+    ],
+    "distanceKm": 5.6,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-205757421",
+    "name": "Лукойл АЗС №14",
+    "brand": "Лукойл",
+    "address": "г. Новороссийск, Сухумское шоссе, 73",
+    "city": "Новороссийск",
+    "regionId": "RU-KDA",
+    "coordinates": [
+      44.7129805,
+      37.8450941
+    ],
+    "distanceKm": 6.2,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-205748576",
+    "name": "Лукойл АЗС №13",
+    "brand": "Лукойл",
+    "address": "г. Новороссийск, Кооперативная улица",
+    "city": "Новороссийск",
+    "regionId": "RU-KDA",
+    "coordinates": [
+      44.7656109,
+      37.7231727
+    ],
+    "distanceKm": 6.4,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-205660719",
+    "name": "Роснефть АЗС №16",
+    "brand": "Роснефть",
+    "address": "г. Новороссийск, улица Ленина",
+    "city": "Новороссийск",
+    "regionId": "RU-KDA",
+    "coordinates": [
+      44.7666893,
+      37.7118225
+    ],
+    "distanceKm": 7,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-205409895",
+    "name": "Лукойл АЗС №18",
+    "brand": "Лукойл",
+    "address": "г. Новороссийск, улица Ленина",
+    "city": "Новороссийск",
+    "regionId": "RU-KDA",
+    "coordinates": [
+      44.7670198,
+      37.7102238
+    ],
+    "distanceKm": 7.2,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-205617083",
+    "name": "Лукойл АЗС №2",
+    "brand": "Лукойл",
+    "address": "г. Новороссийск, улица Золотая Рыбка",
+    "city": "Новороссийск",
+    "regionId": "RU-KDA",
+    "coordinates": [
+      44.7682154,
+      37.7049722
+    ],
+    "distanceKm": 7.5,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-205699103",
+    "name": "Лукойл АЗС №3",
+    "brand": "Лукойл",
+    "address": "г. Новороссийск, улица Золотая Рыбка",
+    "city": "Новороссийск",
+    "regionId": "RU-KDA",
+    "coordinates": [
+      44.773063,
+      37.6941306
+    ],
+    "distanceKm": 8.5,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-205722829",
+    "name": "Газпромнефть АЗС №30",
+    "brand": "Газпромнефть",
+    "address": "г. Новороссийск, улица Золотая Рыбка",
+    "city": "Новороссийск",
+    "regionId": "RU-KDA",
+    "coordinates": [
+      44.7735209,
+      37.6949596
+    ],
+    "distanceKm": 8.5,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-205683982",
+    "name": "Газпромнефть АЗС №28",
+    "brand": "Газпромнефть",
+    "address": "г. Новороссийск, улица Золотая Рыбка",
+    "city": "Новороссийск",
+    "regionId": "RU-KDA",
+    "coordinates": [
+      44.7766142,
+      37.6892398
+    ],
+    "distanceKm": 9,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-204725965",
+    "name": "Роснефть АЗС №43",
+    "brand": "Роснефть",
+    "address": "г. Армавир, улица Кирова, 66А",
+    "city": "Армавир",
+    "regionId": "RU-KDA",
+    "coordinates": [
+      44.9939054,
+      41.1259086
+    ],
+    "distanceKm": 0.3,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-203463567",
+    "name": "Лукойл АЗС №5",
+    "brand": "Лукойл",
+    "address": "г. Армавир, улица Розы Люксембург",
+    "city": "Армавир",
+    "regionId": "RU-KDA",
+    "coordinates": [
+      44.9990818,
+      41.1375725
+    ],
+    "distanceKm": 0.8,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-203486426",
+    "name": "Лукойл АЗС №1",
+    "brand": "Лукойл",
+    "address": "г. Армавир, улица Мира, 50/1",
+    "city": "Армавир",
+    "regionId": "RU-KDA",
+    "coordinates": [
+      44.9884385,
+      41.1412071
+    ],
+    "distanceKm": 1.2,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-203462789",
+    "name": "Лукойл АЗС №25",
+    "brand": "Лукойл",
+    "address": "г. Армавир, улица Ленина",
+    "city": "Армавир",
+    "regionId": "RU-KDA",
+    "coordinates": [
+      44.9911358,
+      41.1443801
+    ],
+    "distanceKm": 1.2,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-203472828",
+    "name": "Лукойл АЗС №4",
+    "brand": "Лукойл",
+    "address": "г. Армавир, улица Ефремова",
+    "city": "Армавир",
+    "regionId": "RU-KDA",
+    "coordinates": [
+      44.9983895,
+      41.1137087
+    ],
+    "distanceKm": 1.3,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-203823816",
+    "name": "Лукойл АЗС №44",
+    "brand": "Лукойл",
+    "address": "г. Армавир, улица Розы Люксембург",
+    "city": "Армавир",
+    "regionId": "RU-KDA",
+    "coordinates": [
+      45.0056913,
+      41.1220155
+    ],
+    "distanceKm": 1.4,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-206295289",
+    "name": "Лукойл АЗС №28",
+    "brand": "Лукойл",
+    "address": "г. Армавир, улица Кирова, 175",
+    "city": "Армавир",
+    "regionId": "RU-KDA",
+    "coordinates": [
+      44.9839386,
+      41.1170909
+    ],
+    "distanceKm": 1.5,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-203720848",
+    "name": "Лукойл АЗС №6",
+    "brand": "Лукойл",
+    "address": "г. Армавир, улица Урицкого, 148/1",
+    "city": "Армавир",
+    "regionId": "RU-KDA",
+    "coordinates": [
+      44.9786463,
+      41.1247208
+    ],
+    "distanceKm": 1.8,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-204197304",
+    "name": "Лукойл АЗС №12",
+    "brand": "Лукойл",
+    "address": "г. Армавир, Старокубанский переулок",
+    "city": "Армавир",
+    "regionId": "RU-KDA",
+    "coordinates": [
+      45.0117214,
+      41.1266647
+    ],
+    "distanceKm": 1.9,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-203521941",
+    "name": "Лукойл АЗС №9",
+    "brand": "Лукойл",
+    "address": "г. Армавир, улица Советской Армии, 208А",
+    "city": "Армавир",
+    "regionId": "RU-KDA",
+    "coordinates": [
+      44.9820624,
+      41.1113272
+    ],
+    "distanceKm": 2,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-204124351",
+    "name": "Лукойл АЗС №20",
+    "brand": "Лукойл",
+    "address": "г. Армавир, улица Володарского, 5",
+    "city": "Армавир",
+    "regionId": "RU-KDA",
+    "coordinates": [
+      45.0040662,
+      41.1013392
+    ],
+    "distanceKm": 2.4,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-203536872",
+    "name": "Лукойл АЗС №26",
+    "brand": "Лукойл",
+    "address": "г. Армавир, улица Советской Армии, 282",
+    "city": "Армавир",
+    "regionId": "RU-KDA",
+    "coordinates": [
+      44.9729487,
+      41.1286223
+    ],
+    "distanceKm": 2.4,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-203808068",
+    "name": "Лукойл АЗС №18",
+    "brand": "Лукойл",
+    "address": "г. Армавир, с. Отрадо-Ольгинское — г. Новокубанск — г. Армавир",
+    "city": "Армавир",
+    "regionId": "RU-KDA",
+    "coordinates": [
+      45.0183945,
+      41.1230056
+    ],
+    "distanceKm": 2.7,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-203451002",
+    "name": "Лукойл АЗС №35",
+    "brand": "Лукойл",
+    "address": "г. Армавир, улица Тургенева",
+    "city": "Армавир",
+    "regionId": "RU-KDA",
+    "coordinates": [
+      44.9755457,
+      41.1518045
+    ],
+    "distanceKm": 2.8,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-203592559",
+    "name": "Лукойл АЗС №38",
+    "brand": "Лукойл",
+    "address": "г. Армавир, улица Воровского",
+    "city": "Армавир",
+    "regionId": "RU-KDA",
+    "coordinates": [
+      44.9803499,
+      41.1006872
+    ],
+    "distanceKm": 2.8,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-204138113",
+    "name": "Лукойл АЗС №39",
+    "brand": "Лукойл",
+    "address": "г. Армавир, улица Ефремова",
+    "city": "Армавир",
+    "regionId": "RU-KDA",
+    "coordinates": [
+      44.9853576,
+      41.0946623
+    ],
+    "distanceKm": 2.9,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-203586453",
+    "name": "Лукойл АЗС №14",
+    "brand": "Лукойл",
+    "address": "г. Армавир, улица Тургенева, 306А",
+    "city": "Армавир",
+    "regionId": "RU-KDA",
+    "coordinates": [
+      44.9741732,
+      41.1536207
+    ],
+    "distanceKm": 3,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-203781973",
+    "name": "Лукойл АЗС №17",
+    "brand": "Лукойл",
+    "address": "г. Армавир, Линейная улица",
+    "city": "Армавир",
+    "regionId": "RU-KDA",
+    "coordinates": [
+      45.0100346,
+      41.0980821
+    ],
+    "distanceKm": 3,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-203651018",
+    "name": "Лукойл АЗС №29",
+    "brand": "Лукойл",
+    "address": "г. Армавир, улица Мира",
+    "city": "Армавир",
+    "regionId": "RU-KDA",
+    "coordinates": [
+      44.9775564,
+      41.161952
+    ],
+    "distanceKm": 3.2,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-207753180",
+    "name": "Роснефть АЗС №13",
+    "brand": "Роснефть",
+    "address": "г. Армавир, улица Воровского, 68",
+    "city": "Армавир",
+    "regionId": "RU-KDA",
+    "coordinates": [
+      44.9840902,
+      41.0889679
+    ],
+    "distanceKm": 3.4,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-203473782",
+    "name": "Лукойл АЗС №21",
+    "brand": "Лукойл",
+    "address": "г. Армавир, улица Ефремова",
+    "city": "Армавир",
+    "regionId": "RU-KDA",
+    "coordinates": [
+      44.9833636,
+      41.0870807
+    ],
+    "distanceKm": 3.6,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-203760222",
+    "name": "Лукойл АЗС №11",
+    "brand": "Лукойл",
+    "address": "г. Армавир, улица Григорьянца",
+    "city": "Армавир",
+    "regionId": "RU-KDA",
+    "coordinates": [
+      45.0270808,
+      41.11467
+    ],
+    "distanceKm": 3.8,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-203510391",
+    "name": "Лукойл АЗС №3",
+    "brand": "Лукойл",
+    "address": "г. Армавир, улица Мира",
+    "city": "Армавир",
+    "regionId": "RU-KDA",
+    "coordinates": [
+      44.9733284,
+      41.169396
+    ],
+    "distanceKm": 3.9,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-203434403",
+    "name": "Газпромнефть АЗС №41",
+    "brand": "Газпромнефть",
+    "address": "г. Армавир, г. Армавир — ст-ца Отрадная",
+    "city": "Армавир",
+    "regionId": "RU-KDA",
+    "coordinates": [
+      44.9590546,
+      41.1385534
+    ],
+    "distanceKm": 4,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-206299867",
+    "name": "Лукойл АЗС №8",
+    "brand": "Лукойл",
+    "address": "г. Армавир, Новороссийская улица",
+    "city": "Армавир",
+    "regionId": "RU-KDA",
+    "coordinates": [
+      44.9918492,
+      41.0759588
+    ],
+    "distanceKm": 4.2,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-203441865",
+    "name": "Лукойл АЗС №15",
+    "brand": "Лукойл",
+    "address": "г. Армавир, улица Ефремова, 260",
+    "city": "Армавир",
+    "regionId": "RU-KDA",
+    "coordinates": [
+      44.9814193,
+      41.0797722
+    ],
+    "distanceKm": 4.2,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-203781331",
+    "name": "Роснефть АЗС №33",
+    "brand": "Роснефть",
+    "address": "г. Армавир, Отделение №2",
+    "city": "Армавир",
+    "regionId": "RU-KDA",
+    "coordinates": [
+      45.0192003,
+      41.0824189
+    ],
+    "distanceKm": 4.6,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-203457687",
+    "name": "Лукойл АЗС №40",
+    "brand": "Лукойл",
+    "address": "г. Армавир, улица Ефремова",
+    "city": "Армавир",
+    "regionId": "RU-KDA",
+    "coordinates": [
+      44.9793484,
+      41.0745854
+    ],
+    "distanceKm": 4.6,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-203462357",
+    "name": "Лукойл АЗС №19",
+    "brand": "Лукойл",
+    "address": "г. Армавир, Азовская улица",
+    "city": "Армавир",
+    "regionId": "RU-KDA",
+    "coordinates": [
+      44.9886108,
+      41.0667299
+    ],
+    "distanceKm": 5,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-203745681",
+    "name": "Лукойл АЗС №27",
+    "brand": "Лукойл",
+    "address": "г. Армавир, г. Армавир — ст-ца Отрадная",
+    "city": "Армавир",
+    "regionId": "RU-KDA",
+    "coordinates": [
+      44.9498971,
+      41.1284091
+    ],
+    "distanceKm": 5,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-203507842",
+    "name": "Лукойл АЗС №2",
+    "brand": "Лукойл",
+    "address": "г. Армавир, Загорская улица",
+    "city": "Армавир",
+    "regionId": "RU-KDA",
+    "coordinates": [
+      44.9478605,
+      41.1303863
+    ],
+    "distanceKm": 5.2,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-203800399",
+    "name": "Лукойл АЗС №24",
+    "brand": "Лукойл",
+    "address": "г. Армавир, с. Отрадо-Ольгинское — г. Новокубанск — г. Армавир",
+    "city": "Армавир",
+    "regionId": "RU-KDA",
+    "coordinates": [
+      45.0401487,
+      41.1089514
+    ],
+    "distanceKm": 5.3,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-203964347",
+    "name": "Лукойл АЗС №34",
+    "brand": "Лукойл",
+    "address": "г. Армавир, Загорская улица",
+    "city": "Армавир",
+    "regionId": "RU-KDA",
+    "coordinates": [
+      44.9465336,
+      41.1294239
+    ],
+    "distanceKm": 5.3,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-204176577",
+    "name": "Лукойл АЗС №32",
+    "brand": "Лукойл",
+    "address": "г. Армавир, Крыжовниковая улица",
+    "city": "Армавир",
+    "regionId": "RU-KDA",
+    "coordinates": [
+      44.9892412,
+      41.0564056
+    ],
+    "distanceKm": 5.8,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-204069339",
+    "name": "Лукойл АЗС №16",
+    "brand": "Лукойл",
+    "address": "г. Армавир, с. Отрадо-Ольгинское — г. Новокубанск — г. Армавир",
+    "city": "Армавир",
+    "regionId": "RU-KDA",
+    "coordinates": [
+      45.0456032,
+      41.10531
+    ],
+    "distanceKm": 6,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-204146335",
+    "name": "Лукойл АЗС №31",
+    "brand": "Лукойл",
+    "address": "г. Армавир, «Кавказ»",
+    "city": "Армавир",
+    "regionId": "RU-KDA",
+    "coordinates": [
+      44.9500182,
+      41.0873677
+    ],
+    "distanceKm": 6,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-203812869",
+    "name": "Лукойл АЗС №37",
+    "brand": "Лукойл",
+    "address": "г. Армавир, улица Каспарова",
+    "city": "Армавир",
+    "regionId": "RU-KDA",
+    "coordinates": [
+      44.9972816,
+      41.0535324
+    ],
+    "distanceKm": 6,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-203480648",
+    "name": "Газпром АЗС №36",
+    "brand": "Газпром",
+    "address": "г. Армавир, «Кавказ»",
+    "city": "Армавир",
+    "regionId": "RU-KDA",
+    "coordinates": [
+      44.9628197,
+      41.0658784
+    ],
+    "distanceKm": 6.1,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-203468135",
+    "name": "Лукойл АЗС №7",
+    "brand": "Лукойл",
+    "address": "г. Армавир, Сливовая улица",
+    "city": "Армавир",
+    "regionId": "RU-KDA",
+    "coordinates": [
+      44.9989776,
+      41.0502355
+    ],
+    "distanceKm": 6.2,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-204143413",
+    "name": "Лукойл АЗС №30",
+    "brand": "Лукойл",
+    "address": "г. Армавир, 03К-035",
+    "city": "Армавир",
+    "regionId": "RU-KDA",
+    "coordinates": [
+      44.9585645,
+      41.1895476
+    ],
+    "distanceKm": 6.2,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-203557889",
+    "name": "Газпром АЗС №23",
+    "brand": "Газпром",
+    "address": "г. Армавир, «Кавказ»",
+    "city": "Армавир",
+    "regionId": "RU-KDA",
+    "coordinates": [
+      44.9722407,
+      41.0534276
+    ],
+    "distanceKm": 6.5,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-204034241",
+    "name": "Роснефть АЗС №22",
+    "brand": "Роснефть",
+    "address": "г. Армавир, «Кавказ»",
+    "city": "Армавир",
+    "regionId": "RU-KDA",
+    "coordinates": [
+      44.972926,
+      41.0511194
+    ],
+    "distanceKm": 6.6,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-203471588",
+    "name": "Лукойл АЗС №42",
+    "brand": "Лукойл",
+    "address": "г. Армавир, «Кавказ»",
+    "city": "Армавир",
+    "regionId": "RU-KDA",
+    "coordinates": [
+      44.9729668,
+      41.051075
+    ],
+    "distanceKm": 6.6,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-205608398",
+    "name": "Октан АЗС №9",
+    "brand": "Октан",
+    "address": "г. Ейск, Нижнесадовая улица, 25/1",
+    "city": "Ейск",
+    "regionId": "RU-KDA",
+    "coordinates": [
+      46.7147005,
+      38.2836536
+    ],
+    "distanceKm": 0.6,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-205652472",
+    "name": "Роснефть АЗС №3",
+    "brand": "Роснефть",
+    "address": "г. Ейск, улица Богдана Хмельницкого, 135/5",
+    "city": "Ейск",
+    "regionId": "RU-KDA",
+    "coordinates": [
+      46.6884187,
+      38.2735776
+    ],
+    "distanceKm": 2.5,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-205362525",
+    "name": "Лукойл АЗС №17",
+    "brand": "Лукойл",
+    "address": "г. Ейск, улица Карла Либкнехта, 287",
+    "city": "Ейск",
+    "regionId": "RU-KDA",
+    "coordinates": [
+      46.6920394,
+      38.2577966
+    ],
+    "distanceKm": 2.6,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-205676283",
+    "name": "Газпром АЗС №10",
+    "brand": "Газпром",
+    "address": "г. Ейск, Армавирская улица, 202",
+    "city": "Ейск",
+    "regionId": "RU-KDA",
+    "coordinates": [
+      46.6879108,
+      38.2628303
+    ],
+    "distanceKm": 2.8,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-205378964",
+    "name": "Газпром АЗС №16",
+    "brand": "Газпром",
+    "address": "г. Ейск, улица Богдана Хмельницкого, 232/1",
+    "city": "Ейск",
+    "regionId": "RU-KDA",
+    "coordinates": [
+      46.6848077,
+      38.2655552
+    ],
+    "distanceKm": 3,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-205354170",
+    "name": "Лукойл АЗС №1",
+    "brand": "Лукойл",
+    "address": "г. Ейск, Армавирская улица, 243",
+    "city": "Ейск",
+    "regionId": "RU-KDA",
+    "coordinates": [
+      46.6826233,
+      38.2589389
+    ],
+    "distanceKm": 3.4,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-205839502",
+    "name": "Газпромнефть АЗС №15",
+    "brand": "Газпромнефть",
+    "address": "г. Ейск, улица Мичурина",
+    "city": "Ейск",
+    "regionId": "RU-KDA",
+    "coordinates": [
+      46.6800697,
+      38.2807833
+    ],
+    "distanceKm": 3.4,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-205359279",
+    "name": "Лукойл АЗС №7",
+    "brand": "Лукойл",
+    "address": "г. Ейск, улица Мичурина, 20А",
+    "city": "Ейск",
+    "regionId": "RU-KDA",
+    "coordinates": [
+      46.6783427,
+      38.2807776
+    ],
+    "distanceKm": 3.6,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-205613727",
+    "name": "Газпром АЗС №2",
+    "brand": "Газпром",
+    "address": "г. Ейск, Коммунистическая улица",
+    "city": "Ейск",
+    "regionId": "RU-KDA",
+    "coordinates": [
+      46.6794606,
+      38.2959501
+    ],
+    "distanceKm": 3.7,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-205249442",
+    "name": "Лукойл АЗС №19",
+    "brand": "Лукойл",
+    "address": "г. Ейск, Ленинградский переулок, 17/1",
+    "city": "Ейск",
+    "regionId": "RU-KDA",
+    "coordinates": [
+      46.67334,
+      38.2620886
+    ],
+    "distanceKm": 4.3,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-205864669",
+    "name": "Лукойл АЗС №13",
+    "brand": "Лукойл",
+    "address": "г. Ейск, улица Мичурина, 25/12",
+    "city": "Ейск",
+    "regionId": "RU-KDA",
+    "coordinates": [
+      46.6709114,
+      38.286941
+    ],
+    "distanceKm": 4.5,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-205616576",
+    "name": "Лукойл АЗС №5",
+    "brand": "Лукойл",
+    "address": "г. Ейск, Шоссейная улица, 65А",
+    "city": "Ейск",
+    "regionId": "RU-KDA",
+    "coordinates": [
+      46.6678534,
+      38.2674576
+    ],
+    "distanceKm": 4.8,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-205416519",
+    "name": "Газпром АЗС №12",
+    "brand": "Газпром",
+    "address": "г. Ейск, улица Щорса, 55/2",
+    "city": "Ейск",
+    "regionId": "RU-KDA",
+    "coordinates": [
+      46.667556,
+      38.2890139
+    ],
+    "distanceKm": 4.9,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-208850116",
+    "name": "Лукойл АЗС №8",
+    "brand": "Лукойл",
+    "address": "г. Ейск, Коммунистическая улица",
+    "city": "Ейск",
+    "regionId": "RU-KDA",
+    "coordinates": [
+      46.6680954,
+      38.302012
+    ],
+    "distanceKm": 5.1,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-205559446",
+    "name": "Лукойл АЗС №4",
+    "brand": "Лукойл",
+    "address": "г. Ейск, Коммунистическая улица, 50",
+    "city": "Ейск",
+    "regionId": "RU-KDA",
+    "coordinates": [
+      46.6669891,
+      38.3042647
+    ],
+    "distanceKm": 5.2,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-205443702",
+    "name": "Газпром АЗС №6",
+    "brand": "Газпром",
+    "address": "г. Ейск, Коммунистическая улица, 95",
+    "city": "Ейск",
+    "regionId": "RU-KDA",
+    "coordinates": [
+      46.6673658,
+      38.3125729
+    ],
+    "distanceKm": 5.5,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-205411378",
+    "name": "Роснефть АЗС №18",
+    "brand": "Роснефть",
+    "address": "г. Ейск, Коммунистическая улица, 97",
+    "city": "Ейск",
+    "regionId": "RU-KDA",
+    "coordinates": [
+      46.6671856,
+      38.3156554
+    ],
+    "distanceKm": 5.6,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-205720589",
+    "name": "Лукойл АЗС №14",
+    "brand": "Лукойл",
+    "address": "г. Ейск, Коммунистическая улица, 107",
+    "city": "Ейск",
+    "regionId": "RU-KDA",
+    "coordinates": [
+      46.6670091,
+      38.3219337
+    ],
+    "distanceKm": 5.9,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-205914136",
+    "name": "Роснефть АЗС №3",
+    "brand": "Роснефть",
+    "address": "г. Анапа, Владимирская улица",
+    "city": "Анапа",
+    "regionId": "RU-KDA",
+    "coordinates": [
+      44.8842743,
+      37.3248193
+    ],
+    "distanceKm": 1.2,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-205795512",
+    "name": "Лукойл АЗС №2",
+    "brand": "Лукойл",
+    "address": "г. Анапа, Симферопольское шоссе, 7",
+    "city": "Анапа",
+    "regionId": "RU-KDA",
+    "coordinates": [
+      44.9078743,
+      37.3318793
+    ],
+    "distanceKm": 1.9,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-205710230",
+    "name": "Лукойл АЗС №5",
+    "brand": "Лукойл",
+    "address": "г. Анапа, Симферопольское шоссе, 3Б",
+    "city": "Анапа",
+    "regionId": "RU-KDA",
+    "coordinates": [
+      44.9068898,
+      37.3326535
+    ],
+    "distanceKm": 1.9,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-205701171",
+    "name": "Лукойл АЗС №15",
+    "brand": "Лукойл",
+    "address": "г. Анапа, проезд Солдатских Матерей",
+    "city": "Анапа",
+    "regionId": "RU-KDA",
+    "coordinates": [
+      44.8964271,
+      37.3415765
+    ],
+    "distanceKm": 1.9,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-203713408",
+    "name": "Лукойл АЗС №17",
+    "brand": "Лукойл",
+    "address": "г. Анапа, Парковая улица, 66",
+    "city": "Анапа",
+    "regionId": "RU-KDA",
+    "coordinates": [
+      44.8939362,
+      37.3433456
+    ],
+    "distanceKm": 2,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-205465138",
+    "name": "Роснефть АЗС №16",
+    "brand": "Роснефть",
+    "address": "г. Анапа, Симферопольское шоссе",
+    "city": "Анапа",
+    "regionId": "RU-KDA",
+    "coordinates": [
+      44.9105977,
+      37.3285363
+    ],
+    "distanceKm": 2.1,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-205718092",
+    "name": "Роснефть АЗС №4",
+    "brand": "Роснефть",
+    "address": "г. Анапа, Анапское шоссе, 2",
+    "city": "Анапа",
+    "regionId": "RU-KDA",
+    "coordinates": [
+      44.8986508,
+      37.3444412
+    ],
+    "distanceKm": 2.2,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-205716550",
+    "name": "Лукойл АЗС №8",
+    "brand": "Лукойл",
+    "address": "г. Анапа, Анапское шоссе, 4",
+    "city": "Анапа",
+    "regionId": "RU-KDA",
+    "coordinates": [
+      44.8988016,
+      37.3451697
+    ],
+    "distanceKm": 2.2,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-205718465",
+    "name": "Роснефть АЗС №9",
+    "brand": "Роснефть",
+    "address": "г. Анапа, улица Омелькова",
+    "city": "Анапа",
+    "regionId": "RU-KDA",
+    "coordinates": [
+      44.8782938,
+      37.3345585
+    ],
+    "distanceKm": 2.2,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-205710915",
+    "name": "Роснефть АЗС №13",
+    "brand": "Роснефть",
+    "address": "г. Анапа, Астраханская улица",
+    "city": "Анапа",
+    "regionId": "RU-KDA",
+    "coordinates": [
+      44.8796297,
+      37.336954
+    ],
+    "distanceKm": 2.2,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-205722963",
+    "name": "Лукойл АЗС №18",
+    "brand": "Лукойл",
+    "address": "г. Анапа, Анапское шоссе, 10",
+    "city": "Анапа",
+    "regionId": "RU-KDA",
+    "coordinates": [
+      44.8986431,
+      37.3470695
+    ],
+    "distanceKm": 2.4,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-430001781",
+    "name": "Лукойл АЗС №19",
+    "brand": "Лукойл",
+    "address": "г. Анапа, Владимирская улица",
+    "city": "Анапа",
+    "regionId": "RU-KDA",
+    "coordinates": [
+      44.8695051,
+      37.3311565
+    ],
+    "distanceKm": 2.9,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-205772949",
+    "name": "Газпром АЗС №10",
+    "brand": "Газпром",
+    "address": "г. Анапа, 03К-010",
+    "city": "Анапа",
+    "regionId": "RU-KDA",
+    "coordinates": [
+      44.9263917,
+      37.3307681
+    ],
+    "distanceKm": 3.8,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-204495718",
+    "name": "Лукойл АЗС №12",
+    "brand": "Лукойл",
+    "address": "г. Анапа, улица Суворова",
+    "city": "Анапа",
+    "regionId": "RU-KDA",
+    "coordinates": [
+      44.9007674,
+      37.3727216
+    ],
+    "distanceKm": 4.4,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-205648487",
+    "name": "Газпром АЗС №14",
+    "brand": "Газпром",
+    "address": "г. Анапа, 03К-010",
+    "city": "Анапа",
+    "regionId": "RU-KDA",
+    "coordinates": [
+      44.9320139,
+      37.3450375
+    ],
+    "distanceKm": 4.8,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-204486079",
+    "name": "Газпромнефть АЗС №6",
+    "brand": "Газпромнефть",
+    "address": "г. Анапа, Симферопольское шоссе, 80",
+    "city": "Анапа",
+    "regionId": "RU-KDA",
+    "coordinates": [
+      44.9376027,
+      37.319297
+    ],
+    "distanceKm": 4.9,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-205765579",
+    "name": "Лукойл АЗС №1",
+    "brand": "Лукойл",
+    "address": "г. Анапа, Симферопольское шоссе, 92",
+    "city": "Анапа",
+    "regionId": "RU-KDA",
+    "coordinates": [
+      44.9420459,
+      37.3175592
+    ],
+    "distanceKm": 5.4,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-205737093",
+    "name": "Лукойл АЗС №7",
+    "brand": "Лукойл",
+    "address": "г. Анапа, Привокзальная улица",
+    "city": "Анапа",
+    "regionId": "RU-KDA",
+    "coordinates": [
+      44.9456065,
+      37.3218497
+    ],
+    "distanceKm": 5.8,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-205767069",
+    "name": "Роснефть АЗС №11",
+    "brand": "Роснефть",
+    "address": "г. Анапа, улица Мира",
+    "city": "Анапа",
+    "regionId": "RU-KDA",
+    "coordinates": [
+      44.8994488,
+      37.3914293
+    ],
+    "distanceKm": 5.9,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-206781473",
+    "name": "ОПТИ АЗС №4",
+    "brand": "ОПТИ",
+    "address": "г. Геленджик, улица Кирова",
+    "city": "Геленджик",
+    "regionId": "RU-KDA",
+    "coordinates": [
+      44.5687638,
+      38.0900191
+    ],
+    "distanceKm": 1.3,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-207167292",
+    "name": "Газпромнефть АЗС №7",
+    "brand": "Газпромнефть",
+    "address": "г. Геленджик, Мостовая улица",
+    "city": "Геленджик",
+    "regionId": "RU-KDA",
+    "coordinates": [
+      44.5730034,
+      38.0914219
+    ],
+    "distanceKm": 1.8,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-206926197",
+    "name": "Лукойл АЗС №5",
+    "brand": "Лукойл",
+    "address": "г. Геленджик, улица Островского, 149",
+    "city": "Геленджик",
+    "regionId": "RU-KDA",
+    "coordinates": [
+      44.5541456,
+      38.1102659
+    ],
+    "distanceKm": 2.7,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-206520844",
+    "name": "Газпромнефть АЗС №9",
+    "brand": "Газпромнефть",
+    "address": "г. Геленджик, «Дон»",
+    "city": "Геленджик",
+    "regionId": "RU-KDA",
+    "coordinates": [
+      44.5854346,
+      38.0709932
+    ],
+    "distanceKm": 2.8,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-206738535",
+    "name": "Лукойл АЗС №1",
+    "brand": "Лукойл",
+    "address": "г. Геленджик, Аграрная улица, 2А",
+    "city": "Геленджик",
+    "regionId": "RU-KDA",
+    "coordinates": [
+      44.5533721,
+      38.1181409
+    ],
+    "distanceKm": 3.4,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-207024749",
+    "name": "Лукойл АЗС №10",
+    "brand": "Лукойл",
+    "address": "г. Геленджик, Геленджикский проспект",
+    "city": "Геленджик",
+    "regionId": "RU-KDA",
+    "coordinates": [
+      44.5547588,
+      38.1206869
+    ],
+    "distanceKm": 3.5,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-206525447",
+    "name": "Лукойл АЗС №8",
+    "brand": "Лукойл",
+    "address": "г. Геленджик, «Дон»",
+    "city": "Геленджик",
+    "regionId": "RU-KDA",
+    "coordinates": [
+      44.5931247,
+      38.0569998
+    ],
+    "distanceKm": 3.9,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-206772546",
+    "name": "Лукойл АЗС №2",
+    "brand": "Лукойл",
+    "address": "г. Геленджик, Геленджикский проспект",
+    "city": "Геленджик",
+    "regionId": "RU-KDA",
+    "coordinates": [
+      44.5912546,
+      38.0492659
+    ],
+    "distanceKm": 4,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-206715915",
+    "name": "Роснефть АЗС №3",
+    "brand": "Роснефть",
+    "address": "г. Геленджик, Туристическая улица, 2",
+    "city": "Геленджик",
+    "regionId": "RU-KDA",
+    "coordinates": [
+      44.5910703,
+      38.0494389
+    ],
+    "distanceKm": 4,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-206513700",
+    "name": "Лукойл АЗС №6",
+    "brand": "Лукойл",
+    "address": "г. Геленджик, Туристическая улица",
+    "city": "Геленджик",
+    "regionId": "RU-KDA",
+    "coordinates": [
+      44.5923472,
+      38.0389311
+    ],
+    "distanceKm": 4.6,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-207028510",
+    "name": "Лукойл АЗС №11",
+    "brand": "Лукойл",
+    "address": "г. Геленджик, Придорожная улица",
+    "city": "Геленджик",
+    "regionId": "RU-KDA",
+    "coordinates": [
+      44.5966365,
+      38.0451596
+    ],
+    "distanceKm": 4.7,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-206762685",
+    "name": "Роснефть АЗС №13",
+    "brand": "Роснефть",
+    "address": "г. Геленджик, проезд Строителей",
+    "city": "Геленджик",
+    "regionId": "RU-KDA",
+    "coordinates": [
+      44.5984897,
+      38.0416912
+    ],
+    "distanceKm": 5,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-208737803",
+    "name": "Лукойл АЗС №12",
+    "brand": "Лукойл",
+    "address": "г. Геленджик, Мускатная улица",
+    "city": "Геленджик",
+    "regionId": "RU-KDA",
+    "coordinates": [
+      44.60523,
+      38.0361806
+    ],
+    "distanceKm": 5.9,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-203016924",
+    "name": "Лукойл АЗС №19",
+    "brand": "Лукойл",
+    "address": "г. Кропоткин, улица Ленина",
+    "city": "Кропоткин",
+    "regionId": "RU-KDA",
+    "coordinates": [
+      45.4384571,
+      40.5787815
+    ],
+    "distanceKm": 1.1,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-203004885",
+    "name": "Лукойл АЗС №20",
+    "brand": "Лукойл",
+    "address": "г. Кропоткин, Пожарная улица",
+    "city": "Кропоткин",
+    "regionId": "RU-KDA",
+    "coordinates": [
+      45.437395,
+      40.5507786
+    ],
+    "distanceKm": 1.3,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-204532069",
+    "name": "Лукойл АЗС №2",
+    "brand": "Лукойл",
+    "address": "г. Кропоткин, улица Есенина",
+    "city": "Кропоткин",
+    "regionId": "RU-KDA",
+    "coordinates": [
+      45.4232318,
+      40.5564937
+    ],
+    "distanceKm": 1.4,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-203631395",
+    "name": "Лукойл АЗС №9",
+    "brand": "Лукойл",
+    "address": "г. Кропоткин, Пожарная улица",
+    "city": "Кропоткин",
+    "regionId": "RU-KDA",
+    "coordinates": [
+      45.4404215,
+      40.5443716
+    ],
+    "distanceKm": 1.9,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-202905188",
+    "name": "Лукойл АЗС №11",
+    "brand": "Лукойл",
+    "address": "г. Кропоткин, Заводская улица",
+    "city": "Кропоткин",
+    "regionId": "RU-KDA",
+    "coordinates": [
+      45.4261175,
+      40.5913302
+    ],
+    "distanceKm": 2.1,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-203001422",
+    "name": "Роснефть АЗС №13",
+    "brand": "Роснефть",
+    "address": "г. Кропоткин, Авиационная улица",
+    "city": "Кропоткин",
+    "regionId": "RU-KDA",
+    "coordinates": [
+      45.4508843,
+      40.5750272
+    ],
+    "distanceKm": 2.1,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-202996955",
+    "name": "Лукойл АЗС №10",
+    "brand": "Лукойл",
+    "address": "г. Кропоткин, Шоссейная улица",
+    "city": "Кропоткин",
+    "regionId": "RU-KDA",
+    "coordinates": [
+      45.4312228,
+      40.5372174
+    ],
+    "distanceKm": 2.3,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-204532588",
+    "name": "Лукойл АЗС №8",
+    "brand": "Лукойл",
+    "address": "г. Кропоткин, Двойная улица, 132/5",
+    "city": "Кропоткин",
+    "regionId": "RU-KDA",
+    "coordinates": [
+      45.4198402,
+      40.5432502
+    ],
+    "distanceKm": 2.4,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-205757889",
+    "name": "Лукойл АЗС №24",
+    "brand": "Лукойл",
+    "address": "г. Кропоткин, Шоссейная улица",
+    "city": "Кропоткин",
+    "regionId": "RU-KDA",
+    "coordinates": [
+      45.4219429,
+      40.5405094
+    ],
+    "distanceKm": 2.4,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-206251891",
+    "name": "Лукойл АЗС №1",
+    "brand": "Лукойл",
+    "address": "г. Кропоткин, Шоссейная улица",
+    "city": "Кропоткин",
+    "regionId": "RU-KDA",
+    "coordinates": [
+      45.4371694,
+      40.5339142
+    ],
+    "distanceKm": 2.6,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-202999610",
+    "name": "Роснефть АЗС №26",
+    "brand": "Роснефть",
+    "address": "г. Кропоткин, Шоссейная улица",
+    "city": "Кропоткин",
+    "regionId": "RU-KDA",
+    "coordinates": [
+      45.4153685,
+      40.5455296
+    ],
+    "distanceKm": 2.6,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-203007700",
+    "name": "Лукойл АЗС №7",
+    "brand": "Лукойл",
+    "address": "г. Кропоткин, Шоссейная улица, 2",
+    "city": "Кропоткин",
+    "regionId": "RU-KDA",
+    "coordinates": [
+      45.439189,
+      40.5332097
+    ],
+    "distanceKm": 2.7,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-203011682",
+    "name": "Роснефть АЗС №21",
+    "brand": "Роснефть",
+    "address": "г. Кропоткин, Губернская улица",
+    "city": "Кропоткин",
+    "regionId": "RU-KDA",
+    "coordinates": [
+      45.4421468,
+      40.5323076
+    ],
+    "distanceKm": 2.9,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-211853170",
+    "name": "Роснефть АЗС №6",
+    "brand": "Роснефть",
+    "address": "г. Кропоткин, Промышленная улица, 47",
+    "city": "Кропоткин",
+    "regionId": "RU-KDA",
+    "coordinates": [
+      45.4295906,
+      40.5270829
+    ],
+    "distanceKm": 3.1,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-204521150",
+    "name": "Лукойл АЗС №3",
+    "brand": "Лукойл",
+    "address": "г. Кропоткин, Промышленная улица, 45",
+    "city": "Кропоткин",
+    "regionId": "RU-KDA",
+    "coordinates": [
+      45.4289748,
+      40.5250116
+    ],
+    "distanceKm": 3.3,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-202987499",
+    "name": "Лукойл АЗС №5",
+    "brand": "Лукойл",
+    "address": "г. Кропоткин, улица Пушкина, 359",
+    "city": "Кропоткин",
+    "regionId": "RU-KDA",
+    "coordinates": [
+      45.4367471,
+      40.6155146
+    ],
+    "distanceKm": 3.8,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-203006680",
+    "name": "Лукойл АЗС №25",
+    "brand": "Лукойл",
+    "address": "г. Кропоткин, Авиационная улица",
+    "city": "Кропоткин",
+    "regionId": "RU-KDA",
+    "coordinates": [
+      45.4679074,
+      40.5767081
+    ],
+    "distanceKm": 3.9,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-202995916",
+    "name": "Газпром АЗС №4",
+    "brand": "Газпром",
+    "address": "г. Кропоткин, «Кавказ»",
+    "city": "Кропоткин",
+    "regionId": "RU-KDA",
+    "coordinates": [
+      45.4543027,
+      40.5240007
+    ],
+    "distanceKm": 4.1,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-203002006",
+    "name": "Лукойл АЗС №14",
+    "brand": "Лукойл",
+    "address": "г. Кропоткин, 03К-002",
+    "city": "Кропоткин",
+    "regionId": "RU-KDA",
+    "coordinates": [
+      45.4700807,
+      40.5694221
+    ],
+    "distanceKm": 4.1,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-203215847",
+    "name": "Лукойл АЗС №22",
+    "brand": "Лукойл",
+    "address": "г. Кропоткин, 03К-039",
+    "city": "Кропоткин",
+    "regionId": "RU-KDA",
+    "coordinates": [
+      45.4295827,
+      40.513253
+    ],
+    "distanceKm": 4.2,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-202997459",
+    "name": "Лукойл АЗС №15",
+    "brand": "Лукойл",
+    "address": "г. Кропоткин, Кропоткин-Кавказская",
+    "city": "Кропоткин",
+    "regionId": "RU-KDA",
+    "coordinates": [
+      45.437289,
+      40.6222693
+    ],
+    "distanceKm": 4.4,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-202983744",
+    "name": "Лукойл АЗС №17",
+    "brand": "Лукойл",
+    "address": "г. Кропоткин, Красная улица, 1",
+    "city": "Кропоткин",
+    "regionId": "RU-KDA",
+    "coordinates": [
+      45.3814178,
+      40.5584708
+    ],
+    "distanceKm": 5.8,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-202984010",
+    "name": "Лукойл АЗС №18",
+    "brand": "Лукойл",
+    "address": "г. Кропоткин, 03К-040",
+    "city": "Кропоткин",
+    "regionId": "RU-KDA",
+    "coordinates": [
+      45.3941146,
+      40.6156556
+    ],
+    "distanceKm": 5.8,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-202990582",
+    "name": "Лукойл АЗС №23",
+    "brand": "Лукойл",
+    "address": "г. Кропоткин, Дорожная улица",
+    "city": "Кропоткин",
+    "regionId": "RU-KDA",
+    "coordinates": [
+      45.3815008,
+      40.5533239
+    ],
+    "distanceKm": 5.9,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-203004958",
+    "name": "Лукойл АЗС №12",
+    "brand": "Лукойл",
+    "address": "г. Кропоткин, Шоссейная улица",
+    "city": "Кропоткин",
+    "regionId": "RU-KDA",
+    "coordinates": [
+      45.3866565,
+      40.6039594
+    ],
+    "distanceKm": 6,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-205365212",
+    "name": "Лукойл АЗС №8",
+    "brand": "Лукойл",
+    "address": "г. Славянск-на-Кубани, Пролетарская улица, 9/16",
+    "city": "Славянск-на-Кубани",
+    "regionId": "RU-KDA",
+    "coordinates": [
+      45.2468591,
+      38.1007859
+    ],
+    "distanceKm": 2.3,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-206036127",
+    "name": "Роснефть АЗС №11",
+    "brand": "Роснефть",
+    "address": "г. Славянск-на-Кубани, Школьная улица, 18А",
+    "city": "Славянск-на-Кубани",
+    "regionId": "RU-KDA",
+    "coordinates": [
+      45.2680861,
+      38.1545184
+    ],
+    "distanceKm": 2.6,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-208581797",
+    "name": "Газпромнефть АЗС №14",
+    "brand": "Газпромнефть",
+    "address": "г. Славянск-на-Кубани, Школьная улица, 16/1",
+    "city": "Славянск-на-Кубани",
+    "regionId": "RU-KDA",
+    "coordinates": [
+      45.26888,
+      38.15394
+    ],
+    "distanceKm": 2.6,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-205821236",
+    "name": "Лукойл АЗС №3",
+    "brand": "Лукойл",
+    "address": "г. Славянск-на-Кубани, Рыночная улица, 295",
+    "city": "Славянск-на-Кубани",
+    "regionId": "RU-KDA",
+    "coordinates": [
+      45.2737948,
+      38.0944102
+    ],
+    "distanceKm": 2.9,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-205365711",
+    "name": "Лукойл АЗС №6",
+    "brand": "Лукойл",
+    "address": "г. Славянск-на-Кубани, Красная улица",
+    "city": "Славянск-на-Кубани",
+    "regionId": "RU-KDA",
+    "coordinates": [
+      45.2484681,
+      38.0910351
+    ],
+    "distanceKm": 2.9,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-205794469",
+    "name": "Роснефть АЗС №7",
+    "brand": "Роснефть",
+    "address": "г. Славянск-на-Кубани, Маевское шоссе, 25",
+    "city": "Славянск-на-Кубани",
+    "regionId": "RU-KDA",
+    "coordinates": [
+      45.2381386,
+      38.1503485
+    ],
+    "distanceKm": 3,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-205368565",
+    "name": "Газпромнефть АЗС №10",
+    "brand": "Газпромнефть",
+    "address": "г. Славянск-на-Кубани, 03К-431",
+    "city": "Славянск-на-Кубани",
+    "regionId": "RU-KDA",
+    "coordinates": [
+      45.2336174,
+      38.1098088
+    ],
+    "distanceKm": 3,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-205491729",
+    "name": "Лукойл АЗС №5",
+    "brand": "Лукойл",
+    "address": "г. Славянск-на-Кубани, Пролетарская улица",
+    "city": "Славянск-на-Кубани",
+    "regionId": "RU-KDA",
+    "coordinates": [
+      45.2288899,
+      38.1139514
+    ],
+    "distanceKm": 3.4,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-205514127",
+    "name": "Лукойл АЗС №2",
+    "brand": "Лукойл",
+    "address": "г. Славянск-на-Кубани, 03Н-432",
+    "city": "Славянск-на-Кубани",
+    "regionId": "RU-KDA",
+    "coordinates": [
+      45.2866825,
+      38.096762
+    ],
+    "distanceKm": 3.8,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-205582864",
+    "name": "Лукойл АЗС №4",
+    "brand": "Лукойл",
+    "address": "г. Славянск-на-Кубани, улица Дружбы Народов, 65/1",
+    "city": "Славянск-на-Кубани",
+    "regionId": "RU-KDA",
+    "coordinates": [
+      45.2218946,
+      38.1096672
+    ],
+    "distanceKm": 4.2,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-205400115",
+    "name": "Лукойл АЗС №13",
+    "brand": "Лукойл",
+    "address": "г. Славянск-на-Кубани, Центральная улица",
+    "city": "Славянск-на-Кубани",
+    "regionId": "RU-KDA",
+    "coordinates": [
+      45.2376697,
+      38.1750175
+    ],
+    "distanceKm": 4.6,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-205922189",
+    "name": "Лукойл АЗС №15",
+    "brand": "Лукойл",
+    "address": "г. Славянск-на-Кубани, 03К-579",
+    "city": "Славянск-на-Кубани",
+    "regionId": "RU-KDA",
+    "coordinates": [
+      45.2729998,
+      38.1815621
+    ],
+    "distanceKm": 4.7,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-205959257",
+    "name": "Газпромнефть АЗС №16",
+    "brand": "Газпромнефть",
+    "address": "г. Славянск-на-Кубани, 03К-579",
+    "city": "Славянск-на-Кубани",
+    "regionId": "RU-KDA",
+    "coordinates": [
+      45.2724932,
+      38.1838779
+    ],
+    "distanceKm": 4.9,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-205403541",
+    "name": "Лукойл АЗС №1",
+    "brand": "Лукойл",
+    "address": "г. Славянск-на-Кубани, 03К-579",
+    "city": "Славянск-на-Кубани",
+    "regionId": "RU-KDA",
+    "coordinates": [
+      45.2124555,
+      38.1193292
+    ],
+    "distanceKm": 5.1,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-205343573",
+    "name": "Лукойл АЗС №9",
+    "brand": "Лукойл",
+    "address": "г. Славянск-на-Кубани, 03К-579",
+    "city": "Славянск-на-Кубани",
+    "regionId": "RU-KDA",
+    "coordinates": [
+      45.2116441,
+      38.1166794
+    ],
+    "distanceKm": 5.3,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-205582962",
+    "name": "Лукойл АЗС №17",
+    "brand": "Лукойл",
+    "address": "г. Славянск-на-Кубани, 03К-579",
+    "city": "Славянск-на-Кубани",
+    "regionId": "RU-KDA",
+    "coordinates": [
+      45.2173918,
+      38.1671937
+    ],
+    "distanceKm": 5.7,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-205973978",
+    "name": "Лукойл АЗС №5",
+    "brand": "Лукойл",
+    "address": "г. Туапсе, улица Кошкина",
+    "city": "Туапсе",
+    "regionId": "RU-KDA",
+    "coordinates": [
+      44.1018343,
+      39.1019754
+    ],
+    "distanceKm": 1.5,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-206063170",
+    "name": "Роснефть АЗС №4",
+    "brand": "Роснефть",
+    "address": "г. Туапсе, улица Бондаренко, 14А",
+    "city": "Туапсе",
+    "regionId": "RU-KDA",
+    "coordinates": [
+      44.1141084,
+      39.0653771
+    ],
+    "distanceKm": 2.1,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-205948964",
+    "name": "Роснефть АЗС №2",
+    "brand": "Роснефть",
+    "address": "г. Туапсе, Сочинская улица, 176",
+    "city": "Туапсе",
+    "regionId": "RU-KDA",
+    "coordinates": [
+      44.0932135,
+      39.1166878
+    ],
+    "distanceKm": 2.8,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-205975198",
+    "name": "Роснефть АЗС №1",
+    "brand": "Роснефть",
+    "address": "г. Туапсе, А-147",
+    "city": "Туапсе",
+    "regionId": "RU-KDA",
+    "coordinates": [
+      44.141593,
+      39.0479147
+    ],
+    "distanceKm": 5.4,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-204145313",
+    "name": "Лукойл АЗС №8",
+    "brand": "Лукойл",
+    "address": "г. Лабинск, улица Победы",
+    "city": "Лабинск",
+    "regionId": "RU-KDA",
+    "coordinates": [
+      44.6379755,
+      40.739754
+    ],
+    "distanceKm": 0.7,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-204167005",
+    "name": "Лукойл АЗС №20",
+    "brand": "Лукойл",
+    "address": "г. Лабинск, улица Победы, 141",
+    "city": "Лабинск",
+    "regionId": "RU-KDA",
+    "coordinates": [
+      44.6449447,
+      40.7367865
+    ],
+    "distanceKm": 1.3,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-203675341",
+    "name": "Лукойл АЗС №6",
+    "brand": "Лукойл",
+    "address": "г. Лабинск, Советская улица, 137",
+    "city": "Лабинск",
+    "regionId": "RU-KDA",
+    "coordinates": [
+      44.6472482,
+      40.7351178
+    ],
+    "distanceKm": 1.6,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-203686054",
+    "name": "Лукойл АЗС №5",
+    "brand": "Лукойл",
+    "address": "г. Лабинск, улица Шевченко",
+    "city": "Лабинск",
+    "regionId": "RU-KDA",
+    "coordinates": [
+      44.64953,
+      40.7168095
+    ],
+    "distanceKm": 2.2,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-203674880",
+    "name": "Лукойл АЗС №11",
+    "brand": "Лукойл",
+    "address": "г. Лабинск, Центральная улица, 3",
+    "city": "Лабинск",
+    "regionId": "RU-KDA",
+    "coordinates": [
+      44.6514422,
+      40.7454083
+    ],
+    "distanceKm": 2.2,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-204319495",
+    "name": "Лукойл АЗС №15",
+    "brand": "Лукойл",
+    "address": "г. Лабинск, улица Энгельса",
+    "city": "Лабинск",
+    "regionId": "RU-KDA",
+    "coordinates": [
+      44.6583717,
+      40.7271904
+    ],
+    "distanceKm": 2.8,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-206506769",
+    "name": "Лукойл АЗС №12",
+    "brand": "Лукойл",
+    "address": "г. Лабинск, улица Гагарина",
+    "city": "Лабинск",
+    "regionId": "RU-KDA",
+    "coordinates": [
+      44.6191779,
+      40.6992211
+    ],
+    "distanceKm": 3.1,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-203654730",
+    "name": "Лукойл АЗС №4",
+    "brand": "Лукойл",
+    "address": "г. Лабинск, улица Тимирязева",
+    "city": "Лабинск",
+    "regionId": "RU-KDA",
+    "coordinates": [
+      44.6631534,
+      40.7242653
+    ],
+    "distanceKm": 3.4,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-203709359",
+    "name": "Лукойл АЗС №17",
+    "brand": "Лукойл",
+    "address": "г. Лабинск, кольцо Лабинск - Армавир - Ахметовская",
+    "city": "Лабинск",
+    "regionId": "RU-KDA",
+    "coordinates": [
+      44.6068268,
+      40.7546462
+    ],
+    "distanceKm": 3.4,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-203628789",
+    "name": "Лукойл АЗС №9",
+    "brand": "Лукойл",
+    "address": "г. Лабинск, улица Фрунзе",
+    "city": "Лабинск",
+    "regionId": "RU-KDA",
+    "coordinates": [
+      44.6014263,
+      40.7507852
+    ],
+    "distanceKm": 3.8,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-203655540",
+    "name": "Лукойл АЗС №10",
+    "brand": "Лукойл",
+    "address": "г. Лабинск, г. Лабинск — пгт Мостовской — граница Карачаево-Черкесской Республики",
+    "city": "Лабинск",
+    "regionId": "RU-KDA",
+    "coordinates": [
+      44.6031064,
+      40.7578075
+    ],
+    "distanceKm": 3.9,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-203806887",
+    "name": "Лукойл АЗС №18",
+    "brand": "Лукойл",
+    "address": "г. Лабинск, улица Фрунзе, 2/5",
+    "city": "Лабинск",
+    "regionId": "RU-KDA",
+    "coordinates": [
+      44.5991482,
+      40.7428735
+    ],
+    "distanceKm": 3.9,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-203695327",
+    "name": "Лукойл АЗС №2",
+    "brand": "Лукойл",
+    "address": "г. Лабинск, улица Фрунзе",
+    "city": "Лабинск",
+    "regionId": "RU-KDA",
+    "coordinates": [
+      44.5975914,
+      40.7452751
+    ],
+    "distanceKm": 4.1,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-203660458",
+    "name": "Лукойл АЗС №14",
+    "brand": "Лукойл",
+    "address": "г. Лабинск, Азовская улица",
+    "city": "Лабинск",
+    "regionId": "RU-KDA",
+    "coordinates": [
+      44.6685921,
+      40.6973818
+    ],
+    "distanceKm": 4.8,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-203691408",
+    "name": "Лукойл АЗС №7",
+    "brand": "Лукойл",
+    "address": "г. Лабинск, Дорожная улица, 85",
+    "city": "Лабинск",
+    "regionId": "RU-KDA",
+    "coordinates": [
+      44.5922673,
+      40.7585857
+    ],
+    "distanceKm": 5,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-204102125",
+    "name": "Лукойл АЗС №21",
+    "brand": "Лукойл",
+    "address": "г. Лабинск, 03К-006",
+    "city": "Лабинск",
+    "regionId": "RU-KDA",
+    "coordinates": [
+      44.6522781,
+      40.6755041
+    ],
+    "distanceKm": 5,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-204356635",
+    "name": "Лукойл АЗС №22",
+    "brand": "Лукойл",
+    "address": "г. Лабинск, «Кавказ»",
+    "city": "Лабинск",
+    "regionId": "RU-KDA",
+    "coordinates": [
+      44.6529125,
+      40.672594
+    ],
+    "distanceKm": 5.3,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-203830072",
+    "name": "Лукойл АЗС №1",
+    "brand": "Лукойл",
+    "address": "г. Лабинск, «Кавказ»",
+    "city": "Лабинск",
+    "regionId": "RU-KDA",
+    "coordinates": [
+      44.6514423,
+      40.6706573
+    ],
+    "distanceKm": 5.4,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-205780703",
+    "name": "Лукойл АЗС №6",
+    "brand": "Лукойл",
+    "address": "г. Белореченск, улица Мира",
+    "city": "Белореченск",
+    "regionId": "RU-KDA",
+    "coordinates": [
+      44.7666289,
+      39.8708901
+    ],
+    "distanceKm": 0.3,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-205768400",
+    "name": "Роснефть АЗС №7",
+    "brand": "Роснефть",
+    "address": "г. Белореченск, улица Мира",
+    "city": "Белореченск",
+    "regionId": "RU-KDA",
+    "coordinates": [
+      44.7682381,
+      39.8698487
+    ],
+    "distanceKm": 0.3,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-205784309",
+    "name": "Лукойл АЗС №11",
+    "brand": "Лукойл",
+    "address": "г. Белореченск, улица Толстого",
+    "city": "Белореченск",
+    "regionId": "RU-KDA",
+    "coordinates": [
+      44.7740788,
+      39.8691544
+    ],
+    "distanceKm": 0.8,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-205777299",
+    "name": "Лукойл АЗС №13",
+    "brand": "Лукойл",
+    "address": "г. Белореченск, улица Ленина, 3",
+    "city": "Белореченск",
+    "regionId": "RU-KDA",
+    "coordinates": [
+      44.7515965,
+      39.8803282
+    ],
+    "distanceKm": 2,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-205795681",
+    "name": "Лукойл АЗС №8",
+    "brand": "Лукойл",
+    "address": "г. Белореченск, Деповская улица, 69А",
+    "city": "Белореченск",
+    "regionId": "RU-KDA",
+    "coordinates": [
+      44.7539822,
+      39.8929112
+    ],
+    "distanceKm": 2.5,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-205853796",
+    "name": "Лукойл АЗС №18",
+    "brand": "Лукойл",
+    "address": "г. Белореченск, Приречная улица",
+    "city": "Белореченск",
+    "regionId": "RU-KDA",
+    "coordinates": [
+      44.7429003,
+      39.8656435
+    ],
+    "distanceKm": 2.6,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-206533078",
+    "name": "Роснефть АЗС №4",
+    "brand": "Роснефть",
+    "address": "г. Белореченск, Майкопское шоссе",
+    "city": "Белореченск",
+    "regionId": "RU-KDA",
+    "coordinates": [
+      44.7439856,
+      39.8804462
+    ],
+    "distanceKm": 2.7,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-205877328",
+    "name": "Роснефть АЗС №9",
+    "brand": "Роснефть",
+    "address": "г. Белореченск, Конармейская улица",
+    "city": "Белореченск",
+    "regionId": "RU-KDA",
+    "coordinates": [
+      44.7939143,
+      39.8625478
+    ],
+    "distanceKm": 3,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-206361935",
+    "name": "Газпром АЗС №12",
+    "brand": "Газпром",
+    "address": "г. Белореченск, А-160",
+    "city": "Белореченск",
+    "regionId": "RU-KDA",
+    "coordinates": [
+      44.7830095,
+      39.8976837
+    ],
+    "distanceKm": 3,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-206002098",
+    "name": "Лукойл АЗС №16",
+    "brand": "Лукойл",
+    "address": "г. Белореченск, Первомайская улица",
+    "city": "Белореченск",
+    "regionId": "RU-KDA",
+    "coordinates": [
+      44.7728563,
+      39.9051295
+    ],
+    "distanceKm": 3.1,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-205850429",
+    "name": "Лукойл АЗС №2",
+    "brand": "Лукойл",
+    "address": "г. Белореченск, 03К-020",
+    "city": "Белореченск",
+    "regionId": "RU-KDA",
+    "coordinates": [
+      44.7385684,
+      39.8598165
+    ],
+    "distanceKm": 3.2,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-206330194",
+    "name": "Лукойл АЗС №5",
+    "brand": "Лукойл",
+    "address": "г. Белореченск, Придорожная улица",
+    "city": "Белореченск",
+    "regionId": "RU-KDA",
+    "coordinates": [
+      44.7741186,
+      39.905742
+    ],
+    "distanceKm": 3.2,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-205788542",
+    "name": "Газпром АЗС №3",
+    "brand": "Газпром",
+    "address": "г. Белореченск, АЗС №3",
+    "city": "Белореченск",
+    "regionId": "RU-KDA",
+    "coordinates": [
+      44.7717319,
+      39.9076665
+    ],
+    "distanceKm": 3.3,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-206534640",
+    "name": "Лукойл АЗС №10",
+    "brand": "Лукойл",
+    "address": "г. Белореченск, Центральная улица, 32",
+    "city": "Белореченск",
+    "regionId": "RU-KDA",
+    "coordinates": [
+      44.737921,
+      39.8574439
+    ],
+    "distanceKm": 3.3,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-206207885",
+    "name": "Лукойл АЗС №15",
+    "brand": "Лукойл",
+    "address": "г. Белореченск, А-160",
+    "city": "Белореченск",
+    "regionId": "RU-KDA",
+    "coordinates": [
+      44.7781023,
+      39.905075
+    ],
+    "distanceKm": 3.3,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-205774264",
+    "name": "Лукойл АЗС №17",
+    "brand": "Лукойл",
+    "address": "г. Белореченск, А-160",
+    "city": "Белореченск",
+    "regionId": "RU-KDA",
+    "coordinates": [
+      44.7684689,
+      39.9100362
+    ],
+    "distanceKm": 3.4,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-205777461",
+    "name": "Лукойл АЗС №1",
+    "brand": "Лукойл",
+    "address": "г. Белореченск, А-160",
+    "city": "Белореченск",
+    "regionId": "RU-KDA",
+    "coordinates": [
+      44.771415,
+      39.910089
+    ],
+    "distanceKm": 3.5,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-205052734",
+    "name": "Роснефть АЗС №12",
+    "brand": "Роснефть",
+    "address": "г. Тихорецк, Набережная улица",
+    "city": "Тихорецк",
+    "regionId": "RU-KDA",
+    "coordinates": [
+      45.8402575,
+      40.1234393
+    ],
+    "distanceKm": 1.2,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-205017909",
+    "name": "Газпром АЗС №6",
+    "brand": "Газпром",
+    "address": "г. Тихорецк, улица Меньшикова, 234//1",
+    "city": "Тихорецк",
+    "regionId": "RU-KDA",
+    "coordinates": [
+      45.8676733,
+      40.1026318
+    ],
+    "distanceKm": 2.2,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-204657810",
+    "name": "Газпром АЗС №2",
+    "brand": "Газпром",
+    "address": "г. Тихорецк, Профильная улица, 2А",
+    "city": "Тихорецк",
+    "regionId": "RU-KDA",
+    "coordinates": [
+      45.8414332,
+      40.1437238
+    ],
+    "distanceKm": 2.3,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-204575536",
+    "name": "Роснефть АЗС №10",
+    "brand": "Роснефть",
+    "address": "г. Тихорецк, улица Меньшикова, 173",
+    "city": "Тихорецк",
+    "regionId": "RU-KDA",
+    "coordinates": [
+      45.8692108,
+      40.0960534
+    ],
+    "distanceKm": 2.7,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-204819023",
+    "name": "Лукойл АЗС №5",
+    "brand": "Лукойл",
+    "address": "г. Тихорецк, улица Кутузова, 1/5",
+    "city": "Тихорецк",
+    "regionId": "RU-KDA",
+    "coordinates": [
+      45.8517148,
+      40.1541282
+    ],
+    "distanceKm": 2.9,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-204559088",
+    "name": "Газпром АЗС №11",
+    "brand": "Газпром",
+    "address": "г. Тихорецк, Рабочая улица",
+    "city": "Тихорецк",
+    "regionId": "RU-KDA",
+    "coordinates": [
+      45.8747974,
+      40.1291091
+    ],
+    "distanceKm": 2.9,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-204999545",
+    "name": "Роснефть АЗС №7",
+    "brand": "Роснефть",
+    "address": "г. Тихорецк, улица Кутузова",
+    "city": "Тихорецк",
+    "regionId": "RU-KDA",
+    "coordinates": [
+      45.8505926,
+      40.1553995
+    ],
+    "distanceKm": 3,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-204968373",
+    "name": "Роснефть АЗС №9",
+    "brand": "Роснефть",
+    "address": "г. Тихорецк, улица Калинина",
+    "city": "Тихорецк",
+    "regionId": "RU-KDA",
+    "coordinates": [
+      45.8670552,
+      40.1482429
+    ],
+    "distanceKm": 3.1,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-204961043",
+    "name": "Лукойл АЗС №13",
+    "brand": "Лукойл",
+    "address": "г. Тихорецк, «Кавказ»",
+    "city": "Тихорецк",
+    "regionId": "RU-KDA",
+    "coordinates": [
+      45.8686678,
+      40.1469357
+    ],
+    "distanceKm": 3.1,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-205002528",
+    "name": "Лукойл АЗС №1",
+    "brand": "Лукойл",
+    "address": "г. Тихорецк, улица Ачкасова, 92",
+    "city": "Тихорецк",
+    "regionId": "RU-KDA",
+    "coordinates": [
+      45.8561212,
+      40.1573601
+    ],
+    "distanceKm": 3.2,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-204897230",
+    "name": "Лукойл АЗС №4",
+    "brand": "Лукойл",
+    "address": "г. Тихорецк, Новорождественское шоссе",
+    "city": "Тихорецк",
+    "regionId": "RU-KDA",
+    "coordinates": [
+      45.8609628,
+      40.0744815
+    ],
+    "distanceKm": 3.5,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-204778956",
+    "name": "Лукойл АЗС №8",
+    "brand": "Лукойл",
+    "address": "г. Тихорецк, «Кавказ»",
+    "city": "Тихорецк",
+    "regionId": "RU-KDA",
+    "coordinates": [
+      45.8840486,
+      40.131227
+    ],
+    "distanceKm": 4,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-204554638",
+    "name": "Роснефть АЗС №3",
+    "brand": "Роснефть",
+    "address": "г. Тихорецк, «Кавказ»",
+    "city": "Тихорецк",
+    "regionId": "RU-KDA",
+    "coordinates": [
+      45.841373,
+      40.1723389
+    ],
+    "distanceKm": 4.4,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-206606840",
+    "name": "Лукойл АЗС №14",
+    "brand": "Лукойл",
+    "address": "г. Крымск, улица Маршала Жукова",
+    "city": "Крымск",
+    "regionId": "RU-KDA",
+    "coordinates": [
+      44.9320744,
+      38.0095131
+    ],
+    "distanceKm": 0.8,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-206811314",
+    "name": "Лукойл АЗС №13",
+    "brand": "Лукойл",
+    "address": "г. Крымск, улица Маршала Жукова",
+    "city": "Крымск",
+    "regionId": "RU-KDA",
+    "coordinates": [
+      44.9352288,
+      38.0105888
+    ],
+    "distanceKm": 0.9,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-206853724",
+    "name": "Лукойл АЗС №8",
+    "brand": "Лукойл",
+    "address": "г. Крымск, улица Маршала Жукова",
+    "city": "Крымск",
+    "regionId": "RU-KDA",
+    "coordinates": [
+      44.9352365,
+      38.0118374
+    ],
+    "distanceKm": 1,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-206875071",
+    "name": "Лукойл АЗС №12",
+    "brand": "Лукойл",
+    "address": "г. Крымск, Привольная улица",
+    "city": "Крымск",
+    "regionId": "RU-KDA",
+    "coordinates": [
+      44.9350717,
+      38.0131393
+    ],
+    "distanceKm": 1.1,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-206626760",
+    "name": "Лукойл АЗС №1",
+    "brand": "Лукойл",
+    "address": "г. Крымск, улица Маршала Жукова",
+    "city": "Крымск",
+    "regionId": "RU-KDA",
+    "coordinates": [
+      44.9174461,
+      38.0056599
+    ],
+    "distanceKm": 1.8,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-206058558",
+    "name": "Лукойл АЗС №11",
+    "brand": "Лукойл",
+    "address": "г. Крымск, улица Комарова",
+    "city": "Крымск",
+    "regionId": "RU-KDA",
+    "coordinates": [
+      44.9473682,
+      37.982226
+    ],
+    "distanceKm": 2.1,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-206383581",
+    "name": "Роснефть АЗС №3",
+    "brand": "Роснефть",
+    "address": "г. Крымск, Привокзальная улица",
+    "city": "Крымск",
+    "regionId": "RU-KDA",
+    "coordinates": [
+      44.912716,
+      37.9961831
+    ],
+    "distanceKm": 2.3,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-206267264",
+    "name": "Роснефть АЗС №16",
+    "brand": "Роснефть",
+    "address": "г. Крымск, Зимняя улица",
+    "city": "Крымск",
+    "regionId": "RU-KDA",
+    "coordinates": [
+      44.9370436,
+      37.9662713
+    ],
+    "distanceKm": 2.7,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-205960681",
+    "name": "Лукойл АЗС №6",
+    "brand": "Лукойл",
+    "address": "г. Крымск, Новороссийская улица",
+    "city": "Крымск",
+    "regionId": "RU-KDA",
+    "coordinates": [
+      44.9319596,
+      37.9642131
+    ],
+    "distanceKm": 2.8,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-206216452",
+    "name": "Газпромнефть АЗС №7",
+    "brand": "Газпромнефть",
+    "address": "г. Крымск, 03А-009",
+    "city": "Крымск",
+    "regionId": "RU-KDA",
+    "coordinates": [
+      44.9525495,
+      37.9773915
+    ],
+    "distanceKm": 2.8,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-205861338",
+    "name": "Роснефть АЗС №10",
+    "brand": "Роснефть",
+    "address": "г. Крымск, Новороссийская улица",
+    "city": "Крымск",
+    "regionId": "RU-KDA",
+    "coordinates": [
+      44.9313238,
+      37.9647692
+    ],
+    "distanceKm": 2.8,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-205907623",
+    "name": "Лукойл АЗС №15",
+    "brand": "Лукойл",
+    "address": "г. Крымск, Коммунистическая улица",
+    "city": "Крымск",
+    "regionId": "RU-KDA",
+    "coordinates": [
+      44.9377792,
+      37.9656189
+    ],
+    "distanceKm": 2.8,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-206021928",
+    "name": "Лукойл АЗС №9",
+    "brand": "Лукойл",
+    "address": "г. Крымск, Новороссийская улица",
+    "city": "Крымск",
+    "regionId": "RU-KDA",
+    "coordinates": [
+      44.9517264,
+      37.9725808
+    ],
+    "distanceKm": 3,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-206879292",
+    "name": "Лукойл АЗС №4",
+    "brand": "Лукойл",
+    "address": "г. Крымск, А-146",
+    "city": "Крымск",
+    "regionId": "RU-KDA",
+    "coordinates": [
+      44.9052646,
+      38.0298156
+    ],
+    "distanceKm": 3.9,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-206702960",
+    "name": "Газпромнефть АЗС №5",
+    "brand": "Газпромнефть",
+    "address": "г. Крымск, А-146",
+    "city": "Крымск",
+    "regionId": "RU-KDA",
+    "coordinates": [
+      44.903691,
+      38.0304958
+    ],
+    "distanceKm": 4.1,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-205839371",
+    "name": "Роснефть АЗС №9",
+    "brand": "Роснефть",
+    "address": "г. Тимашёвск, Пролетарская улица",
+    "city": "Тимашёвск",
+    "regionId": "RU-KDA",
+    "coordinates": [
+      45.6257217,
+      38.9414559
+    ],
+    "distanceKm": 1.2,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-205562369",
+    "name": "Роснефть АЗС №2",
+    "brand": "Роснефть",
+    "address": "г. Тимашёвск, улица Братьев Степановых, 16",
+    "city": "Тимашёвск",
+    "regionId": "RU-KDA",
+    "coordinates": [
+      45.6277118,
+      38.9423751
+    ],
+    "distanceKm": 1.4,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-205771226",
+    "name": "Лукойл АЗС №11",
+    "brand": "Лукойл",
+    "address": "г. Тимашёвск, улица Победы",
+    "city": "Тимашёвск",
+    "regionId": "RU-KDA",
+    "coordinates": [
+      45.6302941,
+      38.9180568
+    ],
+    "distanceKm": 1.9,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-205532130",
+    "name": "Роснефть АЗС №14",
+    "brand": "Роснефть",
+    "address": "г. Тимашёвск, улица Победы, 43",
+    "city": "Тимашёвск",
+    "regionId": "RU-KDA",
+    "coordinates": [
+      45.629811,
+      38.9161035
+    ],
+    "distanceKm": 2,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-205524426",
+    "name": "Газпром АЗС №4",
+    "brand": "Газпром",
+    "address": "г. Тимашёвск, Выборная улица, 5",
+    "city": "Тимашёвск",
+    "regionId": "RU-KDA",
+    "coordinates": [
+      45.6347968,
+      38.9269581
+    ],
+    "distanceKm": 2.1,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-205948555",
+    "name": "Роснефть АЗС №15",
+    "brand": "Роснефть",
+    "address": "г. Тимашёвск, Профильная улица, 10",
+    "city": "Тимашёвск",
+    "regionId": "RU-KDA",
+    "coordinates": [
+      45.6342196,
+      38.9216825
+    ],
+    "distanceKm": 2.2,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-205503490",
+    "name": "Лукойл АЗС №7",
+    "brand": "Лукойл",
+    "address": "г. Тимашёвск, 03К-015",
+    "city": "Тимашёвск",
+    "regionId": "RU-KDA",
+    "coordinates": [
+      45.6374795,
+      38.9379065
+    ],
+    "distanceKm": 2.3,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-205515243",
+    "name": "Лукойл АЗС №8",
+    "brand": "Лукойл",
+    "address": "г. Тимашёвск, 03К-015",
+    "city": "Тимашёвск",
+    "regionId": "RU-KDA",
+    "coordinates": [
+      45.6360938,
+      38.9422314
+    ],
+    "distanceKm": 2.3,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-205633940",
+    "name": "Газпром АЗС №5",
+    "brand": "Газпром",
+    "address": "г. Тимашёвск, 03К-001",
+    "city": "Тимашёвск",
+    "regionId": "RU-KDA",
+    "coordinates": [
+      45.5962455,
+      38.9238862
+    ],
+    "distanceKm": 2.4,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-206047741",
+    "name": "Лукойл АЗС №6",
+    "brand": "Лукойл",
+    "address": "г. Тимашёвск, улица Новаторов",
+    "city": "Тимашёвск",
+    "regionId": "RU-KDA",
+    "coordinates": [
+      45.6073325,
+      38.9615495
+    ],
+    "distanceKm": 2.4,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-206003913",
+    "name": "Лукойл АЗС №10",
+    "brand": "Лукойл",
+    "address": "г. Тимашёвск, АЗС №10",
+    "city": "Тимашёвск",
+    "regionId": "RU-KDA",
+    "coordinates": [
+      45.6007212,
+      38.9584853
+    ],
+    "distanceKm": 2.6,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-205524221",
+    "name": "Лукойл АЗС №3",
+    "brand": "Лукойл",
+    "address": "г. Тимашёвск, улица Тургенева",
+    "city": "Тимашёвск",
+    "regionId": "RU-KDA",
+    "coordinates": [
+      45.5947196,
+      38.9192126
+    ],
+    "distanceKm": 2.7,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-205585926",
+    "name": "Лукойл АЗС №1",
+    "brand": "Лукойл",
+    "address": "г. Тимашёвск, улица Зорге, 6Б",
+    "city": "Тимашёвск",
+    "regionId": "RU-KDA",
+    "coordinates": [
+      45.6230479,
+      38.9849685
+    ],
+    "distanceKm": 4.1,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-205547534",
+    "name": "Газпром АЗС №12",
+    "brand": "Газпром",
+    "address": "г. Тимашёвск, АЗС №12",
+    "city": "Тимашёвск",
+    "regionId": "RU-KDA",
+    "coordinates": [
+      45.6072111,
+      38.9844002
+    ],
+    "distanceKm": 4.1,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-205578945",
+    "name": "Лукойл АЗС №13",
+    "brand": "Лукойл",
+    "address": "г. Тимашёвск, улица 21-го Века",
+    "city": "Тимашёвск",
+    "regionId": "RU-KDA",
+    "coordinates": [
+      45.6070584,
+      38.9863196
+    ],
+    "distanceKm": 4.3,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-204344485",
+    "name": "Лукойл АЗС №1",
+    "brand": "Лукойл",
+    "address": "г. Курганинск, улица Мира, 112",
+    "city": "Курганинск",
+    "regionId": "RU-KDA",
+    "coordinates": [
+      44.894648,
+      40.5953718
+    ],
+    "distanceKm": 1.3,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-204447658",
+    "name": "Лукойл АЗС №2",
+    "brand": "Лукойл",
+    "address": "г. Курганинск, улица Степана Разина, 2",
+    "city": "Курганинск",
+    "regionId": "RU-KDA",
+    "coordinates": [
+      44.903091,
+      40.592542
+    ],
+    "distanceKm": 2.3,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-204477926",
+    "name": "Роснефть АЗС №9",
+    "brand": "Роснефть",
+    "address": "г. Курганинск, улица Мира",
+    "city": "Курганинск",
+    "regionId": "RU-KDA",
+    "coordinates": [
+      44.8647486,
+      40.6221357
+    ],
+    "distanceKm": 2.7,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-204564140",
+    "name": "Лукойл АЗС №6",
+    "brand": "Лукойл",
+    "address": "г. Курганинск, Армавирское шоссе",
+    "city": "Курганинск",
+    "regionId": "RU-KDA",
+    "coordinates": [
+      44.9118419,
+      40.6069957
+    ],
+    "distanceKm": 3.2,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-204409259",
+    "name": "Лукойл АЗС №8",
+    "brand": "Лукойл",
+    "address": "г. Курганинск, Армавирское шоссе, 1",
+    "city": "Курганинск",
+    "regionId": "RU-KDA",
+    "coordinates": [
+      44.9121105,
+      40.6051127
+    ],
+    "distanceKm": 3.2,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-204510821",
+    "name": "Роснефть АЗС №3",
+    "brand": "Роснефть",
+    "address": "г. Курганинск, Луговая улица",
+    "city": "Курганинск",
+    "regionId": "RU-KDA",
+    "coordinates": [
+      44.9124784,
+      40.5844806
+    ],
+    "distanceKm": 3.5,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-204454396",
+    "name": "Роснефть АЗС №5",
+    "brand": "Роснефть",
+    "address": "г. Курганинск, Шоссейная улица, 31А",
+    "city": "Курганинск",
+    "regionId": "RU-KDA",
+    "coordinates": [
+      44.9174105,
+      40.5914543
+    ],
+    "distanceKm": 3.8,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-204453510",
+    "name": "Лукойл АЗС №7",
+    "brand": "Лукойл",
+    "address": "г. Курганинск, Калиновая улица",
+    "city": "Курганинск",
+    "regionId": "RU-KDA",
+    "coordinates": [
+      44.9077848,
+      40.5507334
+    ],
+    "distanceKm": 4.7,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-204311124",
+    "name": "Лукойл АЗС №4",
+    "brand": "Лукойл",
+    "address": "г. Курганинск, Кошехабльское шоссе",
+    "city": "Курганинск",
+    "regionId": "RU-KDA",
+    "coordinates": [
+      44.9081059,
+      40.5420124
+    ],
+    "distanceKm": 5.3,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-206148460",
+    "name": "Лукойл АЗС №14",
+    "brand": "Лукойл",
+    "address": "г. Кореновск, улица Циолковского",
+    "city": "Кореновск",
+    "regionId": "RU-KDA",
+    "coordinates": [
+      45.4580622,
+      39.4363719
+    ],
+    "distanceKm": 1.4,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-205592208",
+    "name": "Роснефть АЗС №6",
+    "brand": "Роснефть",
+    "address": "г. Кореновск, Красная улица",
+    "city": "Кореновск",
+    "regionId": "RU-KDA",
+    "coordinates": [
+      45.453267,
+      39.4449667
+    ],
+    "distanceKm": 1.5,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-206148571",
+    "name": "Роснефть АЗС №1",
+    "brand": "Роснефть",
+    "address": "г. Кореновск, улица Циолковского",
+    "city": "Кореновск",
+    "regionId": "RU-KDA",
+    "coordinates": [
+      45.4569219,
+      39.4356466
+    ],
+    "distanceKm": 1.6,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-205569916",
+    "name": "Газпромнефть АЗС №2",
+    "brand": "Газпромнефть",
+    "address": "г. Кореновск, Красная улица",
+    "city": "Кореновск",
+    "regionId": "RU-KDA",
+    "coordinates": [
+      45.452356,
+      39.4449428
+    ],
+    "distanceKm": 1.6,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-205975764",
+    "name": "Газпромнефть АЗС №12",
+    "brand": "Газпромнефть",
+    "address": "г. Кореновск, Красная улица, 2Л",
+    "city": "Кореновск",
+    "regionId": "RU-KDA",
+    "coordinates": [
+      45.4495054,
+      39.4439234
+    ],
+    "distanceKm": 2,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-205598128",
+    "name": "Лукойл АЗС №15",
+    "brand": "Лукойл",
+    "address": "г. Кореновск, Тимашевская улица",
+    "city": "Кореновск",
+    "regionId": "RU-KDA",
+    "coordinates": [
+      45.4477196,
+      39.4588242
+    ],
+    "distanceKm": 2.2,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-210262771",
+    "name": "Лукойл АЗС №4",
+    "brand": "Лукойл",
+    "address": "г. Кореновск, улица Маяковского",
+    "city": "Кореновск",
+    "regionId": "RU-KDA",
+    "coordinates": [
+      45.4508441,
+      39.4720126
+    ],
+    "distanceKm": 2.5,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-205563656",
+    "name": "Лукойл АЗС №5",
+    "brand": "Лукойл",
+    "address": "г. Кореновск, Промышленная улица",
+    "city": "Кореновск",
+    "regionId": "RU-KDA",
+    "coordinates": [
+      45.4396936,
+      39.449293
+    ],
+    "distanceKm": 3,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-206028954",
+    "name": "Лукойл АЗС №7",
+    "brand": "Лукойл",
+    "address": "г. Кореновск, улица Карла Маркса",
+    "city": "Кореновск",
+    "regionId": "RU-KDA",
+    "coordinates": [
+      45.4823744,
+      39.4116023
+    ],
+    "distanceKm": 3.5,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-205576724",
+    "name": "Лукойл АЗС №8",
+    "brand": "Лукойл",
+    "address": "г. Кореновск, улица Маяковского, 30",
+    "city": "Кореновск",
+    "regionId": "RU-KDA",
+    "coordinates": [
+      45.4431172,
+      39.4828739
+    ],
+    "distanceKm": 3.7,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-205571305",
+    "name": "Роснефть АЗС №3",
+    "brand": "Роснефть",
+    "address": "г. Кореновск, «Дон», 1276 км",
+    "city": "Кореновск",
+    "regionId": "RU-KDA",
+    "coordinates": [
+      45.4948875,
+      39.421346
+    ],
+    "distanceKm": 3.9,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-205591130",
+    "name": "Лукойл АЗС №11",
+    "brand": "Лукойл",
+    "address": "г. Кореновск, Октябрьская улица",
+    "city": "Кореновск",
+    "regionId": "RU-KDA",
+    "coordinates": [
+      45.4755364,
+      39.4011616
+    ],
+    "distanceKm": 3.9,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-205585705",
+    "name": "Лукойл АЗС №13",
+    "brand": "Лукойл",
+    "address": "г. Кореновск, «Дон»",
+    "city": "Кореновск",
+    "regionId": "RU-KDA",
+    "coordinates": [
+      45.4688554,
+      39.395264
+    ],
+    "distanceKm": 4.3,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-203714957",
+    "name": "Роснефть АЗС №5",
+    "brand": "Роснефть",
+    "address": "г. Темрюк, улица Евгения Шапова",
+    "city": "Темрюк",
+    "regionId": "RU-KDA",
+    "coordinates": [
+      45.2629793,
+      37.3832647
+    ],
+    "distanceKm": 0.4,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-205521320",
+    "name": "Роснефть АЗС №4",
+    "brand": "Роснефть",
+    "address": "г. Темрюк, улица Евгения Шапова, 25",
+    "city": "Темрюк",
+    "regionId": "RU-KDA",
+    "coordinates": [
+      45.2605958,
+      37.3839706
+    ],
+    "distanceKm": 0.7,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-205815616",
+    "name": "Лукойл АЗС №3",
+    "brand": "Лукойл",
+    "address": "г. Темрюк, улица Коллонтай",
+    "city": "Темрюк",
+    "regionId": "RU-KDA",
+    "coordinates": [
+      45.2620433,
+      37.4119432
+    ],
+    "distanceKm": 2.3,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-203710945",
+    "name": "Роснефть АЗС №6",
+    "brand": "Роснефть",
+    "address": "г. Темрюк, улица Калинина, 126",
+    "city": "Темрюк",
+    "regionId": "RU-KDA",
+    "coordinates": [
+      45.266908,
+      37.4153899
+    ],
+    "distanceKm": 2.5,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-205039277",
+    "name": "Лукойл АЗС №1",
+    "brand": "Лукойл",
+    "address": "г. Темрюк, 03К-579",
+    "city": "Темрюк",
+    "regionId": "RU-KDA",
+    "coordinates": [
+      45.2577749,
+      37.3448528
+    ],
+    "distanceKm": 3.2,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-205768529",
+    "name": "Лукойл АЗС №2",
+    "brand": "Лукойл",
+    "address": "г. Темрюк, Западная улица",
+    "city": "Темрюк",
+    "regionId": "RU-KDA",
+    "coordinates": [
+      45.281256,
+      37.3446879
+    ],
+    "distanceKm": 3.4,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-205803971",
+    "name": "Роснефть АЗС №8",
+    "brand": "Роснефть",
+    "address": "г. Темрюк, улица Мороза",
+    "city": "Темрюк",
+    "regionId": "RU-KDA",
+    "coordinates": [
+      45.2951298,
+      37.3542851
+    ],
+    "distanceKm": 3.9,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-203739133",
+    "name": "Лукойл АЗС №7",
+    "brand": "Лукойл",
+    "address": "г. Темрюк, улица Мороза",
+    "city": "Темрюк",
+    "regionId": "RU-KDA",
+    "coordinates": [
+      45.2970583,
+      37.3454948
+    ],
+    "distanceKm": 4.5,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-205821226",
+    "name": "Лукойл АЗС №6",
+    "brand": "Лукойл",
+    "address": "г. Горячий Ключ, Объездная улица",
+    "city": "Горячий Ключ",
+    "regionId": "RU-KDA",
+    "coordinates": [
+      44.636734,
+      39.1339221
+    ],
+    "distanceKm": 0.4,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-207258518",
+    "name": "Лукойл АЗС №9",
+    "brand": "Лукойл",
+    "address": "г. Горячий Ключ, Новонабережная улица, 11",
+    "city": "Горячий Ключ",
+    "regionId": "RU-KDA",
+    "coordinates": [
+      44.6371143,
+      39.1171129
+    ],
+    "distanceKm": 1.3,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-206230347",
+    "name": "Газпромнефть АЗС №3",
+    "brand": "Газпромнефть",
+    "address": "г. Горячий Ключ, улица Кучерявого, 64",
+    "city": "Горячий Ключ",
+    "regionId": "RU-KDA",
+    "coordinates": [
+      44.6371136,
+      39.1165194
+    ],
+    "distanceKm": 1.4,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-205817542",
+    "name": "Газпромнефть АЗС №13",
+    "brand": "Газпромнефть",
+    "address": "г. Горячий Ключ, «Дон»",
+    "city": "Горячий Ключ",
+    "regionId": "RU-KDA",
+    "coordinates": [
+      44.6410552,
+      39.1157171
+    ],
+    "distanceKm": 1.6,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-206607270",
+    "name": "Газпром АЗС №2",
+    "brand": "Газпром",
+    "address": "г. Горячий Ключ, «Дон»",
+    "city": "Горячий Ключ",
+    "regionId": "RU-KDA",
+    "coordinates": [
+      44.6470143,
+      39.1443273
+    ],
+    "distanceKm": 1.8,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-205792016",
+    "name": "Лукойл АЗС №8",
+    "brand": "Лукойл",
+    "address": "г. Горячий Ключ, Гаражная улица, 130",
+    "city": "Горячий Ключ",
+    "regionId": "RU-KDA",
+    "coordinates": [
+      44.6419715,
+      39.1596256
+    ],
+    "distanceKm": 2.3,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-205821463",
+    "name": "Лукойл АЗС №10",
+    "brand": "Лукойл",
+    "address": "г. Горячий Ключ, «Дон»",
+    "city": "Горячий Ключ",
+    "regionId": "RU-KDA",
+    "coordinates": [
+      44.651537,
+      39.1506472
+    ],
+    "distanceKm": 2.5,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-206131442",
+    "name": "Лукойл АЗС №11",
+    "brand": "Лукойл",
+    "address": "г. Горячий Ключ, «Дон»",
+    "city": "Горячий Ключ",
+    "regionId": "RU-KDA",
+    "coordinates": [
+      44.6513729,
+      39.1530052
+    ],
+    "distanceKm": 2.5,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-210508654",
+    "name": "Лукойл АЗС №7",
+    "brand": "Лукойл",
+    "address": "г. Горячий Ключ, «Дон»",
+    "city": "Горячий Ключ",
+    "regionId": "RU-KDA",
+    "coordinates": [
+      44.655303,
+      39.156131
+    ],
+    "distanceKm": 3,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-206030745",
+    "name": "Роснефть АЗС №5",
+    "brand": "Роснефть",
+    "address": "г. Горячий Ключ, Хадыженская улица, 50",
+    "city": "Горячий Ключ",
+    "regionId": "RU-KDA",
+    "coordinates": [
+      44.6494371,
+      39.1709641
+    ],
+    "distanceKm": 3.5,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-205795217",
+    "name": "Газпромнефть АЗС №12",
+    "brand": "Газпромнефть",
+    "address": "г. Горячий Ключ, «Дон»",
+    "city": "Горячий Ключ",
+    "regionId": "RU-KDA",
+    "coordinates": [
+      44.6647623,
+      39.1616286
+    ],
+    "distanceKm": 4.2,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-205827811",
+    "name": "Газпром АЗС №4",
+    "brand": "Газпром",
+    "address": "г. Горячий Ключ, «Дон»",
+    "city": "Горячий Ключ",
+    "regionId": "RU-KDA",
+    "coordinates": [
+      44.6716067,
+      39.1690956
+    ],
+    "distanceKm": 5.1,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-206074809",
+    "name": "Лукойл АЗС №3",
+    "brand": "Лукойл",
+    "address": "г. Апшеронск, Партизанская улица, 21А",
+    "city": "Апшеронск",
+    "regionId": "RU-KDA",
+    "coordinates": [
+      44.465003,
+      39.7292325
+    ],
+    "distanceKm": 1,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-205998256",
+    "name": "Лукойл АЗС №2",
+    "brand": "Лукойл",
+    "address": "г. Апшеронск, Партизанская улица",
+    "city": "Апшеронск",
+    "regionId": "RU-KDA",
+    "coordinates": [
+      44.452473,
+      39.7323713
+    ],
+    "distanceKm": 1.1,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-206822827",
+    "name": "Роснефть АЗС №4",
+    "brand": "Роснефть",
+    "address": "г. Апшеронск, улица Королёва",
+    "city": "Апшеронск",
+    "regionId": "RU-KDA",
+    "coordinates": [
+      44.4389899,
+      39.7576685
+    ],
+    "distanceKm": 2.8,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-206067368",
+    "name": "Лукойл АЗС №7",
+    "brand": "Лукойл",
+    "address": "г. Апшеронск, Пролетарская улица, 181",
+    "city": "Апшеронск",
+    "regionId": "RU-KDA",
+    "coordinates": [
+      44.4416883,
+      39.7154033
+    ],
+    "distanceKm": 2.9,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-205981420",
+    "name": "Лукойл АЗС №1",
+    "brand": "Лукойл",
+    "address": "г. Апшеронск, улица Ворошилова, 280",
+    "city": "Апшеронск",
+    "regionId": "RU-KDA",
+    "coordinates": [
+      44.4413145,
+      39.7677588
+    ],
+    "distanceKm": 3.1,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-206020010",
+    "name": "Лукойл АЗС №6",
+    "brand": "Лукойл",
+    "address": "г. Апшеронск, Исполкомовская улица, 193",
+    "city": "Апшеронск",
+    "regionId": "RU-KDA",
+    "coordinates": [
+      44.4863708,
+      39.7194663
+    ],
+    "distanceKm": 3.3,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-205969099",
+    "name": "Лукойл АЗС №8",
+    "brand": "Лукойл",
+    "address": "г. Апшеронск, Пролетарская улица",
+    "city": "Апшеронск",
+    "regionId": "RU-KDA",
+    "coordinates": [
+      44.4395664,
+      39.7112349
+    ],
+    "distanceKm": 3.3,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-206464365",
+    "name": "Лукойл АЗС №5",
+    "brand": "Лукойл",
+    "address": "г. Апшеронск, 03К-003",
+    "city": "Апшеронск",
+    "regionId": "RU-KDA",
+    "coordinates": [
+      44.4628638,
+      39.6975784
+    ],
+    "distanceKm": 3.4,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-206458746",
+    "name": "Лукойл АЗС №14",
+    "brand": "Лукойл",
+    "address": "г. Усть-Лабинск, улица Гагарина, 135",
+    "city": "Усть-Лабинск",
+    "regionId": "RU-KDA",
+    "coordinates": [
+      45.219408,
+      39.6811624
+    ],
+    "distanceKm": 0.8,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-206917956",
+    "name": "Газпром АЗС №18",
+    "brand": "Газпром",
+    "address": "г. Усть-Лабинск, улица Горького",
+    "city": "Усть-Лабинск",
+    "regionId": "RU-KDA",
+    "coordinates": [
+      45.220741,
+      39.6827029
+    ],
+    "distanceKm": 0.8,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-206526944",
+    "name": "Лукойл АЗС №19",
+    "brand": "Лукойл",
+    "address": "г. Усть-Лабинск, Заполотняная улица",
+    "city": "Усть-Лабинск",
+    "regionId": "RU-KDA",
+    "coordinates": [
+      45.221368,
+      39.6830409
+    ],
+    "distanceKm": 0.8,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-206526571",
+    "name": "Лукойл АЗС №9",
+    "brand": "Лукойл",
+    "address": "г. Усть-Лабинск, Заполотняная улица, 17А",
+    "city": "Усть-Лабинск",
+    "regionId": "RU-KDA",
+    "coordinates": [
+      45.2205448,
+      39.6726449
+    ],
+    "distanceKm": 1.4,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-206587486",
+    "name": "Лукойл АЗС №8",
+    "brand": "Лукойл",
+    "address": "г. Усть-Лабинск, улица Некрасова",
+    "city": "Усть-Лабинск",
+    "regionId": "RU-KDA",
+    "coordinates": [
+      45.2068915,
+      39.7055629
+    ],
+    "distanceKm": 1.6,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-206509403",
+    "name": "Лукойл АЗС №2",
+    "brand": "Лукойл",
+    "address": "г. Усть-Лабинск, Кавказская улица",
+    "city": "Усть-Лабинск",
+    "regionId": "RU-KDA",
+    "coordinates": [
+      45.230221,
+      39.691836
+    ],
+    "distanceKm": 1.7,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-206767896",
+    "name": "Лукойл АЗС №5",
+    "brand": "Лукойл",
+    "address": "г. Усть-Лабинск, улица Некрасова",
+    "city": "Усть-Лабинск",
+    "regionId": "RU-KDA",
+    "coordinates": [
+      45.2062926,
+      39.7070189
+    ],
+    "distanceKm": 1.7,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-206884563",
+    "name": "Лукойл АЗС №11",
+    "brand": "Лукойл",
+    "address": "г. Усть-Лабинск, Кавказская улица",
+    "city": "Усть-Лабинск",
+    "regionId": "RU-KDA",
+    "coordinates": [
+      45.2290915,
+      39.6987608
+    ],
+    "distanceKm": 1.7,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-206578523",
+    "name": "Лукойл АЗС №17",
+    "brand": "Лукойл",
+    "address": "г. Усть-Лабинск, Коммунальная улица",
+    "city": "Усть-Лабинск",
+    "regionId": "RU-KDA",
+    "coordinates": [
+      45.2296283,
+      39.6681575
+    ],
+    "distanceKm": 2.3,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-206370995",
+    "name": "Лукойл АЗС №13",
+    "brand": "Лукойл",
+    "address": "г. Усть-Лабинск, 03К-002",
+    "city": "Усть-Лабинск",
+    "regionId": "RU-KDA",
+    "coordinates": [
+      45.2428171,
+      39.6879786
+    ],
+    "distanceKm": 3.1,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-206368184",
+    "name": "Лукойл АЗС №7",
+    "brand": "Лукойл",
+    "address": "г. Усть-Лабинск, Вольная улица",
+    "city": "Усть-Лабинск",
+    "regionId": "RU-KDA",
+    "coordinates": [
+      45.2348088,
+      39.7188151
+    ],
+    "distanceKm": 3.2,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-206746178",
+    "name": "Газпромнефть АЗС №16",
+    "brand": "Газпромнефть",
+    "address": "г. Усть-Лабинск, 03К-002",
+    "city": "Усть-Лабинск",
+    "regionId": "RU-KDA",
+    "coordinates": [
+      45.2439766,
+      39.6886354
+    ],
+    "distanceKm": 3.2,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-206594356",
+    "name": "Лукойл АЗС №4",
+    "brand": "Лукойл",
+    "address": "г. Усть-Лабинск, Заполотняная улица",
+    "city": "Усть-Лабинск",
+    "regionId": "RU-KDA",
+    "coordinates": [
+      45.221629,
+      39.6487424
+    ],
+    "distanceKm": 3.3,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-206497871",
+    "name": "Газпромнефть АЗС №6",
+    "brand": "Газпромнефть",
+    "address": "г. Усть-Лабинск, переулок П.Форостинова",
+    "city": "Усть-Лабинск",
+    "regionId": "RU-KDA",
+    "coordinates": [
+      45.2354488,
+      39.7202202
+    ],
+    "distanceKm": 3.3,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-206577815",
+    "name": "Лукойл АЗС №3",
+    "brand": "Лукойл",
+    "address": "г. Усть-Лабинск, А-160",
+    "city": "Усть-Лабинск",
+    "regionId": "RU-KDA",
+    "coordinates": [
+      45.2171484,
+      39.6461688
+    ],
+    "distanceKm": 3.4,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-206921029",
+    "name": "Лукойл АЗС №1",
+    "brand": "Лукойл",
+    "address": "г. Усть-Лабинск, Вольная улица",
+    "city": "Усть-Лабинск",
+    "regionId": "RU-KDA",
+    "coordinates": [
+      45.2434863,
+      39.7192741
+    ],
+    "distanceKm": 3.9,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-206499508",
+    "name": "Лукойл АЗС №10",
+    "brand": "Лукойл",
+    "address": "г. Усть-Лабинск, 03К-002",
+    "city": "Усть-Лабинск",
+    "regionId": "RU-KDA",
+    "coordinates": [
+      45.2222293,
+      39.6366501
+    ],
+    "distanceKm": 4.2,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-206523080",
+    "name": "Лукойл АЗС №15",
+    "brand": "Лукойл",
+    "address": "г. Усть-Лабинск, А-160",
+    "city": "Усть-Лабинск",
+    "regionId": "RU-KDA",
+    "coordinates": [
+      45.1974621,
+      39.6427964
+    ],
+    "distanceKm": 4.2,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-206509684",
+    "name": "Лукойл АЗС №12",
+    "brand": "Лукойл",
+    "address": "г. Усть-Лабинск, 03К-002",
+    "city": "Усть-Лабинск",
+    "regionId": "RU-KDA",
+    "coordinates": [
+      45.2215294,
+      39.6323088
+    ],
+    "distanceKm": 4.5,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-206312330",
+    "name": "Роснефть АЗС №8",
+    "brand": "Роснефть",
+    "address": "г. Абинск, Темрюкская улица",
+    "city": "Абинск",
+    "regionId": "RU-KDA",
+    "coordinates": [
+      44.8602053,
+      38.1865293
+    ],
+    "distanceKm": 1.7,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-204234593",
+    "name": "Роснефть АЗС №7",
+    "brand": "Роснефть",
+    "address": "г. Абинск, улица Советов",
+    "city": "Абинск",
+    "regionId": "RU-KDA",
+    "coordinates": [
+      44.8690519,
+      38.1380007
+    ],
+    "distanceKm": 2.3,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-204802939",
+    "name": "Роснефть АЗС №2",
+    "brand": "Роснефть",
+    "address": "г. Абинск, А-146",
+    "city": "Абинск",
+    "regionId": "RU-KDA",
+    "coordinates": [
+      44.8476541,
+      38.1823234
+    ],
+    "distanceKm": 2.4,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-204808496",
+    "name": "Роснефть АЗС №5",
+    "brand": "Роснефть",
+    "address": "г. Абинск, улица Советов, 192А",
+    "city": "Абинск",
+    "regionId": "RU-KDA",
+    "coordinates": [
+      44.869083,
+      38.1337507
+    ],
+    "distanceKm": 2.6,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-205255376",
+    "name": "Лукойл АЗС №4",
+    "brand": "Лукойл",
+    "address": "г. Абинск, А-146",
+    "city": "Абинск",
+    "regionId": "RU-KDA",
+    "coordinates": [
+      44.8485192,
+      38.1448423
+    ],
+    "distanceKm": 2.7,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-205597449",
+    "name": "Лукойл АЗС №3",
+    "brand": "Лукойл",
+    "address": "г. Абинск, Подгорная улица, 69",
+    "city": "Абинск",
+    "regionId": "RU-KDA",
+    "coordinates": [
+      44.8616174,
+      38.1312288
+    ],
+    "distanceKm": 2.8,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-204215227",
+    "name": "Лукойл АЗС №1",
+    "brand": "Лукойл",
+    "address": "г. Абинск, А-146",
+    "city": "Абинск",
+    "regionId": "RU-KDA",
+    "coordinates": [
+      44.8578798,
+      38.2010009
+    ],
+    "distanceKm": 2.9,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-206414301",
+    "name": "Лукойл АЗС №6",
+    "brand": "Лукойл",
+    "address": "г. Абинск, А-146",
+    "city": "Абинск",
+    "regionId": "RU-KDA",
+    "coordinates": [
+      44.8556742,
+      38.2271149
+    ],
+    "distanceKm": 4.9,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-204785492",
+    "name": "Лукойл АЗС №3",
+    "brand": "Лукойл",
+    "address": "г. Новокубанск, Первомайская улица",
+    "city": "Новокубанск",
+    "regionId": "RU-KDA",
+    "coordinates": [
+      45.1155913,
+      41.0330265
+    ],
+    "distanceKm": 2.2,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-204891045",
+    "name": "Лукойл АЗС №5",
+    "brand": "Лукойл",
+    "address": "г. Новокубанск, Первомайская улица, 71",
+    "city": "Новокубанск",
+    "regionId": "RU-KDA",
+    "coordinates": [
+      45.1165322,
+      41.032481
+    ],
+    "distanceKm": 2.3,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-204740903",
+    "name": "Роснефть АЗС №1",
+    "brand": "Роснефть",
+    "address": "г. Новокубанск, Волгоградская улица, 40",
+    "city": "Новокубанск",
+    "regionId": "RU-KDA",
+    "coordinates": [
+      45.0799815,
+      41.0712492
+    ],
+    "distanceKm": 2.8,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-204841796",
+    "name": "Газпром АЗС №2",
+    "brand": "Газпром",
+    "address": "г. Новокубанск, Парковая улица",
+    "city": "Новокубанск",
+    "regionId": "RU-KDA",
+    "coordinates": [
+      45.1085354,
+      41.0068705
+    ],
+    "distanceKm": 3.5,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-204477965",
+    "name": "Лукойл АЗС №4",
+    "brand": "Лукойл",
+    "address": "г. Новокубанск, с. Отрадо-Ольгинское — г. Новокубанск — г. Армавир",
+    "city": "Новокубанск",
+    "regionId": "RU-KDA",
+    "coordinates": [
+      45.0696848,
+      41.082383
+    ],
+    "distanceKm": 4.2,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-204876355",
+    "name": "Лукойл АЗС №7",
+    "brand": "Лукойл",
+    "address": "г. Новокубанск, 03К-065",
+    "city": "Новокубанск",
+    "regionId": "RU-KDA",
+    "coordinates": [
+      45.0821963,
+      41.1112585
+    ],
+    "distanceKm": 5.2,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-202990773",
+    "name": "Лукойл АЗС №5",
+    "brand": "Лукойл",
+    "address": "г. Гулькевичи, Пионерская улица",
+    "city": "Гулькевичи",
+    "regionId": "RU-KDA",
+    "coordinates": [
+      45.3702746,
+      40.6927063
+    ],
+    "distanceKm": 1.1,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-205377202",
+    "name": "Роснефть АЗС №2",
+    "brand": "Роснефть",
+    "address": "г. Гулькевичи, Пионерская улица, 131",
+    "city": "Гулькевичи",
+    "regionId": "RU-KDA",
+    "coordinates": [
+      45.3722702,
+      40.6877567
+    ],
+    "distanceKm": 1.4,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-202989959",
+    "name": "Лукойл АЗС №8",
+    "brand": "Лукойл",
+    "address": "г. Гулькевичи, Олимпийская улица",
+    "city": "Гулькевичи",
+    "regionId": "RU-KDA",
+    "coordinates": [
+      45.3706761,
+      40.7042993
+    ],
+    "distanceKm": 1.4,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-205743312",
+    "name": "Роснефть АЗС №12",
+    "brand": "Роснефть",
+    "address": "г. Гулькевичи, Советская улица",
+    "city": "Гулькевичи",
+    "regionId": "RU-KDA",
+    "coordinates": [
+      45.3473821,
+      40.6926783
+    ],
+    "distanceKm": 1.4,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-205749224",
+    "name": "Лукойл АЗС №6",
+    "brand": "Лукойл",
+    "address": "г. Гулькевичи, Парковая улица",
+    "city": "Гулькевичи",
+    "regionId": "RU-KDA",
+    "coordinates": [
+      45.3701507,
+      40.6804955
+    ],
+    "distanceKm": 1.5,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-203199145",
+    "name": "Лукойл АЗС №1",
+    "brand": "Лукойл",
+    "address": "г. Гулькевичи, Новороссийская улица, 1А",
+    "city": "Гулькевичи",
+    "regionId": "RU-KDA",
+    "coordinates": [
+      45.3451767,
+      40.6918526
+    ],
+    "distanceKm": 1.7,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-202992995",
+    "name": "Лукойл АЗС №11",
+    "brand": "Лукойл",
+    "address": "г. Гулькевичи, Советская улица",
+    "city": "Гулькевичи",
+    "regionId": "RU-KDA",
+    "coordinates": [
+      45.3428672,
+      40.6912944
+    ],
+    "distanceKm": 2,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-202986755",
+    "name": "Лукойл АЗС №4",
+    "brand": "Лукойл",
+    "address": "г. Гулькевичи, Ленинградская улица, 36А",
+    "city": "Гулькевичи",
+    "regionId": "RU-KDA",
+    "coordinates": [
+      45.370081,
+      40.7175409
+    ],
+    "distanceKm": 2.1,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-202979080",
+    "name": "Лукойл АЗС №7",
+    "brand": "Лукойл",
+    "address": "г. Гулькевичи, Ленинградская улица",
+    "city": "Гулькевичи",
+    "regionId": "RU-KDA",
+    "coordinates": [
+      45.3733191,
+      40.7164328
+    ],
+    "distanceKm": 2.2,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-202983856",
+    "name": "Лукойл АЗС №9",
+    "brand": "Лукойл",
+    "address": "г. Гулькевичи, улица Новосёлов",
+    "city": "Гулькевичи",
+    "regionId": "RU-KDA",
+    "coordinates": [
+      45.340636,
+      40.6913277
+    ],
+    "distanceKm": 2.2,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-203001457",
+    "name": "Лукойл АЗС №10",
+    "brand": "Лукойл",
+    "address": "г. Гулькевичи, улица Короткова",
+    "city": "Гулькевичи",
+    "regionId": "RU-KDA",
+    "coordinates": [
+      45.3677783,
+      40.6637721
+    ],
+    "distanceKm": 2.5,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-203006691",
+    "name": "Лукойл АЗС №3",
+    "brand": "Лукойл",
+    "address": "г. Гулькевичи, 03К-041",
+    "city": "Гулькевичи",
+    "regionId": "RU-KDA",
+    "coordinates": [
+      45.3918112,
+      40.7473648
+    ],
+    "distanceKm": 5.4,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-205145092",
+    "name": "Роснефть АЗС №3",
+    "brand": "Роснефть",
+    "address": "г. Приморско-Ахтарск, улица Победы",
+    "city": "Приморско-Ахтарск",
+    "regionId": "RU-KDA",
+    "coordinates": [
+      46.0497528,
+      38.1873682
+    ],
+    "distanceKm": 0.3,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-204987212",
+    "name": "Лукойл АЗС №5",
+    "brand": "Лукойл",
+    "address": "г. Приморско-Ахтарск, Фестивальная улица",
+    "city": "Приморско-Ахтарск",
+    "regionId": "RU-KDA",
+    "coordinates": [
+      46.0495501,
+      38.2074101
+    ],
+    "distanceKm": 1.9,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-205140368",
+    "name": "Роснефть АЗС №4",
+    "brand": "Роснефть",
+    "address": "г. Приморско-Ахтарск, улица Шмидта",
+    "city": "Приморско-Ахтарск",
+    "regionId": "RU-KDA",
+    "coordinates": [
+      46.0375417,
+      38.1619053
+    ],
+    "distanceKm": 2.2,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-203767330",
+    "name": "Лукойл АЗС №2",
+    "brand": "Лукойл",
+    "address": "г. Приморско-Ахтарск, Фестивальная улица",
+    "city": "Приморско-Ахтарск",
+    "regionId": "RU-KDA",
+    "coordinates": [
+      46.0509877,
+      38.2137374
+    ],
+    "distanceKm": 2.3,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-203000968",
+    "name": "Лукойл АЗС №1",
+    "brand": "Лукойл",
+    "address": "г. Приморско-Ахтарск, Фестивальная улица",
+    "city": "Приморско-Ахтарск",
+    "regionId": "RU-KDA",
+    "coordinates": [
+      46.0484124,
+      38.2304781
+    ],
+    "distanceKm": 3.6,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-205179209",
+    "name": "Лукойл АЗС №2",
+    "brand": "Лукойл",
+    "address": "г. Хадыженск, 03К-003",
+    "city": "Хадыженск",
+    "regionId": "RU-KDA",
+    "coordinates": [
+      44.413175,
+      39.5536078
+    ],
+    "distanceKm": 1.8,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-205182517",
+    "name": "Лукойл АЗС №1",
+    "brand": "Лукойл",
+    "address": "г. Хадыженск, Туапсинская улица",
+    "city": "Хадыженск",
+    "regionId": "RU-KDA",
+    "coordinates": [
+      44.4346936,
+      39.5137883
+    ],
+    "distanceKm": 2.2,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  }
+]

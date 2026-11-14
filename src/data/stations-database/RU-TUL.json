@@ -1,0 +1,2466 @@
+[
+  {
+    "id": "nom-196346388",
+    "name": "Роснефть АЗС №6",
+    "brand": "Роснефть",
+    "address": "г. Тула, улица Демидовская Плотина",
+    "city": "Тула",
+    "regionId": "RU-TUL",
+    "coordinates": [
+      54.2004571,
+      37.6317191
+    ],
+    "distanceKm": 1,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-196334959",
+    "name": "Роснефть АЗС №7",
+    "brand": "Роснефть",
+    "address": "г. Тула, Советская улица",
+    "city": "Тула",
+    "regionId": "RU-TUL",
+    "coordinates": [
+      54.1954012,
+      37.6313055
+    ],
+    "distanceKm": 1.1,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-196251155",
+    "name": "Лукойл АЗС №9",
+    "brand": "Лукойл",
+    "address": "г. Тула, Пролетарская улица, 2А",
+    "city": "Тула",
+    "regionId": "RU-TUL",
+    "coordinates": [
+      54.194585,
+      37.6318591
+    ],
+    "distanceKm": 1.2,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-196434060",
+    "name": "Роснефть АЗС №33",
+    "brand": "Роснефть",
+    "address": "г. Тула, улица Пузакова, 151",
+    "city": "Тула",
+    "regionId": "RU-TUL",
+    "coordinates": [
+      54.2207382,
+      37.6081044
+    ],
+    "distanceKm": 2.4,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-196288315",
+    "name": "Газпром АЗС №37",
+    "brand": "Газпром",
+    "address": "г. Тула, Октябрьская улица, 107",
+    "city": "Тула",
+    "regionId": "RU-TUL",
+    "coordinates": [
+      54.2204103,
+      37.6268327
+    ],
+    "distanceKm": 2.4,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-196302805",
+    "name": "Роснефть АЗС №2",
+    "brand": "Роснефть",
+    "address": "г. Тула, Венёвское шоссе, 4Б",
+    "city": "Тула",
+    "regionId": "RU-TUL",
+    "coordinates": [
+      54.2139891,
+      37.6466612
+    ],
+    "distanceKm": 2.5,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-196355095",
+    "name": "Роснефть АЗС №10",
+    "brand": "Роснефть",
+    "address": "г. Тула, Староникитская улица, 110",
+    "city": "Тула",
+    "regionId": "RU-TUL",
+    "coordinates": [
+      54.1782792,
+      37.6297395
+    ],
+    "distanceKm": 2.6,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-195726498",
+    "name": "Лукойл АЗС №46",
+    "brand": "Лукойл",
+    "address": "г. Тула, Алексинское шоссе, 2А",
+    "city": "Тула",
+    "regionId": "RU-TUL",
+    "coordinates": [
+      54.2185335,
+      37.592901
+    ],
+    "distanceKm": 2.6,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-196264762",
+    "name": "Роснефть АЗС №26",
+    "brand": "Роснефть",
+    "address": "г. Тула, Рязанская улица, 56",
+    "city": "Тула",
+    "regionId": "RU-TUL",
+    "coordinates": [
+      54.1750832,
+      37.6422709
+    ],
+    "distanceKm": 3.2,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-194214390",
+    "name": "Teboil АЗС №5",
+    "brand": "Teboil",
+    "address": "г. Тула, Восточный обход, 104А",
+    "city": "Тула",
+    "regionId": "RU-TUL",
+    "coordinates": [
+      54.1734312,
+      37.6399951
+    ],
+    "distanceKm": 3.3,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-196342205",
+    "name": "Роснефть АЗС №15",
+    "brand": "Роснефть",
+    "address": "г. Тула, проезд Марата, 61",
+    "city": "Тула",
+    "regionId": "RU-TUL",
+    "coordinates": [
+      54.2137596,
+      37.6621896
+    ],
+    "distanceKm": 3.3,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-196275851",
+    "name": "Лукойл АЗС №34",
+    "brand": "Лукойл",
+    "address": "г. Тула, Китаевский проезд, 4А",
+    "city": "Тула",
+    "regionId": "RU-TUL",
+    "coordinates": [
+      54.1916545,
+      37.5652643
+    ],
+    "distanceKm": 3.5,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-194323039",
+    "name": "Роснефть АЗС №17",
+    "brand": "Роснефть",
+    "address": "г. Тула, Рязанская улица",
+    "city": "Тула",
+    "regionId": "RU-TUL",
+    "coordinates": [
+      54.1673728,
+      37.6327472
+    ],
+    "distanceKm": 3.8,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-196354450",
+    "name": "Газпром АЗС №27",
+    "brand": "Газпром",
+    "address": "г. Тула, Рязанская улица",
+    "city": "Тула",
+    "regionId": "RU-TUL",
+    "coordinates": [
+      54.1673227,
+      37.6327167
+    ],
+    "distanceKm": 3.8,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-196342677",
+    "name": "Teboil АЗС №1",
+    "brand": "Teboil",
+    "address": "г. Тула, улица Кутузова, 43Б",
+    "city": "Тула",
+    "regionId": "RU-TUL",
+    "coordinates": [
+      54.2049926,
+      37.6778796
+    ],
+    "distanceKm": 4,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-194190393",
+    "name": "Роснефть АЗС №18",
+    "brand": "Роснефть",
+    "address": "г. Тула, Рязанская улица, 5А",
+    "city": "Тула",
+    "regionId": "RU-TUL",
+    "coordinates": [
+      54.1640914,
+      37.6207773
+    ],
+    "distanceKm": 4,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-196303774",
+    "name": "Роснефть АЗС №19",
+    "brand": "Роснефть",
+    "address": "г. Тула, Венёвское шоссе, 24",
+    "city": "Тула",
+    "regionId": "RU-TUL",
+    "coordinates": [
+      54.2282373,
+      37.6557366
+    ],
+    "distanceKm": 4,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-196531009",
+    "name": "Роснефть АЗС №20",
+    "brand": "Роснефть",
+    "address": "г. Тула, Рязанская улица, 38А",
+    "city": "Тула",
+    "regionId": "RU-TUL",
+    "coordinates": [
+      54.1617831,
+      37.6165492
+    ],
+    "distanceKm": 4.2,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-196285522",
+    "name": "Лукойл АЗС №23",
+    "brand": "Лукойл",
+    "address": "г. Тула, улица Гастелло, 51А",
+    "city": "Тула",
+    "regionId": "RU-TUL",
+    "coordinates": [
+      54.1958752,
+      37.6820958
+    ],
+    "distanceKm": 4.3,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-196286548",
+    "name": "Роснефть АЗС №16",
+    "brand": "Роснефть",
+    "address": "г. Тула, улица Волнянского, 3Б",
+    "city": "Тула",
+    "regionId": "RU-TUL",
+    "coordinates": [
+      54.1631556,
+      37.5828122
+    ],
+    "distanceKm": 4.7,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-196160737",
+    "name": "Лукойл АЗС №28",
+    "brand": "Лукойл",
+    "address": "г. Тула, улица Макаренко, 22",
+    "city": "Тула",
+    "regionId": "RU-TUL",
+    "coordinates": [
+      54.1678352,
+      37.5682897
+    ],
+    "distanceKm": 4.8,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-196310383",
+    "name": "Газпром АЗС №30",
+    "brand": "Газпром",
+    "address": "г. Тула, Одоевское шоссе, 59А",
+    "city": "Тула",
+    "regionId": "RU-TUL",
+    "coordinates": [
+      54.193024,
+      37.5438491
+    ],
+    "distanceKm": 4.8,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-195038870",
+    "name": "Роснефть АЗС №39",
+    "brand": "Роснефть",
+    "address": "г. Тула, Рязанская улица, 24А",
+    "city": "Тула",
+    "regionId": "RU-TUL",
+    "coordinates": [
+      54.1565325,
+      37.6004081
+    ],
+    "distanceKm": 4.9,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-196427958",
+    "name": "Роснефть АЗС №31",
+    "brand": "Роснефть",
+    "address": "г. Тула, улица Вильямса, 36Б",
+    "city": "Тула",
+    "regionId": "RU-TUL",
+    "coordinates": [
+      54.2085112,
+      37.6929696
+    ],
+    "distanceKm": 5.1,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-196339329",
+    "name": "Лукойл АЗС №38",
+    "brand": "Лукойл",
+    "address": "г. Тула, улица Маршала Жукова, 2А",
+    "city": "Тула",
+    "regionId": "RU-TUL",
+    "coordinates": [
+      54.1914414,
+      37.5382205
+    ],
+    "distanceKm": 5.2,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-194335349",
+    "name": "Газпром АЗС №49",
+    "brand": "Газпром",
+    "address": "г. Тула, улица Маршала Жукова, 2Б",
+    "city": "Тула",
+    "regionId": "RU-TUL",
+    "coordinates": [
+      54.1913914,
+      37.5385191
+    ],
+    "distanceKm": 5.2,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-196262088",
+    "name": "Роснефть АЗС №32",
+    "brand": "Роснефть",
+    "address": "г. Тула, Новомосковское шоссе, 64",
+    "city": "Тула",
+    "regionId": "RU-TUL",
+    "coordinates": [
+      54.1536561,
+      37.6380962
+    ],
+    "distanceKm": 5.3,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-196392705",
+    "name": "Роснефть АЗС №41",
+    "brand": "Роснефть",
+    "address": "г. Тула, Калужское шоссе, 2А",
+    "city": "Тула",
+    "regionId": "RU-TUL",
+    "coordinates": [
+      54.1569329,
+      37.5807755
+    ],
+    "distanceKm": 5.3,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-196353945",
+    "name": "Teboil АЗС №4",
+    "brand": "Teboil",
+    "address": "г. Тула, улица Генерала Маргелова",
+    "city": "Тула",
+    "regionId": "RU-TUL",
+    "coordinates": [
+      54.1545244,
+      37.5835387
+    ],
+    "distanceKm": 5.5,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-416684099",
+    "name": "Лукойл АЗС №21",
+    "brand": "Лукойл",
+    "address": "г. Тула, улица Чмутова, 198А",
+    "city": "Тула",
+    "regionId": "RU-TUL",
+    "coordinates": [
+      54.2051182,
+      37.531813
+    ],
+    "distanceKm": 5.5,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-196288584",
+    "name": "Роснефть АЗС №22",
+    "brand": "Роснефть",
+    "address": "г. Тула, Большая улица, 1",
+    "city": "Тула",
+    "regionId": "RU-TUL",
+    "coordinates": [
+      54.2496004,
+      37.6093841
+    ],
+    "distanceKm": 5.5,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-194174457",
+    "name": "Роснефть АЗС №47",
+    "brand": "Роснефть",
+    "address": "г. Тула, улица Вильямса, 46/2",
+    "city": "Тула",
+    "regionId": "RU-TUL",
+    "coordinates": [
+      54.2128993,
+      37.6993572
+    ],
+    "distanceKm": 5.6,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-196476371",
+    "name": "Роснефть АЗС №42",
+    "brand": "Роснефть",
+    "address": "г. Тула, Одоевское шоссе, 96А",
+    "city": "Тула",
+    "regionId": "RU-TUL",
+    "coordinates": [
+      54.1880051,
+      37.5313953
+    ],
+    "distanceKm": 5.7,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-196306877",
+    "name": "Роснефть АЗС №48",
+    "brand": "Роснефть",
+    "address": "г. Тула, АЗС №48",
+    "city": "Тула",
+    "regionId": "RU-TUL",
+    "coordinates": [
+      54.1508396,
+      37.6421138
+    ],
+    "distanceKm": 5.7,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-196338613",
+    "name": "Газпром АЗС №35",
+    "brand": "Газпром",
+    "address": "г. Тула, Московское шоссе, 2В/1",
+    "city": "Тула",
+    "regionId": "RU-TUL",
+    "coordinates": [
+      54.2517001,
+      37.610024
+    ],
+    "distanceKm": 5.8,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-196278218",
+    "name": "Роснефть АЗС №13",
+    "brand": "Роснефть",
+    "address": "г. Тула, улица Н. Островского",
+    "city": "Тула",
+    "regionId": "RU-TUL",
+    "coordinates": [
+      54.1749395,
+      37.7005773
+    ],
+    "distanceKm": 6.1,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-196319983",
+    "name": "Роснефть АЗС №43",
+    "brand": "Роснефть",
+    "address": "г. Тула, проспект Ленина, 130А",
+    "city": "Тула",
+    "regionId": "RU-TUL",
+    "coordinates": [
+      54.1467547,
+      37.5818648
+    ],
+    "distanceKm": 6.3,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-196449998",
+    "name": "Газпром АЗС №40",
+    "brand": "Газпром",
+    "address": "г. Тула, Щёкинское шоссе, 8",
+    "city": "Тула",
+    "regionId": "RU-TUL",
+    "coordinates": [
+      54.145452,
+      37.5816013
+    ],
+    "distanceKm": 6.5,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-432430524",
+    "name": "Роснефть АЗС №24",
+    "brand": "Роснефть",
+    "address": "г. Тула, Епифанское шоссе, 38Б",
+    "city": "Тула",
+    "regionId": "RU-TUL",
+    "coordinates": [
+      54.1882749,
+      37.7174275
+    ],
+    "distanceKm": 6.7,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-196279050",
+    "name": "Роснефть АЗС №29",
+    "brand": "Роснефть",
+    "address": "г. Тула, Московское шоссе",
+    "city": "Тула",
+    "regionId": "RU-TUL",
+    "coordinates": [
+      54.2654756,
+      37.6008678
+    ],
+    "distanceKm": 7.4,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-196335106",
+    "name": "Лукойл АЗС №8",
+    "brand": "Лукойл",
+    "address": "г. Тула, Трудовая улица, 44",
+    "city": "Тула",
+    "regionId": "RU-TUL",
+    "coordinates": [
+      54.1310243,
+      37.5789378
+    ],
+    "distanceKm": 8.1,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-418830365",
+    "name": "Татнефть АЗС №14",
+    "brand": "Татнефть",
+    "address": "г. Тула, М-2 «Крым», 1",
+    "city": "Тула",
+    "regionId": "RU-TUL",
+    "coordinates": [
+      54.2551268,
+      37.5289494
+    ],
+    "distanceKm": 8.4,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-196325346",
+    "name": "Роснефть АЗС №44",
+    "brand": "Роснефть",
+    "address": "г. Тула, М-2 «Крым», 178км",
+    "city": "Тула",
+    "regionId": "RU-TUL",
+    "coordinates": [
+      54.2667193,
+      37.5329181
+    ],
+    "distanceKm": 9.2,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-194180517",
+    "name": "Роснефть АЗС №3",
+    "brand": "Роснефть",
+    "address": "г. Тула, Октябрьская улица, 1А",
+    "city": "Тула",
+    "regionId": "RU-TUL",
+    "coordinates": [
+      54.2507336,
+      37.5007204
+    ],
+    "distanceKm": 9.4,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-196316317",
+    "name": "Роснефть АЗС №50",
+    "brand": "Роснефть",
+    "address": "г. Тула, «Золотое кольцо», 97км",
+    "city": "Тула",
+    "regionId": "RU-TUL",
+    "coordinates": [
+      54.1570581,
+      37.4883695
+    ],
+    "distanceKm": 9.6,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-196124037",
+    "name": "Роснефть АЗС №12",
+    "brand": "Роснефть",
+    "address": "г. Тула, улица Автомобилистов",
+    "city": "Тула",
+    "regionId": "RU-TUL",
+    "coordinates": [
+      54.1055547,
+      37.6052734
+    ],
+    "distanceKm": 10.5,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-196321781",
+    "name": "Роснефть АЗС №36",
+    "brand": "Роснефть",
+    "address": "г. Тула, АЗС №36",
+    "city": "Тула",
+    "regionId": "RU-TUL",
+    "coordinates": [
+      54.1634533,
+      37.4673386
+    ],
+    "distanceKm": 10.5,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-196291675",
+    "name": "Роснефть АЗС №25",
+    "brand": "Роснефть",
+    "address": "г. Тула, Шоссейная улица, 1/1",
+    "city": "Тула",
+    "regionId": "RU-TUL",
+    "coordinates": [
+      54.2580929,
+      37.4881338
+    ],
+    "distanceKm": 10.6,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-196019292",
+    "name": "Газпром АЗС №9",
+    "brand": "Газпром",
+    "address": "г. Новомосковск, улица Орджоникидзе",
+    "city": "Новомосковск",
+    "regionId": "RU-TUL",
+    "coordinates": [
+      54.0331886,
+      38.2595143
+    ],
+    "distanceKm": 0.5,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-196108734",
+    "name": "Роснефть АЗС №5",
+    "brand": "Роснефть",
+    "address": "г. Новомосковск, Комсомольское шоссе",
+    "city": "Новомосковск",
+    "regionId": "RU-TUL",
+    "coordinates": [
+      54.043433,
+      38.2567103
+    ],
+    "distanceKm": 1.3,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-195867844",
+    "name": "Роснефть АЗС №7",
+    "brand": "Роснефть",
+    "address": "г. Новомосковск, улица Мира",
+    "city": "Новомосковск",
+    "regionId": "RU-TUL",
+    "coordinates": [
+      54.0192475,
+      38.2638473
+    ],
+    "distanceKm": 1.6,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-195835360",
+    "name": "Газпром АЗС №12",
+    "brand": "Газпром",
+    "address": "г. Новомосковск, улица Трудовые Резервы",
+    "city": "Новомосковск",
+    "regionId": "RU-TUL",
+    "coordinates": [
+      54.0254233,
+      38.2879141
+    ],
+    "distanceKm": 1.6,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-197156230",
+    "name": "Роснефть АЗС №21",
+    "brand": "Роснефть",
+    "address": "г. Новомосковск, улица Куйбышева",
+    "city": "Новомосковск",
+    "regionId": "RU-TUL",
+    "coordinates": [
+      54.0187402,
+      38.2807621
+    ],
+    "distanceKm": 1.9,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-195979266",
+    "name": "Роснефть АЗС №14",
+    "brand": "Роснефть",
+    "address": "г. Новомосковск, Берёзовая улица",
+    "city": "Новомосковск",
+    "regionId": "RU-TUL",
+    "coordinates": [
+      54.0187056,
+      38.2853832
+    ],
+    "distanceKm": 2,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-196134916",
+    "name": "Газпром АЗС №22",
+    "brand": "Газпром",
+    "address": "г. Новомосковск, улица Космонавтов",
+    "city": "Новомосковск",
+    "regionId": "RU-TUL",
+    "coordinates": [
+      54.0132808,
+      38.2645234
+    ],
+    "distanceKm": 2.2,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-196190823",
+    "name": "Роснефть АЗС №20",
+    "brand": "Роснефть",
+    "address": "г. Новомосковск, Гвардейская улица",
+    "city": "Новомосковск",
+    "regionId": "RU-TUL",
+    "coordinates": [
+      54.0097989,
+      38.2729711
+    ],
+    "distanceKm": 2.6,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-196274943",
+    "name": "Роснефть АЗС №15",
+    "brand": "Роснефть",
+    "address": "г. Новомосковск, Комсомольское шоссе",
+    "city": "Новомосковск",
+    "regionId": "RU-TUL",
+    "coordinates": [
+      54.0571239,
+      38.2557143
+    ],
+    "distanceKm": 2.7,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-196695698",
+    "name": "Роснефть АЗС №26",
+    "brand": "Роснефть",
+    "address": "г. Новомосковск, Парковый проезд",
+    "city": "Новомосковск",
+    "regionId": "RU-TUL",
+    "coordinates": [
+      54.0199202,
+      38.3050829
+    ],
+    "distanceKm": 2.9,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-195872982",
+    "name": "Лукойл АЗС №27",
+    "brand": "Лукойл",
+    "address": "г. Новомосковск, Узловское шоссе",
+    "city": "Новомосковск",
+    "regionId": "RU-TUL",
+    "coordinates": [
+      54.008734,
+      38.252214
+    ],
+    "distanceKm": 2.9,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-195868917",
+    "name": "Роснефть АЗС №13",
+    "brand": "Роснефть",
+    "address": "г. Новомосковск, Узловское шоссе",
+    "city": "Новомосковск",
+    "regionId": "RU-TUL",
+    "coordinates": [
+      54.0063154,
+      38.2500227
+    ],
+    "distanceKm": 3.2,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-195863650",
+    "name": "Роснефть АЗС №6",
+    "brand": "Роснефть",
+    "address": "г. Новомосковск, Узловское шоссе",
+    "city": "Новомосковск",
+    "regionId": "RU-TUL",
+    "coordinates": [
+      54.004877,
+      38.2429751
+    ],
+    "distanceKm": 3.5,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-196460114",
+    "name": "Роснефть АЗС №23",
+    "brand": "Роснефть",
+    "address": "г. Новомосковск, Узловское шоссе",
+    "city": "Новомосковск",
+    "regionId": "RU-TUL",
+    "coordinates": [
+      54.0040203,
+      38.2400021
+    ],
+    "distanceKm": 3.7,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-196277509",
+    "name": "Роснефть АЗС №24",
+    "brand": "Роснефть",
+    "address": "г. Новомосковск, улица Клинский Родник",
+    "city": "Новомосковск",
+    "regionId": "RU-TUL",
+    "coordinates": [
+      54.0040494,
+      38.296516
+    ],
+    "distanceKm": 3.8,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-196094845",
+    "name": "Роснефть АЗС №28",
+    "brand": "Роснефть",
+    "address": "г. Новомосковск, Рязанское шоссе",
+    "city": "Новомосковск",
+    "regionId": "RU-TUL",
+    "coordinates": [
+      54.0271587,
+      38.3244136
+    ],
+    "distanceKm": 3.8,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-196471091",
+    "name": "Роснефть АЗС №10",
+    "brand": "Роснефть",
+    "address": "г. Новомосковск, Комсомольское шоссе",
+    "city": "Новомосковск",
+    "regionId": "RU-TUL",
+    "coordinates": [
+      54.0802371,
+      38.2555339
+    ],
+    "distanceKm": 5.3,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-196422600",
+    "name": "Роснефть АЗС №25",
+    "brand": "Роснефть",
+    "address": "г. Новомосковск, Узловское шоссе",
+    "city": "Новомосковск",
+    "regionId": "RU-TUL",
+    "coordinates": [
+      53.9926387,
+      38.2149272
+    ],
+    "distanceKm": 5.6,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-196004698",
+    "name": "Роснефть АЗС №11",
+    "brand": "Роснефть",
+    "address": "г. Новомосковск, Первомайская улица",
+    "city": "Новомосковск",
+    "regionId": "RU-TUL",
+    "coordinates": [
+      53.9871901,
+      38.3047771
+    ],
+    "distanceKm": 5.7,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-196373644",
+    "name": "Роснефть АЗС №8",
+    "brand": "Роснефть",
+    "address": "г. Новомосковск, Северная Советская улица",
+    "city": "Новомосковск",
+    "regionId": "RU-TUL",
+    "coordinates": [
+      54.0819706,
+      38.2232579
+    ],
+    "distanceKm": 6.1,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-195950955",
+    "name": "Газпром АЗС №4",
+    "brand": "Газпром",
+    "address": "г. Новомосковск, Первомайская улица",
+    "city": "Новомосковск",
+    "regionId": "RU-TUL",
+    "coordinates": [
+      53.9822947,
+      38.3094657
+    ],
+    "distanceKm": 6.3,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-195834339",
+    "name": "Роснефть АЗС №29",
+    "brand": "Роснефть",
+    "address": "г. Новомосковск, 70К-269",
+    "city": "Новомосковск",
+    "regionId": "RU-TUL",
+    "coordinates": [
+      54.060258,
+      38.3618578
+    ],
+    "distanceKm": 6.9,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-195954641",
+    "name": "Роснефть АЗС №2",
+    "brand": "Роснефть",
+    "address": "г. Новомосковск, Новая улица",
+    "city": "Новомосковск",
+    "regionId": "RU-TUL",
+    "coordinates": [
+      53.9751841,
+      38.3104043
+    ],
+    "distanceKm": 7.1,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-195861863",
+    "name": "Роснефть АЗС №3",
+    "brand": "Роснефть",
+    "address": "г. Новомосковск, улица Ленина",
+    "city": "Новомосковск",
+    "regionId": "RU-TUL",
+    "coordinates": [
+      54.0222291,
+      38.3752547
+    ],
+    "distanceKm": 7.2,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-196278887",
+    "name": "Роснефть АЗС №18",
+    "brand": "Роснефть",
+    "address": "г. Новомосковск, 70К-229",
+    "city": "Новомосковск",
+    "regionId": "RU-TUL",
+    "coordinates": [
+      54.0036138,
+      38.1632576
+    ],
+    "distanceKm": 7.5,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-195954641",
+    "name": "Роснефть АЗС №5",
+    "brand": "Роснефть",
+    "address": "г. Донской, Новая улица",
+    "city": "Донской",
+    "regionId": "RU-TUL",
+    "coordinates": [
+      53.9751841,
+      38.3104043
+    ],
+    "distanceKm": 1,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-196723227",
+    "name": "Роснефть АЗС №2",
+    "brand": "Роснефть",
+    "address": "г. Донской, 70К-360",
+    "city": "Донской",
+    "regionId": "RU-TUL",
+    "coordinates": [
+      53.9580938,
+      38.2949467
+    ],
+    "distanceKm": 1.7,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-196417498",
+    "name": "Роснефть АЗС №1",
+    "brand": "Роснефть",
+    "address": "г. Донской, 70К-360",
+    "city": "Донской",
+    "regionId": "RU-TUL",
+    "coordinates": [
+      53.9629399,
+      38.2892803
+    ],
+    "distanceKm": 1.8,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-195950955",
+    "name": "Газпром АЗС №3",
+    "brand": "Газпром",
+    "address": "г. Донской, Первомайская улица",
+    "city": "Донской",
+    "regionId": "RU-TUL",
+    "coordinates": [
+      53.9822947,
+      38.3094657
+    ],
+    "distanceKm": 1.8,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-196004698",
+    "name": "Роснефть АЗС №8",
+    "brand": "Роснефть",
+    "address": "г. Донской, Первомайская улица",
+    "city": "Донской",
+    "regionId": "RU-TUL",
+    "coordinates": [
+      53.9871901,
+      38.3047771
+    ],
+    "distanceKm": 2.4,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-197261468",
+    "name": "Роснефть АЗС №4",
+    "brand": "Роснефть",
+    "address": "г. Донской, 70К-180",
+    "city": "Донской",
+    "regionId": "RU-TUL",
+    "coordinates": [
+      53.9684374,
+      38.3576077
+    ],
+    "distanceKm": 2.7,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-195944945",
+    "name": "Газпром АЗС №18",
+    "brand": "Газпром",
+    "address": "г. Донской, 70К-180",
+    "city": "Донской",
+    "regionId": "RU-TUL",
+    "coordinates": [
+      53.9682636,
+      38.3672913
+    ],
+    "distanceKm": 3.3,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-196277509",
+    "name": "Роснефть АЗС №12",
+    "brand": "Роснефть",
+    "address": "г. Донской, улица Клинский Родник",
+    "city": "Донской",
+    "regionId": "RU-TUL",
+    "coordinates": [
+      54.0040494,
+      38.296516
+    ],
+    "distanceKm": 4.4,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-196190823",
+    "name": "Роснефть АЗС №15",
+    "brand": "Роснефть",
+    "address": "г. Донской, Гвардейская улица",
+    "city": "Донской",
+    "regionId": "RU-TUL",
+    "coordinates": [
+      54.0097989,
+      38.2729711
+    ],
+    "distanceKm": 5.6,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-196695698",
+    "name": "Роснефть АЗС №10",
+    "brand": "Роснефть",
+    "address": "г. Донской, Парковый проезд",
+    "city": "Донской",
+    "regionId": "RU-TUL",
+    "coordinates": [
+      54.0199202,
+      38.3050829
+    ],
+    "distanceKm": 6,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-195687480",
+    "name": "ОПТИ АЗС №3",
+    "brand": "ОПТИ",
+    "address": "г. Алексин, улица Матросова",
+    "city": "Алексин",
+    "regionId": "RU-TUL",
+    "coordinates": [
+      54.509111,
+      37.0650677
+    ],
+    "distanceKm": 1,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-421629368",
+    "name": "Роснефть АЗС №7",
+    "brand": "Роснефть",
+    "address": "г. Алексин, улица Городская Дорога",
+    "city": "Алексин",
+    "regionId": "RU-TUL",
+    "coordinates": [
+      54.5095153,
+      37.0677089
+    ],
+    "distanceKm": 1.1,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-195711525",
+    "name": "Роснефть АЗС №1",
+    "brand": "Роснефть",
+    "address": "г. Алексин, улица Городская Дорога, 11А",
+    "city": "Алексин",
+    "regionId": "RU-TUL",
+    "coordinates": [
+      54.5117492,
+      37.0701305
+    ],
+    "distanceKm": 1.3,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-196306825",
+    "name": "Роснефть АЗС №6",
+    "brand": "Роснефть",
+    "address": "г. Алексин, Арматурная улица",
+    "city": "Алексин",
+    "regionId": "RU-TUL",
+    "coordinates": [
+      54.5238787,
+      37.0468822
+    ],
+    "distanceKm": 2.9,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-195707774",
+    "name": "Роснефть АЗС №2",
+    "brand": "Роснефть",
+    "address": "г. Алексин, Тульская улица",
+    "city": "Алексин",
+    "regionId": "RU-TUL",
+    "coordinates": [
+      54.5088846,
+      37.1209217
+    ],
+    "distanceKm": 3.6,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-195786487",
+    "name": "Роснефть АЗС №9",
+    "brand": "Роснефть",
+    "address": "г. Алексин, улица Болотова",
+    "city": "Алексин",
+    "regionId": "RU-TUL",
+    "coordinates": [
+      54.4925795,
+      37.1227439
+    ],
+    "distanceKm": 3.7,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-196014031",
+    "name": "Роснефть АЗС №5",
+    "brand": "Роснефть",
+    "address": "г. Алексин, улица 70 лет Победы",
+    "city": "Алексин",
+    "regionId": "RU-TUL",
+    "coordinates": [
+      54.5071352,
+      37.1275385
+    ],
+    "distanceKm": 4,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-195714361",
+    "name": "ОПТИ АЗС №8",
+    "brand": "ОПТИ",
+    "address": "г. Алексин, шоссе Генерала Короткова",
+    "city": "Алексин",
+    "regionId": "RU-TUL",
+    "coordinates": [
+      54.510424,
+      37.1260128
+    ],
+    "distanceKm": 4,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-195770506",
+    "name": "Роснефть АЗС №4",
+    "brand": "Роснефть",
+    "address": "г. Алексин, Шоссейная улица",
+    "city": "Алексин",
+    "regionId": "RU-TUL",
+    "coordinates": [
+      54.4957446,
+      36.9904273
+    ],
+    "distanceKm": 4.9,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-198775269",
+    "name": "Роснефть АЗС №3",
+    "brand": "Роснефть",
+    "address": "г. Щёкино, Советская улица",
+    "city": "Щёкино",
+    "regionId": "RU-TUL",
+    "coordinates": [
+      53.9957321,
+      37.5076663
+    ],
+    "distanceKm": 0.8,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-195633024",
+    "name": "Роснефть АЗС №9",
+    "brand": "Роснефть",
+    "address": "г. Щёкино, Советская улица",
+    "city": "Щёкино",
+    "regionId": "RU-TUL",
+    "coordinates": [
+      54.0145075,
+      37.5152548
+    ],
+    "distanceKm": 1.6,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-196817168",
+    "name": "Лукойл АЗС №5",
+    "brand": "Лукойл",
+    "address": "г. Щёкино, 70К-388",
+    "city": "Щёкино",
+    "regionId": "RU-TUL",
+    "coordinates": [
+      54.0186077,
+      37.5213892
+    ],
+    "distanceKm": 2.1,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-195134310",
+    "name": "Роснефть АЗС №4",
+    "brand": "Роснефть",
+    "address": "г. Щёкино, проезд Болдина",
+    "city": "Щёкино",
+    "regionId": "RU-TUL",
+    "coordinates": [
+      54.0209433,
+      37.5181243
+    ],
+    "distanceKm": 2.3,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-195529751",
+    "name": "Роснефть АЗС №2",
+    "brand": "Роснефть",
+    "address": "г. Щёкино, «Крым»",
+    "city": "Щёкино",
+    "regionId": "RU-TUL",
+    "coordinates": [
+      53.9946344,
+      37.4725985
+    ],
+    "distanceKm": 2.9,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-196767658",
+    "name": "Роснефть АЗС №8",
+    "brand": "Роснефть",
+    "address": "г. Щёкино, «Крым»",
+    "city": "Щёкино",
+    "regionId": "RU-TUL",
+    "coordinates": [
+      54.0238708,
+      37.4855404
+    ],
+    "distanceKm": 3.3,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-195092550",
+    "name": "Роснефть АЗС №10",
+    "brand": "Роснефть",
+    "address": "г. Щёкино, Пролетарская улица",
+    "city": "Щёкино",
+    "regionId": "RU-TUL",
+    "coordinates": [
+      54.033342,
+      37.4899059
+    ],
+    "distanceKm": 4.1,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-195143858",
+    "name": "Роснефть АЗС №1",
+    "brand": "Роснефть",
+    "address": "г. Щёкино, 70К-292",
+    "city": "Щёкино",
+    "regionId": "RU-TUL",
+    "coordinates": [
+      54.0392084,
+      37.5262851
+    ],
+    "distanceKm": 4.4,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-195147873",
+    "name": "Роснефть АЗС №7",
+    "brand": "Роснефть",
+    "address": "г. Щёкино, 70К-292",
+    "city": "Щёкино",
+    "regionId": "RU-TUL",
+    "coordinates": [
+      54.0400339,
+      37.5267859
+    ],
+    "distanceKm": 4.5,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-195092747",
+    "name": "Газпромнефть АЗС №12",
+    "brand": "Газпромнефть",
+    "address": "г. Щёкино, АЗС №12",
+    "city": "Щёкино",
+    "regionId": "RU-TUL",
+    "coordinates": [
+      54.0462036,
+      37.4894235
+    ],
+    "distanceKm": 5.4,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-195140387",
+    "name": "Роснефть АЗС №6",
+    "brand": "Роснефть",
+    "address": "г. Щёкино, Административная улица",
+    "city": "Щёкино",
+    "regionId": "RU-TUL",
+    "coordinates": [
+      54.0507376,
+      37.5310174
+    ],
+    "distanceKm": 5.7,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-195488297",
+    "name": "Роснефть АЗС №11",
+    "brand": "Роснефть",
+    "address": "г. Щёкино, 70К-389",
+    "city": "Щёкино",
+    "regionId": "RU-TUL",
+    "coordinates": [
+      53.9515514,
+      37.4871432
+    ],
+    "distanceKm": 5.7,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-196933800",
+    "name": "Роснефть АЗС №4",
+    "brand": "Роснефть",
+    "address": "г. Узловая, Заводская улица",
+    "city": "Узловая",
+    "regionId": "RU-TUL",
+    "coordinates": [
+      53.9708253,
+      38.1709806
+    ],
+    "distanceKm": 1.2,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-196950679",
+    "name": "Роснефть АЗС №3",
+    "brand": "Роснефть",
+    "address": "г. Узловая, Тульская улица",
+    "city": "Узловая",
+    "regionId": "RU-TUL",
+    "coordinates": [
+      53.9927076,
+      38.1407532
+    ],
+    "distanceKm": 2,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-197073676",
+    "name": "Роснефть АЗС №5",
+    "brand": "Роснефть",
+    "address": "г. Узловая, Линейная улица, 80",
+    "city": "Узловая",
+    "regionId": "RU-TUL",
+    "coordinates": [
+      53.9951208,
+      38.1427852
+    ],
+    "distanceKm": 2.1,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-196819199",
+    "name": "Роснефть АЗС №7",
+    "brand": "Роснефть",
+    "address": "г. Узловая, 70К-229",
+    "city": "Узловая",
+    "regionId": "RU-TUL",
+    "coordinates": [
+      54.0036138,
+      38.1632576
+    ],
+    "distanceKm": 2.7,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-196909198",
+    "name": "Роснефть АЗС №2",
+    "brand": "Роснефть",
+    "address": "г. Узловая, Дубовская улица, 1",
+    "city": "Узловая",
+    "regionId": "RU-TUL",
+    "coordinates": [
+      53.9487587,
+      38.1590485
+    ],
+    "distanceKm": 3.4,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-199517626",
+    "name": "Роснефть АЗС №8",
+    "brand": "Роснефть",
+    "address": "г. Узловая, Узловское шоссе",
+    "city": "Узловая",
+    "regionId": "RU-TUL",
+    "coordinates": [
+      53.9926387,
+      38.2149272
+    ],
+    "distanceKm": 3.9,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-196831697",
+    "name": "Роснефть АЗС №9",
+    "brand": "Роснефть",
+    "address": "г. Узловая, Узловское шоссе",
+    "city": "Узловая",
+    "regionId": "RU-TUL",
+    "coordinates": [
+      54.0040203,
+      38.2400021
+    ],
+    "distanceKm": 5.9,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-196944527",
+    "name": "Роснефть АЗС №3",
+    "brand": "Роснефть",
+    "address": "г. Ефремов, Тульское шоссе",
+    "city": "Ефремов",
+    "regionId": "RU-TUL",
+    "coordinates": [
+      53.1502358,
+      38.0733276
+    ],
+    "distanceKm": 0.6,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-196937249",
+    "name": "Газпром АЗС №6",
+    "brand": "Газпром",
+    "address": "г. Ефремов, Тульское шоссе",
+    "city": "Ефремов",
+    "regionId": "RU-TUL",
+    "coordinates": [
+      53.1509812,
+      38.0696295
+    ],
+    "distanceKm": 0.9,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-197086845",
+    "name": "Роснефть АЗС №5",
+    "brand": "Роснефть",
+    "address": "г. Ефремов, улица Строителей",
+    "city": "Ефремов",
+    "regionId": "RU-TUL",
+    "coordinates": [
+      53.1545265,
+      38.0975579
+    ],
+    "distanceKm": 1.2,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-196970424",
+    "name": "Роснефть АЗС №4",
+    "brand": "Роснефть",
+    "address": "г. Ефремов, Заводская улица",
+    "city": "Ефремов",
+    "regionId": "RU-TUL",
+    "coordinates": [
+      53.1561861,
+      38.1110035
+    ],
+    "distanceKm": 2,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-196948134",
+    "name": "Роснефть АЗС №7",
+    "brand": "Роснефть",
+    "address": "г. Ефремов, 70К-125",
+    "city": "Ефремов",
+    "regionId": "RU-TUL",
+    "coordinates": [
+      53.1591263,
+      38.0193811
+    ],
+    "distanceKm": 4.4,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-196936446",
+    "name": "Роснефть АЗС №2",
+    "brand": "Роснефть",
+    "address": "г. Ефремов, 70К-123",
+    "city": "Ефремов",
+    "regionId": "RU-TUL",
+    "coordinates": [
+      53.1357348,
+      38.1502305
+    ],
+    "distanceKm": 4.8,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-197091587",
+    "name": "ОПТИ АЗС №1",
+    "brand": "ОПТИ",
+    "address": "г. Ефремов, Молодёжная улица",
+    "city": "Ефремов",
+    "regionId": "RU-TUL",
+    "coordinates": [
+      53.1138091,
+      38.1405495
+    ],
+    "distanceKm": 5.5,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-195975269",
+    "name": "Роснефть АЗС №7",
+    "brand": "Роснефть",
+    "address": "г. Богородицк, улица 10-й Армии",
+    "city": "Богородицк",
+    "regionId": "RU-TUL",
+    "coordinates": [
+      53.7679107,
+      38.1393895
+    ],
+    "distanceKm": 0.4,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-196569509",
+    "name": "Роснефть АЗС №2",
+    "brand": "Роснефть",
+    "address": "г. Богородицк, улица 9 Мая",
+    "city": "Богородицк",
+    "regionId": "RU-TUL",
+    "coordinates": [
+      53.7631653,
+      38.1056809
+    ],
+    "distanceKm": 1.9,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-196589506",
+    "name": "Роснефть АЗС №6",
+    "brand": "Роснефть",
+    "address": "г. Богородицк, Ивлевский переулок",
+    "city": "Богородицк",
+    "regionId": "RU-TUL",
+    "coordinates": [
+      53.7640086,
+      38.1008497
+    ],
+    "distanceKm": 2.2,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-195961598",
+    "name": "Роснефть АЗС №1",
+    "brand": "Роснефть",
+    "address": "г. Богородицк, Вязовский переулок",
+    "city": "Богородицк",
+    "regionId": "RU-TUL",
+    "coordinates": [
+      53.7597978,
+      38.1661121
+    ],
+    "distanceKm": 2.3,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-196385304",
+    "name": "Роснефть АЗС №4",
+    "brand": "Роснефть",
+    "address": "г. Богородицк, переулок Дружбы",
+    "city": "Богородицк",
+    "regionId": "RU-TUL",
+    "coordinates": [
+      53.7680301,
+      38.0977182
+    ],
+    "distanceKm": 2.3,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-196430496",
+    "name": "Роснефть АЗС №5",
+    "brand": "Роснефть",
+    "address": "г. Богородицк, 3-й Магистральный проезд",
+    "city": "Богородицк",
+    "regionId": "RU-TUL",
+    "coordinates": [
+      53.7745761,
+      38.1012753
+    ],
+    "distanceKm": 2.3,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-195973834",
+    "name": "Роснефть АЗС №3",
+    "brand": "Роснефть",
+    "address": "г. Богородицк, улица Волынкина",
+    "city": "Богородицк",
+    "regionId": "RU-TUL",
+    "coordinates": [
+      53.786783,
+      38.1191361
+    ],
+    "distanceKm": 2.4,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-196420073",
+    "name": "ОПТИ АЗС №4",
+    "brand": "ОПТИ",
+    "address": "г. Кимовск, Первомайская улица",
+    "city": "Кимовск",
+    "regionId": "RU-TUL",
+    "coordinates": [
+      53.9736931,
+      38.5504931
+    ],
+    "distanceKm": 1.4,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-196415401",
+    "name": "Роснефть АЗС №3",
+    "brand": "Роснефть",
+    "address": "г. Кимовск, 70К-180",
+    "city": "Кимовск",
+    "regionId": "RU-TUL",
+    "coordinates": [
+      53.9718714,
+      38.5045745
+    ],
+    "distanceKm": 2,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-196469162",
+    "name": "Роснефть АЗС №2",
+    "brand": "Роснефть",
+    "address": "г. Кимовск, Кашира - Серебряные Пруды- Кимовск - Узловая",
+    "city": "Кимовск",
+    "regionId": "RU-TUL",
+    "coordinates": [
+      53.9855627,
+      38.5463261
+    ],
+    "distanceKm": 2.3,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-196436329",
+    "name": "Роснефть АЗС №1",
+    "brand": "Роснефть",
+    "address": "г. Кимовск, Кашира - Серебряные Пруды- Кимовск - Узловая",
+    "city": "Кимовск",
+    "regionId": "RU-TUL",
+    "coordinates": [
+      53.9868749,
+      38.54618
+    ],
+    "distanceKm": 2.4,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-197060673",
+    "name": "Роснефть АЗС №1",
+    "brand": "Роснефть",
+    "address": "г. Киреевск, улица Горняков",
+    "city": "Киреевск",
+    "regionId": "RU-TUL",
+    "coordinates": [
+      53.9299779,
+      37.9296794
+    ],
+    "distanceKm": 0.4,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-196844655",
+    "name": "Роснефть АЗС №2",
+    "brand": "Роснефть",
+    "address": "г. Киреевск, улица Геологов",
+    "city": "Киреевск",
+    "regionId": "RU-TUL",
+    "coordinates": [
+      53.9310334,
+      37.9196046
+    ],
+    "distanceKm": 0.9,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-197255655",
+    "name": "Роснефть АЗС №3",
+    "brand": "Роснефть",
+    "address": "г. Киреевск, 70К-060",
+    "city": "Киреевск",
+    "regionId": "RU-TUL",
+    "coordinates": [
+      53.9328874,
+      37.9477067
+    ],
+    "distanceKm": 0.9,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-196765131",
+    "name": "Роснефть АЗС №4",
+    "brand": "Роснефть",
+    "address": "г. Суворов, улица Тульская",
+    "city": "Суворов",
+    "regionId": "RU-TUL",
+    "coordinates": [
+      54.1141275,
+      36.515648
+    ],
+    "distanceKm": 1.1,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-196768284",
+    "name": "Роснефть АЗС №1",
+    "brand": "Роснефть",
+    "address": "г. Суворов, Черепетская улица",
+    "city": "Суворов",
+    "regionId": "RU-TUL",
+    "coordinates": [
+      54.132727,
+      36.4732146
+    ],
+    "distanceKm": 2.5,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-195084335",
+    "name": "Роснефть АЗС №2",
+    "brand": "Роснефть",
+    "address": "г. Суворов, Черепетская улица",
+    "city": "Суворов",
+    "regionId": "RU-TUL",
+    "coordinates": [
+      54.1326572,
+      36.4703219
+    ],
+    "distanceKm": 2.6,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-195076986",
+    "name": "Лукойл АЗС №3",
+    "brand": "Лукойл",
+    "address": "г. Суворов, Черепетская улица",
+    "city": "Суворов",
+    "regionId": "RU-TUL",
+    "coordinates": [
+      54.1295866,
+      36.4618479
+    ],
+    "distanceKm": 2.9,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-197261182",
+    "name": "Роснефть АЗС №3",
+    "brand": "Роснефть",
+    "address": "г. Плавск, улица Коммунаров",
+    "city": "Плавск",
+    "regionId": "RU-TUL",
+    "coordinates": [
+      53.7015088,
+      37.2851984
+    ],
+    "distanceKm": 1,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-197289397",
+    "name": "Татнефть АЗС №2",
+    "brand": "Татнефть",
+    "address": "г. Плавск, «Крым»",
+    "city": "Плавск",
+    "regionId": "RU-TUL",
+    "coordinates": [
+      53.7447613,
+      37.321232
+    ],
+    "distanceKm": 5.2,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-196873951",
+    "name": "Роснефть АЗС №1",
+    "brand": "Роснефть",
+    "address": "г. Плавск, АЗС №1",
+    "city": "Плавск",
+    "regionId": "RU-TUL",
+    "coordinates": [
+      53.7466551,
+      37.3241184
+    ],
+    "distanceKm": 5.4,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-196382231",
+    "name": "Роснефть АЗС №1",
+    "brand": "Роснефть",
+    "address": "г. Ясногорск, Садовая улица",
+    "city": "Ясногорск",
+    "regionId": "RU-TUL",
+    "coordinates": [
+      54.4841606,
+      37.6845406
+    ],
+    "distanceKm": 0.8,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-196307520",
+    "name": "Роснефть АЗС №2",
+    "brand": "Роснефть",
+    "address": "г. Ясногорск, улица Петра Смидовича, 38",
+    "city": "Ясногорск",
+    "regionId": "RU-TUL",
+    "coordinates": [
+      54.4890841,
+      37.7190869
+    ],
+    "distanceKm": 2,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-196992408",
+    "name": "Роснефть АЗС №1",
+    "brand": "Роснефть",
+    "address": "г. Белёв, Комсомольская улица",
+    "city": "Белёв",
+    "regionId": "RU-TUL",
+    "coordinates": [
+      53.7911582,
+      36.1499875
+    ],
+    "distanceKm": 1.5,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-197044375",
+    "name": "Роснефть АЗС №3",
+    "brand": "Роснефть",
+    "address": "г. Белёв, Рабочая улица",
+    "city": "Белёв",
+    "regionId": "RU-TUL",
+    "coordinates": [
+      53.8234113,
+      36.1585439
+    ],
+    "distanceKm": 3.1,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-196886976",
+    "name": "Роснефть АЗС №2",
+    "brand": "Роснефть",
+    "address": "г. Белёв, 70К-041",
+    "city": "Белёв",
+    "regionId": "RU-TUL",
+    "coordinates": [
+      53.799019,
+      36.1837898
+    ],
+    "distanceKm": 3.3,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-195148752",
+    "name": "Роснефть АЗС №2",
+    "brand": "Роснефть",
+    "address": "г. Венёв, Кольцевая улица",
+    "city": "Венёв",
+    "regionId": "RU-TUL",
+    "coordinates": [
+      54.3513833,
+      38.2455684
+    ],
+    "distanceKm": 1.4,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-195158168",
+    "name": "Лукойл АЗС №1",
+    "brand": "Лукойл",
+    "address": "г. Венёв, «Золотое кольцо»",
+    "city": "Венёв",
+    "regionId": "RU-TUL",
+    "coordinates": [
+      54.3380642,
+      38.2547062
+    ],
+    "distanceKm": 1.5,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-196819036",
+    "name": "Роснефть АЗС №3",
+    "brand": "Роснефть",
+    "address": "г. Венёв, улица Большие Городенцы",
+    "city": "Венёв",
+    "regionId": "RU-TUL",
+    "coordinates": [
+      54.3385077,
+      38.2519269
+    ],
+    "distanceKm": 1.6,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-196307419",
+    "name": "Роснефть АЗС №3",
+    "brand": "Роснефть",
+    "address": "г. Болохово, 70К-229",
+    "city": "Болохово",
+    "regionId": "RU-TUL",
+    "coordinates": [
+      54.0619481,
+      37.8020385
+    ],
+    "distanceKm": 2.6,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-196363065",
+    "name": "Teboil АЗС №1",
+    "brand": "Teboil",
+    "address": "г. Болохово, 70К-229",
+    "city": "Болохово",
+    "regionId": "RU-TUL",
+    "coordinates": [
+      54.0609833,
+      37.802328
+    ],
+    "distanceKm": 2.7,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-196303399",
+    "name": "Роснефть АЗС №2",
+    "brand": "Роснефть",
+    "address": "г. Болохово, 70К-229",
+    "city": "Болохово",
+    "regionId": "RU-TUL",
+    "coordinates": [
+      54.0885079,
+      37.7760907
+    ],
+    "distanceKm": 2.7,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-200533656",
+    "name": "Роснефть АЗС №1",
+    "brand": "Роснефть",
+    "address": "г. Липки, 70К-207",
+    "city": "Липки",
+    "regionId": "RU-TUL",
+    "coordinates": [
+      53.9234366,
+      37.71093
+    ],
+    "distanceKm": 3,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-197266849",
+    "name": "Роснефть АЗС №2",
+    "brand": "Роснефть",
+    "address": "г. Липки, улица Энергетиков",
+    "city": "Липки",
+    "regionId": "RU-TUL",
+    "coordinates": [
+      53.9401406,
+      37.6472972
+    ],
+    "distanceKm": 3.6,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-197148289",
+    "name": "Роснефть АЗС №1",
+    "brand": "Роснефть",
+    "address": "г. Советск, улица Энергетиков",
+    "city": "Советск",
+    "regionId": "RU-TUL",
+    "coordinates": [
+      53.9401406,
+      37.6472972
+    ],
+    "distanceKm": 1.2,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-197126913",
+    "name": "Роснефть АЗС №2",
+    "brand": "Роснефть",
+    "address": "г. Советск, 70К-207",
+    "city": "Советск",
+    "regionId": "RU-TUL",
+    "coordinates": [
+      53.9234366,
+      37.71093
+    ],
+    "distanceKm": 5.2,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  }
+]

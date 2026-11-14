@@ -1,0 +1,850 @@
+[
+  {
+    "id": "nom-429537446",
+    "name": "ННК АЗС №4",
+    "brand": "ННК",
+    "address": "г. Южно-Сахалинск, Железнодорожная улица",
+    "city": "Южно-Сахалинск",
+    "regionId": "RU-SAK",
+    "coordinates": [
+      46.9360629,
+      142.7262022
+    ],
+    "distanceKm": 1.6,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-272386264",
+    "name": "Роснефть АЗС №10",
+    "brand": "Роснефть",
+    "address": "г. Южно-Сахалинск, Карпатская улица, 9А",
+    "city": "Южно-Сахалинск",
+    "regionId": "RU-SAK",
+    "coordinates": [
+      46.9620556,
+      142.7217483
+    ],
+    "distanceKm": 1.6,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-429535897",
+    "name": "ННК АЗС №7",
+    "brand": "ННК",
+    "address": "г. Южно-Сахалинск, улица Пуркаева",
+    "city": "Южно-Сахалинск",
+    "regionId": "RU-SAK",
+    "coordinates": [
+      46.9344191,
+      142.7402086
+    ],
+    "distanceKm": 1.8,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-272416801",
+    "name": "ННК АЗС №22",
+    "brand": "ННК",
+    "address": "г. Южно-Сахалинск, улица Крюкова",
+    "city": "Южно-Сахалинск",
+    "regionId": "RU-SAK",
+    "coordinates": [
+      46.9668257,
+      142.7265453
+    ],
+    "distanceKm": 1.9,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-272381720",
+    "name": "Роснефть АЗС №1",
+    "brand": "Роснефть",
+    "address": "г. Южно-Сахалинск, Железнодорожная улица, 155Б",
+    "city": "Южно-Сахалинск",
+    "regionId": "RU-SAK",
+    "coordinates": [
+      46.9321614,
+      142.7288103
+    ],
+    "distanceKm": 2,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-429538806",
+    "name": "ННК АЗС №6",
+    "brand": "ННК",
+    "address": "г. Южно-Сахалинск, Сахалинская улица",
+    "city": "Южно-Сахалинск",
+    "regionId": "RU-SAK",
+    "coordinates": [
+      46.9632835,
+      142.7157798
+    ],
+    "distanceKm": 2,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-271857628",
+    "name": "Роснефть АЗС №18",
+    "brand": "Роснефть",
+    "address": "г. Южно-Сахалинск, улица Ленина",
+    "city": "Южно-Сахалинск",
+    "regionId": "RU-SAK",
+    "coordinates": [
+      46.932395,
+      142.733499
+    ],
+    "distanceKm": 2,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-429535898",
+    "name": "ННК АЗС №3",
+    "brand": "ННК",
+    "address": "г. Южно-Сахалинск, улица Ленина",
+    "city": "Южно-Сахалинск",
+    "regionId": "RU-SAK",
+    "coordinates": [
+      46.9301818,
+      142.7340832
+    ],
+    "distanceKm": 2.2,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-272179894",
+    "name": "Роснефть АЗС №23",
+    "brand": "Роснефть",
+    "address": "г. Южно-Сахалинск, улица Ленина",
+    "city": "Южно-Сахалинск",
+    "regionId": "RU-SAK",
+    "coordinates": [
+      46.9253203,
+      142.7337062
+    ],
+    "distanceKm": 2.7,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-272432147",
+    "name": "Роснефть АЗС №12",
+    "brand": "Роснефть",
+    "address": "г. Южно-Сахалинск, улица Александра Матросова, 198Б",
+    "city": "Южно-Сахалинск",
+    "regionId": "RU-SAK",
+    "coordinates": [
+      46.963868,
+      142.7023452
+    ],
+    "distanceKm": 2.8,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-272296009",
+    "name": "ННК АЗС №21",
+    "brand": "ННК",
+    "address": "г. Южно-Сахалинск, улица Ленина, 58Б",
+    "city": "Южно-Сахалинск",
+    "regionId": "RU-SAK",
+    "coordinates": [
+      46.9740715,
+      142.7244663
+    ],
+    "distanceKm": 2.8,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-272257733",
+    "name": "Роснефть АЗС №17",
+    "brand": "Роснефть",
+    "address": "г. Южно-Сахалинск, Железнодорожная улица",
+    "city": "Южно-Сахалинск",
+    "regionId": "RU-SAK",
+    "coordinates": [
+      46.9189803,
+      142.7273146
+    ],
+    "distanceKm": 3.5,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-272105824",
+    "name": "ННК АЗС №19",
+    "brand": "ННК",
+    "address": "г. Южно-Сахалинск, Украинская улица, 94А",
+    "city": "Южно-Сахалинск",
+    "regionId": "RU-SAK",
+    "coordinates": [
+      46.983953,
+      142.7173046
+    ],
+    "distanceKm": 4,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-270068234",
+    "name": "ННК АЗС №24",
+    "brand": "ННК",
+    "address": "г. Южно-Сахалинск, проспект Мира, 7Б",
+    "city": "Южно-Сахалинск",
+    "regionId": "RU-SAK",
+    "coordinates": [
+      46.9868676,
+      142.7352372
+    ],
+    "distanceKm": 4.1,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-429532161",
+    "name": "ННК АЗС №5",
+    "brand": "ННК",
+    "address": "г. Южно-Сахалинск, улица Фархутдинова",
+    "city": "Южно-Сахалинск",
+    "regionId": "RU-SAK",
+    "coordinates": [
+      46.943754,
+      142.6770037
+    ],
+    "distanceKm": 4.3,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-269558234",
+    "name": "ННК АЗС №20",
+    "brand": "ННК",
+    "address": "г. Южно-Сахалинск, улица Фархутдинова",
+    "city": "Южно-Сахалинск",
+    "regionId": "RU-SAK",
+    "coordinates": [
+      46.9084048,
+      142.7312534
+    ],
+    "distanceKm": 4.6,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-271969309",
+    "name": "Роснефть АЗС №13",
+    "brand": "Роснефть",
+    "address": "г. Южно-Сахалинск, проспект Мира, 2В/3",
+    "city": "Южно-Сахалинск",
+    "regionId": "RU-SAK",
+    "coordinates": [
+      46.9961503,
+      142.7325832
+    ],
+    "distanceKm": 5.1,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-272281357",
+    "name": "Роснефть АЗС №8",
+    "brand": "Роснефть",
+    "address": "г. Южно-Сахалинск, проспект Мира, 1Е/1",
+    "city": "Южно-Сахалинск",
+    "regionId": "RU-SAK",
+    "coordinates": [
+      47.0019848,
+      142.7338202
+    ],
+    "distanceKm": 5.8,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-429533657",
+    "name": "ННК АЗС №2",
+    "brand": "ННК",
+    "address": "г. Южно-Сахалинск, улица Ленина",
+    "city": "Южно-Сахалинск",
+    "regionId": "RU-SAK",
+    "coordinates": [
+      46.8936586,
+      142.7431689
+    ],
+    "distanceKm": 6.3,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-271962349",
+    "name": "Роснефть АЗС №11",
+    "brand": "Роснефть",
+    "address": "г. Южно-Сахалинск, Хомутовская улица",
+    "city": "Южно-Сахалинск",
+    "regionId": "RU-SAK",
+    "coordinates": [
+      46.8877568,
+      142.728739
+    ],
+    "distanceKm": 6.9,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-271493267",
+    "name": "Роснефть АЗС №4",
+    "brand": "Роснефть",
+    "address": "г. Корсаков, Корсаковская улица",
+    "city": "Корсаков",
+    "regionId": "RU-SAK",
+    "coordinates": [
+      46.629597,
+      142.7782828
+    ],
+    "distanceKm": 1,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-430470541",
+    "name": "Роснефть АЗС №2",
+    "brand": "Роснефть",
+    "address": "г. Корсаков, Корабельный переулок",
+    "city": "Корсаков",
+    "regionId": "RU-SAK",
+    "coordinates": [
+      46.6451575,
+      142.7627597
+    ],
+    "distanceKm": 1.3,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-270746382",
+    "name": "Роснефть АЗС №5",
+    "brand": "Роснефть",
+    "address": "г. Корсаков, Окружная улица",
+    "city": "Корсаков",
+    "regionId": "RU-SAK",
+    "coordinates": [
+      46.6405533,
+      142.7822233
+    ],
+    "distanceKm": 1.4,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-430470542",
+    "name": "ННК АЗС №1",
+    "brand": "ННК",
+    "address": "г. Корсаков, Южно-Сахалинская улица",
+    "city": "Корсаков",
+    "regionId": "RU-SAK",
+    "coordinates": [
+      46.6546864,
+      142.7671063
+    ],
+    "distanceKm": 2.4,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-272720160",
+    "name": "Роснефть АЗС №4",
+    "brand": "Роснефть",
+    "address": "г. Холмск, Катерная улица",
+    "city": "Холмск",
+    "regionId": "RU-SAK",
+    "coordinates": [
+      47.0460503,
+      142.0415151
+    ],
+    "distanceKm": 0.7,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-269579976",
+    "name": "Роснефть АЗС №2",
+    "brand": "Роснефть",
+    "address": "г. Холмск, Железнодорожная улица, 10",
+    "city": "Холмск",
+    "regionId": "RU-SAK",
+    "coordinates": [
+      47.0602544,
+      142.0564358
+    ],
+    "distanceKm": 2.4,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-269576915",
+    "name": "Роснефть АЗС №5",
+    "brand": "Роснефть",
+    "address": "г. Холмск, Лесозаводская улица",
+    "city": "Холмск",
+    "regionId": "RU-SAK",
+    "coordinates": [
+      47.0641383,
+      142.0517504
+    ],
+    "distanceKm": 2.7,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-269573959",
+    "name": "Роснефть АЗС №1",
+    "brand": "Роснефть",
+    "address": "г. Холмск, Железнодорожная улица",
+    "city": "Холмск",
+    "regionId": "RU-SAK",
+    "coordinates": [
+      47.0554376,
+      142.0958088
+    ],
+    "distanceKm": 4.3,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-271823779",
+    "name": "Роснефть АЗС №1",
+    "brand": "Роснефть",
+    "address": "г. Оха, улица Промысловая",
+    "city": "Оха",
+    "regionId": "RU-SAK",
+    "coordinates": [
+      53.57193,
+      142.9286551
+    ],
+    "distanceKm": 1.9,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-271762476",
+    "name": "Роснефть АЗС №2",
+    "brand": "Роснефть",
+    "address": "г. Оха, улица Невельского",
+    "city": "Оха",
+    "regionId": "RU-SAK",
+    "coordinates": [
+      53.5756483,
+      142.9243682
+    ],
+    "distanceKm": 1.9,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-270020861",
+    "name": "Роснефть АЗС №2",
+    "brand": "Роснефть",
+    "address": "г. Поронайск, улица Гагарина",
+    "city": "Поронайск",
+    "regionId": "RU-SAK",
+    "coordinates": [
+      49.21761,
+      143.0943343
+    ],
+    "distanceKm": 0.4,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-273173218",
+    "name": "Роснефть АЗС №1",
+    "brand": "Роснефть",
+    "address": "г. Поронайск, улица Победы",
+    "city": "Поронайск",
+    "regionId": "RU-SAK",
+    "coordinates": [
+      49.2211779,
+      143.0885621
+    ],
+    "distanceKm": 1,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-272112209",
+    "name": "Роснефть АЗС №3",
+    "brand": "Роснефть",
+    "address": "г. Поронайск, улица 40 лет ВЛКСМ",
+    "city": "Поронайск",
+    "regionId": "RU-SAK",
+    "coordinates": [
+      49.2164874,
+      143.0740722
+    ],
+    "distanceKm": 1.9,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-271228335",
+    "name": "Роснефть АЗС №3",
+    "brand": "Роснефть",
+    "address": "г. Долинск, улица Лермонтова",
+    "city": "Долинск",
+    "regionId": "RU-SAK",
+    "coordinates": [
+      47.3138605,
+      142.7881249
+    ],
+    "distanceKm": 0.9,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-271041744",
+    "name": "Роснефть АЗС №4",
+    "brand": "Роснефть",
+    "address": "г. Долинск, Южно-Сахалинск - Оха",
+    "city": "Долинск",
+    "regionId": "RU-SAK",
+    "coordinates": [
+      47.3150148,
+      142.7824508
+    ],
+    "distanceKm": 1.3,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-271079310",
+    "name": "Роснефть АЗС №2",
+    "brand": "Роснефть",
+    "address": "г. Долинск, Курортная улица",
+    "city": "Долинск",
+    "regionId": "RU-SAK",
+    "coordinates": [
+      47.3348252,
+      142.7943951
+    ],
+    "distanceKm": 2.1,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-428985439",
+    "name": "Роснефть АЗС №1",
+    "brand": "Роснефть",
+    "address": "г. Долинск, Авиационная улица",
+    "city": "Долинск",
+    "regionId": "RU-SAK",
+    "coordinates": [
+      47.3370117,
+      142.7946691
+    ],
+    "distanceKm": 2.3,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-271792415",
+    "name": "Роснефть АЗС №1",
+    "brand": "Роснефть",
+    "address": "г. Анива, Заречная улица",
+    "city": "Анива",
+    "regionId": "RU-SAK",
+    "coordinates": [
+      46.7312376,
+      142.5113527
+    ],
+    "distanceKm": 1.7,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-271105107",
+    "name": "Роснефть АЗС №2",
+    "brand": "Роснефть",
+    "address": "г. Анива, улица Пудова С.Н.",
+    "city": "Анива",
+    "regionId": "RU-SAK",
+    "coordinates": [
+      46.7214587,
+      142.5396851
+    ],
+    "distanceKm": 1.8,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-269824948",
+    "name": "Роснефть АЗС №3",
+    "brand": "Роснефть",
+    "address": "г. Анива, Транспортная улица, 1",
+    "city": "Анива",
+    "regionId": "RU-SAK",
+    "coordinates": [
+      46.7135916,
+      142.5394214
+    ],
+    "distanceKm": 1.8,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-271404316",
+    "name": "ННК АЗС №1",
+    "brand": "ННК",
+    "address": "г. Александровск-Сахалинский, улица Кирова, 60",
+    "city": "Александровск-Сахалинский",
+    "regionId": "RU-SAK",
+    "coordinates": [
+      50.9084207,
+      142.1762029
+    ],
+    "distanceKm": 2.1,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-272863578",
+    "name": "Роснефть АЗС №3",
+    "brand": "Роснефть",
+    "address": "г. Углегорск, Школьная улица",
+    "city": "Углегорск",
+    "regionId": "RU-SAK",
+    "coordinates": [
+      49.0833296,
+      142.0414131
+    ],
+    "distanceKm": 1.9,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-272793257",
+    "name": "Роснефть АЗС №6",
+    "brand": "Роснефть",
+    "address": "г. Углегорск, улица Победы",
+    "city": "Углегорск",
+    "regionId": "RU-SAK",
+    "coordinates": [
+      49.081787,
+      142.0548343
+    ],
+    "distanceKm": 2.3,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-272677525",
+    "name": "Роснефть АЗС №5",
+    "brand": "Роснефть",
+    "address": "г. Углегорск, улица Победы",
+    "city": "Углегорск",
+    "regionId": "RU-SAK",
+    "coordinates": [
+      49.0807004,
+      142.061336
+    ],
+    "distanceKm": 2.6,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-272564215",
+    "name": "Роснефть АЗС №2",
+    "brand": "Роснефть",
+    "address": "г. Углегорск, Шахтёрская улица",
+    "city": "Углегорск",
+    "regionId": "RU-SAK",
+    "coordinates": [
+      49.0845272,
+      142.0785382
+    ],
+    "distanceKm": 3.8,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-272591917",
+    "name": "Роснефть АЗС №4",
+    "brand": "Роснефть",
+    "address": "г. Углегорск, улица Гужева, 151",
+    "city": "Углегорск",
+    "regionId": "RU-SAK",
+    "coordinates": [
+      49.0800133,
+      142.0818336
+    ],
+    "distanceKm": 3.8,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-271631064",
+    "name": "Роснефть АЗС №1",
+    "brand": "Роснефть",
+    "address": "г. Углегорск, улица Гужева, 122",
+    "city": "Углегорск",
+    "regionId": "RU-SAK",
+    "coordinates": [
+      49.0782876,
+      142.0864041
+    ],
+    "distanceKm": 4.1,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-271831587",
+    "name": "Роснефть АЗС №7",
+    "brand": "Роснефть",
+    "address": "г. Углегорск, улица Гужева",
+    "city": "Углегорск",
+    "regionId": "RU-SAK",
+    "coordinates": [
+      49.0751858,
+      142.0937467
+    ],
+    "distanceKm": 4.5,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-428282886",
+    "name": "ННК АЗС №1",
+    "brand": "ННК",
+    "address": "г. Макаров, Набережная улица",
+    "city": "Макаров",
+    "regionId": "RU-SAK",
+    "coordinates": [
+      48.6062977,
+      142.7786592
+    ],
+    "distanceKm": 1.2,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-272485642",
+    "name": "Роснефть АЗС №2",
+    "brand": "Роснефть",
+    "address": "г. Макаров, Привокзальная улица",
+    "city": "Макаров",
+    "regionId": "RU-SAK",
+    "coordinates": [
+      48.5756989,
+      142.7569342
+    ],
+    "distanceKm": 5,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-272057190",
+    "name": "Роснефть АЗС №1",
+    "brand": "Роснефть",
+    "address": "г. Томари, улица Ломоносова",
+    "city": "Томари",
+    "regionId": "RU-SAK",
+    "coordinates": [
+      47.7594412,
+      142.0520647
+    ],
+    "distanceKm": 1.4,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-262032440",
+    "name": "Роснефть АЗС №1",
+    "brand": "Роснефть",
+    "address": "г. Курильск, Зелёная улица",
+    "city": "Курильск",
+    "regionId": "RU-SAK",
+    "coordinates": [
+      45.2610504,
+      147.8819139
+    ],
+    "distanceKm": 1.2,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-272122778",
+    "name": "Роснефть АЗС №1",
+    "brand": "Роснефть",
+    "address": "г. Северо-Курильск, улица Пояркова",
+    "city": "Северо-Курильск",
+    "regionId": "RU-SAK",
+    "coordinates": [
+      50.6614065,
+      156.1156421
+    ],
+    "distanceKm": 0.6,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  }
+]

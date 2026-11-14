@@ -1,0 +1,175 @@
+/* src/components/cards/StationCard.module.css */
+
+.card {
+  background-color: #141a24;
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  border-radius: 1.25rem;
+  padding: 1rem 1.15rem;
+  /* Оптимальные отступы: дают дополнительное место для названий */
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.875rem;
+  cursor: pointer;
+  transition: transform 0.18s cubic-bezier(0.16, 1, 0.3, 1),
+    border-color 0.18s ease,
+    box-shadow 0.18s ease;
+  user-select: none;
+  min-height: 5.85rem;
+  /* Фиксированная высота: сетка всегда идеально ровная */
+}
+
+.card:hover {
+  border-color: #3f3f46;
+  box-shadow: 0 4px 14px rgba(0, 0, 0, 0.35);
+}
+
+.card:active {
+  transform: scale(0.99);
+}
+
+/* Левая часть: Круглая аватарка (52px) + Название и адрес */
+.leftBlock {
+  display: flex;
+  align-items: center;
+  gap: 0.875rem;
+  min-width: 0;
+  flex: 1;
+}
+
+.metaInfo {
+  display: flex;
+  flex-direction: column;
+  min-width: 0;
+  gap: 0.2rem;
+  flex: 1;
+}
+
+/* Название сети АЗС: аккуратный полужирный шрифт Google Sans */
+.brandName {
+  font-size: 1rem;
+  font-weight: 900;
+  color: #ffffff;
+  letter-spacing: -0.01em;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  line-height: 1.25;
+}
+
+/* Адрес: пишется в 2 строки без обрезания */
+.address {
+  font-size: 0.7125rem;
+  color: #94a3b8;
+  line-height: 1.25;
+  display: -webkit-box;
+  -webkit-line-clamp: 2;
+  /* Максимум 2 строки */
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+  word-break: break-word;
+}
+
+/* Правая часть: Крупная цена + статус */
+.priceBlock {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+  flex-shrink: 0;
+  text-align: right;
+  gap: 0.15rem;
+  margin-left: 0.25rem;
+}
+
+.mainPrice {
+  font-family: var(--font-mono), ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+  font-variant-numeric: tabular-nums;
+  font-size: 1.35rem;
+  font-weight: 800;
+  color: #ffffff;
+  letter-spacing: -0.02em;
+  line-height: 1.15;
+  white-space: nowrap;
+}
+
+.priceUnavailable {
+  font-size: 0.9375rem;
+  font-weight: 700;
+  color: #f43f5e;
+  white-space: nowrap;
+}
+
+/* Подпись под ценой */
+.subPriceRow {
+  display: flex;
+  align-items: center;
+  gap: 0.35rem;
+  font-size: 0.75rem;
+  font-weight: 600;
+  color: #94a3b8;
+  line-height: 1.2;
+  white-space: nowrap;
+}
+
+/* Бейдж "Лучшая цена" */
+.bestPriceText {
+  color: #10b981;
+  font-weight: 700;
+}
+
+.dotSeparator {
+  color: #64748b;
+}
+
+.fuelLabel {
+  color: #94a3b8;
+}
+
+/* ========================================================================== */
+/* СВЕТЛАЯ ТЕМА: ТОЛЬКО ПЕРЕОПРЕДЕЛЕНИЕ ЦВЕТОВ (ВЕРСТКА НЕ МЕНЯЕТСЯ)          */
+/* ========================================================================== */
+
+:global([data-theme='light']) .card {
+  background-color: #ffffff;
+  border: 1px solid #d8dee6;
+  box-shadow: 0 1px 3px rgba(15, 23, 42, 0.04), 0 4px 12px rgba(15, 23, 42, 0.03);
+}
+
+@media (hover: hover) and (pointer: fine) {
+  :global([data-theme='light']) .card:hover {
+    border-color: #cbd5e1;
+    box-shadow: 0 4px 14px rgba(15, 23, 42, 0.06);
+  }
+}
+
+:global([data-theme='light']) .brandName {
+  color: #1e293b;
+}
+
+:global([data-theme='light']) .address {
+  color: #475569;
+}
+
+:global([data-theme='light']) .mainPrice {
+  color: #1e293b;
+}
+
+:global([data-theme='light']) .priceUnavailable {
+  color: #e11d48;
+}
+
+:global([data-theme='light']) .subPriceRow {
+  color: #64748b;
+}
+
+:global([data-theme='light']) .bestPriceText {
+  color: #059669;
+}
+
+:global([data-theme='light']) .dotSeparator {
+  color: #94a3b8;
+}
+
+:global([data-theme='light']) .fuelLabel {
+  color: #64748b;
+}

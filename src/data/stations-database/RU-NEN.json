@@ -1,0 +1,50 @@
+[
+  {
+    "id": "nom-272874019",
+    "name": "Лукойл АЗС №4",
+    "brand": "Лукойл",
+    "address": "г. Нарьян-Мар, улица Авиаторов",
+    "city": "Нарьян-Мар",
+    "regionId": "RU-NEN",
+    "coordinates": [
+      67.633974,
+      53.0152425
+    ],
+    "distanceKm": 0.6,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-272572902",
+    "name": "Лукойл АЗС №2",
+    "brand": "Лукойл",
+    "address": "г. Нарьян-Мар, Полярная улица, 22",
+    "city": "Нарьян-Мар",
+    "regionId": "RU-NEN",
+    "coordinates": [
+      67.645044,
+      53.009842
+    ],
+    "distanceKm": 0.8,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-272465205",
+    "name": "Лукойл АЗС №1",
+    "brand": "Лукойл",
+    "address": "г. Нарьян-Мар, Юбилейная улица",
+    "city": "Нарьян-Мар",
+    "regionId": "RU-NEN",
+    "coordinates": [
+      67.6608178,
+      53.0634883
+    ],
+    "distanceKm": 3.5,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  }
+]

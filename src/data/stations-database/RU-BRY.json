@@ -1,0 +1,1394 @@
+[
+  {
+    "id": "nom-196844215",
+    "name": "Лукойл АЗС №3",
+    "brand": "Лукойл",
+    "address": "г. Брянск, улица Калинина",
+    "city": "Брянск",
+    "regionId": "RU-BRY",
+    "coordinates": [
+      53.250099,
+      34.379082
+    ],
+    "distanceKm": 0.8,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-196421626",
+    "name": "Роснефть АЗС №18",
+    "brand": "Роснефть",
+    "address": "г. Брянск, улица Калинина, 116",
+    "city": "Брянск",
+    "regionId": "RU-BRY",
+    "coordinates": [
+      53.2501902,
+      34.3791587
+    ],
+    "distanceKm": 0.8,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-196368029",
+    "name": "Роснефть АЗС №12",
+    "brand": "Роснефть",
+    "address": "г. Брянск, улица Калинина, 148",
+    "city": "Брянск",
+    "regionId": "RU-BRY",
+    "coordinates": [
+      53.2576972,
+      34.3843732
+    ],
+    "distanceKm": 1.5,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-205066187",
+    "name": "Роснефть АЗС №7",
+    "brand": "Роснефть",
+    "address": "г. Брянск, улица Комарова",
+    "city": "Брянск",
+    "regionId": "RU-BRY",
+    "coordinates": [
+      53.258099,
+      34.3875941
+    ],
+    "distanceKm": 1.7,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-196248399",
+    "name": "Газпромнефть АЗС №10",
+    "brand": "Газпромнефть",
+    "address": "г. Брянск, улица Комарова",
+    "city": "Брянск",
+    "regionId": "RU-BRY",
+    "coordinates": [
+      53.2580891,
+      34.3895961
+    ],
+    "distanceKm": 1.8,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-196301587",
+    "name": "Роснефть АЗС №36",
+    "brand": "Роснефть",
+    "address": "г. Брянск, Красноармейская улица",
+    "city": "Брянск",
+    "regionId": "RU-BRY",
+    "coordinates": [
+      53.2432058,
+      34.3402776
+    ],
+    "distanceKm": 1.9,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-196226222",
+    "name": "Teboil АЗС №1",
+    "brand": "Teboil",
+    "address": "г. Брянск, улица Брянского Фронта",
+    "city": "Брянск",
+    "regionId": "RU-BRY",
+    "coordinates": [
+      53.2562084,
+      34.3251187
+    ],
+    "distanceKm": 2.8,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-196247149",
+    "name": "Лукойл АЗС №28",
+    "brand": "Лукойл",
+    "address": "г. Брянск, Речная улица",
+    "city": "Брянск",
+    "regionId": "RU-BRY",
+    "coordinates": [
+      53.2627821,
+      34.4025111
+    ],
+    "distanceKm": 2.8,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-196260200",
+    "name": "Роснефть АЗС №41",
+    "brand": "Роснефть",
+    "address": "г. Брянск, улица Фрунзе",
+    "city": "Брянск",
+    "regionId": "RU-BRY",
+    "coordinates": [
+      53.2426928,
+      34.3265757
+    ],
+    "distanceKm": 2.8,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-196282603",
+    "name": "Роснефть АЗС №17",
+    "brand": "Роснефть",
+    "address": "г. Брянск, улица Калинина, 1",
+    "city": "Брянск",
+    "regionId": "RU-BRY",
+    "coordinates": [
+      53.223906,
+      34.3613841
+    ],
+    "distanceKm": 2.9,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-196254831",
+    "name": "Лукойл АЗС №2",
+    "brand": "Лукойл",
+    "address": "г. Брянск, Московский проспект",
+    "city": "Брянск",
+    "regionId": "RU-BRY",
+    "coordinates": [
+      53.22179,
+      34.3718066
+    ],
+    "distanceKm": 3.2,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-196281226",
+    "name": "Роснефть АЗС №4",
+    "brand": "Роснефть",
+    "address": "г. Брянск, Речная улица",
+    "city": "Брянск",
+    "regionId": "RU-BRY",
+    "coordinates": [
+      53.2786491,
+      34.3853823
+    ],
+    "distanceKm": 3.4,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-196629933",
+    "name": "Роснефть АЗС №5",
+    "brand": "Роснефть",
+    "address": "г. Брянск, Речная улица",
+    "city": "Брянск",
+    "regionId": "RU-BRY",
+    "coordinates": [
+      53.2799909,
+      34.3837608
+    ],
+    "distanceKm": 3.5,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-196531606",
+    "name": "Роснефть АЗС №32",
+    "brand": "Роснефть",
+    "address": "г. Брянск, Московский проспект, 1Г",
+    "city": "Брянск",
+    "regionId": "RU-BRY",
+    "coordinates": [
+      53.2202594,
+      34.3857283
+    ],
+    "distanceKm": 3.5,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-197562731",
+    "name": "Роснефть АЗС №48",
+    "brand": "Роснефть",
+    "address": "г. Брянск, Московский проспект",
+    "city": "Брянск",
+    "regionId": "RU-BRY",
+    "coordinates": [
+      53.2198482,
+      34.3842782
+    ],
+    "distanceKm": 3.6,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-196302173",
+    "name": "Роснефть АЗС №37",
+    "brand": "Роснефть",
+    "address": "г. Брянск, улица Брянского Фронта",
+    "city": "Брянск",
+    "regionId": "RU-BRY",
+    "coordinates": [
+      53.2595805,
+      34.3099596
+    ],
+    "distanceKm": 3.9,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-197058322",
+    "name": "Газпромнефть АЗС №6",
+    "brand": "Газпромнефть",
+    "address": "г. Брянск, бульвар Щорса",
+    "city": "Брянск",
+    "regionId": "RU-BRY",
+    "coordinates": [
+      53.2830393,
+      34.3910707
+    ],
+    "distanceKm": 4,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-196361565",
+    "name": "Роснефть АЗС №40",
+    "brand": "Роснефть",
+    "address": "г. Брянск, улица Брянского Фронта",
+    "city": "Брянск",
+    "regionId": "RU-BRY",
+    "coordinates": [
+      53.2609564,
+      34.3096499
+    ],
+    "distanceKm": 4,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-196212446",
+    "name": "Роснефть АЗС №26",
+    "brand": "Роснефть",
+    "address": "г. Брянск, Объездная улица, 4",
+    "city": "Брянск",
+    "regionId": "RU-BRY",
+    "coordinates": [
+      53.2754888,
+      34.3190369
+    ],
+    "distanceKm": 4.3,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-196412763",
+    "name": "Роснефть АЗС №15",
+    "brand": "Роснефть",
+    "address": "г. Брянск, проспект Станке Димитрова, 110",
+    "city": "Брянск",
+    "regionId": "RU-BRY",
+    "coordinates": [
+      53.2213115,
+      34.3181503
+    ],
+    "distanceKm": 4.5,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-196205399",
+    "name": "Роснефть АЗС №47",
+    "brand": "Роснефть",
+    "address": "г. Брянск, Р-120",
+    "city": "Брянск",
+    "regionId": "RU-BRY",
+    "coordinates": [
+      53.2648605,
+      34.3034582
+    ],
+    "distanceKm": 4.5,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-196220578",
+    "name": "Роснефть АЗС №39",
+    "brand": "Роснефть",
+    "address": "г. Брянск, Городищенская улица",
+    "city": "Брянск",
+    "regionId": "RU-BRY",
+    "coordinates": [
+      53.2770562,
+      34.3134256
+    ],
+    "distanceKm": 4.6,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-196675815",
+    "name": "Роснефть АЗС №45",
+    "brand": "Роснефть",
+    "address": "г. Брянск, Городищенская улица",
+    "city": "Брянск",
+    "regionId": "RU-BRY",
+    "coordinates": [
+      53.2761268,
+      34.3133461
+    ],
+    "distanceKm": 4.6,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-196820139",
+    "name": "Роснефть АЗС №42",
+    "brand": "Роснефть",
+    "address": "г. Брянск, Шоссейная улица",
+    "city": "Брянск",
+    "regionId": "RU-BRY",
+    "coordinates": [
+      53.216571,
+      34.3127192
+    ],
+    "distanceKm": 5.2,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-196242970",
+    "name": "Роснефть АЗС №19",
+    "brand": "Роснефть",
+    "address": "г. Брянск, Московский проспект, 49В/1",
+    "city": "Брянск",
+    "regionId": "RU-BRY",
+    "coordinates": [
+      53.2163022,
+      34.4231081
+    ],
+    "distanceKm": 5.3,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-199011494",
+    "name": "Роснефть АЗС №20",
+    "brand": "Роснефть",
+    "address": "г. Брянск, улица Чернышевского, 27",
+    "city": "Брянск",
+    "regionId": "RU-BRY",
+    "coordinates": [
+      53.256631,
+      34.4492164
+    ],
+    "distanceKm": 5.5,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-196245122",
+    "name": "Роснефть АЗС №27",
+    "brand": "Роснефть",
+    "address": "г. Брянск, улица Бурова, 26/1",
+    "city": "Брянск",
+    "regionId": "RU-BRY",
+    "coordinates": [
+      53.2941422,
+      34.328986
+    ],
+    "distanceKm": 5.5,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-196811610",
+    "name": "Роснефть АЗС №44",
+    "brand": "Роснефть",
+    "address": "г. Брянск, улица Бурова",
+    "city": "Брянск",
+    "regionId": "RU-BRY",
+    "coordinates": [
+      53.2936345,
+      34.3273776
+    ],
+    "distanceKm": 5.5,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-196242279",
+    "name": "Роснефть АЗС №31",
+    "brand": "Роснефть",
+    "address": "г. Брянск, Объездная улица",
+    "city": "Брянск",
+    "regionId": "RU-BRY",
+    "coordinates": [
+      53.247989,
+      34.45872
+    ],
+    "distanceKm": 6.1,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-197542248",
+    "name": "Роснефть АЗС №14",
+    "brand": "Роснефть",
+    "address": "г. Брянск, улица Бурова",
+    "city": "Брянск",
+    "regionId": "RU-BRY",
+    "coordinates": [
+      53.2970056,
+      34.317414
+    ],
+    "distanceKm": 6.2,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-196644084",
+    "name": "Роснефть АЗС №23",
+    "brand": "Роснефть",
+    "address": "г. Брянск, улица Культуры",
+    "city": "Брянск",
+    "regionId": "RU-BRY",
+    "coordinates": [
+      53.2024562,
+      34.4165666
+    ],
+    "distanceKm": 6.2,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-196992812",
+    "name": "Роснефть АЗС №35",
+    "brand": "Роснефть",
+    "address": "г. Брянск, Пролетарская улица",
+    "city": "Брянск",
+    "regionId": "RU-BRY",
+    "coordinates": [
+      53.2366056,
+      34.4747342
+    ],
+    "distanceKm": 7.3,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-205069606",
+    "name": "Роснефть АЗС №38",
+    "brand": "Роснефть",
+    "address": "г. Брянск, Пролетарская улица, 95",
+    "city": "Брянск",
+    "regionId": "RU-BRY",
+    "coordinates": [
+      53.235577,
+      34.4771832
+    ],
+    "distanceKm": 7.5,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-196248102",
+    "name": "Газпром АЗС №29",
+    "brand": "Газпром",
+    "address": "г. Брянск, Московский проспект",
+    "city": "Брянск",
+    "regionId": "RU-BRY",
+    "coordinates": [
+      53.2073509,
+      34.4647586
+    ],
+    "distanceKm": 8.1,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-197569796",
+    "name": "Газпром АЗС №46",
+    "brand": "Газпром",
+    "address": "г. Брянск, улица Снежетьский вал, 4 с3",
+    "city": "Брянск",
+    "regionId": "RU-BRY",
+    "coordinates": [
+      53.2097822,
+      34.4694977
+    ],
+    "distanceKm": 8.2,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-196615877",
+    "name": "Роснефть АЗС №49",
+    "brand": "Роснефть",
+    "address": "г. Брянск, Флотская улица",
+    "city": "Брянск",
+    "regionId": "RU-BRY",
+    "coordinates": [
+      53.2953702,
+      34.2693177
+    ],
+    "distanceKm": 8.2,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-197545890",
+    "name": "Роснефть АЗС №50",
+    "brand": "Роснефть",
+    "address": "г. Брянск, Флотская улица",
+    "city": "Брянск",
+    "regionId": "RU-BRY",
+    "coordinates": [
+      53.2957777,
+      34.270875
+    ],
+    "distanceKm": 8.2,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-196380754",
+    "name": "Газпром АЗС №30",
+    "brand": "Газпром",
+    "address": "г. Брянск, Карачевское шоссе",
+    "city": "Брянск",
+    "regionId": "RU-BRY",
+    "coordinates": [
+      53.2060737,
+      34.4715352
+    ],
+    "distanceKm": 8.5,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-196261424",
+    "name": "Роснефть АЗС №11",
+    "brand": "Роснефть",
+    "address": "г. Брянск, Карачевское шоссе, 1/3",
+    "city": "Брянск",
+    "regionId": "RU-BRY",
+    "coordinates": [
+      53.2058088,
+      34.4718331
+    ],
+    "distanceKm": 8.6,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-197049166",
+    "name": "Газпромнефть АЗС №9",
+    "brand": "Газпромнефть",
+    "address": "г. Брянск, улица Академика Сахарова",
+    "city": "Брянск",
+    "regionId": "RU-BRY",
+    "coordinates": [
+      53.294107,
+      34.2572526
+    ],
+    "distanceKm": 8.8,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-196706027",
+    "name": "Роснефть АЗС №24",
+    "brand": "Роснефть",
+    "address": "г. Брянск, А-240",
+    "city": "Брянск",
+    "regionId": "RU-BRY",
+    "coordinates": [
+      53.2033053,
+      34.2595281
+    ],
+    "distanceKm": 8.8,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-196558974",
+    "name": "Роснефть АЗС №8",
+    "brand": "Роснефть",
+    "address": "г. Брянск, Литейная улица",
+    "city": "Брянск",
+    "regionId": "RU-BRY",
+    "coordinates": [
+      53.3039309,
+      34.2667006
+    ],
+    "distanceKm": 9,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-196540853",
+    "name": "Газпром АЗС №43",
+    "brand": "Газпром",
+    "address": "г. Брянск, Р-120",
+    "city": "Брянск",
+    "regionId": "RU-BRY",
+    "coordinates": [
+      53.1711245,
+      34.3373699
+    ],
+    "distanceKm": 9,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-197280326",
+    "name": "Роснефть АЗС №3",
+    "brand": "Роснефть",
+    "address": "г. Клинцы, Складочная улица",
+    "city": "Клинцы",
+    "regionId": "RU-BRY",
+    "coordinates": [
+      52.7386972,
+      32.2393126
+    ],
+    "distanceKm": 1.6,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-197305338",
+    "name": "Роснефть АЗС №4",
+    "brand": "Роснефть",
+    "address": "г. Клинцы, Складочная улица",
+    "city": "Клинцы",
+    "regionId": "RU-BRY",
+    "coordinates": [
+      52.7375278,
+      32.2357019
+    ],
+    "distanceKm": 1.7,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-197083926",
+    "name": "Роснефть АЗС №2",
+    "brand": "Роснефть",
+    "address": "г. Клинцы, Скачковская улица",
+    "city": "Клинцы",
+    "regionId": "RU-BRY",
+    "coordinates": [
+      52.7321833,
+      32.2483167
+    ],
+    "distanceKm": 2.4,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-197102547",
+    "name": "Роснефть АЗС №1",
+    "brand": "Роснефть",
+    "address": "г. Клинцы, 15К-1302",
+    "city": "Клинцы",
+    "regionId": "RU-BRY",
+    "coordinates": [
+      52.7718367,
+      32.1914656
+    ],
+    "distanceKm": 3.7,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-171170106",
+    "name": "Роснефть АЗС №5",
+    "brand": "Роснефть",
+    "address": "г. Новозыбков, Коммунистическая улица, 102А",
+    "city": "Новозыбков",
+    "regionId": "RU-BRY",
+    "coordinates": [
+      52.5296132,
+      31.9182971
+    ],
+    "distanceKm": 1.1,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-171433238",
+    "name": "Роснефть АЗС №6",
+    "brand": "Роснефть",
+    "address": "г. Новозыбков, Вокзальная улица, 25а",
+    "city": "Новозыбков",
+    "regionId": "RU-BRY",
+    "coordinates": [
+      52.5271653,
+      31.9494145
+    ],
+    "distanceKm": 1.3,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-171210217",
+    "name": "Роснефть АЗС №2",
+    "brand": "Роснефть",
+    "address": "г. Новозыбков, Первомайская улица",
+    "city": "Новозыбков",
+    "regionId": "RU-BRY",
+    "coordinates": [
+      52.5306187,
+      31.9545625
+    ],
+    "distanceKm": 1.5,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-172938762",
+    "name": "Роснефть АЗС №4",
+    "brand": "Роснефть",
+    "address": "г. Новозыбков, улица Мичурина",
+    "city": "Новозыбков",
+    "regionId": "RU-BRY",
+    "coordinates": [
+      52.5269791,
+      31.9615493
+    ],
+    "distanceKm": 2,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-174676777",
+    "name": "Газпром АЗС №1",
+    "brand": "Газпром",
+    "address": "г. Новозыбков, улица Мичурина",
+    "city": "Новозыбков",
+    "regionId": "RU-BRY",
+    "coordinates": [
+      52.5174128,
+      31.9835202
+    ],
+    "distanceKm": 3.8,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-171132725",
+    "name": "Роснефть АЗС №3",
+    "brand": "Роснефть",
+    "address": "г. Новозыбков, А-240",
+    "city": "Новозыбков",
+    "regionId": "RU-BRY",
+    "coordinates": [
+      52.5066785,
+      31.9943603
+    ],
+    "distanceKm": 5.1,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-196208760",
+    "name": "Роснефть АЗС №2",
+    "brand": "Роснефть",
+    "address": "г. Дятьково, переулок Луначарского, 2Б",
+    "city": "Дятьково",
+    "regionId": "RU-BRY",
+    "coordinates": [
+      53.6023646,
+      34.3348073
+    ],
+    "distanceKm": 0.3,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-196196556",
+    "name": "Роснефть АЗС №1",
+    "brand": "Роснефть",
+    "address": "г. Дятьково, проспект Доброславина",
+    "city": "Дятьково",
+    "regionId": "RU-BRY",
+    "coordinates": [
+      53.5896625,
+      34.3288361
+    ],
+    "distanceKm": 1.2,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-196728216",
+    "name": "Роснефть АЗС №3",
+    "brand": "Роснефть",
+    "address": "г. Дятьково, улица Фокина",
+    "city": "Дятьково",
+    "regionId": "RU-BRY",
+    "coordinates": [
+      53.6066695,
+      34.3125071
+    ],
+    "distanceKm": 1.6,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-197051981",
+    "name": "Роснефть АЗС №6",
+    "brand": "Роснефть",
+    "address": "г. Дятьково, проспект Доброславина",
+    "city": "Дятьково",
+    "regionId": "RU-BRY",
+    "coordinates": [
+      53.5869242,
+      34.3149184
+    ],
+    "distanceKm": 1.9,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-196802123",
+    "name": "Роснефть АЗС №5",
+    "brand": "Роснефть",
+    "address": "г. Дятьково, проспект Доброславина",
+    "city": "Дятьково",
+    "regionId": "RU-BRY",
+    "coordinates": [
+      53.5872809,
+      34.3093606
+    ],
+    "distanceKm": 2.1,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-196646540",
+    "name": "Роснефть АЗС №1",
+    "brand": "Роснефть",
+    "address": "г. Унеча, улица Володарского, 8А",
+    "city": "Унеча",
+    "regionId": "RU-BRY",
+    "coordinates": [
+      52.8464658,
+      32.6846835
+    ],
+    "distanceKm": 0.4,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-196656610",
+    "name": "Роснефть АЗС №2",
+    "brand": "Роснефть",
+    "address": "г. Унеча, улица Иванова",
+    "city": "Унеча",
+    "regionId": "RU-BRY",
+    "coordinates": [
+      52.8412074,
+      32.6997237
+    ],
+    "distanceKm": 1.5,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-196341546",
+    "name": "Роснефть АЗС №3",
+    "brand": "Роснефть",
+    "address": "г. Унеча, улица Ленина",
+    "city": "Унеча",
+    "regionId": "RU-BRY",
+    "coordinates": [
+      52.863486,
+      32.64968
+    ],
+    "distanceKm": 2.7,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-197013263",
+    "name": "Роснефть АЗС №2",
+    "brand": "Роснефть",
+    "address": "г. Стародуб, Краснооктябрьская улица",
+    "city": "Стародуб",
+    "regionId": "RU-BRY",
+    "coordinates": [
+      52.5869826,
+      32.7820149
+    ],
+    "distanceKm": 1.1,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-197119343",
+    "name": "Роснефть АЗС №3",
+    "brand": "Роснефть",
+    "address": "г. Стародуб, улица Коваленко",
+    "city": "Стародуб",
+    "regionId": "RU-BRY",
+    "coordinates": [
+      52.5721381,
+      32.7834142
+    ],
+    "distanceKm": 1.7,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-197060155",
+    "name": "Роснефть АЗС №1",
+    "brand": "Роснефть",
+    "address": "г. Стародуб, улица Ленина",
+    "city": "Стародуб",
+    "regionId": "RU-BRY",
+    "coordinates": [
+      52.5672015,
+      32.7177492
+    ],
+    "distanceKm": 3.8,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-197089667",
+    "name": "Роснефть АЗС №3",
+    "brand": "Роснефть",
+    "address": "г. Жуковка, Планерный переулок",
+    "city": "Жуковка",
+    "regionId": "RU-BRY",
+    "coordinates": [
+      53.547251,
+      33.7400471
+    ],
+    "distanceKm": 1.6,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-197043980",
+    "name": "Роснефть АЗС №5",
+    "brand": "Роснефть",
+    "address": "г. Жуковка, 15К-801",
+    "city": "Жуковка",
+    "regionId": "RU-BRY",
+    "coordinates": [
+      53.5158851,
+      33.7257423
+    ],
+    "distanceKm": 2,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-197266397",
+    "name": "Роснефть АЗС №1",
+    "brand": "Роснефть",
+    "address": "г. Жуковка, 15К-801",
+    "city": "Жуковка",
+    "regionId": "RU-BRY",
+    "coordinates": [
+      53.5147618,
+      33.7197407
+    ],
+    "distanceKm": 2.3,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-197519574",
+    "name": "Роснефть АЗС №2",
+    "brand": "Роснефть",
+    "address": "г. Жуковка, Киевская улица",
+    "city": "Жуковка",
+    "regionId": "RU-BRY",
+    "coordinates": [
+      53.516291,
+      33.7122311
+    ],
+    "distanceKm": 2.4,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-197126848",
+    "name": "Роснефть АЗС №4",
+    "brand": "Роснефть",
+    "address": "г. Жуковка, Киевская улица",
+    "city": "Жуковка",
+    "regionId": "RU-BRY",
+    "coordinates": [
+      53.5150326,
+      33.7125851
+    ],
+    "distanceKm": 2.5,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-196165700",
+    "name": "Газпромнефть АЗС №1",
+    "brand": "Газпромнефть",
+    "address": "г. Карачев, Р-120",
+    "city": "Карачев",
+    "regionId": "RU-BRY",
+    "coordinates": [
+      53.1198805,
+      34.9656174
+    ],
+    "distanceKm": 1.2,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-195574037",
+    "name": "Лукойл АЗС №3",
+    "brand": "Лукойл",
+    "address": "г. Карачев, Р-120",
+    "city": "Карачев",
+    "regionId": "RU-BRY",
+    "coordinates": [
+      53.1219172,
+      34.9591011
+    ],
+    "distanceKm": 1.7,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-195568021",
+    "name": "Роснефть АЗС №2",
+    "brand": "Роснефть",
+    "address": "г. Карачев, Первомайская улица",
+    "city": "Карачев",
+    "regionId": "RU-BRY",
+    "coordinates": [
+      53.1166963,
+      35.0495576
+    ],
+    "distanceKm": 4.4,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-196695181",
+    "name": "Роснефть АЗС №2",
+    "brand": "Роснефть",
+    "address": "г. Сельцо, улица Кирова",
+    "city": "Сельцо",
+    "regionId": "RU-BRY",
+    "coordinates": [
+      53.3775694,
+      34.1105271
+    ],
+    "distanceKm": 1.1,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-196704717",
+    "name": "Роснефть АЗС №1",
+    "brand": "Роснефть",
+    "address": "г. Сельцо, улица Кирова",
+    "city": "Сельцо",
+    "regionId": "RU-BRY",
+    "coordinates": [
+      53.3845212,
+      34.1176677
+    ],
+    "distanceKm": 2,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-197144711",
+    "name": "Роснефть АЗС №1",
+    "brand": "Роснефть",
+    "address": "г. Почеп, Брянская улица",
+    "city": "Почеп",
+    "regionId": "RU-BRY",
+    "coordinates": [
+      52.916906,
+      33.483015
+    ],
+    "distanceKm": 2.9,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-197309767",
+    "name": "Газпром АЗС №2",
+    "brand": "Газпром",
+    "address": "г. Почеп, А-240",
+    "city": "Почеп",
+    "regionId": "RU-BRY",
+    "coordinates": [
+      52.9139495,
+      33.4996951
+    ],
+    "distanceKm": 4,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-197200754",
+    "name": "Роснефть АЗС №4",
+    "brand": "Роснефть",
+    "address": "г. Почеп, А-240",
+    "city": "Почеп",
+    "regionId": "RU-BRY",
+    "coordinates": [
+      52.8937279,
+      33.4470606
+    ],
+    "distanceKm": 4.4,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-197077953",
+    "name": "Роснефть АЗС №5",
+    "brand": "Роснефть",
+    "address": "г. Почеп, Почепская улица",
+    "city": "Почеп",
+    "regionId": "RU-BRY",
+    "coordinates": [
+      52.9286201,
+      33.532041
+    ],
+    "distanceKm": 5.5,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-196762765",
+    "name": "Роснефть АЗС №1",
+    "brand": "Роснефть",
+    "address": "г. Трубчевск, Новоленинская улица",
+    "city": "Трубчевск",
+    "regionId": "RU-BRY",
+    "coordinates": [
+      52.5854674,
+      33.7792894
+    ],
+    "distanceKm": 0.9,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-199462050",
+    "name": "Роснефть АЗС №3",
+    "brand": "Роснефть",
+    "address": "г. Фокино, улица Фокина",
+    "city": "Фокино",
+    "regionId": "RU-BRY",
+    "coordinates": [
+      53.4505714,
+      34.4037606
+    ],
+    "distanceKm": 0.9,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-197092278",
+    "name": "Роснефть АЗС №1",
+    "brand": "Роснефть",
+    "address": "г. Сураж, Октябрьская улица",
+    "city": "Сураж",
+    "regionId": "RU-BRY",
+    "coordinates": [
+      52.9987792,
+      32.3924854
+    ],
+    "distanceKm": 2.1,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-197822644",
+    "name": "Роснефть АЗС №1",
+    "brand": "Роснефть",
+    "address": "г. Мглин, 15К-2002",
+    "city": "Мглин",
+    "regionId": "RU-BRY",
+    "coordinates": [
+      53.0619409,
+      32.8783134
+    ],
+    "distanceKm": 2,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-197758720",
+    "name": "Роснефть АЗС №2",
+    "brand": "Роснефть",
+    "address": "г. Мглин, 15К-2703",
+    "city": "Мглин",
+    "regionId": "RU-BRY",
+    "coordinates": [
+      53.041727,
+      32.8322265
+    ],
+    "distanceKm": 2.4,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-195548742",
+    "name": "Роснефть АЗС №2",
+    "brand": "Роснефть",
+    "address": "г. Севск, «Украина»",
+    "city": "Севск",
+    "regionId": "RU-BRY",
+    "coordinates": [
+      52.1461373,
+      34.4729628
+    ],
+    "distanceKm": 1.5,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-196635349",
+    "name": "Роснефть АЗС №1",
+    "brand": "Роснефть",
+    "address": "г. Севск, «Украина»",
+    "city": "Севск",
+    "regionId": "RU-BRY",
+    "coordinates": [
+      52.1422785,
+      34.4726479
+    ],
+    "distanceKm": 1.7,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-171792358",
+    "name": "Роснефть АЗС №2",
+    "brand": "Роснефть",
+    "address": "г. Злынка, Советская улица",
+    "city": "Злынка",
+    "regionId": "RU-BRY",
+    "coordinates": [
+      52.4355679,
+      31.7499653
+    ],
+    "distanceKm": 1.2,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-171807126",
+    "name": "Роснефть АЗС №1",
+    "brand": "Роснефть",
+    "address": "г. Злынка, А-240",
+    "city": "Злынка",
+    "regionId": "RU-BRY",
+    "coordinates": [
+      52.4595947,
+      31.7820088
+    ],
+    "distanceKm": 4.4,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  }
+]

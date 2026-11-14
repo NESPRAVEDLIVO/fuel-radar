@@ -1,0 +1,2578 @@
+[
+  {
+    "id": "nom-271260482",
+    "name": "ННК АЗС №3",
+    "brand": "ННК",
+    "address": "г. Владивосток, Дальзаводская улица",
+    "city": "Владивосток",
+    "regionId": "RU-PRI",
+    "coordinates": [
+      43.1146705,
+      131.908069
+    ],
+    "distanceKm": 0.7,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-271244260",
+    "name": "ННК АЗС №15",
+    "brand": "ННК",
+    "address": "г. Владивосток, Некрасовская улица",
+    "city": "Владивосток",
+    "regionId": "RU-PRI",
+    "coordinates": [
+      43.1207205,
+      131.9060102
+    ],
+    "distanceKm": 0.7,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-271202324",
+    "name": "ННК АЗС №29",
+    "brand": "ННК",
+    "address": "г. Владивосток, улица Калинина",
+    "city": "Владивосток",
+    "regionId": "RU-PRI",
+    "coordinates": [
+      43.1044974,
+      131.9004687
+    ],
+    "distanceKm": 1.4,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-271218450",
+    "name": "Октан АЗС №45",
+    "brand": "Октан",
+    "address": "г. Владивосток, Некрасовская улица, 57 с1",
+    "city": "Владивосток",
+    "regionId": "RU-PRI",
+    "coordinates": [
+      43.1297317,
+      131.9107785
+    ],
+    "distanceKm": 1.7,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-271221729",
+    "name": "ННК АЗС №8",
+    "brand": "ННК",
+    "address": "г. Владивосток, Харьковская улица",
+    "city": "Владивосток",
+    "regionId": "RU-PRI",
+    "coordinates": [
+      43.1009381,
+      131.905768
+    ],
+    "distanceKm": 1.8,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-271229390",
+    "name": "ННК АЗС №27",
+    "brand": "ННК",
+    "address": "г. Владивосток, Шилкинская улица",
+    "city": "Владивосток",
+    "regionId": "RU-PRI",
+    "coordinates": [
+      43.1186104,
+      131.92216
+    ],
+    "distanceKm": 1.8,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-271213216",
+    "name": "ННК АЗС №46",
+    "brand": "ННК",
+    "address": "г. Владивосток, Некрасовская улица, 96А",
+    "city": "Владивосток",
+    "regionId": "RU-PRI",
+    "coordinates": [
+      43.1300982,
+      131.9116885
+    ],
+    "distanceKm": 1.8,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-271244330",
+    "name": "ННК АЗС №5",
+    "brand": "ННК",
+    "address": "г. Владивосток, проспект Красного Знамени",
+    "city": "Владивосток",
+    "regionId": "RU-PRI",
+    "coordinates": [
+      43.1234793,
+      131.9224947
+    ],
+    "distanceKm": 2,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-271227041",
+    "name": "ННК АЗС №47",
+    "brand": "ННК",
+    "address": "г. Владивосток, улица Военное шоссе",
+    "city": "Владивосток",
+    "regionId": "RU-PRI",
+    "coordinates": [
+      43.1318848,
+      131.9180413
+    ],
+    "distanceKm": 2.2,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-271206259",
+    "name": "Октан АЗС №41",
+    "brand": "Октан",
+    "address": "г. Владивосток, улица Аллилуева",
+    "city": "Владивосток",
+    "regionId": "RU-PRI",
+    "coordinates": [
+      43.1262587,
+      131.9258044
+    ],
+    "distanceKm": 2.4,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-271205162",
+    "name": "ННК АЗС №1",
+    "brand": "ННК",
+    "address": "г. Владивосток, Снеговая улица",
+    "city": "Владивосток",
+    "regionId": "RU-PRI",
+    "coordinates": [
+      43.1375458,
+      131.9152076
+    ],
+    "distanceKm": 2.6,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-271202858",
+    "name": "ННК АЗС №40",
+    "brand": "ННК",
+    "address": "г. Владивосток, Днепровская улица",
+    "city": "Владивосток",
+    "regionId": "RU-PRI",
+    "coordinates": [
+      43.1413412,
+      131.91483
+    ],
+    "distanceKm": 3,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-271546231",
+    "name": "ННК АЗС №9",
+    "brand": "ННК",
+    "address": "г. Владивосток, Окатовая улица",
+    "city": "Владивосток",
+    "regionId": "RU-PRI",
+    "coordinates": [
+      43.0893964,
+      131.9103873
+    ],
+    "distanceKm": 3.1,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-271211634",
+    "name": "ННК АЗС №31",
+    "brand": "ННК",
+    "address": "г. Владивосток, Карская улица",
+    "city": "Владивосток",
+    "regionId": "RU-PRI",
+    "coordinates": [
+      43.115891,
+      131.9381127
+    ],
+    "distanceKm": 3.1,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-271239214",
+    "name": "ННК АЗС №19",
+    "brand": "ННК",
+    "address": "г. Владивосток, улица Стрельникова",
+    "city": "Владивосток",
+    "regionId": "RU-PRI",
+    "coordinates": [
+      43.0995991,
+      131.867392
+    ],
+    "distanceKm": 3.3,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-271207038",
+    "name": "ННК АЗС №38",
+    "brand": "ННК",
+    "address": "г. Владивосток, улица Шепеткова",
+    "city": "Владивосток",
+    "regionId": "RU-PRI",
+    "coordinates": [
+      43.1103199,
+      131.9399147
+    ],
+    "distanceKm": 3.3,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-271188331",
+    "name": "Роснефть АЗС №16",
+    "brand": "Роснефть",
+    "address": "г. Владивосток, улица Коммунаров",
+    "city": "Владивосток",
+    "regionId": "RU-PRI",
+    "coordinates": [
+      43.0916808,
+      131.9266653
+    ],
+    "distanceKm": 3.5,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-271211581",
+    "name": "ННК АЗС №48",
+    "brand": "ННК",
+    "address": "г. Владивосток, Снеговая улица",
+    "city": "Владивосток",
+    "regionId": "RU-PRI",
+    "coordinates": [
+      43.1360835,
+      131.9343764
+    ],
+    "distanceKm": 3.5,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-271200511",
+    "name": "ННК АЗС №14",
+    "brand": "ННК",
+    "address": "г. Владивосток, 3-я Поселковая улица",
+    "city": "Владивосток",
+    "regionId": "RU-PRI",
+    "coordinates": [
+      43.0845821,
+      131.9078768
+    ],
+    "distanceKm": 3.6,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-271209604",
+    "name": "ННК АЗС №10",
+    "brand": "ННК",
+    "address": "г. Владивосток, улица Коммунаров",
+    "city": "Владивосток",
+    "regionId": "RU-PRI",
+    "coordinates": [
+      43.0899954,
+      131.9263089
+    ],
+    "distanceKm": 3.7,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-271214164",
+    "name": "ННК АЗС №50",
+    "brand": "ННК",
+    "address": "г. Владивосток, Посадская улица",
+    "city": "Владивосток",
+    "regionId": "RU-PRI",
+    "coordinates": [
+      43.1340445,
+      131.9382675
+    ],
+    "distanceKm": 3.7,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-276676016",
+    "name": "ННК АЗС №30",
+    "brand": "ННК",
+    "address": "г. Владивосток, улица 40 лет ВЛКСМ",
+    "city": "Владивосток",
+    "regionId": "RU-PRI",
+    "coordinates": [
+      43.1007934,
+      131.9427061
+    ],
+    "distanceKm": 3.9,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-271204730",
+    "name": "ННК АЗС №42",
+    "brand": "ННК",
+    "address": "г. Владивосток, Снеговая улица",
+    "city": "Владивосток",
+    "regionId": "RU-PRI",
+    "coordinates": [
+      43.1370751,
+      131.9427964
+    ],
+    "distanceKm": 4.1,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-271203291",
+    "name": "ННК АЗС №23",
+    "brand": "ННК",
+    "address": "г. Владивосток, 3-я Южная улица",
+    "city": "Владивосток",
+    "regionId": "RU-PRI",
+    "coordinates": [
+      43.1337247,
+      131.948306
+    ],
+    "distanceKm": 4.4,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-271191939",
+    "name": "ННК АЗС №32",
+    "brand": "ННК",
+    "address": "г. Владивосток, улица Борисенко",
+    "city": "Владивосток",
+    "regionId": "RU-PRI",
+    "coordinates": [
+      43.0985965,
+      131.952358
+    ],
+    "distanceKm": 4.7,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-271218883",
+    "name": "ННК АЗС №49",
+    "brand": "ННК",
+    "address": "г. Владивосток, улица Лоскутова",
+    "city": "Владивосток",
+    "regionId": "RU-PRI",
+    "coordinates": [
+      43.1389432,
+      131.9491375
+    ],
+    "distanceKm": 4.7,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-271220991",
+    "name": "ННК АЗС №2",
+    "brand": "ННК",
+    "address": "г. Владивосток, улица Сабанеева, 22",
+    "city": "Владивосток",
+    "regionId": "RU-PRI",
+    "coordinates": [
+      43.1285036,
+      131.9563783
+    ],
+    "distanceKm": 4.8,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-271193217",
+    "name": "ННК АЗС №25",
+    "brand": "ННК",
+    "address": "г. Владивосток, улица Нейбута",
+    "city": "Владивосток",
+    "regionId": "RU-PRI",
+    "coordinates": [
+      43.1246938,
+      131.9576522
+    ],
+    "distanceKm": 4.8,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-271196034",
+    "name": "ННК АЗС №17",
+    "brand": "ННК",
+    "address": "г. Владивосток, Волгоградская улица",
+    "city": "Владивосток",
+    "regionId": "RU-PRI",
+    "coordinates": [
+      43.1569296,
+      131.9239176
+    ],
+    "distanceKm": 4.9,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-271211003",
+    "name": "ННК АЗС №37",
+    "brand": "ННК",
+    "address": "г. Владивосток, проспект 100-летия Владивостока",
+    "city": "Владивосток",
+    "regionId": "RU-PRI",
+    "coordinates": [
+      43.1604688,
+      131.9116098
+    ],
+    "distanceKm": 5,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-271225463",
+    "name": "ННК АЗС №7",
+    "brand": "ННК",
+    "address": "г. Владивосток, улица Борисенко",
+    "city": "Владивосток",
+    "regionId": "RU-PRI",
+    "coordinates": [
+      43.0965951,
+      131.9565813
+    ],
+    "distanceKm": 5.1,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-271180858",
+    "name": "ННК АЗС №13",
+    "brand": "ННК",
+    "address": "г. Владивосток, Иртышская улица",
+    "city": "Владивосток",
+    "regionId": "RU-PRI",
+    "coordinates": [
+      43.1607233,
+      131.9184381
+    ],
+    "distanceKm": 5.1,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-271240991",
+    "name": "ННК АЗС №4",
+    "brand": "ННК",
+    "address": "г. Владивосток, улица Тухачевского, 66 с2",
+    "city": "Владивосток",
+    "regionId": "RU-PRI",
+    "coordinates": [
+      43.1563698,
+      131.9340792
+    ],
+    "distanceKm": 5.2,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-271235101",
+    "name": "ННК АЗС №33",
+    "brand": "ННК",
+    "address": "г. Владивосток, улица Фадеева",
+    "city": "Владивосток",
+    "regionId": "RU-PRI",
+    "coordinates": [
+      43.0999237,
+      131.9594984
+    ],
+    "distanceKm": 5.2,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-271176947",
+    "name": "ННК АЗС №34",
+    "brand": "ННК",
+    "address": "г. Владивосток, Русская улица, 2В",
+    "city": "Владивосток",
+    "regionId": "RU-PRI",
+    "coordinates": [
+      43.1631917,
+      131.9060196
+    ],
+    "distanceKm": 5.2,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-271209005",
+    "name": "ННК АЗС №18",
+    "brand": "ННК",
+    "address": "г. Владивосток, улица Фадеева",
+    "city": "Владивосток",
+    "regionId": "RU-PRI",
+    "coordinates": [
+      43.1000006,
+      131.9614349
+    ],
+    "distanceKm": 5.3,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-271189745",
+    "name": "Роснефть АЗС №12",
+    "brand": "Роснефть",
+    "address": "г. Владивосток, Днепровская улица",
+    "city": "Владивосток",
+    "regionId": "RU-PRI",
+    "coordinates": [
+      43.1576501,
+      131.9408231
+    ],
+    "distanceKm": 5.6,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-271215773",
+    "name": "ННК АЗС №21",
+    "brand": "ННК",
+    "address": "г. Владивосток, Днепровская улица",
+    "city": "Владивосток",
+    "regionId": "RU-PRI",
+    "coordinates": [
+      43.1566773,
+      131.9410007
+    ],
+    "distanceKm": 5.6,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-271210482",
+    "name": "ННК АЗС №36",
+    "brand": "ННК",
+    "address": "г. Владивосток, Выселковая улица",
+    "city": "Владивосток",
+    "regionId": "RU-PRI",
+    "coordinates": [
+      43.1504774,
+      131.9534726
+    ],
+    "distanceKm": 5.7,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-271199282",
+    "name": "ННК АЗС №24",
+    "brand": "ННК",
+    "address": "г. Владивосток, Выселковая улица",
+    "city": "Владивосток",
+    "regionId": "RU-PRI",
+    "coordinates": [
+      43.1588948,
+      131.9463384
+    ],
+    "distanceKm": 6,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-271234877",
+    "name": "ННК АЗС №22",
+    "brand": "ННК",
+    "address": "г. Владивосток, Бородинская улица, 26Б",
+    "city": "Владивосток",
+    "regionId": "RU-PRI",
+    "coordinates": [
+      43.1608884,
+      131.9441269
+    ],
+    "distanceKm": 6.1,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-271231267",
+    "name": "ННК АЗС №35",
+    "brand": "ННК",
+    "address": "г. Владивосток, Енисейская улица",
+    "city": "Владивосток",
+    "regionId": "RU-PRI",
+    "coordinates": [
+      43.1730346,
+      131.9082539
+    ],
+    "distanceKm": 6.3,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-271225999",
+    "name": "ННК АЗС №44",
+    "brand": "ННК",
+    "address": "г. Владивосток, улица Фадеева",
+    "city": "Владивосток",
+    "regionId": "RU-PRI",
+    "coordinates": [
+      43.1042353,
+      131.9819539
+    ],
+    "distanceKm": 6.8,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-271209350",
+    "name": "ННК АЗС №20",
+    "brand": "ННК",
+    "address": "г. Владивосток, проспект 100-летия Владивостока, 122 с2",
+    "city": "Владивосток",
+    "regionId": "RU-PRI",
+    "coordinates": [
+      43.1773412,
+      131.9190301
+    ],
+    "distanceKm": 6.9,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-271236891",
+    "name": "ННК АЗС №43",
+    "brand": "ННК",
+    "address": "г. Владивосток, улица Добровольского",
+    "city": "Владивосток",
+    "regionId": "RU-PRI",
+    "coordinates": [
+      43.0930479,
+      131.979927
+    ],
+    "distanceKm": 7,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-271216033",
+    "name": "ННК АЗС №39",
+    "brand": "ННК",
+    "address": "г. Владивосток, Русская улица",
+    "city": "Владивосток",
+    "regionId": "RU-PRI",
+    "coordinates": [
+      43.175728,
+      131.9395117
+    ],
+    "distanceKm": 7.3,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-271201052",
+    "name": "ННК АЗС №28",
+    "brand": "ННК",
+    "address": "г. Владивосток, улица Чапаева",
+    "city": "Владивосток",
+    "regionId": "RU-PRI",
+    "coordinates": [
+      43.181658,
+      131.9193602
+    ],
+    "distanceKm": 7.4,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-271192042",
+    "name": "ННК АЗС №11",
+    "brand": "ННК",
+    "address": "г. Владивосток, проспект 100-летия Владивостока, 156Г",
+    "city": "Владивосток",
+    "regionId": "RU-PRI",
+    "coordinates": [
+      43.1831043,
+      131.9209501
+    ],
+    "distanceKm": 7.6,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-271229019",
+    "name": "Газпром АЗС №6",
+    "brand": "Газпром",
+    "address": "г. Владивосток, Верхненабережная улица, 40 с1",
+    "city": "Владивосток",
+    "regionId": "RU-PRI",
+    "coordinates": [
+      43.0348078,
+      131.8567322
+    ],
+    "distanceKm": 9.8,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-271202961",
+    "name": "ННК АЗС №26",
+    "brand": "ННК",
+    "address": "г. Владивосток, улица Маковского",
+    "city": "Владивосток",
+    "regionId": "RU-PRI",
+    "coordinates": [
+      43.2107319,
+      131.9502881
+    ],
+    "distanceKm": 11.2,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-270181762",
+    "name": "ННК АЗС №26",
+    "brand": "ННК",
+    "address": "г. Уссурийск, Краснознамённая улица",
+    "city": "Уссурийск",
+    "regionId": "RU-PRI",
+    "coordinates": [
+      43.8007524,
+      131.9597391
+    ],
+    "distanceKm": 0.8,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-270181486",
+    "name": "ННК АЗС №27",
+    "brand": "ННК",
+    "address": "г. Уссурийск, Краснознамённая улица",
+    "city": "Уссурийск",
+    "regionId": "RU-PRI",
+    "coordinates": [
+      43.8102131,
+      131.9538243
+    ],
+    "distanceKm": 1.2,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-270398108",
+    "name": "ННК АЗС №5",
+    "brand": "ННК",
+    "address": "г. Уссурийск, Комсомольская улица, 111Б с2",
+    "city": "Уссурийск",
+    "regionId": "RU-PRI",
+    "coordinates": [
+      43.806314,
+      131.9653831
+    ],
+    "distanceKm": 1.4,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-270451001",
+    "name": "ННК АЗС №10",
+    "brand": "ННК",
+    "address": "г. Уссурийск, улица Комарова",
+    "city": "Уссурийск",
+    "regionId": "RU-PRI",
+    "coordinates": [
+      43.811901,
+      131.9432157
+    ],
+    "distanceKm": 1.4,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-270467027",
+    "name": "ННК АЗС №3",
+    "brand": "ННК",
+    "address": "г. Уссурийск, улица Агеева",
+    "city": "Уссурийск",
+    "regionId": "RU-PRI",
+    "coordinates": [
+      43.7910404,
+      131.9368193
+    ],
+    "distanceKm": 1.5,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-276795403",
+    "name": "Октан АЗС №29",
+    "brand": "Октан",
+    "address": "г. Уссурийск, улица Чичерина",
+    "city": "Уссурийск",
+    "regionId": "RU-PRI",
+    "coordinates": [
+      43.7925425,
+      131.969124
+    ],
+    "distanceKm": 1.7,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-270400578",
+    "name": "Октан АЗС №2",
+    "brand": "Октан",
+    "address": "г. Уссурийск, улица Чичерина",
+    "city": "Уссурийск",
+    "regionId": "RU-PRI",
+    "coordinates": [
+      43.7936687,
+      131.9709204
+    ],
+    "distanceKm": 1.8,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-270443284",
+    "name": "ННК АЗС №19",
+    "brand": "ННК",
+    "address": "г. Уссурийск, Октябрьская улица",
+    "city": "Уссурийск",
+    "regionId": "RU-PRI",
+    "coordinates": [
+      43.799952,
+      131.9722717
+    ],
+    "distanceKm": 1.8,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-270166558",
+    "name": "Октан АЗС №25",
+    "brand": "Октан",
+    "address": "г. Уссурийск, улица Кирова",
+    "city": "Уссурийск",
+    "regionId": "RU-PRI",
+    "coordinates": [
+      43.8166729,
+      131.9499193
+    ],
+    "distanceKm": 1.9,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-270463063",
+    "name": "ННК АЗС №20",
+    "brand": "ННК",
+    "address": "г. Уссурийск, улица Муравьёва",
+    "city": "Уссурийск",
+    "regionId": "RU-PRI",
+    "coordinates": [
+      43.8223125,
+      131.9460347
+    ],
+    "distanceKm": 2.5,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-270383846",
+    "name": "Октан АЗС №21",
+    "brand": "Октан",
+    "address": "г. Уссурийск, улица Декабристов",
+    "city": "Уссурийск",
+    "regionId": "RU-PRI",
+    "coordinates": [
+      43.8220626,
+      131.946127
+    ],
+    "distanceKm": 2.5,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-270378317",
+    "name": "ННК АЗС №6",
+    "brand": "ННК",
+    "address": "г. Уссурийск, Целинная улица, 4А с1",
+    "city": "Уссурийск",
+    "regionId": "RU-PRI",
+    "coordinates": [
+      43.803511,
+      131.9137963
+    ],
+    "distanceKm": 2.9,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-270162458",
+    "name": "ННК АЗС №7",
+    "brand": "ННК",
+    "address": "г. Уссурийск, Владивостокское шоссе, 145Б с2",
+    "city": "Уссурийск",
+    "regionId": "RU-PRI",
+    "coordinates": [
+      43.775115,
+      131.9650932
+    ],
+    "distanceKm": 3,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-270238240",
+    "name": "ННК АЗС №13",
+    "brand": "ННК",
+    "address": "г. Уссурийск, проспект Блюхера",
+    "city": "Уссурийск",
+    "regionId": "RU-PRI",
+    "coordinates": [
+      43.793033,
+      131.9855774
+    ],
+    "distanceKm": 3,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-270384107",
+    "name": "ННК АЗС №11",
+    "brand": "ННК",
+    "address": "г. Уссурийск, улица Некрасова",
+    "city": "Уссурийск",
+    "regionId": "RU-PRI",
+    "coordinates": [
+      43.8288891,
+      131.9452634
+    ],
+    "distanceKm": 3.2,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-270460785",
+    "name": "ННК АЗС №12",
+    "brand": "ННК",
+    "address": "г. Уссурийск, улица Урицкого",
+    "city": "Уссурийск",
+    "regionId": "RU-PRI",
+    "coordinates": [
+      43.8196217,
+      131.9845431
+    ],
+    "distanceKm": 3.5,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-270298698",
+    "name": "ННК АЗС №15",
+    "brand": "ННК",
+    "address": "г. Уссурийск, Новоникольское шоссе",
+    "city": "Уссурийск",
+    "regionId": "RU-PRI",
+    "coordinates": [
+      43.8213025,
+      131.9134206
+    ],
+    "distanceKm": 3.8,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-270487468",
+    "name": "ННК АЗС №28",
+    "brand": "ННК",
+    "address": "г. Уссурийск, улица Фадеева, 1Г",
+    "city": "Уссурийск",
+    "regionId": "RU-PRI",
+    "coordinates": [
+      43.832871,
+      131.9363356
+    ],
+    "distanceKm": 3.8,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-270311340",
+    "name": "ННК АЗС №18",
+    "brand": "ННК",
+    "address": "г. Уссурийск, улица Воровского",
+    "city": "Уссурийск",
+    "regionId": "RU-PRI",
+    "coordinates": [
+      43.7887492,
+      131.9960615
+    ],
+    "distanceKm": 3.9,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-270106272",
+    "name": "ННК АЗС №8",
+    "brand": "ННК",
+    "address": "г. Уссурийск, улица Фадеева, 1В",
+    "city": "Уссурийск",
+    "regionId": "RU-PRI",
+    "coordinates": [
+      43.8346166,
+      131.9335789
+    ],
+    "distanceKm": 4.1,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-270490681",
+    "name": "ННК АЗС №1",
+    "brand": "ННК",
+    "address": "г. Уссурийск, Новоникольское шоссе",
+    "city": "Уссурийск",
+    "regionId": "RU-PRI",
+    "coordinates": [
+      43.8277512,
+      131.898103
+    ],
+    "distanceKm": 5.2,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-270438693",
+    "name": "Роснефть АЗС №24",
+    "brand": "Роснефть",
+    "address": "г. Уссурийск, Московская улица",
+    "city": "Уссурийск",
+    "regionId": "RU-PRI",
+    "coordinates": [
+      43.7624236,
+      131.9895652
+    ],
+    "distanceKm": 5.2,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-270121985",
+    "name": "ННК АЗС №17",
+    "brand": "ННК",
+    "address": "г. Уссурийск, Владивостокское шоссе",
+    "city": "Уссурийск",
+    "regionId": "RU-PRI",
+    "coordinates": [
+      43.7542771,
+      131.99512
+    ],
+    "distanceKm": 6.2,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-270135352",
+    "name": "Октан АЗС №4",
+    "brand": "Октан",
+    "address": "г. Уссурийск, Новоникольская объездная дорога",
+    "city": "Уссурийск",
+    "regionId": "RU-PRI",
+    "coordinates": [
+      43.8386605,
+      131.8795975
+    ],
+    "distanceKm": 7.1,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-270436293",
+    "name": "ННК АЗС №14",
+    "brand": "ННК",
+    "address": "г. Уссурийск, Новоникольское шоссе",
+    "city": "Уссурийск",
+    "regionId": "RU-PRI",
+    "coordinates": [
+      43.838774,
+      131.8795395
+    ],
+    "distanceKm": 7.1,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-270429847",
+    "name": "ННК АЗС №22",
+    "brand": "ННК",
+    "address": "г. Уссурийск, Михайловское шоссе",
+    "city": "Уссурийск",
+    "regionId": "RU-PRI",
+    "coordinates": [
+      43.8640622,
+      131.953573
+    ],
+    "distanceKm": 7.1,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-273045306",
+    "name": "ННК АЗС №20",
+    "brand": "ННК",
+    "address": "г. Находка, Находкинский проспект, 35А",
+    "city": "Находка",
+    "regionId": "RU-PRI",
+    "coordinates": [
+      42.8097436,
+      132.8814681
+    ],
+    "distanceKm": 0.8,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-270287650",
+    "name": "ННК АЗС №18",
+    "brand": "ННК",
+    "address": "г. Находка, Пограничная улица",
+    "city": "Находка",
+    "regionId": "RU-PRI",
+    "coordinates": [
+      42.8207224,
+      132.8710372
+    ],
+    "distanceKm": 1.1,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-273035821",
+    "name": "ННК АЗС №23",
+    "brand": "ННК",
+    "address": "г. Находка, Советская улица",
+    "city": "Находка",
+    "regionId": "RU-PRI",
+    "coordinates": [
+      42.8261458,
+      132.8800036
+    ],
+    "distanceKm": 1.1,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-270319406",
+    "name": "ННК АЗС №11",
+    "brand": "ННК",
+    "address": "г. Находка, Находкинский проспект",
+    "city": "Находка",
+    "regionId": "RU-PRI",
+    "coordinates": [
+      42.8031642,
+      132.8748732
+    ],
+    "distanceKm": 1.7,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-268768047",
+    "name": "ННК АЗС №21",
+    "brand": "ННК",
+    "address": "г. Находка, Находкинский проспект",
+    "city": "Находка",
+    "regionId": "RU-PRI",
+    "coordinates": [
+      42.8285426,
+      132.8967195
+    ],
+    "distanceKm": 1.7,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-271931203",
+    "name": "ННК АЗС №12",
+    "brand": "ННК",
+    "address": "г. Находка, проспект Мира, 71",
+    "city": "Находка",
+    "regionId": "RU-PRI",
+    "coordinates": [
+      42.8358031,
+      132.8798226
+    ],
+    "distanceKm": 2.1,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-268766187",
+    "name": "ННК АЗС №26",
+    "brand": "ННК",
+    "address": "г. Находка, Объездная дорога",
+    "city": "Находка",
+    "regionId": "RU-PRI",
+    "coordinates": [
+      42.8357897,
+      132.8765677
+    ],
+    "distanceKm": 2.2,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-272079121",
+    "name": "Роснефть АЗС №6",
+    "brand": "Роснефть",
+    "address": "г. Находка, Пограничная улица",
+    "city": "Находка",
+    "regionId": "RU-PRI",
+    "coordinates": [
+      42.8203118,
+      132.8553071
+    ],
+    "distanceKm": 2.3,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-268765973",
+    "name": "Роснефть АЗС №5",
+    "brand": "Роснефть",
+    "address": "г. Находка, Объездная дорога",
+    "city": "Находка",
+    "regionId": "RU-PRI",
+    "coordinates": [
+      42.8229555,
+      132.8527347
+    ],
+    "distanceKm": 2.6,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-268765412",
+    "name": "ННК АЗС №27",
+    "brand": "ННК",
+    "address": "г. Находка, улица Дзержинского",
+    "city": "Находка",
+    "regionId": "RU-PRI",
+    "coordinates": [
+      42.8403618,
+      132.8878605
+    ],
+    "distanceKm": 2.7,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-268767381",
+    "name": "ННК АЗС №16",
+    "brand": "ННК",
+    "address": "г. Находка, Набережная улица",
+    "city": "Находка",
+    "regionId": "RU-PRI",
+    "coordinates": [
+      42.8370035,
+      132.9089946
+    ],
+    "distanceKm": 3.1,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-268767212",
+    "name": "ННК АЗС №30",
+    "brand": "ННК",
+    "address": "г. Находка, Северный проспект",
+    "city": "Находка",
+    "regionId": "RU-PRI",
+    "coordinates": [
+      42.8475616,
+      132.8914632
+    ],
+    "distanceKm": 3.5,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-270325228",
+    "name": "ННК АЗС №3",
+    "brand": "ННК",
+    "address": "г. Находка, Находкинский проспект",
+    "city": "Находка",
+    "regionId": "RU-PRI",
+    "coordinates": [
+      42.8413478,
+      132.9140434
+    ],
+    "distanceKm": 3.7,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-270316744",
+    "name": "ННК АЗС №2",
+    "brand": "ННК",
+    "address": "г. Находка, улица Пирогова",
+    "city": "Находка",
+    "regionId": "RU-PRI",
+    "coordinates": [
+      42.7779316,
+      132.8672596
+    ],
+    "distanceKm": 4.5,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-268766344",
+    "name": "ННК АЗС №28",
+    "brand": "ННК",
+    "address": "г. Находка, Перевальная улица",
+    "city": "Находка",
+    "regionId": "RU-PRI",
+    "coordinates": [
+      42.8500496,
+      132.9137568
+    ],
+    "distanceKm": 4.5,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-270340349",
+    "name": "ННК АЗС №9",
+    "brand": "ННК",
+    "address": "г. Находка, Спортивная улица",
+    "city": "Находка",
+    "regionId": "RU-PRI",
+    "coordinates": [
+      42.7778218,
+      132.8558672
+    ],
+    "distanceKm": 4.9,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-268768239",
+    "name": "ННК АЗС №17",
+    "brand": "ННК",
+    "address": "г. Находка, Снеговая улица",
+    "city": "Находка",
+    "regionId": "RU-PRI",
+    "coordinates": [
+      42.849279,
+      132.9237615
+    ],
+    "distanceKm": 4.9,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-272085963",
+    "name": "Роснефть АЗС №8",
+    "brand": "Роснефть",
+    "address": "г. Находка, Перевальная улица",
+    "city": "Находка",
+    "regionId": "RU-PRI",
+    "coordinates": [
+      42.8571702,
+      132.9122111
+    ],
+    "distanceKm": 5.1,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-268773495",
+    "name": "ННК АЗС №29",
+    "brand": "ННК",
+    "address": "г. Находка, Шоссейная улица",
+    "city": "Находка",
+    "regionId": "RU-PRI",
+    "coordinates": [
+      42.8450756,
+      132.9345105
+    ],
+    "distanceKm": 5.2,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-270863313",
+    "name": "ННК АЗС №22",
+    "brand": "ННК",
+    "address": "г. Находка, Сахалинская улица",
+    "city": "Находка",
+    "regionId": "RU-PRI",
+    "coordinates": [
+      42.8513699,
+      132.9283384
+    ],
+    "distanceKm": 5.3,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-273027140",
+    "name": "ННК АЗС №10",
+    "brand": "ННК",
+    "address": "г. Находка, Бокситогорская улица",
+    "city": "Находка",
+    "regionId": "RU-PRI",
+    "coordinates": [
+      42.7763536,
+      132.8474638
+    ],
+    "distanceKm": 5.4,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-268763833",
+    "name": "ННК АЗС №7",
+    "brand": "ННК",
+    "address": "г. Находка, улица Козина",
+    "city": "Находка",
+    "regionId": "RU-PRI",
+    "coordinates": [
+      42.8229578,
+      132.8091568
+    ],
+    "distanceKm": 6.1,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-268772825",
+    "name": "ННК АЗС №15",
+    "brand": "ННК",
+    "address": "г. Находка, Шоссейная улица",
+    "city": "Находка",
+    "regionId": "RU-PRI",
+    "coordinates": [
+      42.8467503,
+      132.9462354
+    ],
+    "distanceKm": 6.1,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-270863841",
+    "name": "ННК АЗС №13",
+    "brand": "ННК",
+    "address": "г. Находка, Северный проспект",
+    "city": "Находка",
+    "regionId": "RU-PRI",
+    "coordinates": [
+      42.8508272,
+      132.9432689
+    ],
+    "distanceKm": 6.2,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-271934376",
+    "name": "Роснефть АЗС №1",
+    "brand": "Роснефть",
+    "address": "г. Находка, Шоссейная улица, 98А",
+    "city": "Находка",
+    "regionId": "RU-PRI",
+    "coordinates": [
+      42.8460016,
+      132.9539047
+    ],
+    "distanceKm": 6.6,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-270253171",
+    "name": "ННК АЗС №11",
+    "brand": "ННК",
+    "address": "г. Артём, улица Фрунзе",
+    "city": "Артём",
+    "regionId": "RU-PRI",
+    "coordinates": [
+      43.3529456,
+      132.1906556
+    ],
+    "distanceKm": 0.7,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-270260297",
+    "name": "Роснефть АЗС №2",
+    "brand": "Роснефть",
+    "address": "г. Артём, улица Фрунзе",
+    "city": "Артём",
+    "regionId": "RU-PRI",
+    "coordinates": [
+      43.3533146,
+      132.169425
+    ],
+    "distanceKm": 1.2,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-270254381",
+    "name": "ННК АЗС №5",
+    "brand": "ННК",
+    "address": "г. Артём, Интернациональная улица",
+    "city": "Артём",
+    "regionId": "RU-PRI",
+    "coordinates": [
+      43.3610544,
+      132.1908931
+    ],
+    "distanceKm": 1.4,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-270633236",
+    "name": "ННК АЗС №17",
+    "brand": "ННК",
+    "address": "г. Артём, улица Чкалова, 1/1",
+    "city": "Артём",
+    "regionId": "RU-PRI",
+    "coordinates": [
+      43.35813,
+      132.205085
+    ],
+    "distanceKm": 2,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-270399781",
+    "name": "Роснефть АЗС №3",
+    "brand": "Роснефть",
+    "address": "г. Артём, Портовая улица, 1Б",
+    "city": "Артём",
+    "regionId": "RU-PRI",
+    "coordinates": [
+      43.3629606,
+      132.1551071
+    ],
+    "distanceKm": 2.7,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-271392694",
+    "name": "ННК АЗС №7",
+    "brand": "ННК",
+    "address": "г. Артём, улица Фрунзе",
+    "city": "Артём",
+    "regionId": "RU-PRI",
+    "coordinates": [
+      43.3478614,
+      132.150684
+    ],
+    "distanceKm": 2.7,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-270277007",
+    "name": "ННК АЗС №12",
+    "brand": "ННК",
+    "address": "г. Артём, Владивосток — порт Восточный",
+    "city": "Артём",
+    "regionId": "RU-PRI",
+    "coordinates": [
+      43.3739018,
+      132.1651692
+    ],
+    "distanceKm": 3,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-270586772",
+    "name": "ННК АЗС №1",
+    "brand": "ННК",
+    "address": "г. Артём, улица Фрунзе",
+    "city": "Артём",
+    "regionId": "RU-PRI",
+    "coordinates": [
+      43.3411637,
+      132.1351155
+    ],
+    "distanceKm": 4,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-270346018",
+    "name": "ННК АЗС №13",
+    "brand": "ННК",
+    "address": "г. Артём, Пограничная улица",
+    "city": "Артём",
+    "regionId": "RU-PRI",
+    "coordinates": [
+      43.3715484,
+      132.2241362
+    ],
+    "distanceKm": 4.1,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-270336739",
+    "name": "ННК АЗС №16",
+    "brand": "ННК",
+    "address": "г. Артём, Владивосток — порт Восточный",
+    "city": "Артём",
+    "regionId": "RU-PRI",
+    "coordinates": [
+      43.3555991,
+      132.1287309
+    ],
+    "distanceKm": 4.5,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-270345310",
+    "name": "ННК АЗС №14",
+    "brand": "ННК",
+    "address": "г. Артём, 9-я Рудничная улица",
+    "city": "Артём",
+    "regionId": "RU-PRI",
+    "coordinates": [
+      43.3754326,
+      132.2275627
+    ],
+    "distanceKm": 4.6,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-270249584",
+    "name": "ННК АЗС №10",
+    "brand": "ННК",
+    "address": "г. Артём, улица Брюллова",
+    "city": "Артём",
+    "regionId": "RU-PRI",
+    "coordinates": [
+      43.3749178,
+      132.2403867
+    ],
+    "distanceKm": 5.4,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-270482020",
+    "name": "ННК АЗС №9",
+    "brand": "ННК",
+    "address": "г. Артём, 1-я Рабочая улица",
+    "city": "Артём",
+    "regionId": "RU-PRI",
+    "coordinates": [
+      43.3311141,
+      132.1159352
+    ],
+    "distanceKm": 5.8,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-270509761",
+    "name": "ННК АЗС №4",
+    "brand": "ННК",
+    "address": "г. Артём, улица Баумана",
+    "city": "Артём",
+    "regionId": "RU-PRI",
+    "coordinates": [
+      43.3368729,
+      132.1131332
+    ],
+    "distanceKm": 5.9,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-270561673",
+    "name": "Роснефть АЗС №6",
+    "brand": "Роснефть",
+    "address": "г. Артём, Солнечная улица, 10А",
+    "city": "Артём",
+    "regionId": "RU-PRI",
+    "coordinates": [
+      43.3513248,
+      132.1045501
+    ],
+    "distanceKm": 6.4,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-270349226",
+    "name": "ННК АЗС №8",
+    "brand": "ННК",
+    "address": "г. Артём, 1-я Рабочая улица",
+    "city": "Артём",
+    "regionId": "RU-PRI",
+    "coordinates": [
+      43.331681,
+      132.0959128
+    ],
+    "distanceKm": 7.4,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-271563274",
+    "name": "ННК АЗС №4",
+    "brand": "ННК",
+    "address": "г. Арсеньев, улица Островского",
+    "city": "Арсеньев",
+    "regionId": "RU-PRI",
+    "coordinates": [
+      44.1587623,
+      133.2754803
+    ],
+    "distanceKm": 1.1,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-271620813",
+    "name": "ННК АЗС №1",
+    "brand": "ННК",
+    "address": "г. Арсеньев, улица Новикова",
+    "city": "Арсеньев",
+    "regionId": "RU-PRI",
+    "coordinates": [
+      44.1417675,
+      133.2842912
+    ],
+    "distanceKm": 3.1,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-271626019",
+    "name": "ННК АЗС №3",
+    "brand": "ННК",
+    "address": "г. Арсеньев, Стахановская улица",
+    "city": "Арсеньев",
+    "regionId": "RU-PRI",
+    "coordinates": [
+      44.1341092,
+      133.2719887
+    ],
+    "distanceKm": 3.6,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-270826593",
+    "name": "ННК АЗС №2",
+    "brand": "ННК",
+    "address": "г. Арсеньев, 05Н-100",
+    "city": "Арсеньев",
+    "regionId": "RU-PRI",
+    "coordinates": [
+      44.1248257,
+      133.2405165
+    ],
+    "distanceKm": 5.1,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-270363981",
+    "name": "ННК АЗС №6",
+    "brand": "ННК",
+    "address": "г. Большой Камень, улица Маслакова",
+    "city": "Большой Камень",
+    "regionId": "RU-PRI",
+    "coordinates": [
+      43.1160493,
+      132.3489787
+    ],
+    "distanceKm": 0.1,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-270365197",
+    "name": "ННК АЗС №3",
+    "brand": "ННК",
+    "address": "г. Большой Камень, улица Приморского Комсомола, 12",
+    "city": "Большой Камень",
+    "regionId": "RU-PRI",
+    "coordinates": [
+      43.1069059,
+      132.3519415
+    ],
+    "distanceKm": 1.1,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-272103071",
+    "name": "ННК АЗС №1",
+    "brand": "ННК",
+    "address": "г. Большой Камень, Первомайская улица",
+    "city": "Большой Камень",
+    "regionId": "RU-PRI",
+    "coordinates": [
+      43.1048359,
+      132.3405598
+    ],
+    "distanceKm": 1.5,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-272099959",
+    "name": "Роснефть АЗС №2",
+    "brand": "Роснефть",
+    "address": "г. Большой Камень, улица Дзержинского",
+    "city": "Большой Камень",
+    "regionId": "RU-PRI",
+    "coordinates": [
+      43.1189755,
+      132.3763694
+    ],
+    "distanceKm": 2.2,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-272099943",
+    "name": "ННК АЗС №5",
+    "brand": "ННК",
+    "address": "г. Большой Камень, 05А-608",
+    "city": "Большой Камень",
+    "regionId": "RU-PRI",
+    "coordinates": [
+      43.1226296,
+      132.4038378
+    ],
+    "distanceKm": 4.4,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-268789667",
+    "name": "ННК АЗС №4",
+    "brand": "ННК",
+    "address": "г. Большой Камень, Прибрежная улица",
+    "city": "Большой Камень",
+    "regionId": "RU-PRI",
+    "coordinates": [
+      43.0689404,
+      132.3180179
+    ],
+    "distanceKm": 5.9,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-272043508",
+    "name": "ННК АЗС №1",
+    "brand": "ННК",
+    "address": "г. Спасск-Дальний, Комсомольская улица, 4",
+    "city": "Спасск-Дальний",
+    "regionId": "RU-PRI",
+    "coordinates": [
+      44.6057371,
+      132.8214154
+    ],
+    "distanceKm": 0.7,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-271721909",
+    "name": "ННК АЗС №10",
+    "brand": "ННК",
+    "address": "г. Спасск-Дальний, Краснознамённая улица",
+    "city": "Спасск-Дальний",
+    "regionId": "RU-PRI",
+    "coordinates": [
+      44.6089715,
+      132.8337378
+    ],
+    "distanceKm": 1.7,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-272545599",
+    "name": "ННК АЗС №6",
+    "brand": "ННК",
+    "address": "г. Спасск-Дальний, Мельничная улица",
+    "city": "Спасск-Дальний",
+    "regionId": "RU-PRI",
+    "coordinates": [
+      44.5897334,
+      132.792184
+    ],
+    "distanceKm": 2.2,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-272054224",
+    "name": "ННК АЗС №7",
+    "brand": "ННК",
+    "address": "г. Спасск-Дальний, Красногвардейская улица",
+    "city": "Спасск-Дальний",
+    "regionId": "RU-PRI",
+    "coordinates": [
+      44.5796397,
+      132.8054428
+    ],
+    "distanceKm": 2.4,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-272045416",
+    "name": "ННК АЗС №2",
+    "brand": "ННК",
+    "address": "г. Спасск-Дальний, Советская улица",
+    "city": "Спасск-Дальний",
+    "regionId": "RU-PRI",
+    "coordinates": [
+      44.5813403,
+      132.7963118
+    ],
+    "distanceKm": 2.6,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-272281150",
+    "name": "ННК АЗС №9",
+    "brand": "ННК",
+    "address": "г. Спасск-Дальний, Приморская улица",
+    "city": "Спасск-Дальний",
+    "regionId": "RU-PRI",
+    "coordinates": [
+      44.5950565,
+      132.8484467
+    ],
+    "distanceKm": 2.6,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-271739744",
+    "name": "ННК АЗС №3",
+    "brand": "ННК",
+    "address": "г. Спасск-Дальний, Комсомольская улица",
+    "city": "Спасск-Дальний",
+    "regionId": "RU-PRI",
+    "coordinates": [
+      44.6174076,
+      132.7874171
+    ],
+    "distanceKm": 3,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-272503166",
+    "name": "ННК АЗС №8",
+    "brand": "ННК",
+    "address": "г. Спасск-Дальний, «Уссури»",
+    "city": "Спасск-Дальний",
+    "regionId": "RU-PRI",
+    "coordinates": [
+      44.5922658,
+      132.8593908
+    ],
+    "distanceKm": 3.5,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-272516018",
+    "name": "ННК АЗС №5",
+    "brand": "ННК",
+    "address": "г. Спасск-Дальний, «Уссури»",
+    "city": "Спасск-Дальний",
+    "regionId": "RU-PRI",
+    "coordinates": [
+      44.571451,
+      132.8421745
+    ],
+    "distanceKm": 3.8,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-272562498",
+    "name": "ННК АЗС №11",
+    "brand": "ННК",
+    "address": "г. Спасск-Дальний, «Уссури»",
+    "city": "Спасск-Дальний",
+    "regionId": "RU-PRI",
+    "coordinates": [
+      44.5685143,
+      132.8377205
+    ],
+    "distanceKm": 3.9,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-272520621",
+    "name": "ННК АЗС №4",
+    "brand": "ННК",
+    "address": "г. Спасск-Дальний, «Уссури»",
+    "city": "Спасск-Дальний",
+    "regionId": "RU-PRI",
+    "coordinates": [
+      44.598726,
+      132.8797285
+    ],
+    "distanceKm": 5,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-272269827",
+    "name": "ННК АЗС №13",
+    "brand": "ННК",
+    "address": "г. Спасск-Дальний, улица Герцена",
+    "city": "Спасск-Дальний",
+    "regionId": "RU-PRI",
+    "coordinates": [
+      44.5636388,
+      132.7765184
+    ],
+    "distanceKm": 5.1,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-271562959",
+    "name": "ННК АЗС №8",
+    "brand": "ННК",
+    "address": "г. Лесозаводск, улица Григоренко",
+    "city": "Лесозаводск",
+    "regionId": "RU-PRI",
+    "coordinates": [
+      45.4639369,
+      133.4074757
+    ],
+    "distanceKm": 0.7,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-268449145",
+    "name": "ННК АЗС №3",
+    "brand": "ННК",
+    "address": "г. Лесозаводск, улица Свердлова",
+    "city": "Лесозаводск",
+    "regionId": "RU-PRI",
+    "coordinates": [
+      45.4745082,
+      133.4170446
+    ],
+    "distanceKm": 1.6,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-271595061",
+    "name": "ННК АЗС №5",
+    "brand": "ННК",
+    "address": "г. Лесозаводск, улица Петрова",
+    "city": "Лесозаводск",
+    "regionId": "RU-PRI",
+    "coordinates": [
+      45.4534868,
+      133.378951
+    ],
+    "distanceKm": 2.2,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-271658962",
+    "name": "Роснефть АЗС №7",
+    "brand": "Роснефть",
+    "address": "г. Лесозаводск, 05К-165",
+    "city": "Лесозаводск",
+    "regionId": "RU-PRI",
+    "coordinates": [
+      45.4636372,
+      133.4343099
+    ],
+    "distanceKm": 2.7,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-271672589",
+    "name": "ННК АЗС №4",
+    "brand": "ННК",
+    "address": "г. Лесозаводск, Марковская улица",
+    "city": "Лесозаводск",
+    "regionId": "RU-PRI",
+    "coordinates": [
+      45.4642733,
+      133.3557601
+    ],
+    "distanceKm": 3.5,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-273888852",
+    "name": "ННК АЗС №6",
+    "brand": "ННК",
+    "address": "г. Лесозаводск, 05К-195",
+    "city": "Лесозаводск",
+    "regionId": "RU-PRI",
+    "coordinates": [
+      45.4675375,
+      133.4502381
+    ],
+    "distanceKm": 3.9,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-271662789",
+    "name": "ННК АЗС №2",
+    "brand": "ННК",
+    "address": "г. Лесозаводск, улица Челюскина",
+    "city": "Лесозаводск",
+    "regionId": "RU-PRI",
+    "coordinates": [
+      45.4927546,
+      133.4375251
+    ],
+    "distanceKm": 4.1,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-271532557",
+    "name": "ННК АЗС №1",
+    "brand": "ННК",
+    "address": "г. Лесозаводск, улица Челюскина",
+    "city": "Лесозаводск",
+    "regionId": "RU-PRI",
+    "coordinates": [
+      45.4955018,
+      133.4426721
+    ],
+    "distanceKm": 4.6,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-268140318",
+    "name": "Роснефть АЗС №1",
+    "brand": "Роснефть",
+    "address": "г. Партизанск, Партизанская улица",
+    "city": "Партизанск",
+    "regionId": "RU-PRI",
+    "coordinates": [
+      43.1384154,
+      133.1567225
+    ],
+    "distanceKm": 2,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-270830823",
+    "name": "ННК АЗС №2",
+    "brand": "ННК",
+    "address": "г. Партизанск, улица Замараева, 14",
+    "city": "Партизанск",
+    "regionId": "RU-PRI",
+    "coordinates": [
+      43.1206157,
+      133.1167663
+    ],
+    "distanceKm": 2,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-271229112",
+    "name": "ННК АЗС №2",
+    "brand": "ННК",
+    "address": "г. Дальнегорск, проспект 50 лет Октября, 243А",
+    "city": "Дальнегорск",
+    "regionId": "RU-PRI",
+    "coordinates": [
+      44.5552306,
+      135.6162901
+    ],
+    "distanceKm": 1.3,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-271337862",
+    "name": "ННК АЗС №1",
+    "brand": "ННК",
+    "address": "г. Дальнегорск, проспект 50 лет Октября",
+    "city": "Дальнегорск",
+    "regionId": "RU-PRI",
+    "coordinates": [
+      44.5540702,
+      135.6359638
+    ],
+    "distanceKm": 2.1,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-271114989",
+    "name": "ННК АЗС №3",
+    "brand": "ННК",
+    "address": "г. Дальнегорск, проспект 50 лет Октября",
+    "city": "Дальнегорск",
+    "regionId": "RU-PRI",
+    "coordinates": [
+      44.5608751,
+      135.5906364
+    ],
+    "distanceKm": 2.2,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-272542872",
+    "name": "ННК АЗС №1",
+    "brand": "ННК",
+    "address": "г. Дальнереченск, 05К-111",
+    "city": "Дальнереченск",
+    "regionId": "RU-PRI",
+    "coordinates": [
+      45.917553,
+      133.7617106
+    ],
+    "distanceKm": 2.8,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-272536424",
+    "name": "ННК АЗС №3",
+    "brand": "ННК",
+    "address": "г. Дальнереченск, 05К-111",
+    "city": "Дальнереченск",
+    "regionId": "RU-PRI",
+    "coordinates": [
+      45.9174716,
+      133.7662998
+    ],
+    "distanceKm": 3.1,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-272306434",
+    "name": "ННК АЗС №2",
+    "brand": "ННК",
+    "address": "г. Дальнереченск, улица Тухачевского",
+    "city": "Дальнереченск",
+    "regionId": "RU-PRI",
+    "coordinates": [
+      45.9243665,
+      133.7721189
+    ],
+    "distanceKm": 3.2,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-272436125",
+    "name": "ННК АЗС №4",
+    "brand": "ННК",
+    "address": "г. Дальнереченск, «Уссури»",
+    "city": "Дальнереченск",
+    "regionId": "RU-PRI",
+    "coordinates": [
+      45.9199367,
+      133.7731302
+    ],
+    "distanceKm": 3.4,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-270249760",
+    "name": "ННК АЗС №4",
+    "brand": "ННК",
+    "address": "г. Фокино, 05А-608",
+    "city": "Фокино",
+    "regionId": "RU-PRI",
+    "coordinates": [
+      42.9778329,
+      132.4085406
+    ],
+    "distanceKm": 1.4,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-270311964",
+    "name": "ННК АЗС №7",
+    "brand": "ННК",
+    "address": "г. Фокино, АЗС №7",
+    "city": "Фокино",
+    "regionId": "RU-PRI",
+    "coordinates": [
+      42.9823613,
+      132.4071959
+    ],
+    "distanceKm": 1.8,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-270499636",
+    "name": "ННК АЗС №6",
+    "brand": "ННК",
+    "address": "г. Фокино, Заводская улица",
+    "city": "Фокино",
+    "regionId": "RU-PRI",
+    "coordinates": [
+      42.9840125,
+      132.3993815
+    ],
+    "distanceKm": 1.9,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-270368751",
+    "name": "ННК АЗС №1",
+    "brand": "ННК",
+    "address": "г. Фокино, 05А-608",
+    "city": "Фокино",
+    "regionId": "RU-PRI",
+    "coordinates": [
+      42.9609677,
+      132.425953
+    ],
+    "distanceKm": 2.2,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-270283559",
+    "name": "ННК АЗС №2",
+    "brand": "ННК",
+    "address": "г. Фокино, Дальняя улица",
+    "city": "Фокино",
+    "regionId": "RU-PRI",
+    "coordinates": [
+      42.9906516,
+      132.4084349
+    ],
+    "distanceKm": 2.8,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  }
+]

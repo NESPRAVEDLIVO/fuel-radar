@@ -1,0 +1,7314 @@
+[
+  {
+    "id": "osm-694130844",
+    "name": "Газпромнефть АЗС №141",
+    "brand": "Газпромнефть",
+    "address": "г. Екатеринбург, улица Февральской Революции, 53",
+    "city": "Екатеринбург",
+    "regionId": "RU-SVE",
+    "coordinates": [
+      56.8439883,
+      60.5853242
+    ],
+    "distanceKm": 1.2,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-1388966972",
+    "name": "Газпромнефть АЗС №1",
+    "brand": "Газпромнефть",
+    "address": "г. Екатеринбург, АЗС №1",
+    "city": "Екатеринбург",
+    "regionId": "RU-SVE",
+    "coordinates": [
+      56.825629,
+      60.5666323
+    ],
+    "distanceKm": 1.3,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-2055549908",
+    "name": "Лукойл АЗС №66437",
+    "brand": "Лукойл",
+    "address": "г. Екатеринбург, АЗС №66437",
+    "city": "Екатеринбург",
+    "regionId": "RU-SVE",
+    "coordinates": [
+      56.8268443,
+      60.5622391
+    ],
+    "distanceKm": 1.5,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-474645658",
+    "name": "Газпромнефть АЗС №5",
+    "brand": "Газпромнефть",
+    "address": "г. Екатеринбург, Гурзуфская улица, 61",
+    "city": "Екатеринбург",
+    "regionId": "RU-SVE",
+    "coordinates": [
+      56.8247199,
+      60.560217
+    ],
+    "distanceKm": 1.7,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-4079955164",
+    "name": "Лукойл АЗС №66418",
+    "brand": "Лукойл",
+    "address": "г. Екатеринбург, Посадская улица",
+    "city": "Екатеринбург",
+    "regionId": "RU-SVE",
+    "coordinates": [
+      56.8176418,
+      60.5874515
+    ],
+    "distanceKm": 1.8,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-1490092401",
+    "name": "Газпромнефть АЗС №40",
+    "brand": "Газпромнефть",
+    "address": "г. Екатеринбург, улица Шейнкмана, 123А",
+    "city": "Екатеринбург",
+    "regionId": "RU-SVE",
+    "coordinates": [
+      56.8180582,
+      60.5923222
+    ],
+    "distanceKm": 1.8,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-992362178",
+    "name": "Газпромнефть АЗС №145",
+    "brand": "Газпромнефть",
+    "address": "г. Екатеринбург, улица Степана Разина",
+    "city": "Екатеринбург",
+    "regionId": "RU-SVE",
+    "coordinates": [
+      56.82365,
+      60.6069973
+    ],
+    "distanceKm": 1.8,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-456726114",
+    "name": "Газпромнефть АЗС №159",
+    "brand": "Газпромнефть",
+    "address": "г. Екатеринбург, улица Бебеля, 15",
+    "city": "Екатеринбург",
+    "regionId": "RU-SVE",
+    "coordinates": [
+      56.845583,
+      60.5607945
+    ],
+    "distanceKm": 1.9,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-508560103",
+    "name": "Газпромнефть АЗС №36",
+    "brand": "Газпромнефть",
+    "address": "г. Екатеринбург, улица Фурманова, 134",
+    "city": "Екатеринбург",
+    "regionId": "RU-SVE",
+    "coordinates": [
+      56.8138613,
+      60.5853252
+    ],
+    "distanceKm": 2.2,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-475876247",
+    "name": "Башнефть АЗС №66-013",
+    "brand": "Башнефть",
+    "address": "г. Екатеринбург, улица Начдива Васильева",
+    "city": "Екатеринбург",
+    "regionId": "RU-SVE",
+    "coordinates": [
+      56.8217071,
+      60.5520165
+    ],
+    "distanceKm": 2.3,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-913068583",
+    "name": "Газпромнефть АЗС №158",
+    "brand": "Газпромнефть",
+    "address": "г. Екатеринбург, улица Халтурина",
+    "city": "Екатеринбург",
+    "regionId": "RU-SVE",
+    "coordinates": [
+      56.8489114,
+      60.5577847
+    ],
+    "distanceKm": 2.3,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-8933583332",
+    "name": "Башнефть АЗС №66-012",
+    "brand": "Башнефть",
+    "address": "г. Екатеринбург, улица Готвальда",
+    "city": "Екатеринбург",
+    "regionId": "RU-SVE",
+    "coordinates": [
+      56.8529444,
+      60.5718796
+    ],
+    "distanceKm": 2.3,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-5053061909",
+    "name": "Лукойл АЗС №125",
+    "brand": "Лукойл",
+    "address": "г. Екатеринбург, улица Черепанова",
+    "city": "Екатеринбург",
+    "regionId": "RU-SVE",
+    "coordinates": [
+      56.8562958,
+      60.5765636
+    ],
+    "distanceKm": 2.6,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-10026122104",
+    "name": "Газпромнефть АЗС №127",
+    "brand": "Газпромнефть",
+    "address": "г. Екатеринбург, улица Стрелочников, 10А",
+    "city": "Екатеринбург",
+    "regionId": "RU-SVE",
+    "coordinates": [
+      56.8570125,
+      60.5894989
+    ],
+    "distanceKm": 2.7,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-707134927",
+    "name": "Башнефть АЗС №66-019",
+    "brand": "Башнефть",
+    "address": "г. Екатеринбург, Московская улица",
+    "city": "Екатеринбург",
+    "regionId": "RU-SVE",
+    "coordinates": [
+      56.808658,
+      60.592064
+    ],
+    "distanceKm": 2.8,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-491031557",
+    "name": "Лукойл АЗС №66447",
+    "brand": "Лукойл",
+    "address": "г. Екатеринбург, Волгоградская улица",
+    "city": "Екатеринбург",
+    "regionId": "RU-SVE",
+    "coordinates": [
+      56.8139604,
+      60.5525123
+    ],
+    "distanceKm": 2.9,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-1070962206",
+    "name": "Башнефть АЗС №66-018",
+    "brand": "Башнефть",
+    "address": "г. Екатеринбург, АЗС №66-018",
+    "city": "Екатеринбург",
+    "regionId": "RU-SVE",
+    "coordinates": [
+      56.8542835,
+      60.5544413
+    ],
+    "distanceKm": 2.9,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-903704785",
+    "name": "Лукойл АЗС №66473",
+    "brand": "Лукойл",
+    "address": "г. Екатеринбург, АЗС №66473",
+    "city": "Екатеринбург",
+    "regionId": "RU-SVE",
+    "coordinates": [
+      56.8546739,
+      60.5520133
+    ],
+    "distanceKm": 3,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-8725802966",
+    "name": "Газпромнефть АЗС №123",
+    "brand": "Газпромнефть",
+    "address": "г. Екатеринбург, АЗС №123",
+    "city": "Екатеринбург",
+    "regionId": "RU-SVE",
+    "coordinates": [
+      56.858144,
+      60.5645572
+    ],
+    "distanceKm": 3,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-469842529",
+    "name": "Газпромнефть АЗС №69",
+    "brand": "Газпромнефть",
+    "address": "г. Екатеринбург, АЗС №69",
+    "city": "Екатеринбург",
+    "regionId": "RU-SVE",
+    "coordinates": [
+      56.8164204,
+      60.624259
+    ],
+    "distanceKm": 3.1,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-11677583316",
+    "name": "Газпромнефть АЗС №122",
+    "brand": "Газпромнефть",
+    "address": "г. Екатеринбург, АЗС №122",
+    "city": "Екатеринбург",
+    "regionId": "RU-SVE",
+    "coordinates": [
+      56.8577404,
+      60.5566279
+    ],
+    "distanceKm": 3.2,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-12418274888",
+    "name": "Газпромнефть АЗС №135",
+    "brand": "Газпромнефть",
+    "address": "г. Екатеринбург, АЗС №135",
+    "city": "Екатеринбург",
+    "regionId": "RU-SVE",
+    "coordinates": [
+      56.8535815,
+      60.6207482
+    ],
+    "distanceKm": 3.2,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-911708926",
+    "name": "Лукойл АЗС №66433",
+    "brand": "Лукойл",
+    "address": "г. Екатеринбург, АЗС №66433",
+    "city": "Екатеринбург",
+    "regionId": "RU-SVE",
+    "coordinates": [
+      56.8181801,
+      60.5373054
+    ],
+    "distanceKm": 3.3,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-4566072323",
+    "name": "Газпромнефть АЗС №156",
+    "brand": "Газпромнефть",
+    "address": "г. Екатеринбург, АЗС №156",
+    "city": "Екатеринбург",
+    "regionId": "RU-SVE",
+    "coordinates": [
+      56.845216,
+      60.632331
+    ],
+    "distanceKm": 3.3,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-913068535",
+    "name": "Газпромнефть АЗС №138",
+    "brand": "Газпромнефть",
+    "address": "г. Екатеринбург, АЗС №138",
+    "city": "Екатеринбург",
+    "regionId": "RU-SVE",
+    "coordinates": [
+      56.8326651,
+      60.5270351
+    ],
+    "distanceKm": 3.4,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-1712343719",
+    "name": "Газпромнефть АЗС №126",
+    "brand": "Газпромнефть",
+    "address": "г. Екатеринбург, АЗС №126",
+    "city": "Екатеринбург",
+    "regionId": "RU-SVE",
+    "coordinates": [
+      56.8641703,
+      60.5787501
+    ],
+    "distanceKm": 3.4,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-1566313256",
+    "name": "Газпромнефть АЗС №176",
+    "brand": "Газпромнефть",
+    "address": "г. Екатеринбург, улица Академика Бардина, 28Е",
+    "city": "Екатеринбург",
+    "regionId": "RU-SVE",
+    "coordinates": [
+      56.8039897,
+      60.5648968
+    ],
+    "distanceKm": 3.4,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-617979426",
+    "name": "Татнефть АЗС №325",
+    "brand": "Татнефть",
+    "address": "г. Екатеринбург, АЗС №325",
+    "city": "Екатеринбург",
+    "regionId": "RU-SVE",
+    "coordinates": [
+      56.8174704,
+      60.6338399
+    ],
+    "distanceKm": 3.5,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-471730362",
+    "name": "Роснефть АЗС №66-001",
+    "brand": "Роснефть",
+    "address": "г. Екатеринбург, АЗС №66-001",
+    "city": "Екатеринбург",
+    "regionId": "RU-SVE",
+    "coordinates": [
+      56.8384876,
+      60.6393631
+    ],
+    "distanceKm": 3.5,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-7702314088",
+    "name": "Газпромнефть АЗС №18",
+    "brand": "Газпромнефть",
+    "address": "г. Екатеринбург, АЗС №18",
+    "city": "Екатеринбург",
+    "regionId": "RU-SVE",
+    "coordinates": [
+      56.8603303,
+      60.6117761
+    ],
+    "distanceKm": 3.5,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-1081735964",
+    "name": "Башнефть АЗС №66-014",
+    "brand": "Башнефть",
+    "address": "г. Екатеринбург, АЗС №66-014",
+    "city": "Екатеринбург",
+    "regionId": "RU-SVE",
+    "coordinates": [
+      56.8012329,
+      60.5865597
+    ],
+    "distanceKm": 3.6,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-619677054",
+    "name": "Лукойл АЗС №66454",
+    "brand": "Лукойл",
+    "address": "г. Екатеринбург, улица Маяковского, 1А",
+    "city": "Екатеринбург",
+    "regionId": "RU-SVE",
+    "coordinates": [
+      56.8606943,
+      60.6139712
+    ],
+    "distanceKm": 3.6,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-979316261",
+    "name": "Газпромнефть АЗС №72",
+    "brand": "Газпромнефть",
+    "address": "г. Екатеринбург, улица Ткачей, 7А",
+    "city": "Екатеринбург",
+    "regionId": "RU-SVE",
+    "coordinates": [
+      56.8182824,
+      60.6370064
+    ],
+    "distanceKm": 3.7,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-669980227",
+    "name": "Башнефть АЗС №66-017",
+    "brand": "Башнефть",
+    "address": "г. Екатеринбург, АЗС №66-017",
+    "city": "Екатеринбург",
+    "regionId": "RU-SVE",
+    "coordinates": [
+      56.8625604,
+      60.6127705
+    ],
+    "distanceKm": 3.7,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-8639241015",
+    "name": "Газпромнефть АЗС №129",
+    "brand": "Газпромнефть",
+    "address": "г. Екатеринбург, АЗС №129",
+    "city": "Екатеринбург",
+    "regionId": "RU-SVE",
+    "coordinates": [
+      56.8668862,
+      60.5939859
+    ],
+    "distanceKm": 3.8,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-548486727",
+    "name": "Газпромнефть АЗС №31",
+    "brand": "Газпромнефть",
+    "address": "г. Екатеринбург, Московская улица, 283",
+    "city": "Екатеринбург",
+    "regionId": "RU-SVE",
+    "coordinates": [
+      56.7985526,
+      60.5964206
+    ],
+    "distanceKm": 3.9,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-10164832711",
+    "name": "Лукойл АЗС №66453",
+    "brand": "Лукойл",
+    "address": "г. Екатеринбург, АЗС №66453",
+    "city": "Екатеринбург",
+    "regionId": "RU-SVE",
+    "coordinates": [
+      56.8688197,
+      60.5852325
+    ],
+    "distanceKm": 3.9,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-2841605825",
+    "name": "Газпромнефть АЗС №140",
+    "brand": "Газпромнефть",
+    "address": "г. Екатеринбург, АЗС №140",
+    "city": "Екатеринбург",
+    "regionId": "RU-SVE",
+    "coordinates": [
+      56.8637694,
+      60.6136289
+    ],
+    "distanceKm": 3.9,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-2814724646",
+    "name": "Газпромнефть АЗС №30",
+    "brand": "Газпромнефть",
+    "address": "г. Екатеринбург, улица Крауля, 178А",
+    "city": "Екатеринбург",
+    "regionId": "RU-SVE",
+    "coordinates": [
+      56.8308411,
+      60.5182101
+    ],
+    "distanceKm": 4,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-932546647",
+    "name": "Газпромнефть АЗС №16",
+    "brand": "Газпромнефть",
+    "address": "г. Екатеринбург, АЗС №16",
+    "city": "Екатеринбург",
+    "regionId": "RU-SVE",
+    "coordinates": [
+      56.8647,
+      60.6138347
+    ],
+    "distanceKm": 4,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-110750288",
+    "name": "Башнефть АЗС №66-015",
+    "brand": "Башнефть",
+    "address": "г. Екатеринбург, АЗС №66-015",
+    "city": "Екатеринбург",
+    "regionId": "RU-SVE",
+    "coordinates": [
+      56.8527502,
+      60.6378789
+    ],
+    "distanceKm": 4,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-548486718",
+    "name": "Лукойл АЗС №66442",
+    "brand": "Лукойл",
+    "address": "г. Екатеринбург, АЗС №66442",
+    "city": "Екатеринбург",
+    "regionId": "RU-SVE",
+    "coordinates": [
+      56.7968621,
+      60.5952322
+    ],
+    "distanceKm": 4.1,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-790029878",
+    "name": "Газпромнефть АЗС №137",
+    "brand": "Газпромнефть",
+    "address": "г. Екатеринбург, АЗС №137",
+    "city": "Екатеринбург",
+    "regionId": "RU-SVE",
+    "coordinates": [
+      56.8021218,
+      60.5448688
+    ],
+    "distanceKm": 4.2,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-2070122887",
+    "name": "Лукойл АЗС №66478",
+    "brand": "Лукойл",
+    "address": "г. Екатеринбург, АЗС №66478",
+    "city": "Екатеринбург",
+    "regionId": "RU-SVE",
+    "coordinates": [
+      56.8022959,
+      60.5444749
+    ],
+    "distanceKm": 4.2,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-568020047",
+    "name": "Лукойл АЗС №66469",
+    "brand": "Лукойл",
+    "address": "г. Екатеринбург, улица 8 Марта, 183А",
+    "city": "Екатеринбург",
+    "regionId": "RU-SVE",
+    "coordinates": [
+      56.7988334,
+      60.6124748
+    ],
+    "distanceKm": 4.2,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-755626060",
+    "name": "Башнефть АЗС №66-016",
+    "brand": "Башнефть",
+    "address": "г. Екатеринбург, АЗС №66-016",
+    "city": "Екатеринбург",
+    "regionId": "RU-SVE",
+    "coordinates": [
+      56.8669601,
+      60.5466449
+    ],
+    "distanceKm": 4.4,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-853148322",
+    "name": "Башнефть АЗС №66-020",
+    "brand": "Башнефть",
+    "address": "г. Екатеринбург, АЗС №66-020",
+    "city": "Екатеринбург",
+    "regionId": "RU-SVE",
+    "coordinates": [
+      56.7956625,
+      60.6126503
+    ],
+    "distanceKm": 4.6,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-463190972",
+    "name": "Лукойл АЗС №66475",
+    "brand": "Лукойл",
+    "address": "г. Екатеринбург, улица Пехотинцев, 8",
+    "city": "Екатеринбург",
+    "regionId": "RU-SVE",
+    "coordinates": [
+      56.8701315,
+      60.5504032
+    ],
+    "distanceKm": 4.6,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-466973492",
+    "name": "Газпромнефть АЗС №44",
+    "brand": "Газпромнефть",
+    "address": "г. Екатеринбург, АЗС №44",
+    "city": "Екатеринбург",
+    "regionId": "RU-SVE",
+    "coordinates": [
+      56.7916822,
+      60.5716703
+    ],
+    "distanceKm": 4.7,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-12774388711",
+    "name": "Газпромнефть АЗС №22",
+    "brand": "Газпромнефть",
+    "address": "г. Екатеринбург, АЗС №22",
+    "city": "Екатеринбург",
+    "regionId": "RU-SVE",
+    "coordinates": [
+      56.8189707,
+      60.5111703
+    ],
+    "distanceKm": 4.7,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-423738494",
+    "name": "Газпромнефть АЗС №23",
+    "brand": "Газпромнефть",
+    "address": "г. Екатеринбург, улица Соболева, 3",
+    "city": "Екатеринбург",
+    "regionId": "RU-SVE",
+    "coordinates": [
+      56.8124361,
+      60.5169578
+    ],
+    "distanceKm": 4.7,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-4863709190",
+    "name": "Газпромнефть АЗС №154",
+    "brand": "Газпромнефть",
+    "address": "г. Екатеринбург, АЗС №154",
+    "city": "Екатеринбург",
+    "regionId": "RU-SVE",
+    "coordinates": [
+      56.8215305,
+      60.6577066
+    ],
+    "distanceKm": 4.7,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-1356837005",
+    "name": "Роснефть АЗС №29",
+    "brand": "Роснефть",
+    "address": "г. Екатеринбург, АЗС №29",
+    "city": "Екатеринбург",
+    "regionId": "RU-SVE",
+    "coordinates": [
+      56.826046,
+      60.5053365
+    ],
+    "distanceKm": 4.8,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-886695177",
+    "name": "Лукойл АЗС №66441",
+    "brand": "Лукойл",
+    "address": "г. Екатеринбург, АЗС №66441",
+    "city": "Екатеринбург",
+    "regionId": "RU-SVE",
+    "coordinates": [
+      56.8358685,
+      60.6624137
+    ],
+    "distanceKm": 4.8,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-469180545",
+    "name": "Лукойл АЗС №66467",
+    "brand": "Лукойл",
+    "address": "г. Екатеринбург, АЗС №66467",
+    "city": "Екатеринбург",
+    "regionId": "RU-SVE",
+    "coordinates": [
+      56.8192876,
+      60.5075893
+    ],
+    "distanceKm": 4.9,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-850625966",
+    "name": "Газпромнефть АЗС №59",
+    "brand": "Газпромнефть",
+    "address": "г. Екатеринбург, АЗС №59",
+    "city": "Екатеринбург",
+    "regionId": "RU-SVE",
+    "coordinates": [
+      56.7963973,
+      60.6314043
+    ],
+    "distanceKm": 5,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-1776815498",
+    "name": "Газпромнефть АЗС №26",
+    "brand": "Газпромнефть",
+    "address": "г. Екатеринбург, АЗС №26",
+    "city": "Екатеринбург",
+    "regionId": "RU-SVE",
+    "coordinates": [
+      56.866895,
+      60.6378982
+    ],
+    "distanceKm": 5,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-3183107541",
+    "name": "Газпромнефть АЗС №142",
+    "brand": "Газпромнефть",
+    "address": "г. Екатеринбург, АЗС №142",
+    "city": "Екатеринбург",
+    "regionId": "RU-SVE",
+    "coordinates": [
+      56.8684972,
+      60.6351997
+    ],
+    "distanceKm": 5,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-109759217",
+    "name": "Башнефть АЗС №66-021",
+    "brand": "Башнефть",
+    "address": "г. Екатеринбург, АЗС №66-021",
+    "city": "Екатеринбург",
+    "regionId": "RU-SVE",
+    "coordinates": [
+      56.8751678,
+      60.554637
+    ],
+    "distanceKm": 5,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-12183875401",
+    "name": "Башнефть АЗС №6",
+    "brand": "Башнефть",
+    "address": "г. Екатеринбург, улица Металлургов, 90",
+    "city": "Екатеринбург",
+    "regionId": "RU-SVE",
+    "coordinates": [
+      56.8268121,
+      60.5011068
+    ],
+    "distanceKm": 5.1,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-833052330",
+    "name": "Газпромнефть АЗС №78",
+    "brand": "Газпромнефть",
+    "address": "г. Екатеринбург, АЗС №78",
+    "city": "Екатеринбург",
+    "regionId": "RU-SVE",
+    "coordinates": [
+      56.8298516,
+      60.6663877
+    ],
+    "distanceKm": 5.1,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-835035704",
+    "name": "Газпромнефть АЗС №144",
+    "brand": "Газпромнефть",
+    "address": "г. Екатеринбург, проспект Космонавтов, 17Д",
+    "city": "Екатеринбург",
+    "regionId": "RU-SVE",
+    "coordinates": [
+      56.8763464,
+      60.61
+    ],
+    "distanceKm": 5.1,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-48787268",
+    "name": "Лукойл АЗС №66477",
+    "brand": "Лукойл",
+    "address": "г. Екатеринбург, Базовый переулок, 30",
+    "city": "Екатеринбург",
+    "regionId": "RU-SVE",
+    "coordinates": [
+      56.808399,
+      60.652807
+    ],
+    "distanceKm": 5.1,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-494273891",
+    "name": "Газпромнефть АЗС №71",
+    "brand": "Газпромнефть",
+    "address": "г. Екатеринбург, АЗС №71",
+    "city": "Екатеринбург",
+    "regionId": "RU-SVE",
+    "coordinates": [
+      56.8047079,
+      60.6512145
+    ],
+    "distanceKm": 5.2,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-144966599",
+    "name": "Газпромнефть АЗС №180",
+    "brand": "Газпромнефть",
+    "address": "г. Екатеринбург, улица Лукиных, 1А к2",
+    "city": "Екатеринбург",
+    "regionId": "RU-SVE",
+    "coordinates": [
+      56.880305,
+      60.5754241
+    ],
+    "distanceKm": 5.2,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-612497479",
+    "name": "Газпромнефть АЗС №33",
+    "brand": "Газпромнефть",
+    "address": "г. Екатеринбург, АЗС №33",
+    "city": "Екатеринбург",
+    "regionId": "RU-SVE",
+    "coordinates": [
+      56.7871043,
+      60.607103
+    ],
+    "distanceKm": 5.3,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-3202553823",
+    "name": "Башнефть АЗС №66-034",
+    "brand": "Башнефть",
+    "address": "г. Екатеринбург, АЗС №66-034",
+    "city": "Екатеринбург",
+    "regionId": "RU-SVE",
+    "coordinates": [
+      56.8786418,
+      60.5561214
+    ],
+    "distanceKm": 5.3,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-1569326162",
+    "name": "Лукойл АЗС №66462",
+    "brand": "Лукойл",
+    "address": "г. Екатеринбург, АЗС №66462",
+    "city": "Екатеринбург",
+    "regionId": "RU-SVE",
+    "coordinates": [
+      56.7887844,
+      60.6189713
+    ],
+    "distanceKm": 5.4,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-3396126342",
+    "name": "Лукойл АЗС №66456",
+    "brand": "Лукойл",
+    "address": "г. Екатеринбург, АЗС №66456",
+    "city": "Екатеринбург",
+    "regionId": "RU-SVE",
+    "coordinates": [
+      56.7884444,
+      60.6163327
+    ],
+    "distanceKm": 5.4,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-2440028232",
+    "name": "Газпромнефть АЗС №120",
+    "brand": "Газпромнефть",
+    "address": "г. Екатеринбург, Автомагистральная улица, 37",
+    "city": "Екатеринбург",
+    "regionId": "RU-SVE",
+    "coordinates": [
+      56.8786285,
+      60.5508106
+    ],
+    "distanceKm": 5.4,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-778825285",
+    "name": "Газпромнефть АЗС №80",
+    "brand": "Газпромнефть",
+    "address": "г. Екатеринбург, АЗС №80",
+    "city": "Екатеринбург",
+    "regionId": "RU-SVE",
+    "coordinates": [
+      56.8316766,
+      60.6738545
+    ],
+    "distanceKm": 5.5,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-630889791",
+    "name": "Газпромнефть АЗС №143",
+    "brand": "Газпромнефть",
+    "address": "г. Екатеринбург, АЗС №143",
+    "city": "Екатеринбург",
+    "regionId": "RU-SVE",
+    "coordinates": [
+      56.8483955,
+      60.6697775
+    ],
+    "distanceKm": 5.5,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-2826791591",
+    "name": "Газпромнефть АЗС №118",
+    "brand": "Газпромнефть",
+    "address": "г. Екатеринбург, АЗС №118",
+    "city": "Екатеринбург",
+    "regionId": "RU-SVE",
+    "coordinates": [
+      56.8788207,
+      60.5476305
+    ],
+    "distanceKm": 5.5,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-103231091",
+    "name": "Газпромнефть АЗС №184",
+    "brand": "Газпромнефть",
+    "address": "г. Екатеринбург, улица Фронтовых Бригад, 14А",
+    "city": "Екатеринбург",
+    "regionId": "RU-SVE",
+    "coordinates": [
+      56.877852,
+      60.6228098
+    ],
+    "distanceKm": 5.5,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-1770520367",
+    "name": "Газпромнефть АЗС №143",
+    "brand": "Газпромнефть",
+    "address": "г. Екатеринбург, АЗС №143",
+    "city": "Екатеринбург",
+    "regionId": "RU-SVE",
+    "coordinates": [
+      56.8664079,
+      60.6523018
+    ],
+    "distanceKm": 5.6,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-913068608",
+    "name": "Газпромнефть АЗС №148",
+    "brand": "Газпромнефть",
+    "address": "г. Екатеринбург, АЗС №148",
+    "city": "Екатеринбург",
+    "regionId": "RU-SVE",
+    "coordinates": [
+      56.8595997,
+      60.6627931
+    ],
+    "distanceKm": 5.6,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-850625968",
+    "name": "Лукойл АЗС №66443",
+    "brand": "Лукойл",
+    "address": "г. Екатеринбург, АЗС №66443",
+    "city": "Екатеринбург",
+    "regionId": "RU-SVE",
+    "coordinates": [
+      56.79297,
+      60.6416961
+    ],
+    "distanceKm": 5.7,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-1463877630",
+    "name": "Лукойл АЗС №66430",
+    "brand": "Лукойл",
+    "address": "г. Екатеринбург, АЗС №66430",
+    "city": "Екатеринбург",
+    "regionId": "RU-SVE",
+    "coordinates": [
+      56.8300501,
+      60.6765259
+    ],
+    "distanceKm": 5.7,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-461525303",
+    "name": "Газпромнефть АЗС №157",
+    "brand": "Газпромнефть",
+    "address": "г. Екатеринбург, АЗС №157",
+    "city": "Екатеринбург",
+    "regionId": "RU-SVE",
+    "coordinates": [
+      56.8425478,
+      60.6761639
+    ],
+    "distanceKm": 5.7,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-13264354102",
+    "name": "Газпромнефть АЗС №119",
+    "brand": "Газпромнефть",
+    "address": "г. Екатеринбург, АЗС №119",
+    "city": "Екатеринбург",
+    "regionId": "RU-SVE",
+    "coordinates": [
+      56.8819711,
+      60.5484558
+    ],
+    "distanceKm": 5.8,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-367933598",
+    "name": "Газпромнефть АЗС №181",
+    "brand": "Газпромнефть",
+    "address": "г. Екатеринбург, улица Машиностроителей, 27Б",
+    "city": "Екатеринбург",
+    "regionId": "RU-SVE",
+    "coordinates": [
+      56.8851004,
+      60.5867521
+    ],
+    "distanceKm": 5.8,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-5382809147",
+    "name": "Газпромнефть АЗС №57",
+    "brand": "Газпромнефть",
+    "address": "г. Екатеринбург, АЗС №57",
+    "city": "Екатеринбург",
+    "regionId": "RU-SVE",
+    "coordinates": [
+      56.7868529,
+      60.629422
+    ],
+    "distanceKm": 5.9,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-11924673707",
+    "name": "Газпромнефть АЗС №58",
+    "brand": "Газпромнефть",
+    "address": "г. Екатеринбург, АЗС №58",
+    "city": "Екатеринбург",
+    "regionId": "RU-SVE",
+    "coordinates": [
+      56.7874015,
+      60.6327086
+    ],
+    "distanceKm": 5.9,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-755626082",
+    "name": "Башнефть АЗС №66-011",
+    "brand": "Башнефть",
+    "address": "г. Екатеринбург, АЗС №66-011",
+    "city": "Екатеринбург",
+    "regionId": "RU-SVE",
+    "coordinates": [
+      56.8355142,
+      60.6808048
+    ],
+    "distanceKm": 5.9,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-913068632",
+    "name": "Лукойл АЗС №66498",
+    "brand": "Лукойл",
+    "address": "г. Екатеринбург, улица Блюхера, 91",
+    "city": "Екатеринбург",
+    "regionId": "RU-SVE",
+    "coordinates": [
+      56.8632972,
+      60.6647103
+    ],
+    "distanceKm": 6,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-1150469462",
+    "name": "Газпромнефть АЗС №17",
+    "brand": "Газпромнефть",
+    "address": "г. Екатеринбург, улица Амундсена, 101Б",
+    "city": "Екатеринбург",
+    "regionId": "RU-SVE",
+    "coordinates": [
+      56.7799508,
+      60.5595111
+    ],
+    "distanceKm": 6.1,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-853404440",
+    "name": "Газпромнефть АЗС №27",
+    "brand": "Газпромнефть",
+    "address": "г. Екатеринбург, АЗС №27",
+    "city": "Екатеринбург",
+    "regionId": "RU-SVE",
+    "coordinates": [
+      56.7908772,
+      60.6455938
+    ],
+    "distanceKm": 6.1,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-10847869642",
+    "name": "Газпромнефть АЗС №109",
+    "brand": "Газпромнефть",
+    "address": "г. Екатеринбург, АЗС №109",
+    "city": "Екатеринбург",
+    "regionId": "RU-SVE",
+    "coordinates": [
+      56.8744497,
+      60.5159435
+    ],
+    "distanceKm": 6.1,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-600076807",
+    "name": "Лукойл АЗС №66468",
+    "brand": "Лукойл",
+    "address": "г. Екатеринбург, улица Машиностроителей, 5",
+    "city": "Екатеринбург",
+    "regionId": "RU-SVE",
+    "coordinates": [
+      56.8867083,
+      60.6081366
+    ],
+    "distanceKm": 6.1,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-1224959536",
+    "name": "Газпромнефть АЗС №121",
+    "brand": "Газпромнефть",
+    "address": "г. Екатеринбург, АЗС №121",
+    "city": "Екатеринбург",
+    "regionId": "RU-SVE",
+    "coordinates": [
+      56.8841849,
+      60.5425463
+    ],
+    "distanceKm": 6.2,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-2558925344",
+    "name": "Лукойл АЗС №66445",
+    "brand": "Лукойл",
+    "address": "г. Екатеринбург, АЗС №66445",
+    "city": "Екатеринбург",
+    "regionId": "RU-SVE",
+    "coordinates": [
+      56.8825146,
+      60.6337443
+    ],
+    "distanceKm": 6.3,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-666909934",
+    "name": "Роснефть АЗС №66-002",
+    "brand": "Роснефть",
+    "address": "г. Екатеринбург, АЗС №66-002",
+    "city": "Екатеринбург",
+    "regionId": "RU-SVE",
+    "coordinates": [
+      56.8609604,
+      60.6745395
+    ],
+    "distanceKm": 6.3,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-774195367",
+    "name": "Газпром АЗС №175",
+    "brand": "Газпром",
+    "address": "г. Екатеринбург, улица Академика Вонсовского, 3А/1",
+    "city": "Екатеринбург",
+    "regionId": "RU-SVE",
+    "coordinates": [
+      56.77726,
+      60.5597882
+    ],
+    "distanceKm": 6.4,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-186406311",
+    "name": "Газпромнефть АЗС №142",
+    "brand": "Газпромнефть",
+    "address": "г. Екатеринбург, АЗС №142",
+    "city": "Екатеринбург",
+    "regionId": "RU-SVE",
+    "coordinates": [
+      56.8436618,
+      60.6883798
+    ],
+    "distanceKm": 6.5,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-585205835",
+    "name": "Газпромнефть АЗС №115",
+    "brand": "Газпромнефть",
+    "address": "г. Екатеринбург, АЗС №115",
+    "city": "Екатеринбург",
+    "regionId": "RU-SVE",
+    "coordinates": [
+      56.8806708,
+      60.5215066
+    ],
+    "distanceKm": 6.5,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-1714462324",
+    "name": "Газпромнефть АЗС №147",
+    "brand": "Газпромнефть",
+    "address": "г. Екатеринбург, АЗС №147",
+    "city": "Екатеринбург",
+    "regionId": "RU-SVE",
+    "coordinates": [
+      56.883687,
+      60.6369775
+    ],
+    "distanceKm": 6.5,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-8914247895",
+    "name": "Газпромнефть АЗС №170",
+    "brand": "Газпромнефть",
+    "address": "г. Екатеринбург, АЗС №170",
+    "city": "Екатеринбург",
+    "regionId": "RU-SVE",
+    "coordinates": [
+      56.7936694,
+      60.5023363
+    ],
+    "distanceKm": 6.6,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-7051471085",
+    "name": "ОПТИ АЗС №151",
+    "brand": "ОПТИ",
+    "address": "г. Екатеринбург, Промышленный проезд, 1Б",
+    "city": "Екатеринбург",
+    "regionId": "RU-SVE",
+    "coordinates": [
+      56.8724913,
+      60.6655131
+    ],
+    "distanceKm": 6.6,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-7358717186",
+    "name": "Газпромнефть АЗС №152",
+    "brand": "Газпромнефть",
+    "address": "г. Екатеринбург, АЗС №152",
+    "city": "Екатеринбург",
+    "regionId": "RU-SVE",
+    "coordinates": [
+      56.8692881,
+      60.6697163
+    ],
+    "distanceKm": 6.6,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-953871852",
+    "name": "Татнефть АЗС №266",
+    "brand": "Татнефть",
+    "address": "г. Екатеринбург, АЗС №266",
+    "city": "Екатеринбург",
+    "regionId": "RU-SVE",
+    "coordinates": [
+      56.8240791,
+      60.6929
+    ],
+    "distanceKm": 6.7,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-1660049125",
+    "name": "Лукойл АЗС №66402",
+    "brand": "Лукойл",
+    "address": "г. Екатеринбург, АЗС №66402",
+    "city": "Екатеринбург",
+    "regionId": "RU-SVE",
+    "coordinates": [
+      56.8928946,
+      60.5731863
+    ],
+    "distanceKm": 6.7,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-1272059953",
+    "name": "Газпромнефть АЗС №86",
+    "brand": "Газпромнефть",
+    "address": "г. Екатеринбург, АЗС №86",
+    "city": "Екатеринбург",
+    "regionId": "RU-SVE",
+    "coordinates": [
+      56.8239148,
+      60.6940612
+    ],
+    "distanceKm": 6.8,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-11397754006",
+    "name": "Газпромнефть АЗС №88",
+    "brand": "Газпромнефть",
+    "address": "г. Екатеринбург, АЗС №88",
+    "city": "Екатеринбург",
+    "regionId": "RU-SVE",
+    "coordinates": [
+      56.8395219,
+      60.6943989
+    ],
+    "distanceKm": 6.8,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-1407000426",
+    "name": "Газпромнефть АЗС №146",
+    "brand": "Газпромнефть",
+    "address": "г. Екатеринбург, улица Патриса Лумумбы, 4В",
+    "city": "Екатеринбург",
+    "regionId": "RU-SVE",
+    "coordinates": [
+      56.7722319,
+      60.6001648
+    ],
+    "distanceKm": 6.9,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-913068529",
+    "name": "Газпромнефть АЗС №116",
+    "brand": "Газпромнефть",
+    "address": "г. Екатеринбург, АЗС №116",
+    "city": "Екатеринбург",
+    "regionId": "RU-SVE",
+    "coordinates": [
+      56.8874223,
+      60.5288086
+    ],
+    "distanceKm": 6.9,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-12419020834",
+    "name": "Газпромнефть АЗС №153",
+    "brand": "Газпромнефть",
+    "address": "г. Екатеринбург, АЗС №153",
+    "city": "Екатеринбург",
+    "regionId": "RU-SVE",
+    "coordinates": [
+      56.8687587,
+      60.6767972
+    ],
+    "distanceKm": 6.9,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-588391449",
+    "name": "Газпромнефть АЗС №4",
+    "brand": "Газпромнефть",
+    "address": "г. Екатеринбург, Ново-Московский тракт, 1",
+    "city": "Екатеринбург",
+    "regionId": "RU-SVE",
+    "coordinates": [
+      56.8262424,
+      60.4681777
+    ],
+    "distanceKm": 7,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-1626508236",
+    "name": "Башнефть АЗС №66-023",
+    "brand": "Башнефть",
+    "address": "г. Екатеринбург, АЗС №66-023",
+    "city": "Екатеринбург",
+    "regionId": "RU-SVE",
+    "coordinates": [
+      56.7734804,
+      60.5460315
+    ],
+    "distanceKm": 7,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-619713752",
+    "name": "Лукойл АЗС №66439",
+    "brand": "Лукойл",
+    "address": "г. Екатеринбург, АЗС №66439",
+    "city": "Екатеринбург",
+    "regionId": "RU-SVE",
+    "coordinates": [
+      56.8128868,
+      60.6912837
+    ],
+    "distanceKm": 7,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-1169392143",
+    "name": "Газпромнефть АЗС №154",
+    "brand": "Газпромнефть",
+    "address": "г. Екатеринбург, АЗС №154",
+    "city": "Екатеринбург",
+    "regionId": "RU-SVE",
+    "coordinates": [
+      56.8760136,
+      60.6684273
+    ],
+    "distanceKm": 7,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-588391450",
+    "name": "Газпромнефть АЗС №5",
+    "brand": "Газпромнефть",
+    "address": "г. Екатеринбург, АЗС №5",
+    "city": "Екатеринбург",
+    "regionId": "RU-SVE",
+    "coordinates": [
+      56.8243707,
+      60.4680441
+    ],
+    "distanceKm": 7.1,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-10801156433",
+    "name": "Газпромнефть АЗС №8",
+    "brand": "Газпромнефть",
+    "address": "г. Екатеринбург, АЗС №8",
+    "city": "Екатеринбург",
+    "regionId": "RU-SVE",
+    "coordinates": [
+      56.7726213,
+      60.5459525
+    ],
+    "distanceKm": 7.1,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-644610957",
+    "name": "Газпромнефть АЗС №193",
+    "brand": "Газпромнефть",
+    "address": "г. Екатеринбург, улица Академика Павлова, 1В",
+    "city": "Екатеринбург",
+    "regionId": "RU-SVE",
+    "coordinates": [
+      56.7901131,
+      60.6685594
+    ],
+    "distanceKm": 7.1,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-967064612",
+    "name": "Газпромнефть АЗС №10",
+    "brand": "Газпромнефть",
+    "address": "г. Екатеринбург, АЗС №10",
+    "city": "Екатеринбург",
+    "regionId": "RU-SVE",
+    "coordinates": [
+      56.7717148,
+      60.549669
+    ],
+    "distanceKm": 7.2,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-1608208719",
+    "name": "Лукойл АЗС №90",
+    "brand": "Лукойл",
+    "address": "г. Екатеринбург, улица Владимира Высоцкого, 51",
+    "city": "Екатеринбург",
+    "regionId": "RU-SVE",
+    "coordinates": [
+      56.8446157,
+      60.7006528
+    ],
+    "distanceKm": 7.2,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-1189345602",
+    "name": "Газпромнефть АЗС №53",
+    "brand": "Газпромнефть",
+    "address": "г. Екатеринбург, АЗС №53",
+    "city": "Екатеринбург",
+    "regionId": "RU-SVE",
+    "coordinates": [
+      56.772949,
+      60.6311711
+    ],
+    "distanceKm": 7.3,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-737749252",
+    "name": "Газпромнефть АЗС №114",
+    "brand": "Газпромнефть",
+    "address": "г. Екатеринбург, Дружининская улица, 3",
+    "city": "Екатеринбург",
+    "regionId": "RU-SVE",
+    "coordinates": [
+      56.8850727,
+      60.5081668
+    ],
+    "distanceKm": 7.3,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-13443390721",
+    "name": "Газпромнефть АЗС №9",
+    "brand": "Газпромнефть",
+    "address": "г. Екатеринбург, АЗС №9",
+    "city": "Екатеринбург",
+    "regionId": "RU-SVE",
+    "coordinates": [
+      56.7707061,
+      60.5442743
+    ],
+    "distanceKm": 7.4,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-1150922358",
+    "name": "Газпромнефть АЗС №2",
+    "brand": "Газпромнефть",
+    "address": "г. Екатеринбург, АЗС №2",
+    "city": "Екатеринбург",
+    "regionId": "RU-SVE",
+    "coordinates": [
+      56.7693684,
+      60.615387
+    ],
+    "distanceKm": 7.4,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-856180821",
+    "name": "Лукойл АЗС №66449",
+    "brand": "Лукойл",
+    "address": "г. Екатеринбург, АЗС №66449",
+    "city": "Екатеринбург",
+    "regionId": "RU-SVE",
+    "coordinates": [
+      56.7890752,
+      60.6763302
+    ],
+    "distanceKm": 7.5,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-1415170622",
+    "name": "Лукойл АЗС №66488",
+    "brand": "Лукойл",
+    "address": "г. Екатеринбург, АЗС №66488",
+    "city": "Екатеринбург",
+    "regionId": "RU-SVE",
+    "coordinates": [
+      56.8219357,
+      60.7053378
+    ],
+    "distanceKm": 7.5,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-1119594463",
+    "name": "Газпромнефть АЗС №136",
+    "brand": "Газпромнефть",
+    "address": "г. Екатеринбург, АЗС №136",
+    "city": "Екатеринбург",
+    "regionId": "RU-SVE",
+    "coordinates": [
+      56.8236343,
+      60.7048877
+    ],
+    "distanceKm": 7.5,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-1104252233",
+    "name": "Газпром АЗС №156",
+    "brand": "Газпром",
+    "address": "г. Екатеринбург, Промышленный проезд, 12",
+    "city": "Екатеринбург",
+    "regionId": "RU-SVE",
+    "coordinates": [
+      56.8791012,
+      60.6745269
+    ],
+    "distanceKm": 7.5,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-10164832693",
+    "name": "Лукойл АЗС №40466404",
+    "brand": "Лукойл",
+    "address": "г. Екатеринбург, АЗС №40466404",
+    "city": "Екатеринбург",
+    "regionId": "RU-SVE",
+    "coordinates": [
+      56.7660778,
+      60.5563605
+    ],
+    "distanceKm": 7.7,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-3227972420",
+    "name": "Башнефть АЗС №66-029",
+    "brand": "Башнефть",
+    "address": "г. Екатеринбург, АЗС №66-029",
+    "city": "Екатеринбург",
+    "regionId": "RU-SVE",
+    "coordinates": [
+      56.778307,
+      60.6608896
+    ],
+    "distanceKm": 7.7,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-1183085412",
+    "name": "Газпромнефть АЗС №52",
+    "brand": "Газпромнефть",
+    "address": "г. Екатеринбург, АЗС №52",
+    "city": "Екатеринбург",
+    "regionId": "RU-SVE",
+    "coordinates": [
+      56.7675431,
+      60.6272791
+    ],
+    "distanceKm": 7.8,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-1647278051",
+    "name": "ОПТИ АЗС №117",
+    "brand": "ОПТИ",
+    "address": "г. Екатеринбург, АЗС №117",
+    "city": "Екатеринбург",
+    "regionId": "RU-SVE",
+    "coordinates": [
+      56.8888885,
+      60.5053259
+    ],
+    "distanceKm": 7.8,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-2869920281",
+    "name": "Газпромнефть АЗС №157",
+    "brand": "Газпромнефть",
+    "address": "г. Екатеринбург, АЗС №157",
+    "city": "Екатеринбург",
+    "regionId": "RU-SVE",
+    "coordinates": [
+      56.8896234,
+      60.6604693
+    ],
+    "distanceKm": 7.8,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-1353092218",
+    "name": "Газпромнефть АЗС №179",
+    "brand": "Газпромнефть",
+    "address": "г. Екатеринбург, АЗС №179",
+    "city": "Екатеринбург",
+    "regionId": "RU-SVE",
+    "coordinates": [
+      56.8891033,
+      60.5059445
+    ],
+    "distanceKm": 7.8,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-1200692591",
+    "name": "Газпромнефть АЗС №155",
+    "brand": "Газпромнефть",
+    "address": "г. Екатеринбург, АЗС №155",
+    "city": "Екатеринбург",
+    "regionId": "RU-SVE",
+    "coordinates": [
+      56.8878363,
+      60.6671318
+    ],
+    "distanceKm": 7.9,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-5795294385",
+    "name": "Газпромнефть АЗС №64",
+    "brand": "Газпромнефть",
+    "address": "г. Екатеринбург, улица Щербакова, 87",
+    "city": "Екатеринбург",
+    "regionId": "RU-SVE",
+    "coordinates": [
+      56.7761654,
+      60.6637081
+    ],
+    "distanceKm": 8,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-430577182",
+    "name": "Лукойл АЗС №66419",
+    "brand": "Лукойл",
+    "address": "г. Екатеринбург, АЗС №66419",
+    "city": "Екатеринбург",
+    "regionId": "RU-SVE",
+    "coordinates": [
+      56.7608795,
+      60.5878621
+    ],
+    "distanceKm": 8.1,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-911708939",
+    "name": "Лукойл АЗС №66446",
+    "brand": "Лукойл",
+    "address": "г. Екатеринбург, АЗС №66446",
+    "city": "Екатеринбург",
+    "regionId": "RU-SVE",
+    "coordinates": [
+      56.7758638,
+      60.664079
+    ],
+    "distanceKm": 8.1,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-913068640",
+    "name": "Газпромнефть АЗС №132",
+    "brand": "Газпромнефть",
+    "address": "г. Екатеринбург, АЗС №132",
+    "city": "Екатеринбург",
+    "regionId": "RU-SVE",
+    "coordinates": [
+      56.8205972,
+      60.7143753
+    ],
+    "distanceKm": 8.1,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-7797892960",
+    "name": "Газпромнефть АЗС №49",
+    "brand": "Газпромнефть",
+    "address": "г. Екатеринбург, АЗС №49",
+    "city": "Екатеринбург",
+    "regionId": "RU-SVE",
+    "coordinates": [
+      56.7605843,
+      60.6123227
+    ],
+    "distanceKm": 8.3,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-911708897",
+    "name": "Лукойл АЗС №66463",
+    "brand": "Лукойл",
+    "address": "г. Екатеринбург, АЗС №66463",
+    "city": "Екатеринбург",
+    "regionId": "RU-SVE",
+    "coordinates": [
+      56.7583879,
+      60.6277521
+    ],
+    "distanceKm": 8.8,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-10882945590",
+    "name": "Газпромнефть АЗС №13",
+    "brand": "Газпромнефть",
+    "address": "г. Екатеринбург, АЗС №13",
+    "city": "Екатеринбург",
+    "regionId": "RU-SVE",
+    "coordinates": [
+      56.7529748,
+      60.5800952
+    ],
+    "distanceKm": 8.9,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-436174657",
+    "name": "Лукойл АЗС №66464",
+    "brand": "Лукойл",
+    "address": "г. Екатеринбург, АЗС №66464",
+    "city": "Екатеринбург",
+    "regionId": "RU-SVE",
+    "coordinates": [
+      56.9131283,
+      60.5989512
+    ],
+    "distanceKm": 8.9,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-8725892177",
+    "name": "Газпромнефть АЗС №48",
+    "brand": "Газпромнефть",
+    "address": "г. Екатеринбург, АЗС №48",
+    "city": "Екатеринбург",
+    "regionId": "RU-SVE",
+    "coordinates": [
+      56.7534992,
+      60.6079822
+    ],
+    "distanceKm": 9,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-913068516",
+    "name": "Газпромнефть АЗС №140",
+    "brand": "Газпромнефть",
+    "address": "г. Екатеринбург, АЗС №140",
+    "city": "Екатеринбург",
+    "regionId": "RU-SVE",
+    "coordinates": [
+      56.8052184,
+      60.7219471
+    ],
+    "distanceKm": 9,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-1717523462",
+    "name": "Газпромнефть АЗС №6",
+    "brand": "Газпромнефть",
+    "address": "г. Екатеринбург, АЗС №6",
+    "city": "Екатеринбург",
+    "regionId": "RU-SVE",
+    "coordinates": [
+      56.9128528,
+      60.6128207
+    ],
+    "distanceKm": 9,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-1385723342",
+    "name": "Газпромнефть АЗС №159",
+    "brand": "Газпромнефть",
+    "address": "г. Екатеринбург, АЗС №159",
+    "city": "Екатеринбург",
+    "regionId": "RU-SVE",
+    "coordinates": [
+      56.9113483,
+      60.6201293
+    ],
+    "distanceKm": 9,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-633593344",
+    "name": "Газпромнефть АЗС №131",
+    "brand": "Газпромнефть",
+    "address": "г. Екатеринбург, АЗС №131",
+    "city": "Екатеринбург",
+    "regionId": "RU-SVE",
+    "coordinates": [
+      56.9150039,
+      60.5775399
+    ],
+    "distanceKm": 9.1,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-2014908167",
+    "name": "Газпромнефть АЗС №160",
+    "brand": "Газпромнефть",
+    "address": "г. Екатеринбург, АЗС №160",
+    "city": "Екатеринбург",
+    "regionId": "RU-SVE",
+    "coordinates": [
+      56.9135224,
+      60.6163298
+    ],
+    "distanceKm": 9.1,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-8273099203",
+    "name": "Газпромнефть АЗС №11",
+    "brand": "Газпромнефть",
+    "address": "г. Екатеринбург, АЗС №11",
+    "city": "Екатеринбург",
+    "regionId": "RU-SVE",
+    "coordinates": [
+      56.7508358,
+      60.5674881
+    ],
+    "distanceKm": 9.2,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-1104252234",
+    "name": "Газпром АЗС №15",
+    "brand": "Газпром",
+    "address": "г. Екатеринбург, переулок Энергетиков, 10",
+    "city": "Екатеринбург",
+    "regionId": "RU-SVE",
+    "coordinates": [
+      56.7493412,
+      60.5916508
+    ],
+    "distanceKm": 9.4,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-12312347771",
+    "name": "Газпромнефть АЗС №12",
+    "brand": "Газпромнефть",
+    "address": "г. Екатеринбург, АЗС №12",
+    "city": "Екатеринбург",
+    "regionId": "RU-SVE",
+    "coordinates": [
+      56.7477742,
+      60.5779658
+    ],
+    "distanceKm": 9.5,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-420677010",
+    "name": "Газпромнефть АЗС №73",
+    "brand": "Газпромнефть",
+    "address": "г. Екатеринбург, 15 км, Серовский тракт, 1",
+    "city": "Екатеринбург",
+    "regionId": "RU-SVE",
+    "coordinates": [
+      56.9118953,
+      60.5099541
+    ],
+    "distanceKm": 9.8,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-12984245753",
+    "name": "Газпромнефть АЗС №3",
+    "brand": "Газпромнефть",
+    "address": "г. Екатеринбург, АЗС №3",
+    "city": "Екатеринбург",
+    "regionId": "RU-SVE",
+    "coordinates": [
+      56.7568041,
+      60.6735621
+    ],
+    "distanceKm": 10.1,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-635759361",
+    "name": "Лукойл АЗС №66476",
+    "brand": "Лукойл",
+    "address": "г. Екатеринбург, АЗС №66476",
+    "city": "Екатеринбург",
+    "regionId": "RU-SVE",
+    "coordinates": [
+      56.787403,
+      60.7326664
+    ],
+    "distanceKm": 10.4,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-623043346",
+    "name": "Газпром АЗС №100",
+    "brand": "Газпром",
+    "address": "г. Екатеринбург, АЗС №100",
+    "city": "Екатеринбург",
+    "regionId": "RU-SVE",
+    "coordinates": [
+      56.7867827,
+      60.7340859
+    ],
+    "distanceKm": 10.5,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-2451730570",
+    "name": "Башнефть АЗС №66-025",
+    "brand": "Башнефть",
+    "address": "г. Екатеринбург, АЗС №66-025",
+    "city": "Екатеринбург",
+    "regionId": "RU-SVE",
+    "coordinates": [
+      56.9274908,
+      60.6135408
+    ],
+    "distanceKm": 10.6,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-7880437933",
+    "name": "Газпромнефть АЗС №102",
+    "brand": "Газпромнефть",
+    "address": "г. Екатеринбург, АЗС №102",
+    "city": "Екатеринбург",
+    "regionId": "RU-SVE",
+    "coordinates": [
+      56.7856806,
+      60.7355332
+    ],
+    "distanceKm": 10.7,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-1392061410",
+    "name": "Лукойл АЗС №66448",
+    "brand": "Лукойл",
+    "address": "г. Екатеринбург, АЗС №66448",
+    "city": "Екатеринбург",
+    "regionId": "RU-SVE",
+    "coordinates": [
+      56.7724598,
+      60.7208016
+    ],
+    "distanceKm": 10.8,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-1038072314",
+    "name": "Лукойл АЗС №66461",
+    "brand": "Лукойл",
+    "address": "г. Екатеринбург, АЗС №66461",
+    "city": "Екатеринбург",
+    "regionId": "RU-SVE",
+    "coordinates": [
+      56.8874883,
+      60.731722
+    ],
+    "distanceKm": 10.8,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-534607431",
+    "name": "Газпромнефть АЗС №98",
+    "brand": "Газпромнефть",
+    "address": "г. Екатеринбург, АЗС №98",
+    "city": "Екатеринбург",
+    "regionId": "RU-SVE",
+    "coordinates": [
+      56.772904,
+      60.7244419
+    ],
+    "distanceKm": 10.9,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-1038072588",
+    "name": "Лукойл АЗС №66459",
+    "brand": "Лукойл",
+    "address": "г. Екатеринбург, АЗС №66459",
+    "city": "Екатеринбург",
+    "regionId": "RU-SVE",
+    "coordinates": [
+      56.8892575,
+      60.7320788
+    ],
+    "distanceKm": 11,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-4566072324",
+    "name": "Лукойл АЗС №66458",
+    "brand": "Лукойл",
+    "address": "г. Екатеринбург, АЗС №66458",
+    "city": "Екатеринбург",
+    "regionId": "RU-SVE",
+    "coordinates": [
+      56.7337647,
+      60.5955694
+    ],
+    "distanceKm": 11.1,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-8725912310",
+    "name": "Газпромнефть АЗС №105",
+    "brand": "Газпромнефть",
+    "address": "г. Екатеринбург, АЗС №105",
+    "city": "Екатеринбург",
+    "regionId": "RU-SVE",
+    "coordinates": [
+      56.8088688,
+      60.7682593
+    ],
+    "distanceKm": 11.6,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-11977672148",
+    "name": "Газпромнефть АЗС №108",
+    "brand": "Газпромнефть",
+    "address": "г. Екатеринбург, АЗС №108",
+    "city": "Екатеринбург",
+    "regionId": "RU-SVE",
+    "coordinates": [
+      56.8930628,
+      60.4209075
+    ],
+    "distanceKm": 11.9,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-650013474",
+    "name": "Газпромнефть АЗС №93",
+    "brand": "Газпромнефть",
+    "address": "г. Екатеринбург, АЗС №93",
+    "city": "Екатеринбург",
+    "regionId": "RU-SVE",
+    "coordinates": [
+      56.7590088,
+      60.7263413
+    ],
+    "distanceKm": 12,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-9713547589",
+    "name": "Газпромнефть АЗС №85",
+    "brand": "Газпромнефть",
+    "address": "г. Екатеринбург, Перспективная улица, 1",
+    "city": "Екатеринбург",
+    "regionId": "RU-SVE",
+    "coordinates": [
+      56.7237238,
+      60.5870929
+    ],
+    "distanceKm": 12.2,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-1799248414",
+    "name": "Газпромнефть АЗС №94",
+    "brand": "Газпромнефть",
+    "address": "г. Екатеринбург, АЗС №94",
+    "city": "Екатеринбург",
+    "regionId": "RU-SVE",
+    "coordinates": [
+      56.7591599,
+      60.7303785
+    ],
+    "distanceKm": 12.2,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-11977690401",
+    "name": "Газпромнефть АЗС №107",
+    "brand": "Газпромнефть",
+    "address": "г. Екатеринбург, АЗС №107",
+    "city": "Екатеринбург",
+    "regionId": "RU-SVE",
+    "coordinates": [
+      56.8892634,
+      60.4111431
+    ],
+    "distanceKm": 12.2,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-8620800070",
+    "name": "Газпромнефть АЗС №162",
+    "brand": "Газпромнефть",
+    "address": "г. Екатеринбург, АЗС №162",
+    "city": "Екатеринбург",
+    "regionId": "RU-SVE",
+    "coordinates": [
+      56.9401783,
+      60.6279582
+    ],
+    "distanceKm": 12.2,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-8370776399",
+    "name": "Газпромнефть АЗС №91",
+    "brand": "Газпромнефть",
+    "address": "г. Екатеринбург, АЗС №91",
+    "city": "Екатеринбург",
+    "regionId": "RU-SVE",
+    "coordinates": [
+      56.7526778,
+      60.7234509
+    ],
+    "distanceKm": 12.4,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-10124416384",
+    "name": "Газпромнефть АЗС №95",
+    "brand": "Газпромнефть",
+    "address": "г. Екатеринбург, АЗС №95",
+    "city": "Екатеринбург",
+    "regionId": "RU-SVE",
+    "coordinates": [
+      56.7613465,
+      60.7385946
+    ],
+    "distanceKm": 12.4,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-1353513097",
+    "name": "Лукойл АЗС №66495",
+    "brand": "Лукойл",
+    "address": "г. Екатеринбург, АЗС №66495",
+    "city": "Екатеринбург",
+    "regionId": "RU-SVE",
+    "coordinates": [
+      56.9441215,
+      60.6082041
+    ],
+    "distanceKm": 12.4,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-1496454092",
+    "name": "Башнефть АЗС №66-003",
+    "brand": "Башнефть",
+    "address": "г. Екатеринбург, АЗС №66-003",
+    "city": "Екатеринбург",
+    "regionId": "RU-SVE",
+    "coordinates": [
+      56.7525641,
+      60.726627
+    ],
+    "distanceKm": 12.5,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-1353513081",
+    "name": "Лукойл АЗС №66432",
+    "brand": "Лукойл",
+    "address": "г. Екатеринбург, улица Петрова, 67",
+    "city": "Екатеринбург",
+    "regionId": "RU-SVE",
+    "coordinates": [
+      56.9477759,
+      60.606618
+    ],
+    "distanceKm": 12.8,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-11397754007",
+    "name": "Газпромнефть АЗС №106",
+    "brand": "Газпромнефть",
+    "address": "г. Екатеринбург, АЗС №106",
+    "city": "Екатеринбург",
+    "regionId": "RU-SVE",
+    "coordinates": [
+      56.8116155,
+      60.7911194
+    ],
+    "distanceKm": 12.9,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-884258307",
+    "name": "Лукойл АЗС №66455",
+    "brand": "Лукойл",
+    "address": "г. Екатеринбург, АЗС №66455",
+    "city": "Екатеринбург",
+    "regionId": "RU-SVE",
+    "coordinates": [
+      56.9407542,
+      60.6690841
+    ],
+    "distanceKm": 13,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-1107541731",
+    "name": "Газпромнефть АЗС №25",
+    "brand": "Газпромнефть",
+    "address": "г. Екатеринбург, АЗС №25",
+    "city": "Екатеринбург",
+    "regionId": "RU-SVE",
+    "coordinates": [
+      56.7362711,
+      60.7043249
+    ],
+    "distanceKm": 13.1,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-884220652",
+    "name": "Лукойл АЗС №66493",
+    "brand": "Лукойл",
+    "address": "г. Екатеринбург, АЗС №66493",
+    "city": "Екатеринбург",
+    "regionId": "RU-SVE",
+    "coordinates": [
+      56.8917572,
+      60.7721637
+    ],
+    "distanceKm": 13.2,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-1304494084",
+    "name": "Газпромнефть АЗС №171",
+    "brand": "Газпромнефть",
+    "address": "г. Екатеринбург, АЗС №171",
+    "city": "Екатеринбург",
+    "regionId": "RU-SVE",
+    "coordinates": [
+      56.8981325,
+      60.7657158
+    ],
+    "distanceKm": 13.2,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-1191400090",
+    "name": "Газпромнефть АЗС №22",
+    "brand": "Газпромнефть",
+    "address": "г. Екатеринбург, АЗС №22",
+    "city": "Екатеринбург",
+    "regionId": "RU-SVE",
+    "coordinates": [
+      56.8984035,
+      60.7669836
+    ],
+    "distanceKm": 13.3,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-14006812897",
+    "name": "Газпромнефть АЗС №169",
+    "brand": "Газпромнефть",
+    "address": "г. Екатеринбург, АЗС №169",
+    "city": "Екатеринбург",
+    "regionId": "RU-SVE",
+    "coordinates": [
+      56.8915067,
+      60.7774123
+    ],
+    "distanceKm": 13.5,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-12206473941",
+    "name": "Газпромнефть АЗС №199",
+    "brand": "Газпромнефть",
+    "address": "г. Екатеринбург, АЗС №199",
+    "city": "Екатеринбург",
+    "regionId": "RU-SVE",
+    "coordinates": [
+      56.8695824,
+      60.7974091
+    ],
+    "distanceKm": 13.6,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-12983542501",
+    "name": "Газпромнефть АЗС №96",
+    "brand": "Газпромнефть",
+    "address": "г. Екатеринбург, АЗС №96",
+    "city": "Екатеринбург",
+    "regionId": "RU-SVE",
+    "coordinates": [
+      56.7539209,
+      60.7557071
+    ],
+    "distanceKm": 13.7,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-12983542401",
+    "name": "Башнефть АЗС №97",
+    "brand": "Башнефть",
+    "address": "г. Екатеринбург, АЗС №97",
+    "city": "Екатеринбург",
+    "regionId": "RU-SVE",
+    "coordinates": [
+      56.7557889,
+      60.7592923
+    ],
+    "distanceKm": 13.8,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-1743514872",
+    "name": "Башнефть АЗС №66-031",
+    "brand": "Башнефть",
+    "address": "г. Екатеринбург, АЗС №66-031",
+    "city": "Екатеринбург",
+    "regionId": "RU-SVE",
+    "coordinates": [
+      56.9132373,
+      60.7562575
+    ],
+    "distanceKm": 13.8,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-1376850872",
+    "name": "Газпромнефть АЗС №30",
+    "brand": "Газпромнефть",
+    "address": "г. Екатеринбург, АЗС №30",
+    "city": "Екатеринбург",
+    "regionId": "RU-SVE",
+    "coordinates": [
+      56.9566056,
+      60.6114533
+    ],
+    "distanceKm": 13.8,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-2357314037",
+    "name": "Газпромнефть АЗС №47",
+    "brand": "Газпромнефть",
+    "address": "г. Екатеринбург, АЗС №47",
+    "city": "Екатеринбург",
+    "regionId": "RU-SVE",
+    "coordinates": [
+      56.7363978,
+      60.7270131
+    ],
+    "distanceKm": 13.9,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-1371209359",
+    "name": "Газпромнефть АЗС №173",
+    "brand": "Газпромнефть",
+    "address": "г. Екатеринбург, АЗС №173",
+    "city": "Екатеринбург",
+    "regionId": "RU-SVE",
+    "coordinates": [
+      56.958151,
+      60.6108835
+    ],
+    "distanceKm": 14,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-1110520167",
+    "name": "Газпромнефть АЗС №1",
+    "brand": "Газпромнефть",
+    "address": "г. Нижний Тагил, улица Грибоедова",
+    "city": "Нижний Тагил",
+    "regionId": "RU-SVE",
+    "coordinates": [
+      57.9219965,
+      59.9799917
+    ],
+    "distanceKm": 1,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-1093361797",
+    "name": "Газпромнефть АЗС №2",
+    "brand": "Газпромнефть",
+    "address": "г. Нижний Тагил, улица Космонавтов, 7",
+    "city": "Нижний Тагил",
+    "regionId": "RU-SVE",
+    "coordinates": [
+      57.9279421,
+      59.9521514
+    ],
+    "distanceKm": 1.5,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-2819602691",
+    "name": "Газпромнефть АЗС №123",
+    "brand": "Газпромнефть",
+    "address": "г. Нижний Тагил, проезд Сурикова",
+    "city": "Нижний Тагил",
+    "regionId": "RU-SVE",
+    "coordinates": [
+      57.9063445,
+      59.9393511
+    ],
+    "distanceKm": 2,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-1341324477",
+    "name": "Газпромнефть АЗС №24",
+    "brand": "Газпромнефть",
+    "address": "г. Нижний Тагил, Заводская улица",
+    "city": "Нижний Тагил",
+    "regionId": "RU-SVE",
+    "coordinates": [
+      57.9062107,
+      59.9952344
+    ],
+    "distanceKm": 2,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-12984245667",
+    "name": "Газпромнефть АЗС №82",
+    "brand": "Газпромнефть",
+    "address": "г. Нижний Тагил, Индустриальная улица",
+    "city": "Нижний Тагил",
+    "regionId": "RU-SVE",
+    "coordinates": [
+      57.92798,
+      59.99219
+    ],
+    "distanceKm": 2,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-612258469",
+    "name": "Газпромнефть АЗС №19",
+    "brand": "Газпромнефть",
+    "address": "г. Нижний Тагил, улица Максима Горького",
+    "city": "Нижний Тагил",
+    "regionId": "RU-SVE",
+    "coordinates": [
+      57.915224,
+      59.9279339
+    ],
+    "distanceKm": 2.3,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-2511694902",
+    "name": "Газпромнефть АЗС №12",
+    "brand": "Газпромнефть",
+    "address": "г. Нижний Тагил, улица Носова, 37",
+    "city": "Нижний Тагил",
+    "regionId": "RU-SVE",
+    "coordinates": [
+      57.9000789,
+      59.9374128
+    ],
+    "distanceKm": 2.5,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-1370515339",
+    "name": "Башнефть АЗС №66-009",
+    "brand": "Башнефть",
+    "address": "г. Нижний Тагил, Школьный переулок",
+    "city": "Нижний Тагил",
+    "regionId": "RU-SVE",
+    "coordinates": [
+      57.9038629,
+      60.0018668
+    ],
+    "distanceKm": 2.5,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-2430207604",
+    "name": "Газпромнефть АЗС №21",
+    "brand": "Газпромнефть",
+    "address": "г. Нижний Тагил, Западная улица",
+    "city": "Нижний Тагил",
+    "regionId": "RU-SVE",
+    "coordinates": [
+      57.9399883,
+      59.9687676
+    ],
+    "distanceKm": 2.6,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-1189593812",
+    "name": "Газпромнефть АЗС №3",
+    "brand": "Газпромнефть",
+    "address": "г. Нижний Тагил, Красногвардейская улица, 44А",
+    "city": "Нижний Тагил",
+    "regionId": "RU-SVE",
+    "coordinates": [
+      57.8982933,
+      59.9935675
+    ],
+    "distanceKm": 2.6,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-1307895490",
+    "name": "Газпромнефть АЗС №81",
+    "brand": "Газпромнефть",
+    "address": "г. Нижний Тагил, АЗС №81",
+    "city": "Нижний Тагил",
+    "regionId": "RU-SVE",
+    "coordinates": [
+      57.9057721,
+      60.0105109
+    ],
+    "distanceKm": 2.9,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-1307895438",
+    "name": "Лукойл АЗС №66451",
+    "brand": "Лукойл",
+    "address": "г. Нижний Тагил, АЗС №66451",
+    "city": "Нижний Тагил",
+    "regionId": "RU-SVE",
+    "coordinates": [
+      57.9013615,
+      60.0110514
+    ],
+    "distanceKm": 3.1,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-1093799797",
+    "name": "Газпромнефть АЗС №1",
+    "brand": "Газпромнефть",
+    "address": "г. Нижний Тагил, АЗС №1",
+    "city": "Нижний Тагил",
+    "regionId": "RU-SVE",
+    "coordinates": [
+      57.8969986,
+      59.9141685
+    ],
+    "distanceKm": 3.8,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-2503467877",
+    "name": "Газпромнефть АЗС №28",
+    "brand": "Газпромнефть",
+    "address": "г. Нижний Тагил, Восточное шоссе, 4",
+    "city": "Нижний Тагил",
+    "regionId": "RU-SVE",
+    "coordinates": [
+      57.9092487,
+      60.0302377
+    ],
+    "distanceKm": 3.8,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-2678280763",
+    "name": "Лукойл АЗС №66452",
+    "brand": "Лукойл",
+    "address": "г. Нижний Тагил, АЗС №66452",
+    "city": "Нижний Тагил",
+    "regionId": "RU-SVE",
+    "coordinates": [
+      57.8830615,
+      59.9393936
+    ],
+    "distanceKm": 4.1,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-1191173634",
+    "name": "Газпромнефть АЗС №125",
+    "brand": "Газпромнефть",
+    "address": "г. Нижний Тагил, АЗС №125",
+    "city": "Нижний Тагил",
+    "regionId": "RU-SVE",
+    "coordinates": [
+      57.8818588,
+      59.9391204
+    ],
+    "distanceKm": 4.2,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-326572108",
+    "name": "Газпромнефть АЗС №35",
+    "brand": "Газпромнефть",
+    "address": "г. Нижний Тагил, АЗС №35",
+    "city": "Нижний Тагил",
+    "regionId": "RU-SVE",
+    "coordinates": [
+      57.9521632,
+      59.9886599
+    ],
+    "distanceKm": 4.2,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-2688036561",
+    "name": "Газпромнефть АЗС №13",
+    "brand": "Газпромнефть",
+    "address": "г. Нижний Тагил, АЗС №13",
+    "city": "Нижний Тагил",
+    "regionId": "RU-SVE",
+    "coordinates": [
+      57.9240299,
+      59.8955371
+    ],
+    "distanceKm": 4.3,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-5794071168",
+    "name": "Газпромнефть АЗС №33",
+    "brand": "Газпромнефть",
+    "address": "г. Нижний Тагил, Балакинская улица, 59Б",
+    "city": "Нижний Тагил",
+    "regionId": "RU-SVE",
+    "coordinates": [
+      57.953246,
+      59.9915937
+    ],
+    "distanceKm": 4.3,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-2819593847",
+    "name": "Газпромнефть АЗС №86",
+    "brand": "Газпромнефть",
+    "address": "г. Нижний Тагил, Краснознамённая улица",
+    "city": "Нижний Тагил",
+    "regionId": "RU-SVE",
+    "coordinates": [
+      57.9460296,
+      59.9172604
+    ],
+    "distanceKm": 4.4,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-12541111062",
+    "name": "Роснефть АЗС №1Н.Т.",
+    "brand": "Роснефть",
+    "address": "г. Нижний Тагил, АЗС №1Н.Т.",
+    "city": "Нижний Тагил",
+    "regionId": "RU-SVE",
+    "coordinates": [
+      57.946576,
+      59.9187918
+    ],
+    "distanceKm": 4.4,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-1122078653",
+    "name": "Газпромнефть АЗС №30",
+    "brand": "Газпромнефть",
+    "address": "г. Нижний Тагил, Восточное шоссе, 10А",
+    "city": "Нижний Тагил",
+    "regionId": "RU-SVE",
+    "coordinates": [
+      57.9095183,
+      60.0403716
+    ],
+    "distanceKm": 4.4,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-1110520100",
+    "name": "Газпромнефть АЗС №8",
+    "brand": "Газпромнефть",
+    "address": "г. Нижний Тагил, АЗС №8",
+    "city": "Нижний Тагил",
+    "regionId": "RU-SVE",
+    "coordinates": [
+      57.8861332,
+      60.0172826
+    ],
+    "distanceKm": 4.5,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-3698873444",
+    "name": "Газпромнефть АЗС №12",
+    "brand": "Газпромнефть",
+    "address": "г. Нижний Тагил, улица Героев Труда, 7А",
+    "city": "Нижний Тагил",
+    "regionId": "RU-SVE",
+    "coordinates": [
+      57.8973511,
+      60.0345424
+    ],
+    "distanceKm": 4.5,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-2516820010",
+    "name": "Газпромнефть АЗС №99",
+    "brand": "Газпромнефть",
+    "address": "г. Нижний Тагил, Краснознамённая улица, 77к1",
+    "city": "Нижний Тагил",
+    "regionId": "RU-SVE",
+    "coordinates": [
+      57.9485937,
+      59.9173649
+    ],
+    "distanceKm": 4.6,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-326572082",
+    "name": "Газпромнефть АЗС №34",
+    "brand": "Газпромнефть",
+    "address": "г. Нижний Тагил, АЗС №34",
+    "city": "Нижний Тагил",
+    "regionId": "RU-SVE",
+    "coordinates": [
+      57.9105043,
+      60.0444088
+    ],
+    "distanceKm": 4.6,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-1286806127",
+    "name": "Газпром АЗС №3",
+    "brand": "Газпром",
+    "address": "г. Нижний Тагил, Свердловское шоссе, 11А",
+    "city": "Нижний Тагил",
+    "regionId": "RU-SVE",
+    "coordinates": [
+      57.8812514,
+      60.0148221
+    ],
+    "distanceKm": 4.9,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-1826397415",
+    "name": "Газпромнефть АЗС №9",
+    "brand": "Газпромнефть",
+    "address": "г. Нижний Тагил, Свердловское шоссе, 11",
+    "city": "Нижний Тагил",
+    "regionId": "RU-SVE",
+    "coordinates": [
+      57.8815277,
+      60.0160864
+    ],
+    "distanceKm": 4.9,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-1286806110",
+    "name": "Газпромнефть АЗС №87",
+    "brand": "Газпромнефть",
+    "address": "г. Нижний Тагил, АЗС №87",
+    "city": "Нижний Тагил",
+    "regionId": "RU-SVE",
+    "coordinates": [
+      57.8803864,
+      60.0163761
+    ],
+    "distanceKm": 5,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-1191173707",
+    "name": "Газпромнефть АЗС №6",
+    "brand": "Газпромнефть",
+    "address": "г. Нижний Тагил, АЗС №6",
+    "city": "Нижний Тагил",
+    "regionId": "RU-SVE",
+    "coordinates": [
+      57.8730061,
+      59.9389908
+    ],
+    "distanceKm": 5.1,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-5681174121",
+    "name": "Лукойл АЗС №66496",
+    "brand": "Лукойл",
+    "address": "г. Нижний Тагил, АЗС №66496",
+    "city": "Нижний Тагил",
+    "regionId": "RU-SVE",
+    "coordinates": [
+      57.8768574,
+      60.0205568
+    ],
+    "distanceKm": 5.5,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-1391177774",
+    "name": "Газпромнефть АЗС №3",
+    "brand": "Газпромнефть",
+    "address": "г. Нижний Тагил, АЗС №3",
+    "city": "Нижний Тагил",
+    "regionId": "RU-SVE",
+    "coordinates": [
+      57.8678623,
+      59.9393351
+    ],
+    "distanceKm": 5.7,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-1104335837",
+    "name": "Лукойл АЗС №66429",
+    "brand": "Лукойл",
+    "address": "г. Нижний Тагил, Восточное шоссе, 24/1",
+    "city": "Нижний Тагил",
+    "regionId": "RU-SVE",
+    "coordinates": [
+      57.919654,
+      60.0658331
+    ],
+    "distanceKm": 5.9,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-6985627385",
+    "name": "Газпром АЗС №2",
+    "brand": "Газпром",
+    "address": "г. Нижний Тагил, АЗС №2",
+    "city": "Нижний Тагил",
+    "regionId": "RU-SVE",
+    "coordinates": [
+      57.86365,
+      59.931588
+    ],
+    "distanceKm": 6.2,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-1342417453",
+    "name": "Газпромнефть АЗС №31",
+    "brand": "Газпромнефть",
+    "address": "г. Нижний Тагил, АЗС №31",
+    "city": "Нижний Тагил",
+    "regionId": "RU-SVE",
+    "coordinates": [
+      57.9030887,
+      60.073529
+    ],
+    "distanceKm": 6.5,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-2447777756",
+    "name": "Башнефть АЗС №66-027",
+    "brand": "Башнефть",
+    "address": "г. Каменск-Уральский, АЗС №66-027",
+    "city": "Каменск-Уральский",
+    "regionId": "RU-SVE",
+    "coordinates": [
+      56.3940828,
+      61.9290096
+    ],
+    "distanceKm": 0.7,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-286494041",
+    "name": "Газпромнефть АЗС №65",
+    "brand": "Газпромнефть",
+    "address": "г. Каменск-Уральский, АЗС №65",
+    "city": "Каменск-Уральский",
+    "regionId": "RU-SVE",
+    "coordinates": [
+      56.4060811,
+      61.9306636
+    ],
+    "distanceKm": 0.7,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-1388544476",
+    "name": "Газпромнефть АЗС №111",
+    "brand": "Газпромнефть",
+    "address": "г. Каменск-Уральский, АЗС №111",
+    "city": "Каменск-Уральский",
+    "regionId": "RU-SVE",
+    "coordinates": [
+      56.3924218,
+      61.9320667
+    ],
+    "distanceKm": 0.8,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-2372963236",
+    "name": "Газпромнефть АЗС №9",
+    "brand": "Газпромнефть",
+    "address": "г. Каменск-Уральский, АЗС №9",
+    "city": "Каменск-Уральский",
+    "regionId": "RU-SVE",
+    "coordinates": [
+      56.3902526,
+      61.9188863
+    ],
+    "distanceKm": 1.4,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-4566072315",
+    "name": "Лукойл АЗС №66425",
+    "brand": "Лукойл",
+    "address": "г. Каменск-Уральский, АЗС №66425",
+    "city": "Каменск-Уральский",
+    "regionId": "RU-SVE",
+    "coordinates": [
+      56.4141374,
+      61.9328873
+    ],
+    "distanceKm": 1.6,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-3696406635",
+    "name": "Газпромнефть АЗС №66",
+    "brand": "Газпромнефть",
+    "address": "г. Каменск-Уральский, улица Ленина, 4",
+    "city": "Каменск-Уральский",
+    "regionId": "RU-SVE",
+    "coordinates": [
+      56.4150656,
+      61.932438
+    ],
+    "distanceKm": 1.7,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-3656787815",
+    "name": "Газпромнефть АЗС №7",
+    "brand": "Газпромнефть",
+    "address": "г. Каменск-Уральский, улица Суворова, 42Б",
+    "city": "Каменск-Уральский",
+    "regionId": "RU-SVE",
+    "coordinates": [
+      56.383349,
+      61.9239785
+    ],
+    "distanceKm": 1.9,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-1182543521",
+    "name": "Газпромнефть АЗС №62",
+    "brand": "Газпромнефть",
+    "address": "г. Каменск-Уральский, улица Ленина, 27",
+    "city": "Каменск-Уральский",
+    "regionId": "RU-SVE",
+    "coordinates": [
+      56.4146092,
+      61.9146263
+    ],
+    "distanceKm": 2,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-1067819597",
+    "name": "Газпромнефть АЗС №15",
+    "brand": "Газпромнефть",
+    "address": "г. Каменск-Уральский, улица Ленина, 1А",
+    "city": "Каменск-Уральский",
+    "regionId": "RU-SVE",
+    "coordinates": [
+      56.4121184,
+      61.9627039
+    ],
+    "distanceKm": 2.3,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-6985467785",
+    "name": "Газпромнефть АЗС №8",
+    "brand": "Газпромнефть",
+    "address": "г. Каменск-Уральский, улица Суворова, 45",
+    "city": "Каменск-Уральский",
+    "regionId": "RU-SVE",
+    "coordinates": [
+      56.3787041,
+      61.9212151
+    ],
+    "distanceKm": 2.5,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-6985467685",
+    "name": "Газпром АЗС №3",
+    "brand": "Газпром",
+    "address": "г. Каменск-Уральский, АЗС №3",
+    "city": "Каменск-Уральский",
+    "regionId": "RU-SVE",
+    "coordinates": [
+      56.3766944,
+      61.9202806
+    ],
+    "distanceKm": 2.7,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-4566072316",
+    "name": "Лукойл АЗС №66416",
+    "brand": "Лукойл",
+    "address": "г. Каменск-Уральский, АЗС №66416",
+    "city": "Каменск-Уральский",
+    "regionId": "RU-SVE",
+    "coordinates": [
+      56.3721127,
+      61.9152686
+    ],
+    "distanceKm": 3.3,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-1652202109",
+    "name": "Лукойл АЗС №66417",
+    "brand": "Лукойл",
+    "address": "г. Каменск-Уральский, АЗС №66417",
+    "city": "Каменск-Уральский",
+    "regionId": "RU-SVE",
+    "coordinates": [
+      56.3775053,
+      61.9680045
+    ],
+    "distanceKm": 3.3,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-1888651335",
+    "name": "Газпромнефть АЗС №4",
+    "brand": "Газпромнефть",
+    "address": "г. Каменск-Уральский, АЗС №4",
+    "city": "Каменск-Уральский",
+    "regionId": "RU-SVE",
+    "coordinates": [
+      56.4029827,
+      61.8756297
+    ],
+    "distanceKm": 3.6,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-90990338",
+    "name": "Газпромнефть АЗС №19",
+    "brand": "Газпромнефть",
+    "address": "г. Каменск-Уральский, АЗС №19",
+    "city": "Каменск-Уральский",
+    "regionId": "RU-SVE",
+    "coordinates": [
+      56.4331577,
+      61.9082494
+    ],
+    "distanceKm": 4,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-2895200818",
+    "name": "Газпромнефть АЗС №16",
+    "brand": "Газпромнефть",
+    "address": "г. Каменск-Уральский, АЗС №16",
+    "city": "Каменск-Уральский",
+    "regionId": "RU-SVE",
+    "coordinates": [
+      56.370414,
+      61.9812888
+    ],
+    "distanceKm": 4.4,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-8725968295",
+    "name": "Газпромнефть АЗС №5",
+    "brand": "Газпромнефть",
+    "address": "г. Каменск-Уральский, АЗС №5",
+    "city": "Каменск-Уральский",
+    "regionId": "RU-SVE",
+    "coordinates": [
+      56.4223889,
+      61.867466
+    ],
+    "distanceKm": 4.8,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-1407493544",
+    "name": "Лукойл АЗС №66422",
+    "brand": "Лукойл",
+    "address": "г. Каменск-Уральский, АЗС №66422",
+    "city": "Каменск-Уральский",
+    "regionId": "RU-SVE",
+    "coordinates": [
+      56.438251,
+      61.8970639
+    ],
+    "distanceKm": 4.8,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-2137574698",
+    "name": "Башнефть АЗС №66-028",
+    "brand": "Башнефть",
+    "address": "г. Каменск-Уральский, АЗС №66-028",
+    "city": "Каменск-Уральский",
+    "regionId": "RU-SVE",
+    "coordinates": [
+      56.4231905,
+      61.865492
+    ],
+    "distanceKm": 4.9,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-945870570",
+    "name": "Лукойл АЗС №66465",
+    "brand": "Лукойл",
+    "address": "г. Первоуральск, Береговая улица, 9/1",
+    "city": "Первоуральск",
+    "regionId": "RU-SVE",
+    "coordinates": [
+      56.9145954,
+      59.9472203
+    ],
+    "distanceKm": 0.3,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-4840241128",
+    "name": "Башнефть АЗС №66-037",
+    "brand": "Башнефть",
+    "address": "г. Первоуральск, АЗС №66-037",
+    "city": "Первоуральск",
+    "regionId": "RU-SVE",
+    "coordinates": [
+      56.9182988,
+      59.9580331
+    ],
+    "distanceKm": 0.5,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-878381152",
+    "name": "Лукойл АЗС №66408",
+    "brand": "Лукойл",
+    "address": "г. Первоуральск, АЗС №66408",
+    "city": "Первоуральск",
+    "regionId": "RU-SVE",
+    "coordinates": [
+      56.9061087,
+      59.9524008
+    ],
+    "distanceKm": 1.2,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-121649138",
+    "name": "Газпромнефть АЗС №17",
+    "brand": "Газпромнефть",
+    "address": "г. Первоуральск, АЗС №17",
+    "city": "Первоуральск",
+    "regionId": "RU-SVE",
+    "coordinates": [
+      56.9069858,
+      59.9667874
+    ],
+    "distanceKm": 1.5,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-974682892",
+    "name": "Лукойл АЗС №66426",
+    "brand": "Лукойл",
+    "address": "г. Первоуральск, АЗС №66426",
+    "city": "Первоуральск",
+    "regionId": "RU-SVE",
+    "coordinates": [
+      56.9112838,
+      59.9781462
+    ],
+    "distanceKm": 1.8,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-7067455485",
+    "name": "Газпромнефть АЗС №5",
+    "brand": "Газпромнефть",
+    "address": "г. Первоуральск, Московское шоссе, 11/2",
+    "city": "Первоуральск",
+    "regionId": "RU-SVE",
+    "coordinates": [
+      56.897277,
+      59.9719658
+    ],
+    "distanceKm": 2.5,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-3734281405",
+    "name": "Башнефть АЗС №66-036",
+    "brand": "Башнефть",
+    "address": "г. Первоуральск, АЗС №66-036",
+    "city": "Первоуральск",
+    "regionId": "RU-SVE",
+    "coordinates": [
+      56.8950329,
+      59.9697679
+    ],
+    "distanceKm": 2.7,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-1141936063",
+    "name": "Лукойл АЗС №66403",
+    "brand": "Лукойл",
+    "address": "г. Первоуральск, Динасовое шоссе, 3А",
+    "city": "Первоуральск",
+    "regionId": "RU-SVE",
+    "coordinates": [
+      56.9084487,
+      59.9084118
+    ],
+    "distanceKm": 2.7,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-1770203359",
+    "name": "Газпромнефть АЗС №8",
+    "brand": "Газпромнефть",
+    "address": "г. Первоуральск, улица Орджоникидзе, 101",
+    "city": "Первоуральск",
+    "regionId": "RU-SVE",
+    "coordinates": [
+      56.9328437,
+      59.9174224
+    ],
+    "distanceKm": 2.7,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-4245943127",
+    "name": "Газпромнефть АЗС №6",
+    "brand": "Газпромнефть",
+    "address": "г. Первоуральск, АЗС №6",
+    "city": "Первоуральск",
+    "regionId": "RU-SVE",
+    "coordinates": [
+      56.9083884,
+      59.9061206
+    ],
+    "distanceKm": 2.8,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-4245940375",
+    "name": "Газпромнефть АЗС №4",
+    "brand": "Газпромнефть",
+    "address": "г. Первоуральск, АЗС №4",
+    "city": "Первоуральск",
+    "regionId": "RU-SVE",
+    "coordinates": [
+      56.8927029,
+      59.9755137
+    ],
+    "distanceKm": 3.1,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-3734343395",
+    "name": "Газпромнефть АЗС №3",
+    "brand": "Газпромнефть",
+    "address": "г. Первоуральск, АЗС №3",
+    "city": "Первоуральск",
+    "regionId": "RU-SVE",
+    "coordinates": [
+      56.8918244,
+      59.975537
+    ],
+    "distanceKm": 3.2,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-915523777",
+    "name": "Газпромнефть АЗС №8",
+    "brand": "Газпромнефть",
+    "address": "г. Первоуральск, АЗС №8",
+    "city": "Первоуральск",
+    "regionId": "RU-SVE",
+    "coordinates": [
+      56.8927391,
+      59.9836417
+    ],
+    "distanceKm": 3.4,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-8725983504",
+    "name": "Газпромнефть АЗС №14",
+    "brand": "Газпромнефть",
+    "address": "г. Первоуральск, АЗС №14",
+    "city": "Первоуральск",
+    "regionId": "RU-SVE",
+    "coordinates": [
+      56.8911451,
+      59.9912279
+    ],
+    "distanceKm": 3.8,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-10848057076",
+    "name": "Башнефть АЗС №66-035",
+    "brand": "Башнефть",
+    "address": "г. Первоуральск, АЗС №66-035",
+    "city": "Первоуральск",
+    "regionId": "RU-SVE",
+    "coordinates": [
+      56.8908978,
+      59.9920398
+    ],
+    "distanceKm": 3.8,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-4840241624",
+    "name": "Башнефть АЗС №66-038",
+    "brand": "Башнефть",
+    "address": "г. Первоуральск, улица Крылова, 3",
+    "city": "Первоуральск",
+    "regionId": "RU-SVE",
+    "coordinates": [
+      56.896331,
+      59.8864474
+    ],
+    "distanceKm": 4.5,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-3661086847",
+    "name": "Газпромнефть АЗС №16",
+    "brand": "Газпромнефть",
+    "address": "г. Первоуральск, АЗС №16",
+    "city": "Первоуральск",
+    "regionId": "RU-SVE",
+    "coordinates": [
+      56.8908276,
+      60.0139479
+    ],
+    "distanceKm": 4.8,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-389787975",
+    "name": "Газпромнефть АЗС №7",
+    "brand": "Газпромнефть",
+    "address": "г. Серов, улица Загородка, 16А",
+    "city": "Серов",
+    "regionId": "RU-SVE",
+    "coordinates": [
+      59.5912509,
+      60.5772348
+    ],
+    "distanceKm": 1.1,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-1432577834",
+    "name": "Газпромнефть АЗС №110",
+    "brand": "Газпромнефть",
+    "address": "г. Серов, улица Победы",
+    "city": "Серов",
+    "regionId": "RU-SVE",
+    "coordinates": [
+      59.596073,
+      60.5628279
+    ],
+    "distanceKm": 1.4,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-663128798",
+    "name": "Газпромнефть АЗС №98",
+    "brand": "Газпромнефть",
+    "address": "г. Серов, улица Кирова, 57",
+    "city": "Серов",
+    "regionId": "RU-SVE",
+    "coordinates": [
+      59.6013084,
+      60.5429444
+    ],
+    "distanceKm": 2.4,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-1718852102",
+    "name": "Газпромнефть АЗС №3",
+    "brand": "Газпромнефть",
+    "address": "г. Серов, улица Льва Толстого, 35",
+    "city": "Серов",
+    "regionId": "RU-SVE",
+    "coordinates": [
+      59.6110477,
+      60.578325
+    ],
+    "distanceKm": 3.2,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-1718847364",
+    "name": "Газпромнефть АЗС №93",
+    "brand": "Газпромнефть",
+    "address": "г. Серов, АЗС №93",
+    "city": "Серов",
+    "regionId": "RU-SVE",
+    "coordinates": [
+      59.6107453,
+      60.5832677
+    ],
+    "distanceKm": 3.2,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-3698801685",
+    "name": "Газпромнефть АЗС №4",
+    "brand": "Газпромнефть",
+    "address": "г. Серов, АЗС №4",
+    "city": "Серов",
+    "regionId": "RU-SVE",
+    "coordinates": [
+      59.6129282,
+      60.5758534
+    ],
+    "distanceKm": 3.3,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-5505557766",
+    "name": "Газпромнефть АЗС №6",
+    "brand": "Газпромнефть",
+    "address": "г. Серов, улица Ленина, 217А",
+    "city": "Серов",
+    "regionId": "RU-SVE",
+    "coordinates": [
+      59.6077759,
+      60.61328
+    ],
+    "distanceKm": 3.8,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-2877228774",
+    "name": "Газпромнефть АЗС №4",
+    "brand": "Газпромнефть",
+    "address": "г. Новоуральск, АЗС №4",
+    "city": "Новоуральск",
+    "regionId": "RU-SVE",
+    "coordinates": [
+      57.2548672,
+      60.0885933
+    ],
+    "distanceKm": 0.6,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-1445539206",
+    "name": "Газпромнефть АЗС №75",
+    "brand": "Газпромнефть",
+    "address": "г. Новоуральск, Центральный проезд, 3",
+    "city": "Новоуральск",
+    "regionId": "RU-SVE",
+    "coordinates": [
+      57.2621174,
+      60.0950784
+    ],
+    "distanceKm": 1.5,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-619730781",
+    "name": "Газпромнефть АЗС №2",
+    "brand": "Газпромнефть",
+    "address": "г. Новоуральск, улица Сергея Дудина",
+    "city": "Новоуральск",
+    "regionId": "RU-SVE",
+    "coordinates": [
+      57.2483181,
+      60.0565618
+    ],
+    "distanceKm": 1.6,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-12984245671",
+    "name": "Газпромнефть АЗС №77",
+    "brand": "Газпромнефть",
+    "address": "г. Новоуральск, АЗС №77",
+    "city": "Новоуральск",
+    "regionId": "RU-SVE",
+    "coordinates": [
+      57.2658549,
+      60.085246
+    ],
+    "distanceKm": 1.8,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-872024165",
+    "name": "Газпромнефть АЗС №3",
+    "brand": "Газпромнефть",
+    "address": "г. Новоуральск, АЗС №3",
+    "city": "Новоуральск",
+    "regionId": "RU-SVE",
+    "coordinates": [
+      57.2276952,
+      60.0836063
+    ],
+    "distanceKm": 2.5,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-626381332",
+    "name": "Газпромнефть АЗС №7",
+    "brand": "Газпромнефть",
+    "address": "г. Новоуральск, улица Щекалева, 11",
+    "city": "Новоуральск",
+    "regionId": "RU-SVE",
+    "coordinates": [
+      57.2648902,
+      60.120166
+    ],
+    "distanceKm": 2.8,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-872024160",
+    "name": "Газпромнефть АЗС №116",
+    "brand": "Газпромнефть",
+    "address": "г. Новоуральск, улица Фурманова, 34/1",
+    "city": "Новоуральск",
+    "regionId": "RU-SVE",
+    "coordinates": [
+      57.2243955,
+      60.0795359
+    ],
+    "distanceKm": 2.9,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-963072713",
+    "name": "Газпромнефть АЗС №8",
+    "brand": "Газпромнефть",
+    "address": "г. Новоуральск, улица Щекалева, 1А",
+    "city": "Новоуральск",
+    "regionId": "RU-SVE",
+    "coordinates": [
+      57.2669321,
+      60.124473
+    ],
+    "distanceKm": 3.1,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-803238459",
+    "name": "Газпромнефть АЗС №8",
+    "brand": "Газпромнефть",
+    "address": "г. Верхняя Пышма, АЗС №8",
+    "city": "Верхняя Пышма",
+    "regionId": "RU-SVE",
+    "coordinates": [
+      56.964877,
+      60.57059
+    ],
+    "distanceKm": 0.8,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-1371209359",
+    "name": "Газпромнефть АЗС №6",
+    "brand": "Газпромнефть",
+    "address": "г. Верхняя Пышма, АЗС №6",
+    "city": "Верхняя Пышма",
+    "regionId": "RU-SVE",
+    "coordinates": [
+      56.958151,
+      60.6108835
+    ],
+    "distanceKm": 1.9,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-1376850872",
+    "name": "Газпромнефть АЗС №30",
+    "brand": "Газпромнефть",
+    "address": "г. Верхняя Пышма, АЗС №30",
+    "city": "Верхняя Пышма",
+    "regionId": "RU-SVE",
+    "coordinates": [
+      56.9566056,
+      60.6114533
+    ],
+    "distanceKm": 2,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-1353513081",
+    "name": "Лукойл АЗС №66432",
+    "brand": "Лукойл",
+    "address": "г. Верхняя Пышма, улица Петрова, 67",
+    "city": "Верхняя Пышма",
+    "regionId": "RU-SVE",
+    "coordinates": [
+      56.9477759,
+      60.606618
+    ],
+    "distanceKm": 2.5,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-1353513097",
+    "name": "Лукойл АЗС №66495",
+    "brand": "Лукойл",
+    "address": "г. Верхняя Пышма, АЗС №66495",
+    "city": "Верхняя Пышма",
+    "regionId": "RU-SVE",
+    "coordinates": [
+      56.9441215,
+      60.6082041
+    ],
+    "distanceKm": 2.9,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-671847443",
+    "name": "Газпромнефть АЗС №3",
+    "brand": "Газпромнефть",
+    "address": "г. Верхняя Пышма, АЗС №3",
+    "city": "Верхняя Пышма",
+    "regionId": "RU-SVE",
+    "coordinates": [
+      56.9827415,
+      60.5443861
+    ],
+    "distanceKm": 3,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-458711443",
+    "name": "Газпромнефть АЗС №2",
+    "brand": "Газпромнефть",
+    "address": "г. Верхняя Пышма, АЗС №2",
+    "city": "Верхняя Пышма",
+    "regionId": "RU-SVE",
+    "coordinates": [
+      56.9641111,
+      60.5177136
+    ],
+    "distanceKm": 4,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-8620800070",
+    "name": "Газпромнефть АЗС №4",
+    "brand": "Газпромнефть",
+    "address": "г. Верхняя Пышма, АЗС №4",
+    "city": "Верхняя Пышма",
+    "regionId": "RU-SVE",
+    "coordinates": [
+      56.9401783,
+      60.6279582
+    ],
+    "distanceKm": 4,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-1437179080",
+    "name": "Лукойл АЗС №66436",
+    "brand": "Лукойл",
+    "address": "г. Ревда, АЗС №66436",
+    "city": "Ревда",
+    "regionId": "RU-SVE",
+    "coordinates": [
+      56.7919712,
+      59.9136895
+    ],
+    "distanceKm": 0.9,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-1437177115",
+    "name": "Газпромнефть АЗС №19",
+    "brand": "Газпромнефть",
+    "address": "г. Ревда, АЗС №19",
+    "city": "Ревда",
+    "regionId": "RU-SVE",
+    "coordinates": [
+      56.791291,
+      59.9115999
+    ],
+    "distanceKm": 1,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-4245951851",
+    "name": "Газпромнефть АЗС №4",
+    "brand": "Газпромнефть",
+    "address": "г. Ревда, АЗС №4",
+    "city": "Ревда",
+    "regionId": "RU-SVE",
+    "coordinates": [
+      56.8086145,
+      59.9139389
+    ],
+    "distanceKm": 1,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-3699688602",
+    "name": "Газпромнефть АЗС №3",
+    "brand": "Газпромнефть",
+    "address": "г. Ревда, улица Энгельса, 53Б",
+    "city": "Ревда",
+    "regionId": "RU-SVE",
+    "coordinates": [
+      56.8092389,
+      59.9096631
+    ],
+    "distanceKm": 1.1,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-12418368707",
+    "name": "Газпромнефть АЗС №6",
+    "brand": "Газпромнефть",
+    "address": "г. Ревда, АЗС №6",
+    "city": "Ревда",
+    "regionId": "RU-SVE",
+    "coordinates": [
+      56.8055686,
+      59.9389523
+    ],
+    "distanceKm": 1.5,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-1148515961",
+    "name": "Газпромнефть АЗС №10",
+    "brand": "Газпромнефть",
+    "address": "г. Ревда, АЗС №10",
+    "city": "Ревда",
+    "regionId": "RU-SVE",
+    "coordinates": [
+      56.8116195,
+      59.9352788
+    ],
+    "distanceKm": 1.7,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-12789118803",
+    "name": "Газпромнефть АЗС №5",
+    "brand": "Газпромнефть",
+    "address": "г. Ревда, АЗС №5",
+    "city": "Ревда",
+    "regionId": "RU-SVE",
+    "coordinates": [
+      56.825451,
+      59.8776104
+    ],
+    "distanceKm": 3.7,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-8979013995",
+    "name": "Газпромнефть АЗС №9",
+    "brand": "Газпромнефть",
+    "address": "г. Ревда, АЗС №9",
+    "city": "Ревда",
+    "regionId": "RU-SVE",
+    "coordinates": [
+      56.826822,
+      59.9559076
+    ],
+    "distanceKm": 3.8,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-8979013994",
+    "name": "Газпромнефть АЗС №8",
+    "brand": "Газпромнефть",
+    "address": "г. Ревда, АЗС №8",
+    "city": "Ревда",
+    "regionId": "RU-SVE",
+    "coordinates": [
+      56.8278745,
+      59.9567401
+    ],
+    "distanceKm": 3.9,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-1096063969",
+    "name": "Газпромнефть АЗС №69",
+    "brand": "Газпромнефть",
+    "address": "г. Берёзовский, АЗС №69",
+    "city": "Берёзовский",
+    "regionId": "RU-SVE",
+    "coordinates": [
+      56.9045129,
+      60.8136513
+    ],
+    "distanceKm": 1,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-1099361161",
+    "name": "Газпромнефть АЗС №6",
+    "brand": "Газпромнефть",
+    "address": "г. Берёзовский, АЗС №6",
+    "city": "Берёзовский",
+    "regionId": "RU-SVE",
+    "coordinates": [
+      56.8935073,
+      60.8156846
+    ],
+    "distanceKm": 1.2,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-911708915",
+    "name": "Лукойл АЗС №66479",
+    "brand": "Лукойл",
+    "address": "г. Берёзовский, АЗС №66479",
+    "city": "Берёзовский",
+    "regionId": "RU-SVE",
+    "coordinates": [
+      56.9044677,
+      60.7770076
+    ],
+    "distanceKm": 1.5,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-1304494090",
+    "name": "Газпромнефть АЗС №70",
+    "brand": "Газпромнефть",
+    "address": "г. Берёзовский, АЗС №70",
+    "city": "Берёзовский",
+    "regionId": "RU-SVE",
+    "coordinates": [
+      56.9074036,
+      60.7801371
+    ],
+    "distanceKm": 1.5,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-1110951971",
+    "name": "Газпромнефть АЗС №12",
+    "brand": "Газпромнефть",
+    "address": "г. Берёзовский, АЗС №12",
+    "city": "Берёзовский",
+    "regionId": "RU-SVE",
+    "coordinates": [
+      56.9044858,
+      60.7769706
+    ],
+    "distanceKm": 1.5,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-2192639539",
+    "name": "Газпромнефть АЗС №11",
+    "brand": "Газпромнефть",
+    "address": "г. Берёзовский, АЗС №11",
+    "city": "Берёзовский",
+    "regionId": "RU-SVE",
+    "coordinates": [
+      56.9143336,
+      60.8065491
+    ],
+    "distanceKm": 1.6,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-14006812897",
+    "name": "Газпромнефть АЗС №3",
+    "brand": "Газпромнефть",
+    "address": "г. Берёзовский, АЗС №3",
+    "city": "Берёзовский",
+    "regionId": "RU-SVE",
+    "coordinates": [
+      56.8915067,
+      60.7774123
+    ],
+    "distanceKm": 1.7,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-884220652",
+    "name": "Лукойл АЗС №66493",
+    "brand": "Лукойл",
+    "address": "г. Берёзовский, АЗС №66493",
+    "city": "Берёзовский",
+    "regionId": "RU-SVE",
+    "coordinates": [
+      56.8917572,
+      60.7721637
+    ],
+    "distanceKm": 1.9,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-1191400090",
+    "name": "Газпромнефть АЗС №22",
+    "brand": "Газпромнефть",
+    "address": "г. Берёзовский, АЗС №22",
+    "city": "Берёзовский",
+    "regionId": "RU-SVE",
+    "coordinates": [
+      56.8984035,
+      60.7669836
+    ],
+    "distanceKm": 2,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-1304494084",
+    "name": "Газпромнефть АЗС №5",
+    "brand": "Газпромнефть",
+    "address": "г. Берёзовский, АЗС №5",
+    "city": "Берёзовский",
+    "regionId": "RU-SVE",
+    "coordinates": [
+      56.8981325,
+      60.7657158
+    ],
+    "distanceKm": 2.1,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-1743514872",
+    "name": "Башнефть АЗС №66-031",
+    "brand": "Башнефть",
+    "address": "г. Берёзовский, АЗС №66-031",
+    "city": "Берёзовский",
+    "regionId": "RU-SVE",
+    "coordinates": [
+      56.9132373,
+      60.7562575
+    ],
+    "distanceKm": 3,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-12206473941",
+    "name": "Газпромнефть АЗС №199",
+    "brand": "Газпромнефть",
+    "address": "г. Берёзовский, АЗС №199",
+    "city": "Берёзовский",
+    "regionId": "RU-SVE",
+    "coordinates": [
+      56.8695824,
+      60.7974091
+    ],
+    "distanceKm": 3.4,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-809990190",
+    "name": "Лукойл АЗС №66414",
+    "brand": "Лукойл",
+    "address": "г. Асбест, АЗС №66414",
+    "city": "Асбест",
+    "regionId": "RU-SVE",
+    "coordinates": [
+      57.0080311,
+      61.4367585
+    ],
+    "distanceKm": 1.2,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-809991340",
+    "name": "Лукойл АЗС №66421",
+    "brand": "Лукойл",
+    "address": "г. Асбест, АЗС №66421",
+    "city": "Асбест",
+    "regionId": "RU-SVE",
+    "coordinates": [
+      57.0010531,
+      61.4444666
+    ],
+    "distanceKm": 1.3,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-152840213",
+    "name": "Газпромнефть АЗС №9",
+    "brand": "Газпромнефть",
+    "address": "г. Асбест, АЗС №9",
+    "city": "Асбест",
+    "regionId": "RU-SVE",
+    "coordinates": [
+      57.0066657,
+      61.4788617
+    ],
+    "distanceKm": 1.4,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-11397754008",
+    "name": "Газпромнефть АЗС №8",
+    "brand": "Газпромнефть",
+    "address": "г. Асбест, АЗС №8",
+    "city": "Асбест",
+    "regionId": "RU-SVE",
+    "coordinates": [
+      57.0036234,
+      61.4795995
+    ],
+    "distanceKm": 1.6,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-571670148",
+    "name": "Газпромнефть АЗС №147",
+    "brand": "Газпромнефть",
+    "address": "г. Асбест, АЗС №147",
+    "city": "Асбест",
+    "regionId": "RU-SVE",
+    "coordinates": [
+      56.9995687,
+      61.4346322
+    ],
+    "distanceKm": 1.8,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-1013789114",
+    "name": "Газпромнефть АЗС №48",
+    "brand": "Газпромнефть",
+    "address": "г. Асбест, АЗС №48",
+    "city": "Асбест",
+    "regionId": "RU-SVE",
+    "coordinates": [
+      56.9945591,
+      61.4659454
+    ],
+    "distanceKm": 1.8,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-4056086292",
+    "name": "Газпромнефть АЗС №6",
+    "brand": "Газпромнефть",
+    "address": "г. Асбест, АЗС №6",
+    "city": "Асбест",
+    "regionId": "RU-SVE",
+    "coordinates": [
+      56.9873778,
+      61.4539713
+    ],
+    "distanceKm": 2.6,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-829980128",
+    "name": "Газпромнефть АЗС №5",
+    "brand": "Газпромнефть",
+    "address": "г. Асбест, АЗС №5",
+    "city": "Асбест",
+    "regionId": "RU-SVE",
+    "coordinates": [
+      56.9783313,
+      61.4674195
+    ],
+    "distanceKm": 3.6,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-583349749",
+    "name": "Лукойл АЗС №66409",
+    "brand": "Лукойл",
+    "address": "г. Асбест, АЗС №66409",
+    "city": "Асбест",
+    "regionId": "RU-SVE",
+    "coordinates": [
+      56.9744981,
+      61.466463
+    ],
+    "distanceKm": 4,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-639580469",
+    "name": "Газпромнефть АЗС №105",
+    "brand": "Газпромнефть",
+    "address": "г. Краснотурьинск, Волчанская улица, 70",
+    "city": "Краснотурьинск",
+    "regionId": "RU-SVE",
+    "coordinates": [
+      59.7713124,
+      60.1989042
+    ],
+    "distanceKm": 0.5,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-609148160",
+    "name": "Газпромнефть АЗС №4",
+    "brand": "Газпромнефть",
+    "address": "г. Краснотурьинск, АЗС №4",
+    "city": "Краснотурьинск",
+    "regionId": "RU-SVE",
+    "coordinates": [
+      59.7708394,
+      60.1831259
+    ],
+    "distanceKm": 1.1,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-5794090268",
+    "name": "Газпромнефть АЗС №3",
+    "brand": "Газпромнефть",
+    "address": "г. Краснотурьинск, улица Фрунзе, 74",
+    "city": "Краснотурьинск",
+    "regionId": "RU-SVE",
+    "coordinates": [
+      59.7788235,
+      60.199797
+    ],
+    "distanceKm": 1.4,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-3376967707",
+    "name": "Газпромнефть АЗС №96",
+    "brand": "Газпромнефть",
+    "address": "г. Краснотурьинск, АЗС №96",
+    "city": "Краснотурьинск",
+    "regionId": "RU-SVE",
+    "coordinates": [
+      59.7851019,
+      60.2000901
+    ],
+    "distanceKm": 2,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-509642422",
+    "name": "Газпромнефть АЗС №5",
+    "brand": "Газпромнефть",
+    "address": "г. Краснотурьинск, АЗС №5",
+    "city": "Краснотурьинск",
+    "regionId": "RU-SVE",
+    "coordinates": [
+      59.7822419,
+      60.1836431
+    ],
+    "distanceKm": 2,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-1583874437",
+    "name": "Газпромнефть АЗС №100",
+    "brand": "Газпромнефть",
+    "address": "г. Краснотурьинск, АЗС №100",
+    "city": "Краснотурьинск",
+    "regionId": "RU-SVE",
+    "coordinates": [
+      59.7578253,
+      60.1558161
+    ],
+    "distanceKm": 2.7,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-453114327",
+    "name": "Газпромнефть АЗС №7",
+    "brand": "Газпромнефть",
+    "address": "г. Краснотурьинск, АЗС №7",
+    "city": "Краснотурьинск",
+    "regionId": "RU-SVE",
+    "coordinates": [
+      59.7515947,
+      60.2549278
+    ],
+    "distanceKm": 3.5,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-986887266",
+    "name": "Газпромнефть АЗС №1",
+    "brand": "Газпромнефть",
+    "address": "г. Полевской, АЗС №1",
+    "city": "Полевской",
+    "regionId": "RU-SVE",
+    "coordinates": [
+      56.4510605,
+      60.1817158
+    ],
+    "distanceKm": 0.2,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-991830417",
+    "name": "Газпромнефть АЗС №21",
+    "brand": "Газпромнефть",
+    "address": "г. Полевской, АЗС №21",
+    "city": "Полевской",
+    "regionId": "RU-SVE",
+    "coordinates": [
+      56.4609494,
+      60.2159356
+    ],
+    "distanceKm": 2.3,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-986887316",
+    "name": "Башнефть АЗС №66-007",
+    "brand": "Башнефть",
+    "address": "г. Полевской, АЗС №66-007",
+    "city": "Полевской",
+    "regionId": "RU-SVE",
+    "coordinates": [
+      56.4617668,
+      60.2177571
+    ],
+    "distanceKm": 2.5,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-1279133265",
+    "name": "Газпром АЗС №4",
+    "brand": "Газпром",
+    "address": "г. Полевской, улица Магистраль, 8",
+    "city": "Полевской",
+    "regionId": "RU-SVE",
+    "coordinates": [
+      56.4664044,
+      60.226466
+    ],
+    "distanceKm": 3.2,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-10164832702",
+    "name": "Лукойл АЗС №66727",
+    "brand": "Лукойл",
+    "address": "г. Лесной, АЗС №66727",
+    "city": "Лесной",
+    "regionId": "RU-SVE",
+    "coordinates": [
+      58.638207,
+      59.8045325
+    ],
+    "distanceKm": 1.3,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-12984245686",
+    "name": "Газпромнефть АЗС №58",
+    "brand": "Газпромнефть",
+    "address": "г. Лесной, АЗС №58",
+    "city": "Лесной",
+    "regionId": "RU-SVE",
+    "coordinates": [
+      58.6286353,
+      59.7520746
+    ],
+    "distanceKm": 1.9,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-338161197",
+    "name": "Газпромнефть АЗС №4",
+    "brand": "Газпромнефть",
+    "address": "г. Лесной, АЗС №4",
+    "city": "Лесной",
+    "regionId": "RU-SVE",
+    "coordinates": [
+      58.6309196,
+      59.7505789
+    ],
+    "distanceKm": 1.9,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-342231469",
+    "name": "Газпромнефть АЗС №5",
+    "brand": "Газпромнефть",
+    "address": "г. Лесной, АЗС №5",
+    "city": "Лесной",
+    "regionId": "RU-SVE",
+    "coordinates": [
+      58.6480122,
+      59.8143312
+    ],
+    "distanceKm": 2.4,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-3162659579",
+    "name": "Газпромнефть АЗС №2",
+    "brand": "Газпромнефть",
+    "address": "г. Лесной, АЗС №2",
+    "city": "Лесной",
+    "regionId": "RU-SVE",
+    "coordinates": [
+      58.6312992,
+      59.8302612
+    ],
+    "distanceKm": 2.7,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-691060004",
+    "name": "Газпромнефть АЗС №6",
+    "brand": "Газпромнефть",
+    "address": "г. Лесной, АЗС №6",
+    "city": "Лесной",
+    "regionId": "RU-SVE",
+    "coordinates": [
+      58.6469462,
+      59.8230248
+    ],
+    "distanceKm": 2.8,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-1230861514",
+    "name": "Газпромнефть АЗС №3",
+    "brand": "Газпромнефть",
+    "address": "г. Верхняя Салда, АЗС №3",
+    "city": "Верхняя Салда",
+    "regionId": "RU-SVE",
+    "coordinates": [
+      58.0529995,
+      60.5420028
+    ],
+    "distanceKm": 0.6,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-1249550614",
+    "name": "Лукойл АЗС №66494",
+    "brand": "Лукойл",
+    "address": "г. Верхняя Салда, АЗС №66494",
+    "city": "Верхняя Салда",
+    "regionId": "RU-SVE",
+    "coordinates": [
+      58.0571236,
+      60.5736892
+    ],
+    "distanceKm": 1.6,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-1836717450",
+    "name": "Газпромнефть АЗС №84",
+    "brand": "Газпромнефть",
+    "address": "г. Верхняя Салда, АЗС №84",
+    "city": "Верхняя Салда",
+    "regionId": "RU-SVE",
+    "coordinates": [
+      58.0445289,
+      60.5207406
+    ],
+    "distanceKm": 1.8,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-1284515860",
+    "name": "Газпромнефть АЗС №1",
+    "brand": "Газпромнефть",
+    "address": "г. Верхняя Салда, АЗС №1",
+    "city": "Верхняя Салда",
+    "regionId": "RU-SVE",
+    "coordinates": [
+      58.0332573,
+      60.5222874
+    ],
+    "distanceKm": 2.5,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-1281055764",
+    "name": "Газпромнефть АЗС №6",
+    "brand": "Газпромнефть",
+    "address": "г. Верхняя Салда, Парковая улица, 24",
+    "city": "Верхняя Салда",
+    "regionId": "RU-SVE",
+    "coordinates": [
+      58.0611726,
+      60.5874808
+    ],
+    "distanceKm": 2.5,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-1236256357",
+    "name": "Газпромнефть АЗС №4",
+    "brand": "Газпромнефть",
+    "address": "г. Верхняя Салда, АЗС №4",
+    "city": "Верхняя Салда",
+    "regionId": "RU-SVE",
+    "coordinates": [
+      58.0462657,
+      60.5933494
+    ],
+    "distanceKm": 2.6,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-1284928358",
+    "name": "Газпромнефть АЗС №57",
+    "brand": "Газпромнефть",
+    "address": "г. Качканар, АЗС №57",
+    "city": "Качканар",
+    "regionId": "RU-SVE",
+    "coordinates": [
+      58.7013135,
+      59.5074428
+    ],
+    "distanceKm": 1.4,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-2669565079",
+    "name": "Газпромнефть АЗС №1",
+    "brand": "Газпромнефть",
+    "address": "г. Качканар, АЗС №1",
+    "city": "Качканар",
+    "regionId": "RU-SVE",
+    "coordinates": [
+      58.6867305,
+      59.4888509
+    ],
+    "distanceKm": 1.5,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-2302262648",
+    "name": "Газпромнефть АЗС №2",
+    "brand": "Газпромнефть",
+    "address": "г. Качканар, АЗС №2",
+    "city": "Качканар",
+    "regionId": "RU-SVE",
+    "coordinates": [
+      58.7216524,
+      59.4916206
+    ],
+    "distanceKm": 2.5,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-1496659826",
+    "name": "Газпромнефть АЗС №133",
+    "brand": "Газпромнефть",
+    "address": "г. Красноуфимск, АЗС №133",
+    "city": "Красноуфимск",
+    "regionId": "RU-SVE",
+    "coordinates": [
+      56.6099179,
+      57.7607927
+    ],
+    "distanceKm": 0.8,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-1293176218",
+    "name": "Газпромнефть АЗС №61",
+    "brand": "Газпромнефть",
+    "address": "г. Красноуфимск, АЗС №61",
+    "city": "Красноуфимск",
+    "regionId": "RU-SVE",
+    "coordinates": [
+      56.6258624,
+      57.754752
+    ],
+    "distanceKm": 1.3,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-2671024439",
+    "name": "Газпромнефть АЗС №3",
+    "brand": "Газпромнефть",
+    "address": "г. Красноуфимск, АЗС №3",
+    "city": "Красноуфимск",
+    "regionId": "RU-SVE",
+    "coordinates": [
+      56.6254574,
+      57.7522698
+    ],
+    "distanceKm": 1.3,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-1293173305",
+    "name": "Лукойл АЗС №66457",
+    "brand": "Лукойл",
+    "address": "г. Красноуфимск, АЗС №66457",
+    "city": "Красноуфимск",
+    "regionId": "RU-SVE",
+    "coordinates": [
+      56.6358513,
+      57.7633121
+    ],
+    "distanceKm": 2.1,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-3699665606",
+    "name": "Газпромнефть АЗС №6",
+    "brand": "Газпромнефть",
+    "address": "г. Красноуфимск, Песчаная улица, 10",
+    "city": "Красноуфимск",
+    "regionId": "RU-SVE",
+    "coordinates": [
+      56.637905,
+      57.791853
+    ],
+    "distanceKm": 2.8,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-8038493427",
+    "name": "Газпромнефть АЗС №121",
+    "brand": "Газпромнефть",
+    "address": "г. Красноуфимск, АЗС №121",
+    "city": "Красноуфимск",
+    "regionId": "RU-SVE",
+    "coordinates": [
+      56.6412168,
+      57.7744736
+    ],
+    "distanceKm": 2.8,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-4013823928",
+    "name": "Газпромнефть АЗС №71",
+    "brand": "Газпромнефть",
+    "address": "г. Красноуфимск, АЗС №71",
+    "city": "Красноуфимск",
+    "regionId": "RU-SVE",
+    "coordinates": [
+      56.6019081,
+      57.8089123
+    ],
+    "distanceKm": 3.1,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-3622672135",
+    "name": "Газпромнефть АЗС №3",
+    "brand": "Газпромнефть",
+    "address": "г. Ирбит, АЗС №3",
+    "city": "Ирбит",
+    "regionId": "RU-SVE",
+    "coordinates": [
+      57.6652877,
+      63.0623973
+    ],
+    "distanceKm": 0.3,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-3622672137",
+    "name": "Газпромнефть АЗС №4",
+    "brand": "Газпромнефть",
+    "address": "г. Ирбит, Пролетарская улица, 76",
+    "city": "Ирбит",
+    "regionId": "RU-SVE",
+    "coordinates": [
+      57.6636447,
+      63.0675578
+    ],
+    "distanceKm": 0.3,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-3698630766",
+    "name": "Газпромнефть АЗС №2",
+    "brand": "Газпромнефть",
+    "address": "г. Ирбит, Рабочая улица, 15",
+    "city": "Ирбит",
+    "regionId": "RU-SVE",
+    "coordinates": [
+      57.6619705,
+      63.0585454
+    ],
+    "distanceKm": 0.7,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-3682768267",
+    "name": "Газпромнефть АЗС №8",
+    "brand": "Газпромнефть",
+    "address": "г. Ирбит, Заводская улица, 13Б",
+    "city": "Ирбит",
+    "regionId": "RU-SVE",
+    "coordinates": [
+      57.6687274,
+      63.0787048
+    ],
+    "distanceKm": 0.8,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-1445367940",
+    "name": "Газпромнефть АЗС №60",
+    "brand": "Газпромнефть",
+    "address": "г. Ирбит, АЗС №60",
+    "city": "Ирбит",
+    "regionId": "RU-SVE",
+    "coordinates": [
+      57.6604512,
+      63.0919311
+    ],
+    "distanceKm": 1.7,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-1445367939",
+    "name": "Газпромнефть АЗС №5",
+    "brand": "Газпромнефть",
+    "address": "г. Ирбит, АЗС №5",
+    "city": "Ирбит",
+    "regionId": "RU-SVE",
+    "coordinates": [
+      57.6591916,
+      63.096144
+    ],
+    "distanceKm": 1.9,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-1445367938",
+    "name": "Газпромнефть АЗС №59",
+    "brand": "Газпромнефть",
+    "address": "г. Ирбит, АЗС №59",
+    "city": "Ирбит",
+    "regionId": "RU-SVE",
+    "coordinates": [
+      57.6565515,
+      63.1028611
+    ],
+    "distanceKm": 2.4,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-1150986613",
+    "name": "Газпромнефть АЗС №1",
+    "brand": "Газпромнефть",
+    "address": "г. Ирбит, АЗС №1",
+    "city": "Ирбит",
+    "regionId": "RU-SVE",
+    "coordinates": [
+      57.6790548,
+      63.0219731
+    ],
+    "distanceKm": 3,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-804888011",
+    "name": "Лукойл АЗС №66474",
+    "brand": "Лукойл",
+    "address": "г. Реж, АЗС №66474",
+    "city": "Реж",
+    "regionId": "RU-SVE",
+    "coordinates": [
+      57.376397,
+      61.3960156
+    ],
+    "distanceKm": 1.1,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-12984245746",
+    "name": "Газпромнефть АЗС №43",
+    "brand": "Газпромнефть",
+    "address": "г. Реж, АЗС №43",
+    "city": "Реж",
+    "regionId": "RU-SVE",
+    "coordinates": [
+      57.3642443,
+      61.426224
+    ],
+    "distanceKm": 1.6,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-3699693717",
+    "name": "Газпромнефть АЗС №5",
+    "brand": "Газпромнефть",
+    "address": "г. Реж, улица Автомобилистов, 10",
+    "city": "Реж",
+    "regionId": "RU-SVE",
+    "coordinates": [
+      57.372271,
+      61.4263971
+    ],
+    "distanceKm": 1.7,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-720694605",
+    "name": "Газпромнефть АЗС №46",
+    "brand": "Газпромнефть",
+    "address": "г. Реж, АЗС №46",
+    "city": "Реж",
+    "regionId": "RU-SVE",
+    "coordinates": [
+      57.3505887,
+      61.4002426
+    ],
+    "distanceKm": 1.8,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-720694604",
+    "name": "Башнефть АЗС №66-008",
+    "brand": "Башнефть",
+    "address": "г. Реж, АЗС №66-008",
+    "city": "Реж",
+    "regionId": "RU-SVE",
+    "coordinates": [
+      57.347461,
+      61.3925217
+    ],
+    "distanceKm": 2.2,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-720694608",
+    "name": "Газпромнефть АЗС №7",
+    "brand": "Газпромнефть",
+    "address": "г. Реж, АЗС №7",
+    "city": "Реж",
+    "regionId": "RU-SVE",
+    "coordinates": [
+      57.3871274,
+      61.3999679
+    ],
+    "distanceKm": 2.3,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-827136278",
+    "name": "Газпромнефть АЗС №3",
+    "brand": "Газпромнефть",
+    "address": "г. Реж, АЗС №3",
+    "city": "Реж",
+    "regionId": "RU-SVE",
+    "coordinates": [
+      57.3555165,
+      61.4382665
+    ],
+    "distanceKm": 2.6,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-2123557277",
+    "name": "Газпромнефть АЗС №2",
+    "brand": "Газпромнефть",
+    "address": "г. Алапаевск, АЗС №2",
+    "city": "Алапаевск",
+    "regionId": "RU-SVE",
+    "coordinates": [
+      57.8413391,
+      61.704309
+    ],
+    "distanceKm": 1,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-1146826521",
+    "name": "Газпромнефть АЗС №3",
+    "brand": "Газпромнефть",
+    "address": "г. Алапаевск, АЗС №3",
+    "city": "Алапаевск",
+    "regionId": "RU-SVE",
+    "coordinates": [
+      57.8499341,
+      61.6711651
+    ],
+    "distanceKm": 1.7,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-1150609532",
+    "name": "Газпромнефть АЗС №38",
+    "brand": "Газпромнефть",
+    "address": "г. Алапаевск, АЗС №38",
+    "city": "Алапаевск",
+    "regionId": "RU-SVE",
+    "coordinates": [
+      57.8307422,
+      61.690543
+    ],
+    "distanceKm": 2.2,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-5757102945",
+    "name": "Газпромнефть АЗС №4",
+    "brand": "Газпромнефть",
+    "address": "г. Алапаевск, АЗС №4",
+    "city": "Алапаевск",
+    "regionId": "RU-SVE",
+    "coordinates": [
+      57.8719505,
+      61.6972312
+    ],
+    "distanceKm": 2.4,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-134806524",
+    "name": "Газпромнефть АЗС №5",
+    "brand": "Газпромнефть",
+    "address": "г. Алапаевск, АЗС №5",
+    "city": "Алапаевск",
+    "regionId": "RU-SVE",
+    "coordinates": [
+      57.8365226,
+      61.7323324
+    ],
+    "distanceKm": 2.4,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-135269461",
+    "name": "Газпромнефть АЗС №6",
+    "brand": "Газпромнефть",
+    "address": "г. Алапаевск, АЗС №6",
+    "city": "Алапаевск",
+    "regionId": "RU-SVE",
+    "coordinates": [
+      57.8712683,
+      61.7064604
+    ],
+    "distanceKm": 2.4,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-135274395",
+    "name": "Газпромнефть АЗС №39",
+    "brand": "Газпромнефть",
+    "address": "г. Алапаевск, Дорожная улица, 4",
+    "city": "Алапаевск",
+    "regionId": "RU-SVE",
+    "coordinates": [
+      57.8695657,
+      61.7219819
+    ],
+    "distanceKm": 2.5,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-5794138289",
+    "name": "Газпромнефть АЗС №3",
+    "brand": "Газпромнефть",
+    "address": "г. Тавда, улица Лесопильщиков, 1А",
+    "city": "Тавда",
+    "regionId": "RU-SVE",
+    "coordinates": [
+      58.0518291,
+      65.2739888
+    ],
+    "distanceKm": 0.5,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-3698665854",
+    "name": "Газпромнефть АЗС №2",
+    "brand": "Газпромнефть",
+    "address": "г. Тавда, АЗС №2",
+    "city": "Тавда",
+    "regionId": "RU-SVE",
+    "coordinates": [
+      58.0526306,
+      65.27513
+    ],
+    "distanceKm": 0.6,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-7522418806",
+    "name": "Газпромнефть АЗС №1",
+    "brand": "Газпромнефть",
+    "address": "г. Тавда, АЗС №1",
+    "city": "Тавда",
+    "regionId": "RU-SVE",
+    "coordinates": [
+      58.0537691,
+      65.251353
+    ],
+    "distanceKm": 1,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-278141305",
+    "name": "Газпромнефть АЗС №5",
+    "brand": "Газпромнефть",
+    "address": "г. Тавда, АЗС №5",
+    "city": "Тавда",
+    "regionId": "RU-SVE",
+    "coordinates": [
+      58.0477836,
+      65.229181
+    ],
+    "distanceKm": 2.2,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-820494306",
+    "name": "Газпромнефть АЗС №6",
+    "brand": "Газпромнефть",
+    "address": "г. Тавда, улица Кирова, 1Ж",
+    "city": "Тавда",
+    "regionId": "RU-SVE",
+    "coordinates": [
+      58.048643,
+      65.2256049
+    ],
+    "distanceKm": 2.4,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-1106323246",
+    "name": "Газпромнефть АЗС №4",
+    "brand": "Газпромнефть",
+    "address": "г. Тавда, АЗС №4",
+    "city": "Тавда",
+    "regionId": "RU-SVE",
+    "coordinates": [
+      58.0363292,
+      65.3047395
+    ],
+    "distanceKm": 2.7,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-529849640",
+    "name": "Лукойл АЗС №66401",
+    "brand": "Лукойл",
+    "address": "г. Сухой Лог, АЗС №66401",
+    "city": "Сухой Лог",
+    "regionId": "RU-SVE",
+    "coordinates": [
+      56.8949772,
+      62.0404821
+    ],
+    "distanceKm": 1.3,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-543384051",
+    "name": "Газпромнефть АЗС №6",
+    "brand": "Газпромнефть",
+    "address": "г. Сухой Лог, АЗС №6",
+    "city": "Сухой Лог",
+    "regionId": "RU-SVE",
+    "coordinates": [
+      56.9040279,
+      62.0086225
+    ],
+    "distanceKm": 1.6,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-5362095921",
+    "name": "Газпромнефть АЗС №1",
+    "brand": "Газпромнефть",
+    "address": "г. Сухой Лог, АЗС №1",
+    "city": "Сухой Лог",
+    "regionId": "RU-SVE",
+    "coordinates": [
+      56.892705,
+      62.0189189
+    ],
+    "distanceKm": 1.7,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-738200571",
+    "name": "Газпромнефть АЗС №4",
+    "brand": "Газпромнефть",
+    "address": "г. Сухой Лог, АЗС №4",
+    "city": "Сухой Лог",
+    "regionId": "RU-SVE",
+    "coordinates": [
+      56.8939062,
+      62.0561321
+    ],
+    "distanceKm": 1.9,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-505150009",
+    "name": "Газпромнефть АЗС №5",
+    "brand": "Газпромнефть",
+    "address": "г. Сухой Лог, АЗС №5",
+    "city": "Сухой Лог",
+    "regionId": "RU-SVE",
+    "coordinates": [
+      56.8988593,
+      62.0644593
+    ],
+    "distanceKm": 2,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-584981221",
+    "name": "Газпромнефть АЗС №2",
+    "brand": "Газпромнефть",
+    "address": "г. Сухой Лог, АЗС №2",
+    "city": "Сухой Лог",
+    "regionId": "RU-SVE",
+    "coordinates": [
+      56.8807296,
+      62.0432566
+    ],
+    "distanceKm": 2.8,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-3306918862",
+    "name": "Газпромнефть АЗС №7",
+    "brand": "Газпромнефть",
+    "address": "г. Сухой Лог, улица Красная Горка, 7Б",
+    "city": "Сухой Лог",
+    "regionId": "RU-SVE",
+    "coordinates": [
+      56.9282078,
+      62.0078049
+    ],
+    "distanceKm": 3,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-2993798460",
+    "name": "Газпромнефть АЗС №4",
+    "brand": "Газпромнефть",
+    "address": "г. Богданович, АЗС №4",
+    "city": "Богданович",
+    "regionId": "RU-SVE",
+    "coordinates": [
+      56.7816119,
+      62.046512
+    ],
+    "distanceKm": 0.3,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-1467320653",
+    "name": "Газпромнефть АЗС №3",
+    "brand": "Газпромнефть",
+    "address": "г. Богданович, АЗС №3",
+    "city": "Богданович",
+    "regionId": "RU-SVE",
+    "coordinates": [
+      56.7803474,
+      62.0306221
+    ],
+    "distanceKm": 1.2,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-451723340",
+    "name": "Газпромнефть АЗС №45",
+    "brand": "Газпромнефть",
+    "address": "г. Богданович, АЗС №45",
+    "city": "Богданович",
+    "regionId": "RU-SVE",
+    "coordinates": [
+      56.7749784,
+      62.0352694
+    ],
+    "distanceKm": 1.3,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-2849080695",
+    "name": "Газпромнефть АЗС №1",
+    "brand": "Газпромнефть",
+    "address": "г. Богданович, АЗС №1",
+    "city": "Богданович",
+    "regionId": "RU-SVE",
+    "coordinates": [
+      56.7612331,
+      62.0713491
+    ],
+    "distanceKm": 2.8,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-12984245747",
+    "name": "Газпромнефть АЗС №42",
+    "brand": "Газпромнефть",
+    "address": "г. Артёмовский, АЗС №42",
+    "city": "Артёмовский",
+    "regionId": "RU-SVE",
+    "coordinates": [
+      57.3354497,
+      61.9124776
+    ],
+    "distanceKm": 1.2,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-8332924230",
+    "name": "Газпромнефть АЗС №1",
+    "brand": "Газпромнефть",
+    "address": "г. Артёмовский, АЗС №1",
+    "city": "Артёмовский",
+    "regionId": "RU-SVE",
+    "coordinates": [
+      57.334209,
+      61.9124976
+    ],
+    "distanceKm": 1.3,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-144268231",
+    "name": "Газпромнефть АЗС №3",
+    "brand": "Газпромнефть",
+    "address": "г. Артёмовский, АЗС №3",
+    "city": "Артёмовский",
+    "regionId": "RU-SVE",
+    "coordinates": [
+      57.3525513,
+      61.8557866
+    ],
+    "distanceKm": 2.8,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-14142776808",
+    "name": "Газпром АЗС №3",
+    "brand": "Газпром",
+    "address": "г. Заречный, Попова",
+    "city": "Заречный",
+    "regionId": "RU-SVE",
+    "coordinates": [
+      56.813326,
+      61.3312978
+    ],
+    "distanceKm": 1,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-1191837604",
+    "name": "Башнефть АЗС №66-041",
+    "brand": "Башнефть",
+    "address": "г. Заречный, АЗС №66-041",
+    "city": "Заречный",
+    "regionId": "RU-SVE",
+    "coordinates": [
+      56.8057244,
+      61.3275105
+    ],
+    "distanceKm": 1.4,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-5795278891",
+    "name": "Газпромнефть АЗС №2",
+    "brand": "Газпромнефть",
+    "address": "г. Заречный, 7 км, а/д Мезенка-Заречный, 0",
+    "city": "Заречный",
+    "regionId": "RU-SVE",
+    "coordinates": [
+      56.805507,
+      61.3269912
+    ],
+    "distanceKm": 1.4,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-1191167764",
+    "name": "Газпромнефть АЗС №1",
+    "brand": "Газпромнефть",
+    "address": "г. Кушва, АЗС №1",
+    "city": "Кушва",
+    "regionId": "RU-SVE",
+    "coordinates": [
+      58.2998101,
+      59.7460803
+    ],
+    "distanceKm": 2,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-3383996523",
+    "name": "Газпромнефть АЗС №2",
+    "brand": "Газпромнефть",
+    "address": "г. Кушва, АЗС №2",
+    "city": "Кушва",
+    "regionId": "RU-SVE",
+    "coordinates": [
+      58.2922308,
+      59.7731858
+    ],
+    "distanceKm": 2.5,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-976932533",
+    "name": "Газпромнефть АЗС №118",
+    "brand": "Газпромнефть",
+    "address": "г. Камышлов, АЗС №118",
+    "city": "Камышлов",
+    "regionId": "RU-SVE",
+    "coordinates": [
+      56.8511774,
+      62.7004017
+    ],
+    "distanceKm": 1,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-636823619",
+    "name": "Газпромнефть АЗС №33",
+    "brand": "Газпромнефть",
+    "address": "г. Камышлов, Северная улица, 72Б",
+    "city": "Камышлов",
+    "regionId": "RU-SVE",
+    "coordinates": [
+      56.844088,
+      62.7673039
+    ],
+    "distanceKm": 3.1,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-1524303697",
+    "name": "Газпромнефть АЗС №64",
+    "brand": "Газпромнефть",
+    "address": "г. Камышлов, АЗС №64",
+    "city": "Камышлов",
+    "regionId": "RU-SVE",
+    "coordinates": [
+      56.8477115,
+      62.6606554
+    ],
+    "distanceKm": 3.4,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-354779900",
+    "name": "Газпромнефть АЗС №4",
+    "brand": "Газпромнефть",
+    "address": "г. Карпинск, АЗС №4",
+    "city": "Карпинск",
+    "regionId": "RU-SVE",
+    "coordinates": [
+      59.7663168,
+      59.9914523
+    ],
+    "distanceKm": 0.5,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-3698825906",
+    "name": "Газпромнефть АЗС №1",
+    "brand": "Газпромнефть",
+    "address": "г. Карпинск, улица Чайковского, 39",
+    "city": "Карпинск",
+    "regionId": "RU-SVE",
+    "coordinates": [
+      59.767897,
+      60.022904
+    ],
+    "distanceKm": 1.3,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-6567561890",
+    "name": "Газпромнефть АЗС №2",
+    "brand": "Газпромнефть",
+    "address": "г. Карпинск, АЗС №2",
+    "city": "Карпинск",
+    "regionId": "RU-SVE",
+    "coordinates": [
+      59.7704219,
+      60.0216874
+    ],
+    "distanceKm": 1.3,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-653825431",
+    "name": "Газпромнефть АЗС №95",
+    "brand": "Газпромнефть",
+    "address": "г. Карпинск, АЗС №95",
+    "city": "Карпинск",
+    "regionId": "RU-SVE",
+    "coordinates": [
+      59.7578048,
+      60.0538768
+    ],
+    "distanceKm": 3.2,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-700839662",
+    "name": "Лукойл АЗС №66499",
+    "brand": "Лукойл",
+    "address": "г. Карпинск, АЗС №66499",
+    "city": "Карпинск",
+    "regionId": "RU-SVE",
+    "coordinates": [
+      59.7719709,
+      60.0598117
+    ],
+    "distanceKm": 3.4,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-4071307276",
+    "name": "Газпромнефть АЗС №1",
+    "brand": "Газпромнефть",
+    "address": "г. Североуральск, АЗС №1",
+    "city": "Североуральск",
+    "regionId": "RU-SVE",
+    "coordinates": [
+      60.1629551,
+      59.9611521
+    ],
+    "distanceKm": 2.1,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-650156881",
+    "name": "Газпромнефть АЗС №2",
+    "brand": "Газпромнефть",
+    "address": "г. Североуральск, АЗС №2",
+    "city": "Североуральск",
+    "regionId": "RU-SVE",
+    "coordinates": [
+      60.1642676,
+      59.9736392
+    ],
+    "distanceKm": 2.7,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-773151931",
+    "name": "Лукойл АЗС №66492",
+    "brand": "Лукойл",
+    "address": "г. Североуральск, Рудничная улица, 6",
+    "city": "Североуральск",
+    "regionId": "RU-SVE",
+    "coordinates": [
+      60.1714906,
+      59.9607304
+    ],
+    "distanceKm": 2.8,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-3134632805",
+    "name": "Газпромнефть АЗС №5",
+    "brand": "Газпромнефть",
+    "address": "г. Североуральск, Рудничная улица, 6Б",
+    "city": "Североуральск",
+    "regionId": "RU-SVE",
+    "coordinates": [
+      60.1727104,
+      59.9613953
+    ],
+    "distanceKm": 3,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-773152114",
+    "name": "Газпромнефть АЗС №90",
+    "brand": "Газпромнефть",
+    "address": "г. Североуральск, Рудничная улица, 6А",
+    "city": "Североуральск",
+    "regionId": "RU-SVE",
+    "coordinates": [
+      60.1731169,
+      59.9633496
+    ],
+    "distanceKm": 3.1,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-1012057648",
+    "name": "Газпромнефть АЗС №1",
+    "brand": "Газпромнефть",
+    "address": "г. Среднеуральск, АЗС №1",
+    "city": "Среднеуральск",
+    "regionId": "RU-SVE",
+    "coordinates": [
+      56.9941525,
+      60.4643179
+    ],
+    "distanceKm": 1.2,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-1012056092",
+    "name": "Газпромнефть АЗС №2",
+    "brand": "Газпромнефть",
+    "address": "г. Среднеуральск, АЗС №2",
+    "city": "Среднеуральск",
+    "regionId": "RU-SVE",
+    "coordinates": [
+      56.9917511,
+      60.4812279
+    ],
+    "distanceKm": 1.3,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-234558485",
+    "name": "Газпромнефть АЗС №124",
+    "brand": "Газпромнефть",
+    "address": "г. Среднеуральск, Советская улица, 108",
+    "city": "Среднеуральск",
+    "regionId": "RU-SVE",
+    "coordinates": [
+      56.9870153,
+      60.5068112
+    ],
+    "distanceKm": 2.5,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-1281959443",
+    "name": "Газпромнефть АЗС №92",
+    "brand": "Газпромнефть",
+    "address": "г. Невьянск, АЗС №92",
+    "city": "Невьянск",
+    "regionId": "RU-SVE",
+    "coordinates": [
+      57.4708061,
+      60.2051387
+    ],
+    "distanceKm": 1.4,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-12990059550",
+    "name": "Газпромнефть АЗС №74",
+    "brand": "Газпромнефть",
+    "address": "г. Невьянск, АЗС №74",
+    "city": "Невьянск",
+    "regionId": "RU-SVE",
+    "coordinates": [
+      57.4958963,
+      60.1859642
+    ],
+    "distanceKm": 1.6,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-2350504138",
+    "name": "Газпромнефть АЗС №2",
+    "brand": "Газпромнефть",
+    "address": "г. Невьянск, АЗС №2",
+    "city": "Невьянск",
+    "regionId": "RU-SVE",
+    "coordinates": [
+      57.4683206,
+      60.1846505
+    ],
+    "distanceKm": 1.9,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-4566072318",
+    "name": "Лукойл АЗС №4",
+    "brand": "Лукойл",
+    "address": "г. Невьянск, АЗС №4",
+    "city": "Невьянск",
+    "regionId": "RU-SVE",
+    "coordinates": [
+      57.4820718,
+      60.16823
+    ],
+    "distanceKm": 1.9,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-2350504135",
+    "name": "Газпромнефть АЗС №1",
+    "brand": "Газпромнефть",
+    "address": "г. Невьянск, АЗС №1",
+    "city": "Невьянск",
+    "regionId": "RU-SVE",
+    "coordinates": [
+      57.4671593,
+      60.1826768
+    ],
+    "distanceKm": 2.1,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-2350504185",
+    "name": "Газпромнефть АЗС №80",
+    "brand": "Газпромнефть",
+    "address": "г. Невьянск, АЗС №80",
+    "city": "Невьянск",
+    "regionId": "RU-SVE",
+    "coordinates": [
+      57.4977002,
+      60.1735822
+    ],
+    "distanceKm": 2.2,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-827129238",
+    "name": "Газпромнефть АЗС №7",
+    "brand": "Газпромнефть",
+    "address": "г. Невьянск, АЗС №7",
+    "city": "Невьянск",
+    "regionId": "RU-SVE",
+    "coordinates": [
+      57.4965238,
+      60.2475332
+    ],
+    "distanceKm": 3.2,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-404461104",
+    "name": "Газпромнефть АЗС №3",
+    "brand": "Газпромнефть",
+    "address": "г. Красноуральск, АЗС №3",
+    "city": "Красноуральск",
+    "regionId": "RU-SVE",
+    "coordinates": [
+      58.3516409,
+      60.0429712
+    ],
+    "distanceKm": 0.4,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-2889096498",
+    "name": "Газпромнефть АЗС №102",
+    "brand": "Газпромнефть",
+    "address": "г. Красноуральск, АЗС №102",
+    "city": "Красноуральск",
+    "regionId": "RU-SVE",
+    "coordinates": [
+      58.3494309,
+      60.0607993
+    ],
+    "distanceKm": 0.6,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-322308703",
+    "name": "Газпромнефть АЗС №2",
+    "brand": "Газпромнефть",
+    "address": "г. Красноуральск, АЗС №2",
+    "city": "Красноуральск",
+    "regionId": "RU-SVE",
+    "coordinates": [
+      58.3563415,
+      60.0175557
+    ],
+    "distanceKm": 2,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-8725922411",
+    "name": "Газпромнефть АЗС №1",
+    "brand": "Газпромнефть",
+    "address": "г. Сысерть, АЗС №1",
+    "city": "Сысерть",
+    "regionId": "RU-SVE",
+    "coordinates": [
+      56.5084568,
+      60.8332793
+    ],
+    "distanceKm": 1.4,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-1683233659",
+    "name": "Газпромнефть АЗС №904",
+    "brand": "Газпромнефть",
+    "address": "г. Сысерть, АЗС №904",
+    "city": "Сысерть",
+    "regionId": "RU-SVE",
+    "coordinates": [
+      56.5110101,
+      60.8459585
+    ],
+    "distanceKm": 2.2,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-619685447",
+    "name": "Газпромнефть АЗС №6",
+    "brand": "Газпромнефть",
+    "address": "г. Арамиль, АЗС №6",
+    "city": "Арамиль",
+    "regionId": "RU-SVE",
+    "coordinates": [
+      56.7141677,
+      60.8265824
+    ],
+    "distanceKm": 1.6,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-623489504",
+    "name": "Газпромнефть АЗС №3",
+    "brand": "Газпромнефть",
+    "address": "г. Арамиль, АЗС №3",
+    "city": "Арамиль",
+    "regionId": "RU-SVE",
+    "coordinates": [
+      56.7092208,
+      60.8113524
+    ],
+    "distanceKm": 1.7,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-619684895",
+    "name": "Газпромнефть АЗС №5",
+    "brand": "Газпромнефть",
+    "address": "г. Арамиль, АЗС №5",
+    "city": "Арамиль",
+    "regionId": "RU-SVE",
+    "coordinates": [
+      56.7157106,
+      60.8279041
+    ],
+    "distanceKm": 1.8,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-1850564496",
+    "name": "Газпромнефть АЗС №7",
+    "brand": "Газпромнефть",
+    "address": "г. Арамиль, АЗС №7",
+    "city": "Арамиль",
+    "regionId": "RU-SVE",
+    "coordinates": [
+      56.6951819,
+      60.872598
+    ],
+    "distanceKm": 2.5,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-12418258561",
+    "name": "Газпромнефть АЗС №1",
+    "brand": "Газпромнефть",
+    "address": "г. Арамиль, АЗС №1",
+    "city": "Арамиль",
+    "regionId": "RU-SVE",
+    "coordinates": [
+      56.695013,
+      60.7906525
+    ],
+    "distanceKm": 2.7,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-1483419079",
+    "name": "Газпромнефть АЗС №37",
+    "brand": "Газпромнефть",
+    "address": "г. Арамиль, АЗС №37",
+    "city": "Арамиль",
+    "regionId": "RU-SVE",
+    "coordinates": [
+      56.6756447,
+      60.8369313
+    ],
+    "distanceKm": 2.7,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-13103794323",
+    "name": "Газпромнефть АЗС №2",
+    "brand": "Газпромнефть",
+    "address": "г. Арамиль, АЗС №2",
+    "city": "Арамиль",
+    "regionId": "RU-SVE",
+    "coordinates": [
+      56.6954074,
+      60.7859411
+    ],
+    "distanceKm": 2.9,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-1080815018",
+    "name": "Газпромнефть АЗС №76",
+    "brand": "Газпромнефть",
+    "address": "г. Кировград, АЗС №76",
+    "city": "Кировград",
+    "regionId": "RU-SVE",
+    "coordinates": [
+      57.423616,
+      60.0596543
+    ],
+    "distanceKm": 1.2,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-966061826",
+    "name": "Газпромнефть АЗС №2",
+    "brand": "Газпромнефть",
+    "address": "г. Кировград, АЗС №2",
+    "city": "Кировград",
+    "regionId": "RU-SVE",
+    "coordinates": [
+      57.4183415,
+      60.06519
+    ],
+    "distanceKm": 1.7,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-3040565343",
+    "name": "Газпромнефть АЗС №56",
+    "brand": "Газпромнефть",
+    "address": "г. Нижняя Тура, улица Декабристов, 2В",
+    "city": "Нижняя Тура",
+    "regionId": "RU-SVE",
+    "coordinates": [
+      58.624066,
+      59.8564988
+    ],
+    "distanceKm": 0.6,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-3749194028",
+    "name": "Газпромнефть АЗС №3",
+    "brand": "Газпромнефть",
+    "address": "г. Нижняя Тура, АЗС №3",
+    "city": "Нижняя Тура",
+    "regionId": "RU-SVE",
+    "coordinates": [
+      58.6230626,
+      59.8678598
+    ],
+    "distanceKm": 1.2,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-3162659579",
+    "name": "Газпромнефть АЗС №1",
+    "brand": "Газпромнефть",
+    "address": "г. Нижняя Тура, АЗС №1",
+    "city": "Нижняя Тура",
+    "regionId": "RU-SVE",
+    "coordinates": [
+      58.6312992,
+      59.8302612
+    ],
+    "distanceKm": 1.5,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-10164832702",
+    "name": "Лукойл АЗС №66727",
+    "brand": "Лукойл",
+    "address": "г. Нижняя Тура, АЗС №66727",
+    "city": "Нижняя Тура",
+    "regionId": "RU-SVE",
+    "coordinates": [
+      58.638207,
+      59.8045325
+    ],
+    "distanceKm": 3.2,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-691060004",
+    "name": "Газпромнефть АЗС №5",
+    "brand": "Газпромнефть",
+    "address": "г. Нижняя Тура, АЗС №5",
+    "city": "Нижняя Тура",
+    "regionId": "RU-SVE",
+    "coordinates": [
+      58.6469462,
+      59.8230248
+    ],
+    "distanceKm": 3.2,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-1396643934",
+    "name": "Газпромнефть АЗС №113",
+    "brand": "Газпромнефть",
+    "address": "г. Туринск, АЗС №113",
+    "city": "Туринск",
+    "regionId": "RU-SVE",
+    "coordinates": [
+      58.0302298,
+      63.6894493
+    ],
+    "distanceKm": 0.7,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-3675168026",
+    "name": "Газпромнефть АЗС №1",
+    "brand": "Газпромнефть",
+    "address": "г. Туринск, АЗС №1",
+    "city": "Туринск",
+    "regionId": "RU-SVE",
+    "coordinates": [
+      58.0541302,
+      63.6547682
+    ],
+    "distanceKm": 3.5,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-1284736547",
+    "name": "Газпромнефть АЗС №1",
+    "brand": "Газпромнефть",
+    "address": "г. Нижняя Салда, АЗС №1",
+    "city": "Нижняя Салда",
+    "regionId": "RU-SVE",
+    "coordinates": [
+      58.0799062,
+      60.6701951
+    ],
+    "distanceKm": 2.8,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-804369512",
+    "name": "Газпромнефть АЗС №4",
+    "brand": "Газпромнефть",
+    "address": "г. Дегтярск, Советская улица, 2",
+    "city": "Дегтярск",
+    "regionId": "RU-SVE",
+    "coordinates": [
+      56.6926087,
+      60.1005845
+    ],
+    "distanceKm": 0.8,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-804367242",
+    "name": "Газпромнефть АЗС №3",
+    "brand": "Газпромнефть",
+    "address": "г. Дегтярск, Октябрьская улица, 2Д",
+    "city": "Дегтярск",
+    "regionId": "RU-SVE",
+    "coordinates": [
+      56.6923715,
+      60.1026987
+    ],
+    "distanceKm": 0.9,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-11865597265",
+    "name": "Газпромнефть АЗС №2",
+    "brand": "Газпромнефть",
+    "address": "г. Дегтярск, АЗС №2",
+    "city": "Дегтярск",
+    "regionId": "RU-SVE",
+    "coordinates": [
+      56.6843251,
+      60.1058632
+    ],
+    "distanceKm": 1.8,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-10302075666",
+    "name": "Газпромнефть АЗС №1",
+    "brand": "Газпромнефть",
+    "address": "г. Дегтярск, АЗС №1",
+    "city": "Дегтярск",
+    "regionId": "RU-SVE",
+    "coordinates": [
+      56.6827768,
+      60.106971
+    ],
+    "distanceKm": 2,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-4355335134",
+    "name": "Газпромнефть АЗС №107",
+    "brand": "Газпромнефть",
+    "address": "г. Талица, АЗС №107",
+    "city": "Талица",
+    "regionId": "RU-SVE",
+    "coordinates": [
+      57.0153327,
+      63.7270052
+    ],
+    "distanceKm": 0.3,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-5669952334",
+    "name": "Газпромнефть АЗС №2",
+    "brand": "Газпромнефть",
+    "address": "г. Талица, Песчаная улица, 2А",
+    "city": "Талица",
+    "regionId": "RU-SVE",
+    "coordinates": [
+      57.008652,
+      63.7437393
+    ],
+    "distanceKm": 1,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-4355049862",
+    "name": "Газпромнефть АЗС №3",
+    "brand": "Газпромнефть",
+    "address": "г. Талица, АЗС №3",
+    "city": "Талица",
+    "regionId": "RU-SVE",
+    "coordinates": [
+      57.0359049,
+      63.7227643
+    ],
+    "distanceKm": 2.6,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-881201410",
+    "name": "Газпромнефть АЗС №1",
+    "brand": "Газпромнефть",
+    "address": "г. Ивдель, АЗС №1",
+    "city": "Ивдель",
+    "regionId": "RU-SVE",
+    "coordinates": [
+      60.6895261,
+      60.4145987
+    ],
+    "distanceKm": 1.2,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-874389174",
+    "name": "Газпромнефть АЗС №2",
+    "brand": "Газпромнефть",
+    "address": "г. Ивдель, Гидролизная улица, 1",
+    "city": "Ивдель",
+    "regionId": "RU-SVE",
+    "coordinates": [
+      60.6998238,
+      60.4461049
+    ],
+    "distanceKm": 2,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-4481008942",
+    "name": "Газпром АЗС №3",
+    "brand": "Газпром",
+    "address": "г. Ивдель, Гидролизная улица",
+    "city": "Ивдель",
+    "regionId": "RU-SVE",
+    "coordinates": [
+      60.6925187,
+      60.4839258
+    ],
+    "distanceKm": 2.9,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-1375696463",
+    "name": "Газпром АЗС №4",
+    "brand": "Газпром",
+    "address": "г. Ивдель, АЗС №4",
+    "city": "Ивдель",
+    "regionId": "RU-SVE",
+    "coordinates": [
+      60.6886321,
+      60.4878466
+    ],
+    "distanceKm": 3,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-1706707582",
+    "name": "Газпромнефть АЗС №119",
+    "brand": "Газпромнефть",
+    "address": "г. Новая Ляля, АЗС №119",
+    "city": "Новая Ляля",
+    "regionId": "RU-SVE",
+    "coordinates": [
+      59.0514708,
+      60.5975059
+    ],
+    "distanceKm": 0.2,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-1706721505",
+    "name": "Газпромнефть АЗС №2",
+    "brand": "Газпромнефть",
+    "address": "г. Новая Ляля, АЗС №2",
+    "city": "Новая Ляля",
+    "regionId": "RU-SVE",
+    "coordinates": [
+      59.0499087,
+      60.6239629
+    ],
+    "distanceKm": 1.4,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-1989466011",
+    "name": "Газпромнефть АЗС №1",
+    "brand": "Газпромнефть",
+    "address": "г. Верхний Тагил, АЗС №1",
+    "city": "Верхний Тагил",
+    "regionId": "RU-SVE",
+    "coordinates": [
+      57.3643091,
+      59.9774826
+    ],
+    "distanceKm": 3.4,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-1306624130",
+    "name": "Газпромнефть АЗС №1",
+    "brand": "Газпромнефть",
+    "address": "г. Михайловск, АЗС №1",
+    "city": "Михайловск",
+    "regionId": "RU-SVE",
+    "coordinates": [
+      56.4383104,
+      59.0919993
+    ],
+    "distanceKm": 1.6,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-1306624125",
+    "name": "Газпромнефть АЗС №24",
+    "brand": "Газпромнефть",
+    "address": "г. Михайловск, улица 1 Мая, 2А",
+    "city": "Михайловск",
+    "regionId": "RU-SVE",
+    "coordinates": [
+      56.447714,
+      59.1129617
+    ],
+    "distanceKm": 1.6,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-1306624139",
+    "name": "Газпромнефть АЗС №3",
+    "brand": "Газпромнефть",
+    "address": "г. Михайловск, АЗС №3",
+    "city": "Михайловск",
+    "regionId": "RU-SVE",
+    "coordinates": [
+      56.4549872,
+      59.1107796
+    ],
+    "distanceKm": 2.4,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-6435536171",
+    "name": "Газпромнефть АЗС №2",
+    "brand": "Газпромнефть",
+    "address": "г. Волчанск, Заводская улица, 8А",
+    "city": "Волчанск",
+    "regionId": "RU-SVE",
+    "coordinates": [
+      59.9373802,
+      60.0527034
+    ],
+    "distanceKm": 0.5,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-663128611",
+    "name": "Газпромнефть АЗС №1",
+    "brand": "Газпромнефть",
+    "address": "г. Волчанск, АЗС №1",
+    "city": "Волчанск",
+    "regionId": "RU-SVE",
+    "coordinates": [
+      59.942231,
+      60.0276043
+    ],
+    "distanceKm": 1.6,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-2266654599",
+    "name": "Газпромнефть АЗС №134",
+    "brand": "Газпромнефть",
+    "address": "г. Нижние Серги, АЗС №134",
+    "city": "Нижние Серги",
+    "regionId": "RU-SVE",
+    "coordinates": [
+      56.6583258,
+      59.3022844
+    ],
+    "distanceKm": 0.9,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-145239053",
+    "name": "Газпромнефть АЗС №2",
+    "brand": "Газпромнефть",
+    "address": "г. Нижние Серги, ул. Победы, 89",
+    "city": "Нижние Серги",
+    "regionId": "RU-SVE",
+    "coordinates": [
+      56.6492121,
+      59.2733848
+    ],
+    "distanceKm": 2.5,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-3241411277",
+    "name": "Газпромнефть АЗС №700",
+    "brand": "Газпромнефть",
+    "address": "г. Верхотурье, АЗС №700",
+    "city": "Верхотурье",
+    "regionId": "RU-SVE",
+    "coordinates": [
+      58.8733617,
+      60.7735633
+    ],
+    "distanceKm": 1.7,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-311499344",
+    "name": "Газпромнефть АЗС №3",
+    "brand": "Газпромнефть",
+    "address": "г. Верхотурье, Трактовая улица, 6",
+    "city": "Верхотурье",
+    "regionId": "RU-SVE",
+    "coordinates": [
+      58.868265,
+      60.76838
+    ],
+    "distanceKm": 1.8,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-3241451769",
+    "name": "Газпромнефть АЗС №1",
+    "brand": "Газпромнефть",
+    "address": "г. Верхотурье, АЗС №1",
+    "city": "Верхотурье",
+    "regionId": "RU-SVE",
+    "coordinates": [
+      58.8677547,
+      60.7426614
+    ],
+    "distanceKm": 3.3,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  }
+]

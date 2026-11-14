@@ -1,0 +1,1682 @@
+[
+  {
+    "id": "nom-194104109",
+    "name": "Роснефть АЗС №5",
+    "brand": "Роснефть",
+    "address": "г. Тамбов, Коммунальная улица",
+    "city": "Тамбов",
+    "regionId": "RU-TAM",
+    "coordinates": [
+      52.7208735,
+      41.4271759
+    ],
+    "distanceKm": 0.6,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-193723062",
+    "name": "Роснефть АЗС №36",
+    "brand": "Роснефть",
+    "address": "г. Тамбов, Пролетарская улица",
+    "city": "Тамбов",
+    "regionId": "RU-TAM",
+    "coordinates": [
+      52.7222681,
+      41.4374911
+    ],
+    "distanceKm": 0.7,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-194552594",
+    "name": "Лукойл АЗС №33",
+    "brand": "Лукойл",
+    "address": "г. Тамбов, Пролетарская улица, 174",
+    "city": "Тамбов",
+    "regionId": "RU-TAM",
+    "coordinates": [
+      52.7260541,
+      41.4347769
+    ],
+    "distanceKm": 1,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-194174288",
+    "name": "Роснефть АЗС №18",
+    "brand": "Роснефть",
+    "address": "г. Тамбов, Кавалерийская улица",
+    "city": "Тамбов",
+    "regionId": "RU-TAM",
+    "coordinates": [
+      52.7267069,
+      41.4305517
+    ],
+    "distanceKm": 1.1,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-193667034",
+    "name": "Роснефть АЗС №35",
+    "brand": "Роснефть",
+    "address": "г. Тамбов, Студенецкая набережная",
+    "city": "Тамбов",
+    "regionId": "RU-TAM",
+    "coordinates": [
+      52.727773,
+      41.4362495
+    ],
+    "distanceKm": 1.3,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-193675210",
+    "name": "Роснефть АЗС №11",
+    "brand": "Роснефть",
+    "address": "г. Тамбов, Лермонтовская улица, 1А",
+    "city": "Тамбов",
+    "regionId": "RU-TAM",
+    "coordinates": [
+      52.6989756,
+      41.4339339
+    ],
+    "distanceKm": 2,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-194294132",
+    "name": "Роснефть АЗС №41",
+    "brand": "Роснефть",
+    "address": "г. Тамбов, Мичуринская улица",
+    "city": "Тамбов",
+    "regionId": "RU-TAM",
+    "coordinates": [
+      52.7357191,
+      41.441878
+    ],
+    "distanceKm": 2.2,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-193659603",
+    "name": "Роснефть АЗС №20",
+    "brand": "Роснефть",
+    "address": "г. Тамбов, Мичуринская улица",
+    "city": "Тамбов",
+    "regionId": "RU-TAM",
+    "coordinates": [
+      52.7379173,
+      41.4371242
+    ],
+    "distanceKm": 2.4,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-194327850",
+    "name": "Роснефть АЗС №30",
+    "brand": "Роснефть",
+    "address": "г. Тамбов, Затонная улица",
+    "city": "Тамбов",
+    "regionId": "RU-TAM",
+    "coordinates": [
+      52.72413,
+      41.4686414
+    ],
+    "distanceKm": 2.5,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-202711026",
+    "name": "Роснефть АЗС №22",
+    "brand": "Роснефть",
+    "address": "г. Тамбов, Московская улица",
+    "city": "Тамбов",
+    "regionId": "RU-TAM",
+    "coordinates": [
+      52.730357,
+      41.4646366
+    ],
+    "distanceKm": 2.6,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-193650194",
+    "name": "Роснефть АЗС №39",
+    "brand": "Роснефть",
+    "address": "г. Тамбов, Авиационная улица",
+    "city": "Тамбов",
+    "regionId": "RU-TAM",
+    "coordinates": [
+      52.7350251,
+      41.4092619
+    ],
+    "distanceKm": 2.6,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-193663163",
+    "name": "Роснефть АЗС №31",
+    "brand": "Роснефть",
+    "address": "г. Тамбов, Глинная улица",
+    "city": "Тамбов",
+    "regionId": "RU-TAM",
+    "coordinates": [
+      52.7002613,
+      41.4626237
+    ],
+    "distanceKm": 2.7,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-194172905",
+    "name": "Роснефть АЗС №17",
+    "brand": "Роснефть",
+    "address": "г. Тамбов, Авиационная улица",
+    "city": "Тамбов",
+    "regionId": "RU-TAM",
+    "coordinates": [
+      52.7339424,
+      41.4019661
+    ],
+    "distanceKm": 2.9,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-193665755",
+    "name": "ННК АЗС №40",
+    "brand": "ННК",
+    "address": "г. Тамбов, Ипподромная улица",
+    "city": "Тамбов",
+    "regionId": "RU-TAM",
+    "coordinates": [
+      52.7387829,
+      41.4101931
+    ],
+    "distanceKm": 2.9,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-194327220",
+    "name": "Роснефть АЗС №21",
+    "brand": "Роснефть",
+    "address": "г. Тамбов, улица Киквидзе, 71",
+    "city": "Тамбов",
+    "regionId": "RU-TAM",
+    "coordinates": [
+      52.7217899,
+      41.3868928
+    ],
+    "distanceKm": 3.2,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-194491700",
+    "name": "Роснефть АЗС №29",
+    "brand": "Роснефть",
+    "address": "г. Тамбов, улица Чкалова",
+    "city": "Тамбов",
+    "regionId": "RU-TAM",
+    "coordinates": [
+      52.7428663,
+      41.411802
+    ],
+    "distanceKm": 3.3,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-195011441",
+    "name": "Роснефть АЗС №32",
+    "brand": "Роснефть",
+    "address": "г. Тамбов, Никифоровская улица",
+    "city": "Тамбов",
+    "regionId": "RU-TAM",
+    "coordinates": [
+      52.747287,
+      41.4190374
+    ],
+    "distanceKm": 3.5,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-194326156",
+    "name": "Роснефть АЗС №28",
+    "brand": "Роснефть",
+    "address": "г. Тамбов, Чумарсовская улица",
+    "city": "Тамбов",
+    "regionId": "RU-TAM",
+    "coordinates": [
+      52.7347982,
+      41.4792736
+    ],
+    "distanceKm": 3.7,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-194006989",
+    "name": "Роснефть АЗС №34",
+    "brand": "Роснефть",
+    "address": "г. Тамбов, Советская улица",
+    "city": "Тамбов",
+    "regionId": "RU-TAM",
+    "coordinates": [
+      52.7491114,
+      41.448493
+    ],
+    "distanceKm": 3.7,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-193721033",
+    "name": "Роснефть АЗС №14",
+    "brand": "Роснефть",
+    "address": "г. Тамбов, «Каспий»",
+    "city": "Тамбов",
+    "regionId": "RU-TAM",
+    "coordinates": [
+      52.7231088,
+      41.3783945
+    ],
+    "distanceKm": 3.8,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-194103632",
+    "name": "Роснефть АЗС №16",
+    "brand": "Роснефть",
+    "address": "г. Тамбов, «Каспий»",
+    "city": "Тамбов",
+    "regionId": "RU-TAM",
+    "coordinates": [
+      52.7218191,
+      41.3782132
+    ],
+    "distanceKm": 3.8,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-193660823",
+    "name": "Роснефть АЗС №38",
+    "brand": "Роснефть",
+    "address": "г. Тамбов, улица Киквидзе",
+    "city": "Тамбов",
+    "regionId": "RU-TAM",
+    "coordinates": [
+      52.7233079,
+      41.375259
+    ],
+    "distanceKm": 4,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-193693079",
+    "name": "Лукойл АЗС №43",
+    "brand": "Лукойл",
+    "address": "г. Тамбов, Защитный переулок",
+    "city": "Тамбов",
+    "regionId": "RU-TAM",
+    "coordinates": [
+      52.7515065,
+      41.4472355
+    ],
+    "distanceKm": 4,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-194193266",
+    "name": "Роснефть АЗС №27",
+    "brand": "Роснефть",
+    "address": "г. Тамбов, Аграрная улица",
+    "city": "Тамбов",
+    "regionId": "RU-TAM",
+    "coordinates": [
+      52.6833146,
+      41.458218
+    ],
+    "distanceKm": 4.1,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-194313403",
+    "name": "Роснефть АЗС №6",
+    "brand": "Роснефть",
+    "address": "г. Тамбов, бульвар Энтузиастов",
+    "city": "Тамбов",
+    "regionId": "RU-TAM",
+    "coordinates": [
+      52.7584427,
+      41.4399295
+    ],
+    "distanceKm": 4.7,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-193699659",
+    "name": "Роснефть АЗС №25",
+    "brand": "Роснефть",
+    "address": "г. Тамбов, улица Рылеева",
+    "city": "Тамбов",
+    "regionId": "RU-TAM",
+    "coordinates": [
+      52.7587998,
+      41.427877
+    ],
+    "distanceKm": 4.7,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-196424378",
+    "name": "Роснефть АЗС №46",
+    "brand": "Роснефть",
+    "address": "г. Тамбов, Урожайная улица",
+    "city": "Тамбов",
+    "regionId": "RU-TAM",
+    "coordinates": [
+      52.7576097,
+      41.4663498
+    ],
+    "distanceKm": 5.1,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-194559483",
+    "name": "Роснефть АЗС №10",
+    "brand": "Роснефть",
+    "address": "г. Тамбов, Астраханская улица",
+    "city": "Тамбов",
+    "regionId": "RU-TAM",
+    "coordinates": [
+      52.6742745,
+      41.4670278
+    ],
+    "distanceKm": 5.2,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-193674521",
+    "name": "Роснефть АЗС №12",
+    "brand": "Роснефть",
+    "address": "г. Тамбов, 68Н-073",
+    "city": "Тамбов",
+    "regionId": "RU-TAM",
+    "coordinates": [
+      52.6729643,
+      41.4619078
+    ],
+    "distanceKm": 5.2,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-195036631",
+    "name": "Роснефть АЗС №45",
+    "brand": "Роснефть",
+    "address": "г. Тамбов, Урожайная улица",
+    "city": "Тамбов",
+    "regionId": "RU-TAM",
+    "coordinates": [
+      52.7576347,
+      41.4712543
+    ],
+    "distanceKm": 5.2,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-193694584",
+    "name": "Роснефть АЗС №3",
+    "brand": "Роснефть",
+    "address": "г. Тамбов, Советская улица",
+    "city": "Тамбов",
+    "regionId": "RU-TAM",
+    "coordinates": [
+      52.7578348,
+      41.4748059
+    ],
+    "distanceKm": 5.4,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-193694332",
+    "name": "Роснефть АЗС №23",
+    "brand": "Роснефть",
+    "address": "г. Тамбов, Мичуринская улица",
+    "city": "Тамбов",
+    "regionId": "RU-TAM",
+    "coordinates": [
+      52.762265,
+      41.3998002
+    ],
+    "distanceKm": 5.5,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-194011792",
+    "name": "Роснефть АЗС №9",
+    "brand": "Роснефть",
+    "address": "г. Тамбов, Р-193",
+    "city": "Тамбов",
+    "regionId": "RU-TAM",
+    "coordinates": [
+      52.6677059,
+      41.4106832
+    ],
+    "distanceKm": 5.7,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-194008653",
+    "name": "Роснефть АЗС №26",
+    "brand": "Роснефть",
+    "address": "г. Тамбов, 68Н-073",
+    "city": "Тамбов",
+    "regionId": "RU-TAM",
+    "coordinates": [
+      52.6636382,
+      41.4485765
+    ],
+    "distanceKm": 6,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-194204704",
+    "name": "Октан АЗС №42",
+    "brand": "Октан",
+    "address": "г. Тамбов, Мичуринская улица",
+    "city": "Тамбов",
+    "regionId": "RU-TAM",
+    "coordinates": [
+      52.7654666,
+      41.3950978
+    ],
+    "distanceKm": 6,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-193713934",
+    "name": "Лукойл АЗС №7",
+    "brand": "Лукойл",
+    "address": "г. Тамбов, улица Чичерина, 5",
+    "city": "Тамбов",
+    "regionId": "RU-TAM",
+    "coordinates": [
+      52.7711903,
+      41.4083883
+    ],
+    "distanceKm": 6.3,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-193879873",
+    "name": "Роснефть АЗС №2",
+    "brand": "Роснефть",
+    "address": "г. Тамбов, «Тамбов — Котовск» — Покрово-Пригородное (через КПД)",
+    "city": "Тамбов",
+    "regionId": "RU-TAM",
+    "coordinates": [
+      52.6614556,
+      41.4074808
+    ],
+    "distanceKm": 6.4,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-193687501",
+    "name": "Роснефть АЗС №37",
+    "brand": "Роснефть",
+    "address": "г. Тамбов, 68Н-073",
+    "city": "Тамбов",
+    "regionId": "RU-TAM",
+    "coordinates": [
+      52.6566446,
+      41.4460946
+    ],
+    "distanceKm": 6.7,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-196406300",
+    "name": "Роснефть АЗС №4",
+    "brand": "Роснефть",
+    "address": "г. Тамбов, 68Н-073",
+    "city": "Тамбов",
+    "regionId": "RU-TAM",
+    "coordinates": [
+      52.6551336,
+      41.4456595
+    ],
+    "distanceKm": 6.9,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-193976894",
+    "name": "Роснефть АЗС №1",
+    "brand": "Роснефть",
+    "address": "г. Тамбов, Придорожная улица",
+    "city": "Тамбов",
+    "regionId": "RU-TAM",
+    "coordinates": [
+      52.6485048,
+      41.4440323
+    ],
+    "distanceKm": 7.6,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-193699090",
+    "name": "Роснефть АЗС №13",
+    "brand": "Роснефть",
+    "address": "г. Тамбов, Лучезарная улица",
+    "city": "Тамбов",
+    "regionId": "RU-TAM",
+    "coordinates": [
+      52.7809444,
+      41.3751076
+    ],
+    "distanceKm": 8.2,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-193661572",
+    "name": "Роснефть АЗС №24",
+    "brand": "Роснефть",
+    "address": "г. Тамбов, Придорожная улица",
+    "city": "Тамбов",
+    "regionId": "RU-TAM",
+    "coordinates": [
+      52.6429782,
+      41.4416786
+    ],
+    "distanceKm": 8.2,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-194287491",
+    "name": "Лукойл АЗС №44",
+    "brand": "Лукойл",
+    "address": "г. Тамбов, «Каспий»",
+    "city": "Тамбов",
+    "regionId": "RU-TAM",
+    "coordinates": [
+      52.7317841,
+      41.311053
+    ],
+    "distanceKm": 8.4,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-193673976",
+    "name": "Роснефть АЗС №19",
+    "brand": "Роснефть",
+    "address": "г. Тамбов, «Тамбов — Котовск» — Покрово-Пригородное (через КПД)",
+    "city": "Тамбов",
+    "regionId": "RU-TAM",
+    "coordinates": [
+      52.6381501,
+      41.4336352
+    ],
+    "distanceKm": 8.7,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-197017087",
+    "name": "Роснефть АЗС №8",
+    "brand": "Роснефть",
+    "address": "г. Мичуринск, Липецкое шоссе, 55А",
+    "city": "Мичуринск",
+    "regionId": "RU-TAM",
+    "coordinates": [
+      52.8916082,
+      40.4911302
+    ],
+    "distanceKm": 0.1,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-193504903",
+    "name": "Газпром АЗС №2",
+    "brand": "Газпром",
+    "address": "г. Мичуринск, улица Мичурина",
+    "city": "Мичуринск",
+    "regionId": "RU-TAM",
+    "coordinates": [
+      52.8908236,
+      40.4848734
+    ],
+    "distanceKm": 0.6,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-421980961",
+    "name": "Роснефть АЗС №12",
+    "brand": "Роснефть",
+    "address": "г. Мичуринск, Украинская улица, 19",
+    "city": "Мичуринск",
+    "regionId": "RU-TAM",
+    "coordinates": [
+      52.8916897,
+      40.5033082
+    ],
+    "distanceKm": 0.7,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-418837259",
+    "name": "Роснефть АЗС №10",
+    "brand": "Роснефть",
+    "address": "г. Мичуринск, Красная улица",
+    "city": "Мичуринск",
+    "regionId": "RU-TAM",
+    "coordinates": [
+      52.8862629,
+      40.4867146
+    ],
+    "distanceKm": 0.8,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-194299961",
+    "name": "Роснефть АЗС №1",
+    "brand": "Роснефть",
+    "address": "г. Мичуринск, Парковая улица",
+    "city": "Мичуринск",
+    "regionId": "RU-TAM",
+    "coordinates": [
+      52.9031338,
+      40.4873538
+    ],
+    "distanceKm": 1.3,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-194362263",
+    "name": "Роснефть АЗС №6",
+    "brand": "Роснефть",
+    "address": "г. Мичуринск, Промышленная улица",
+    "city": "Мичуринск",
+    "regionId": "RU-TAM",
+    "coordinates": [
+      52.8945081,
+      40.4682482
+    ],
+    "distanceKm": 1.7,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-194438144",
+    "name": "Роснефть АЗС №11",
+    "brand": "Роснефть",
+    "address": "г. Мичуринск, Красноармейская улица",
+    "city": "Мичуринск",
+    "regionId": "RU-TAM",
+    "coordinates": [
+      52.874221,
+      40.5064807
+    ],
+    "distanceKm": 2.2,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-194190924",
+    "name": "Роснефть АЗС №4",
+    "brand": "Роснефть",
+    "address": "г. Мичуринск, Тамбовская улица",
+    "city": "Мичуринск",
+    "regionId": "RU-TAM",
+    "coordinates": [
+      52.8820628,
+      40.525299
+    ],
+    "distanceKm": 2.5,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-422065320",
+    "name": "Роснефть АЗС №7",
+    "brand": "Роснефть",
+    "address": "г. Мичуринск, Январская улица",
+    "city": "Мичуринск",
+    "regionId": "RU-TAM",
+    "coordinates": [
+      52.8750763,
+      40.5189217
+    ],
+    "distanceKm": 2.6,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-194203803",
+    "name": "Роснефть АЗС №5",
+    "brand": "Роснефть",
+    "address": "г. Мичуринск, Кирсановская улица",
+    "city": "Мичуринск",
+    "regionId": "RU-TAM",
+    "coordinates": [
+      52.9018466,
+      40.4549989
+    ],
+    "distanceKm": 2.8,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-430214675",
+    "name": "Роснефть АЗС №13",
+    "brand": "Роснефть",
+    "address": "г. Мичуринск, улица Гастелло",
+    "city": "Мичуринск",
+    "regionId": "RU-TAM",
+    "coordinates": [
+      52.9063035,
+      40.4522652
+    ],
+    "distanceKm": 3.1,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-194183893",
+    "name": "Роснефть АЗС №3",
+    "brand": "Роснефть",
+    "address": "г. Мичуринск, Автовазовская улица",
+    "city": "Мичуринск",
+    "regionId": "RU-TAM",
+    "coordinates": [
+      52.9209208,
+      40.5151425
+    ],
+    "distanceKm": 3.5,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-194310817",
+    "name": "Роснефть АЗС №15",
+    "brand": "Роснефть",
+    "address": "г. Мичуринск, \"Каспий\" - Хоботово - Терновое - Мичуринск",
+    "city": "Мичуринск",
+    "regionId": "RU-TAM",
+    "coordinates": [
+      52.9119186,
+      40.4493019
+    ],
+    "distanceKm": 3.6,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-194308009",
+    "name": "Роснефть АЗС №16",
+    "brand": "Роснефть",
+    "address": "г. Мичуринск, \"Каспий\" - Хоботово - Терновое - Мичуринск",
+    "city": "Мичуринск",
+    "regionId": "RU-TAM",
+    "coordinates": [
+      52.9124794,
+      40.4505811
+    ],
+    "distanceKm": 3.6,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-430162708",
+    "name": "Роснефть АЗС №20",
+    "brand": "Роснефть",
+    "address": "г. Мичуринск, Рязанская улица",
+    "city": "Мичуринск",
+    "regionId": "RU-TAM",
+    "coordinates": [
+      52.8929493,
+      40.4387271
+    ],
+    "distanceKm": 3.6,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-194364656",
+    "name": "Роснефть АЗС №17",
+    "brand": "Роснефть",
+    "address": "г. Мичуринск, Свердловская улица",
+    "city": "Мичуринск",
+    "regionId": "RU-TAM",
+    "coordinates": [
+      52.8957865,
+      40.4377143
+    ],
+    "distanceKm": 3.7,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-430213412",
+    "name": "Роснефть АЗС №21",
+    "brand": "Роснефть",
+    "address": "г. Мичуринск, Новая улица",
+    "city": "Мичуринск",
+    "regionId": "RU-TAM",
+    "coordinates": [
+      52.9100613,
+      40.5411131
+    ],
+    "distanceKm": 3.8,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-192178077",
+    "name": "Роснефть АЗС №23",
+    "brand": "Роснефть",
+    "address": "г. Мичуринск, Аэродромная улица",
+    "city": "Мичуринск",
+    "regionId": "RU-TAM",
+    "coordinates": [
+      52.9298779,
+      40.5082397
+    ],
+    "distanceKm": 4.3,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-192341725",
+    "name": "Роснефть АЗС №22",
+    "brand": "Роснефть",
+    "address": "г. Мичуринск, Мичуринск - Петровское - \"Орел - Тамбов\"",
+    "city": "Мичуринск",
+    "regionId": "RU-TAM",
+    "coordinates": [
+      52.867398,
+      40.5507056
+    ],
+    "distanceKm": 4.8,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-194220625",
+    "name": "Роснефть АЗС №18",
+    "brand": "Роснефть",
+    "address": "г. Мичуринск, \"Каспий\" - Хоботово - Терновое - Мичуринск",
+    "city": "Мичуринск",
+    "regionId": "RU-TAM",
+    "coordinates": [
+      52.9191212,
+      40.4350633
+    ],
+    "distanceKm": 4.9,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-419009734",
+    "name": "Роснефть АЗС №14",
+    "brand": "Роснефть",
+    "address": "г. Мичуринск, 68Н-028",
+    "city": "Мичуринск",
+    "regionId": "RU-TAM",
+    "coordinates": [
+      52.8907795,
+      40.5723068
+    ],
+    "distanceKm": 5.3,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-422228247",
+    "name": "Роснефть АЗС №19",
+    "brand": "Роснефть",
+    "address": "г. Мичуринск, 68Н-031",
+    "city": "Мичуринск",
+    "regionId": "RU-TAM",
+    "coordinates": [
+      52.9404112,
+      40.5309156
+    ],
+    "distanceKm": 5.9,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-194313277",
+    "name": "Роснефть АЗС №4",
+    "brand": "Роснефть",
+    "address": "г. Рассказово, Р-208",
+    "city": "Рассказово",
+    "regionId": "RU-TAM",
+    "coordinates": [
+      52.6792935,
+      41.8851835
+    ],
+    "distanceKm": 1.4,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-193996288",
+    "name": "Роснефть АЗС №1",
+    "brand": "Роснефть",
+    "address": "г. Рассказово, Советская улица",
+    "city": "Рассказово",
+    "regionId": "RU-TAM",
+    "coordinates": [
+      52.6609249,
+      41.8580872
+    ],
+    "distanceKm": 1.8,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-194014720",
+    "name": "Роснефть АЗС №9",
+    "brand": "Роснефть",
+    "address": "г. Рассказово, Советская улица",
+    "city": "Рассказово",
+    "regionId": "RU-TAM",
+    "coordinates": [
+      52.6627,
+      41.8538467
+    ],
+    "distanceKm": 2,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-194197318",
+    "name": "Роснефть АЗС №6",
+    "brand": "Роснефть",
+    "address": "г. Рассказово, 68Н-043",
+    "city": "Рассказово",
+    "regionId": "RU-TAM",
+    "coordinates": [
+      52.6640655,
+      41.8470663
+    ],
+    "distanceKm": 2.5,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-193678014",
+    "name": "Газпром АЗС №11",
+    "brand": "Газпром",
+    "address": "г. Рассказово, 68Н-043",
+    "city": "Рассказово",
+    "regionId": "RU-TAM",
+    "coordinates": [
+      52.6626837,
+      41.8467737
+    ],
+    "distanceKm": 2.5,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-193679826",
+    "name": "Роснефть АЗС №5",
+    "brand": "Роснефть",
+    "address": "г. Рассказово, 68Н-043",
+    "city": "Рассказово",
+    "regionId": "RU-TAM",
+    "coordinates": [
+      52.6337168,
+      41.8906174
+    ],
+    "distanceKm": 3.7,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-194307146",
+    "name": "Роснефть АЗС №8",
+    "brand": "Роснефть",
+    "address": "г. Рассказово, Р-208",
+    "city": "Рассказово",
+    "regionId": "RU-TAM",
+    "coordinates": [
+      52.6749823,
+      41.8294894
+    ],
+    "distanceKm": 3.7,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-194293785",
+    "name": "Роснефть АЗС №10",
+    "brand": "Роснефть",
+    "address": "г. Рассказово, Р-208",
+    "city": "Рассказово",
+    "regionId": "RU-TAM",
+    "coordinates": [
+      52.6771281,
+      41.8178818
+    ],
+    "distanceKm": 4.6,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-193686168",
+    "name": "Прайм АЗС №2",
+    "brand": "Прайм",
+    "address": "г. Рассказово, Пролетарская улица",
+    "city": "Рассказово",
+    "regionId": "RU-TAM",
+    "coordinates": [
+      52.6985381,
+      41.9358708
+    ],
+    "distanceKm": 5,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-194037174",
+    "name": "Газпром АЗС №3",
+    "brand": "Газпром",
+    "address": "г. Рассказово, Р-208",
+    "city": "Рассказово",
+    "regionId": "RU-TAM",
+    "coordinates": [
+      52.6991895,
+      41.9381309
+    ],
+    "distanceKm": 5.2,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-194563466",
+    "name": "Роснефть АЗС №13",
+    "brand": "Роснефть",
+    "address": "г. Рассказово, 68Н-043",
+    "city": "Рассказово",
+    "regionId": "RU-TAM",
+    "coordinates": [
+      52.6201642,
+      41.8881801
+    ],
+    "distanceKm": 5.2,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-193843958",
+    "name": "Прайм АЗС №12",
+    "brand": "Прайм",
+    "address": "г. Рассказово, Р-208",
+    "city": "Рассказово",
+    "regionId": "RU-TAM",
+    "coordinates": [
+      52.7029876,
+      41.9451015
+    ],
+    "distanceKm": 5.8,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-192246040",
+    "name": "Роснефть АЗС №3",
+    "brand": "Роснефть",
+    "address": "г. Моршанск, Пассажирская улица",
+    "city": "Моршанск",
+    "regionId": "RU-TAM",
+    "coordinates": [
+      53.4420589,
+      41.7981939
+    ],
+    "distanceKm": 0.9,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-194260510",
+    "name": "Роснефть АЗС №8",
+    "brand": "Роснефть",
+    "address": "г. Моршанск, улица Ленина",
+    "city": "Моршанск",
+    "regionId": "RU-TAM",
+    "coordinates": [
+      53.4658671,
+      41.8029443
+    ],
+    "distanceKm": 1.8,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-192222862",
+    "name": "Роснефть АЗС №2",
+    "brand": "Роснефть",
+    "address": "г. Моршанск, улица Куйбышева",
+    "city": "Моршанск",
+    "regionId": "RU-TAM",
+    "coordinates": [
+      53.4406004,
+      41.7734186
+    ],
+    "distanceKm": 2,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-194263367",
+    "name": "Роснефть АЗС №1",
+    "brand": "Роснефть",
+    "address": "г. Моршанск, Первомайская улица",
+    "city": "Моршанск",
+    "regionId": "RU-TAM",
+    "coordinates": [
+      53.4366004,
+      41.8320397
+    ],
+    "distanceKm": 2.6,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-193389734",
+    "name": "Роснефть АЗС №6",
+    "brand": "Роснефть",
+    "address": "г. Моршанск, Тамбов — Шацк",
+    "city": "Моршанск",
+    "regionId": "RU-TAM",
+    "coordinates": [
+      53.4835182,
+      41.8083326
+    ],
+    "distanceKm": 3.8,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-193531960",
+    "name": "Роснефть АЗС №5",
+    "brand": "Роснефть",
+    "address": "г. Моршанск, 68Н-086",
+    "city": "Моршанск",
+    "regionId": "RU-TAM",
+    "coordinates": [
+      53.4114537,
+      41.7866312
+    ],
+    "distanceKm": 4.4,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-194316487",
+    "name": "Роснефть АЗС №4",
+    "brand": "Роснефть",
+    "address": "г. Моршанск, 68Н-086",
+    "city": "Моршанск",
+    "regionId": "RU-TAM",
+    "coordinates": [
+      53.4026056,
+      41.7804529
+    ],
+    "distanceKm": 5.4,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-193507822",
+    "name": "Роснефть АЗС №3",
+    "brand": "Роснефть",
+    "address": "г. Котовск, улица Пархоменко",
+    "city": "Котовск",
+    "regionId": "RU-TAM",
+    "coordinates": [
+      52.584127,
+      41.5073768
+    ],
+    "distanceKm": 0.5,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-193028882",
+    "name": "Роснефть АЗС №4",
+    "brand": "Роснефть",
+    "address": "г. Котовск, Советская улица",
+    "city": "Котовск",
+    "regionId": "RU-TAM",
+    "coordinates": [
+      52.594781,
+      41.5063957
+    ],
+    "distanceKm": 1.3,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-193026590",
+    "name": "Роснефть АЗС №2",
+    "brand": "Роснефть",
+    "address": "г. Котовск, Советская улица, 22",
+    "city": "Котовск",
+    "regionId": "RU-TAM",
+    "coordinates": [
+      52.5977682,
+      41.5062796
+    ],
+    "distanceKm": 1.7,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-193097143",
+    "name": "Роснефть АЗС №5",
+    "brand": "Роснефть",
+    "address": "г. Котовск, \"Тамбов - Пенза\" - подъезд к г. Котовску",
+    "city": "Котовск",
+    "regionId": "RU-TAM",
+    "coordinates": [
+      52.6058044,
+      41.5153003
+    ],
+    "distanceKm": 2.7,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-193027475",
+    "name": "Роснефть АЗС №7",
+    "brand": "Роснефть",
+    "address": "г. Котовск, 68Н-073",
+    "city": "Котовск",
+    "regionId": "RU-TAM",
+    "coordinates": [
+      52.5773528,
+      41.4612667
+    ],
+    "distanceKm": 2.7,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-193027819",
+    "name": "Роснефть АЗС №6",
+    "brand": "Роснефть",
+    "address": "г. Котовск, 68Н-073",
+    "city": "Котовск",
+    "regionId": "RU-TAM",
+    "coordinates": [
+      52.5767221,
+      41.4589034
+    ],
+    "distanceKm": 2.9,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-192125641",
+    "name": "Роснефть АЗС №5",
+    "brand": "Роснефть",
+    "address": "г. Уварово, Большая Садовая улица",
+    "city": "Уварово",
+    "regionId": "RU-TAM",
+    "coordinates": [
+      51.9824084,
+      42.2503193
+    ],
+    "distanceKm": 1.1,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-192125351",
+    "name": "Роснефть АЗС №6",
+    "brand": "Роснефть",
+    "address": "г. Уварово, Большая Садовая улица",
+    "city": "Уварово",
+    "regionId": "RU-TAM",
+    "coordinates": [
+      51.9833967,
+      42.2504917
+    ],
+    "distanceKm": 1.1,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-193883732",
+    "name": "Роснефть АЗС №4",
+    "brand": "Роснефть",
+    "address": "г. Уварово, Южная улица",
+    "city": "Уварово",
+    "regionId": "RU-TAM",
+    "coordinates": [
+      51.9615429,
+      42.2441941
+    ],
+    "distanceKm": 2.9,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-194163126",
+    "name": "Роснефть АЗС №3",
+    "brand": "Роснефть",
+    "address": "г. Уварово, Заводская улица",
+    "city": "Уварово",
+    "regionId": "RU-TAM",
+    "coordinates": [
+      51.9553404,
+      42.2379751
+    ],
+    "distanceKm": 3.7,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-194372155",
+    "name": "Роснефть АЗС №2",
+    "brand": "Роснефть",
+    "address": "г. Уварово, Большая Садовая улица",
+    "city": "Уварово",
+    "regionId": "RU-TAM",
+    "coordinates": [
+      52.0157788,
+      42.2334945
+    ],
+    "distanceKm": 4.3,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-192034060",
+    "name": "Роснефть АЗС №1",
+    "brand": "Роснефть",
+    "address": "г. Уварово, 68Н-043",
+    "city": "Уварово",
+    "regionId": "RU-TAM",
+    "coordinates": [
+      51.9424656,
+      42.247439
+    ],
+    "distanceKm": 4.7,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-196765398",
+    "name": "Роснефть АЗС №3",
+    "brand": "Роснефть",
+    "address": "г. Кирсанов, Красноармейская улица, 5",
+    "city": "Кирсанов",
+    "regionId": "RU-TAM",
+    "coordinates": [
+      52.6510451,
+      42.7315904
+    ],
+    "distanceKm": 0.2,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-194837398",
+    "name": "Роснефть АЗС №1",
+    "brand": "Роснефть",
+    "address": "г. Кирсанов, улица Мира, 3",
+    "city": "Кирсанов",
+    "regionId": "RU-TAM",
+    "coordinates": [
+      52.6517664,
+      42.7392541
+    ],
+    "distanceKm": 0.4,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-194470067",
+    "name": "Роснефть АЗС №2",
+    "brand": "Роснефть",
+    "address": "г. Кирсанов, А-298",
+    "city": "Кирсанов",
+    "regionId": "RU-TAM",
+    "coordinates": [
+      52.64936,
+      42.758393
+    ],
+    "distanceKm": 1.7,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-194990052",
+    "name": "Роснефть АЗС №4",
+    "brand": "Роснефть",
+    "address": "г. Жердевка, Кировская улица",
+    "city": "Жердевка",
+    "regionId": "RU-TAM",
+    "coordinates": [
+      51.8361847,
+      41.44468
+    ],
+    "distanceKm": 1.5,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-193659481",
+    "name": "Роснефть АЗС №5",
+    "brand": "Роснефть",
+    "address": "г. Жердевка, Первомайская улица",
+    "city": "Жердевка",
+    "regionId": "RU-TAM",
+    "coordinates": [
+      51.8318146,
+      41.4887736
+    ],
+    "distanceKm": 1.5,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-193701665",
+    "name": "Роснефть АЗС №6",
+    "brand": "Роснефть",
+    "address": "г. Жердевка, Первомайская улица",
+    "city": "Жердевка",
+    "regionId": "RU-TAM",
+    "coordinates": [
+      51.8305118,
+      41.4896962
+    ],
+    "distanceKm": 1.6,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-193634202",
+    "name": "Роснефть АЗС №1",
+    "brand": "Роснефть",
+    "address": "г. Жердевка, переулок Серова",
+    "city": "Жердевка",
+    "regionId": "RU-TAM",
+    "coordinates": [
+      51.8346746,
+      41.5017108
+    ],
+    "distanceKm": 2.4,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-193634040",
+    "name": "Роснефть АЗС №2",
+    "brand": "Роснефть",
+    "address": "г. Жердевка, Железнодорожная улица",
+    "city": "Жердевка",
+    "regionId": "RU-TAM",
+    "coordinates": [
+      51.8218964,
+      41.5021098
+    ],
+    "distanceKm": 2.7,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  }
+]

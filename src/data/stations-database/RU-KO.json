@@ -1,0 +1,834 @@
+[
+  {
+    "id": "osm-4069350041",
+    "name": "Лукойл АЗС №11301",
+    "brand": "Лукойл",
+    "address": "г. Сыктывкар, Гаражная улица, 1/2",
+    "city": "Сыктывкар",
+    "regionId": "RU-KO",
+    "coordinates": [
+      61.6578899,
+      50.8115253
+    ],
+    "distanceKm": 1,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-12029123146",
+    "name": "Лукойл АЗС №8",
+    "brand": "Лукойл",
+    "address": "г. Сыктывкар, Гаражная улица, 9/5а",
+    "city": "Сыктывкар",
+    "regionId": "RU-KO",
+    "coordinates": [
+      61.6577694,
+      50.8202248
+    ],
+    "distanceKm": 1,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-9071074763",
+    "name": "Лукойл АЗС №13",
+    "brand": "Лукойл",
+    "address": "г. Сыктывкар, улица Орджоникидзе, 99",
+    "city": "Сыктывкар",
+    "regionId": "RU-KO",
+    "coordinates": [
+      61.6734079,
+      50.7966077
+    ],
+    "distanceKm": 1.3,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-57364394",
+    "name": "Лукойл АЗС №19",
+    "brand": "Лукойл",
+    "address": "г. Сыктывкар, улица Пушкина, 85",
+    "city": "Сыктывкар",
+    "regionId": "RU-KO",
+    "coordinates": [
+      61.6564967,
+      50.8275862
+    ],
+    "distanceKm": 1.3,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-974854244",
+    "name": "Лукойл АЗС №16",
+    "brand": "Лукойл",
+    "address": "г. Сыктывкар, Лесопарковая улица",
+    "city": "Сыктывкар",
+    "regionId": "RU-KO",
+    "coordinates": [
+      61.6633251,
+      50.7851828
+    ],
+    "distanceKm": 1.7,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-814793461",
+    "name": "Лукойл АЗС №14",
+    "brand": "Лукойл",
+    "address": "г. Сыктывкар, Октябрьский проспект, 131",
+    "city": "Сыктывкар",
+    "regionId": "RU-KO",
+    "coordinates": [
+      61.6880407,
+      50.8060084
+    ],
+    "distanceKm": 2.4,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-814793456",
+    "name": "Лукойл АЗС №11355",
+    "brand": "Лукойл",
+    "address": "г. Сыктывкар, Петрозаводская улица, 16",
+    "city": "Сыктывкар",
+    "regionId": "RU-KO",
+    "coordinates": [
+      61.6886642,
+      50.8234917
+    ],
+    "distanceKm": 2.5,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-9767770846",
+    "name": "Лукойл АЗС №6",
+    "brand": "Лукойл",
+    "address": "г. Сыктывкар, Сысольское шоссе, 29/7",
+    "city": "Сыктывкар",
+    "regionId": "RU-KO",
+    "coordinates": [
+      61.6429643,
+      50.821364
+    ],
+    "distanceKm": 2.6,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-492033349",
+    "name": "Лукойл АЗС №11350",
+    "brand": "Лукойл",
+    "address": "г. Сыктывкар, Сысольское шоссе, 90",
+    "city": "Сыктывкар",
+    "regionId": "RU-KO",
+    "coordinates": [
+      61.6418876,
+      50.8167398
+    ],
+    "distanceKm": 2.8,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-451737936",
+    "name": "Лукойл АЗС №10",
+    "brand": "Лукойл",
+    "address": "г. Сыктывкар, Дорожная улица",
+    "city": "Сыктывкар",
+    "regionId": "RU-KO",
+    "coordinates": [
+      61.6613047,
+      50.8700305
+    ],
+    "distanceKm": 2.9,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-2138990631",
+    "name": "Лукойл АЗС №3",
+    "brand": "Лукойл",
+    "address": "г. Сыктывкар, Сысольское шоссе, 51",
+    "city": "Сыктывкар",
+    "regionId": "RU-KO",
+    "coordinates": [
+      61.6365881,
+      50.8145029
+    ],
+    "distanceKm": 3.3,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-2139777576",
+    "name": "Лукойл АЗС №11389",
+    "brand": "Лукойл",
+    "address": "г. Сыктывкар, Сысольское шоссе, 55",
+    "city": "Сыктывкар",
+    "regionId": "RU-KO",
+    "coordinates": [
+      61.6357879,
+      50.8136248
+    ],
+    "distanceKm": 3.4,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-1529012048",
+    "name": "Газпром АЗС №18",
+    "brand": "Газпром",
+    "address": "г. Сыктывкар, Колхозная улица, 145",
+    "city": "Сыктывкар",
+    "regionId": "RU-KO",
+    "coordinates": [
+      61.6369673,
+      50.831376
+    ],
+    "distanceKm": 3.4,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-646671505",
+    "name": "Лукойл АЗС №1",
+    "brand": "Лукойл",
+    "address": "г. Сыктывкар, Сысольское шоссе, 61",
+    "city": "Сыктывкар",
+    "regionId": "RU-KO",
+    "coordinates": [
+      61.6347444,
+      50.8179372
+    ],
+    "distanceKm": 3.6,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-79759422",
+    "name": "Лукойл АЗС №11358",
+    "brand": "Лукойл",
+    "address": "г. Сыктывкар, Пермская улица",
+    "city": "Сыктывкар",
+    "regionId": "RU-KO",
+    "coordinates": [
+      61.6438468,
+      50.8735385
+    ],
+    "distanceKm": 3.9,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-6997575447",
+    "name": "Лукойл АЗС №9",
+    "brand": "Лукойл",
+    "address": "г. Сыктывкар, Северная улица, 67",
+    "city": "Сыктывкар",
+    "regionId": "RU-KO",
+    "coordinates": [
+      61.6471301,
+      50.881421
+    ],
+    "distanceKm": 4.1,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-6842720659",
+    "name": "Лукойл АЗС №2",
+    "brand": "Лукойл",
+    "address": "г. Сыктывкар, Сысольское шоссе",
+    "city": "Сыктывкар",
+    "regionId": "RU-KO",
+    "coordinates": [
+      61.6291537,
+      50.7924077
+    ],
+    "distanceKm": 4.4,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-451744877",
+    "name": "Лукойл АЗС №11327",
+    "brand": "Лукойл",
+    "address": "г. Сыктывкар, 1-й проезд",
+    "city": "Сыктывкар",
+    "regionId": "RU-KO",
+    "coordinates": [
+      61.679556,
+      50.7383657
+    ],
+    "distanceKm": 4.4,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-4358498889",
+    "name": "Газпром АЗС №11",
+    "brand": "Газпром",
+    "address": "г. Сыктывкар, АЗС №11",
+    "city": "Сыктывкар",
+    "regionId": "RU-KO",
+    "coordinates": [
+      61.6805856,
+      50.7323039
+    ],
+    "distanceKm": 4.7,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-64951874",
+    "name": "Лукойл АЗС №11302",
+    "brand": "Лукойл",
+    "address": "г. Сыктывкар, Октябрьский проспект, 374",
+    "city": "Сыктывкар",
+    "regionId": "RU-KO",
+    "coordinates": [
+      61.7196803,
+      50.7916854
+    ],
+    "distanceKm": 6,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-1627679871",
+    "name": "Лукойл АЗС №1",
+    "brand": "Лукойл",
+    "address": "г. Сыктывкар, Сысольское шоссе",
+    "city": "Сыктывкар",
+    "regionId": "RU-KO",
+    "coordinates": [
+      61.6096165,
+      50.7397992
+    ],
+    "distanceKm": 7.5,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-2139019724",
+    "name": "Лукойл АЗС №11332",
+    "brand": "Лукойл",
+    "address": "г. Ухта, Севастопольская улица, 16",
+    "city": "Ухта",
+    "regionId": "RU-KO",
+    "coordinates": [
+      63.5677666,
+      53.7032236
+    ],
+    "distanceKm": 0.2,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-9657419468",
+    "name": "Лукойл АЗС №1",
+    "brand": "Лукойл",
+    "address": "г. Ухта, проспект Космонавтов",
+    "city": "Ухта",
+    "regionId": "RU-KO",
+    "coordinates": [
+      63.5674119,
+      53.6806362
+    ],
+    "distanceKm": 1,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-92210214",
+    "name": "Лукойл АЗС №11347",
+    "brand": "Лукойл",
+    "address": "г. Ухта, Южная улица, 1",
+    "city": "Ухта",
+    "regionId": "RU-KO",
+    "coordinates": [
+      63.5550254,
+      53.7169376
+    ],
+    "distanceKm": 1.5,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-219058273",
+    "name": "Лукойл АЗС №9",
+    "brand": "Лукойл",
+    "address": "г. Ухта, Вокзальная улица, 11",
+    "city": "Ухта",
+    "regionId": "RU-KO",
+    "coordinates": [
+      63.5564695,
+      53.7314309
+    ],
+    "distanceKm": 1.9,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-54530887",
+    "name": "Лукойл АЗС №7",
+    "brand": "Лукойл",
+    "address": "г. Ухта, Интернациональная улица",
+    "city": "Ухта",
+    "regionId": "RU-KO",
+    "coordinates": [
+      63.5779724,
+      53.6514234
+    ],
+    "distanceKm": 2.7,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-206391368",
+    "name": "Лукойл АЗС №11330",
+    "brand": "Лукойл",
+    "address": "г. Ухта, 87Р-001",
+    "city": "Ухта",
+    "regionId": "RU-KO",
+    "coordinates": [
+      63.5711489,
+      53.6357958
+    ],
+    "distanceKm": 3.2,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-1986433358",
+    "name": "Лукойл АЗС №2",
+    "brand": "Лукойл",
+    "address": "г. Ухта, Северная улица",
+    "city": "Ухта",
+    "regionId": "RU-KO",
+    "coordinates": [
+      63.5963387,
+      53.6699934
+    ],
+    "distanceKm": 3.6,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-876686966",
+    "name": "Газпром АЗС №3",
+    "brand": "Газпром",
+    "address": "г. Ухта, Сосногорское шоссе",
+    "city": "Ухта",
+    "regionId": "RU-KO",
+    "coordinates": [
+      63.5418816,
+      53.772264
+    ],
+    "distanceKm": 4.5,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-1470828734",
+    "name": "Лукойл АЗС №11366",
+    "brand": "Лукойл",
+    "address": "г. Ухта, Сосногорское шоссе, 7",
+    "city": "Ухта",
+    "regionId": "RU-KO",
+    "coordinates": [
+      63.5466378,
+      53.7967963
+    ],
+    "distanceKm": 5.3,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-734358895",
+    "name": "Лукойл АЗС №11303",
+    "brand": "Лукойл",
+    "address": "г. Воркута, бульвар Пищевиков",
+    "city": "Воркута",
+    "regionId": "RU-KO",
+    "coordinates": [
+      67.4930278,
+      64.0630652
+    ],
+    "distanceKm": 1.5,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-31836141",
+    "name": "Лукойл АЗС №11326",
+    "brand": "Лукойл",
+    "address": "г. Воркута, Автозаводская улица",
+    "city": "Воркута",
+    "regionId": "RU-KO",
+    "coordinates": [
+      67.4982401,
+      64.0929634
+    ],
+    "distanceKm": 2.5,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-672253782",
+    "name": "Лукойл АЗС №2",
+    "brand": "Лукойл",
+    "address": "г. Воркута, улица Чехова",
+    "city": "Воркута",
+    "regionId": "RU-KO",
+    "coordinates": [
+      67.5220999,
+      64.0874803
+    ],
+    "distanceKm": 3.4,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-31834201",
+    "name": "Лукойл АЗС №11316",
+    "brand": "Лукойл",
+    "address": "г. Воркута, улица Чехова",
+    "city": "Воркута",
+    "regionId": "RU-KO",
+    "coordinates": [
+      67.5322336,
+      64.0931735
+    ],
+    "distanceKm": 4.4,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-4162495859",
+    "name": "Лукойл АЗС №11318",
+    "brand": "Лукойл",
+    "address": "г. Печора, улица Островского, 61",
+    "city": "Печора",
+    "regionId": "RU-KO",
+    "coordinates": [
+      65.1291328,
+      57.1807908
+    ],
+    "distanceKm": 3.3,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-13307707420",
+    "name": "Лукойл АЗС №3",
+    "brand": "Лукойл",
+    "address": "г. Печора, улица Островского",
+    "city": "Печора",
+    "regionId": "RU-KO",
+    "coordinates": [
+      65.1310057,
+      57.1861883
+    ],
+    "distanceKm": 3.6,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-1213695824",
+    "name": "Лукойл АЗС №11369",
+    "brand": "Лукойл",
+    "address": "г. Печора, Железнодорожная улица, 67",
+    "city": "Печора",
+    "regionId": "RU-KO",
+    "coordinates": [
+      65.1393999,
+      57.1781798
+    ],
+    "distanceKm": 3.8,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-4206106794",
+    "name": "Лукойл АЗС №11356",
+    "brand": "Лукойл",
+    "address": "г. Печора, Промышленная улица, 2",
+    "city": "Печора",
+    "regionId": "RU-KO",
+    "coordinates": [
+      65.1166763,
+      56.9992027
+    ],
+    "distanceKm": 5.5,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-927264181",
+    "name": "Лукойл АЗС №11353",
+    "brand": "Лукойл",
+    "address": "г. Усинск, Промышленная улица, 21",
+    "city": "Усинск",
+    "regionId": "RU-KO",
+    "coordinates": [
+      65.9948273,
+      57.5439367
+    ],
+    "distanceKm": 0.6,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-927264343",
+    "name": "Лукойл АЗС №11365",
+    "brand": "Лукойл",
+    "address": "г. Усинск, улица Нефтяников, 8",
+    "city": "Усинск",
+    "regionId": "RU-KO",
+    "coordinates": [
+      65.9933842,
+      57.5171895
+    ],
+    "distanceKm": 1.8,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-105375213",
+    "name": "Лукойл АЗС №11345",
+    "brand": "Лукойл",
+    "address": "г. Усинск, Промышленная улица, 4",
+    "city": "Усинск",
+    "regionId": "RU-KO",
+    "coordinates": [
+      66.0181796,
+      57.5393047
+    ],
+    "distanceKm": 2.7,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-8347664363",
+    "name": "Лукойл АЗС №11313",
+    "brand": "Лукойл",
+    "address": "г. Сосногорск, Лесная улица, 28",
+    "city": "Сосногорск",
+    "regionId": "RU-KO",
+    "coordinates": [
+      63.5790275,
+      53.9387159
+    ],
+    "distanceKm": 0.5,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-152098083",
+    "name": "Газпром АЗС №5",
+    "brand": "Газпром",
+    "address": "г. Сосногорск, улица Энергетиков",
+    "city": "Сосногорск",
+    "regionId": "RU-KO",
+    "coordinates": [
+      63.5777968,
+      53.9576055
+    ],
+    "distanceKm": 1.3,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-10163814870",
+    "name": "Лукойл АЗС №3",
+    "brand": "Лукойл",
+    "address": "г. Сосногорск, Вокзальная улица, 57",
+    "city": "Сосногорск",
+    "regionId": "RU-KO",
+    "coordinates": [
+      63.5932746,
+      53.9136107
+    ],
+    "distanceKm": 1.5,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-154379076",
+    "name": "Лукойл АЗС №11354",
+    "brand": "Лукойл",
+    "address": "г. Сосногорск, Коммунальная улица, 12",
+    "city": "Сосногорск",
+    "regionId": "RU-KO",
+    "coordinates": [
+      63.5987068,
+      53.8936703
+    ],
+    "distanceKm": 2.6,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-1291957061",
+    "name": "Лукойл АЗС №1",
+    "brand": "Лукойл",
+    "address": "г. Сосногорск, улица Гоголя",
+    "city": "Сосногорск",
+    "regionId": "RU-KO",
+    "coordinates": [
+      63.5973374,
+      53.85482
+    ],
+    "distanceKm": 4.2,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-2105238451",
+    "name": "Лукойл АЗС №11306",
+    "brand": "Лукойл",
+    "address": "г. Инта, Мартовская улица",
+    "city": "Инта",
+    "regionId": "RU-KO",
+    "coordinates": [
+      66.0370801,
+      60.1464362
+    ],
+    "distanceKm": 0.7,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-88946854",
+    "name": "Лукойл АЗС №11329",
+    "brand": "Лукойл",
+    "address": "г. Инта, Геологическая улица, 6",
+    "city": "Инта",
+    "regionId": "RU-KO",
+    "coordinates": [
+      66.0255312,
+      60.0826792
+    ],
+    "distanceKm": 2.7,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-165534206",
+    "name": "Лукойл АЗС №3",
+    "brand": "Лукойл",
+    "address": "г. Емва, Московская улица",
+    "city": "Емва",
+    "regionId": "RU-KO",
+    "coordinates": [
+      62.583113,
+      50.8437188
+    ],
+    "distanceKm": 0.3,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-161095035",
+    "name": "Лукойл АЗС №11309",
+    "brand": "Лукойл",
+    "address": "г. Емва, Дорожная улица",
+    "city": "Емва",
+    "regionId": "RU-KO",
+    "coordinates": [
+      62.5709598,
+      50.8518143
+    ],
+    "distanceKm": 1.4,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-161126376",
+    "name": "Лукойл АЗС №1",
+    "brand": "Лукойл",
+    "address": "г. Емва, Дорожная улица",
+    "city": "Емва",
+    "regionId": "RU-KO",
+    "coordinates": [
+      62.5592129,
+      50.8426853
+    ],
+    "distanceKm": 2.7,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "osm-146722401",
+    "name": "Лукойл АЗС №11336",
+    "brand": "Лукойл",
+    "address": "г. Вуктыл, 87К-220",
+    "city": "Вуктыл",
+    "regionId": "RU-KO",
+    "coordinates": [
+      63.8351262,
+      57.3059572
+    ],
+    "distanceKm": 3.5,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  }
+]

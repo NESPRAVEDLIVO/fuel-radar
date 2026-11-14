@@ -1,0 +1,1058 @@
+[
+  {
+    "id": "nom-205747408",
+    "name": "ATAN АЗС №43",
+    "brand": "ATAN",
+    "address": "г. Севастополь, улица Героев Севастополя, 2А",
+    "city": "Севастополь",
+    "regionId": "RU-SEV",
+    "coordinates": [
+      44.5956998,
+      33.5315276
+    ],
+    "distanceKm": 0.5,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-205852254",
+    "name": "ATAN АЗС №36",
+    "brand": "ATAN",
+    "address": "г. Севастополь, Брестская улица, 19",
+    "city": "Севастополь",
+    "regionId": "RU-SEV",
+    "coordinates": [
+      44.6029449,
+      33.5405873
+    ],
+    "distanceKm": 0.7,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-206338866",
+    "name": "ATAN АЗС №23",
+    "brand": "ATAN",
+    "address": "г. Севастополь, 4-я Бастионная улица, 32А",
+    "city": "Севастополь",
+    "regionId": "RU-SEV",
+    "coordinates": [
+      44.594156,
+      33.520616
+    ],
+    "distanceKm": 1.2,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-205902503",
+    "name": "ТЭС АЗС №7",
+    "brand": "ТЭС",
+    "address": "г. Севастополь, улица Сеченова",
+    "city": "Севастополь",
+    "regionId": "RU-SEV",
+    "coordinates": [
+      44.6024268,
+      33.5031673
+    ],
+    "distanceKm": 2.4,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-205860048",
+    "name": "ATAN АЗС №41",
+    "brand": "ATAN",
+    "address": "г. Севастополь, улица Соловьёва",
+    "city": "Севастополь",
+    "regionId": "RU-SEV",
+    "coordinates": [
+      44.5835004,
+      33.513417
+    ],
+    "distanceKm": 2.4,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-205976428",
+    "name": "ATAN АЗС №12",
+    "brand": "ATAN",
+    "address": "г. Севастополь, Гидрографическая улица, 2А",
+    "city": "Севастополь",
+    "regionId": "RU-SEV",
+    "coordinates": [
+      44.5834955,
+      33.5068569
+    ],
+    "distanceKm": 2.8,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-206145907",
+    "name": "ATAN АЗС №34",
+    "brand": "ATAN",
+    "address": "г. Севастополь, Брусничная улица",
+    "city": "Севастополь",
+    "regionId": "RU-SEV",
+    "coordinates": [
+      44.5755844,
+      33.5254709
+    ],
+    "distanceKm": 2.8,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-206289058",
+    "name": "ATAN АЗС №11",
+    "brand": "ATAN",
+    "address": "г. Севастополь, улица Токарева",
+    "city": "Севастополь",
+    "regionId": "RU-SEV",
+    "coordinates": [
+      44.5825836,
+      33.5054895
+    ],
+    "distanceKm": 2.9,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-205753696",
+    "name": "ATAN АЗС №39",
+    "brand": "ATAN",
+    "address": "г. Севастополь, улица Хрусталёва",
+    "city": "Севастополь",
+    "regionId": "RU-SEV",
+    "coordinates": [
+      44.5743374,
+      33.5144122
+    ],
+    "distanceKm": 3.2,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-205871716",
+    "name": "ATAN АЗС №31",
+    "brand": "ATAN",
+    "address": "г. Севастополь, Генерала Ракова улица",
+    "city": "Севастополь",
+    "regionId": "RU-SEV",
+    "coordinates": [
+      44.5907552,
+      33.493127
+    ],
+    "distanceKm": 3.3,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-205882130",
+    "name": "ATAN АЗС №35",
+    "brand": "ATAN",
+    "address": "г. Севастополь, улица Шабалина",
+    "city": "Севастополь",
+    "regionId": "RU-SEV",
+    "coordinates": [
+      44.5769225,
+      33.5055576
+    ],
+    "distanceKm": 3.4,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-206267842",
+    "name": "ATAN АЗС №46",
+    "brand": "ATAN",
+    "address": "г. Севастополь, улица Генерала Лебедя",
+    "city": "Севастополь",
+    "regionId": "RU-SEV",
+    "coordinates": [
+      44.5678962,
+      33.5329799
+    ],
+    "distanceKm": 3.6,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-205914843",
+    "name": "ATAN АЗС №48",
+    "brand": "ATAN",
+    "address": "г. Севастополь, Индустриальная улица",
+    "city": "Севастополь",
+    "regionId": "RU-SEV",
+    "coordinates": [
+      44.5713288,
+      33.511188
+    ],
+    "distanceKm": 3.6,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-205860469",
+    "name": "ATAN АЗС №17",
+    "brand": "ATAN",
+    "address": "г. Севастополь, Симонок улица",
+    "city": "Севастополь",
+    "regionId": "RU-SEV",
+    "coordinates": [
+      44.6340596,
+      33.5341042
+    ],
+    "distanceKm": 3.8,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-205904485",
+    "name": "ATAN АЗС №47",
+    "brand": "ATAN",
+    "address": "г. Севастополь, улица Руднева, 44",
+    "city": "Севастополь",
+    "regionId": "RU-SEV",
+    "coordinates": [
+      44.5917696,
+      33.4866338
+    ],
+    "distanceKm": 3.8,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-206138565",
+    "name": "ATAN АЗС №38",
+    "brand": "ATAN",
+    "address": "г. Севастополь, Братская улица",
+    "city": "Севастополь",
+    "regionId": "RU-SEV",
+    "coordinates": [
+      44.6320504,
+      33.5579206
+    ],
+    "distanceKm": 4.1,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-206001627",
+    "name": "ТЭС АЗС №6",
+    "brand": "ТЭС",
+    "address": "г. Севастополь, улица Генерала Мельника",
+    "city": "Севастополь",
+    "regionId": "RU-SEV",
+    "coordinates": [
+      44.5727241,
+      33.5695084
+    ],
+    "distanceKm": 4.2,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-205929121",
+    "name": "ATAN АЗС №32",
+    "brand": "ATAN",
+    "address": "г. Севастополь, улица Хрусталёва, 62",
+    "city": "Севастополь",
+    "regionId": "RU-SEV",
+    "coordinates": [
+      44.56267,
+      33.5197
+    ],
+    "distanceKm": 4.3,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-206024567",
+    "name": "ATAN АЗС №5",
+    "brand": "ATAN",
+    "address": "г. Севастополь, улица Вакуленчука, 35Б/2",
+    "city": "Севастополь",
+    "regionId": "RU-SEV",
+    "coordinates": [
+      44.5878744,
+      33.4797193
+    ],
+    "distanceKm": 4.5,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-205934681",
+    "name": "ATAN АЗС №20",
+    "brand": "ATAN",
+    "address": "г. Севастополь, Челюскинцев улица",
+    "city": "Севастополь",
+    "regionId": "RU-SEV",
+    "coordinates": [
+      44.6402605,
+      33.5433838
+    ],
+    "distanceKm": 4.5,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-205757894",
+    "name": "ATAN АЗС №21",
+    "brand": "ATAN",
+    "address": "г. Севастополь, Ставропольская улица",
+    "city": "Севастополь",
+    "regionId": "RU-SEV",
+    "coordinates": [
+      44.5995181,
+      33.4766129
+    ],
+    "distanceKm": 4.5,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-205887236",
+    "name": "ATAN АЗС №13",
+    "brand": "ATAN",
+    "address": "г. Севастополь, улица Вакуленчука",
+    "city": "Севастополь",
+    "regionId": "RU-SEV",
+    "coordinates": [
+      44.5851037,
+      33.4777144
+    ],
+    "distanceKm": 4.7,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-206111771",
+    "name": "ТЭС АЗС №4",
+    "brand": "ТЭС",
+    "address": "г. Севастополь, Лабораторное шоссе",
+    "city": "Севастополь",
+    "regionId": "RU-SEV",
+    "coordinates": [
+      44.5742356,
+      33.5812401
+    ],
+    "distanceKm": 4.8,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-205849741",
+    "name": "ATAN АЗС №8",
+    "brand": "ATAN",
+    "address": "г. Севастополь, улица Горпищенко, 146",
+    "city": "Севастополь",
+    "regionId": "RU-SEV",
+    "coordinates": [
+      44.5749518,
+      33.5842362
+    ],
+    "distanceKm": 4.9,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-205957611",
+    "name": "ТЭС АЗС №28",
+    "brand": "ТЭС",
+    "address": "г. Севастополь, улица Хрусталёва",
+    "city": "Севастополь",
+    "regionId": "RU-SEV",
+    "coordinates": [
+      44.5552892,
+      33.5235661
+    ],
+    "distanceKm": 5,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-205959620",
+    "name": "ATAN АЗС №49",
+    "brand": "ATAN",
+    "address": "г. Севастополь, Фиолентовское шоссе, 4А",
+    "city": "Севастополь",
+    "regionId": "RU-SEV",
+    "coordinates": [
+      44.5818681,
+      33.4699651
+    ],
+    "distanceKm": 5.4,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-206269724",
+    "name": "ТЭС АЗС №26",
+    "brand": "ТЭС",
+    "address": "г. Севастополь, улица Колобова, 2",
+    "city": "Севастополь",
+    "regionId": "RU-SEV",
+    "coordinates": [
+      44.5866749,
+      33.4662489
+    ],
+    "distanceKm": 5.5,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-205844234",
+    "name": "ATAN АЗС №15",
+    "brand": "ATAN",
+    "address": "г. Севастополь, Камышовое шоссе, 2Д",
+    "city": "Севастополь",
+    "regionId": "RU-SEV",
+    "coordinates": [
+      44.5500472,
+      33.5216465
+    ],
+    "distanceKm": 5.6,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-205723489",
+    "name": "ATAN АЗС №37",
+    "brand": "ATAN",
+    "address": "г. Севастополь, Щитовая улица",
+    "city": "Севастополь",
+    "regionId": "RU-SEV",
+    "coordinates": [
+      44.5980147,
+      33.4622566
+    ],
+    "distanceKm": 5.6,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-206077008",
+    "name": "ATAN АЗС №10",
+    "brand": "ATAN",
+    "address": "г. Севастополь, Камышовое шоссе",
+    "city": "Севастополь",
+    "regionId": "RU-SEV",
+    "coordinates": [
+      44.5492242,
+      33.5212789
+    ],
+    "distanceKm": 5.7,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-206105155",
+    "name": "ТЭС АЗС №14",
+    "brand": "ТЭС",
+    "address": "г. Севастополь, Балаклавское шоссе",
+    "city": "Севастополь",
+    "regionId": "RU-SEV",
+    "coordinates": [
+      44.5490581,
+      33.533823
+    ],
+    "distanceKm": 5.7,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-205954730",
+    "name": "ATAN АЗС №27",
+    "brand": "ATAN",
+    "address": "г. Севастополь, Столетовский проспект, 61",
+    "city": "Севастополь",
+    "regionId": "RU-SEV",
+    "coordinates": [
+      44.5818604,
+      33.4655587
+    ],
+    "distanceKm": 5.7,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-205735482",
+    "name": "ATAN АЗС №29",
+    "brand": "ATAN",
+    "address": "г. Севастополь, Камышовое шоссе",
+    "city": "Севастополь",
+    "regionId": "RU-SEV",
+    "coordinates": [
+      44.5500771,
+      33.5178072
+    ],
+    "distanceKm": 5.7,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-206252773",
+    "name": "ATAN АЗС №1",
+    "brand": "ATAN",
+    "address": "г. Севастополь, Городское шоссе, 15",
+    "city": "Севастополь",
+    "regionId": "RU-SEV",
+    "coordinates": [
+      44.5473395,
+      33.5342806
+    ],
+    "distanceKm": 5.9,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-205959732",
+    "name": "ATAN АЗС №2",
+    "brand": "ATAN",
+    "address": "г. Севастополь, Симферопольское шоссе",
+    "city": "Севастополь",
+    "regionId": "RU-SEV",
+    "coordinates": [
+      44.6151657,
+      33.6041198
+    ],
+    "distanceKm": 5.9,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-206123430",
+    "name": "ATAN АЗС №3",
+    "brand": "ATAN",
+    "address": "г. Севастополь, Камышовое шоссе",
+    "city": "Севастополь",
+    "regionId": "RU-SEV",
+    "coordinates": [
+      44.5656657,
+      33.4715961
+    ],
+    "distanceKm": 6.2,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-206026488",
+    "name": "ATAN АЗС №22",
+    "brand": "ATAN",
+    "address": "г. Севастополь, Столетовский проспект, 5",
+    "city": "Севастополь",
+    "regionId": "RU-SEV",
+    "coordinates": [
+      44.5859452,
+      33.4504138
+    ],
+    "distanceKm": 6.7,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-206287674",
+    "name": "ATAN АЗС №25",
+    "brand": "ATAN",
+    "address": "г. Севастополь, проспект Героев Сталинграда, 68",
+    "city": "Севастополь",
+    "regionId": "RU-SEV",
+    "coordinates": [
+      44.5931969,
+      33.447949
+    ],
+    "distanceKm": 6.8,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-206140197",
+    "name": "ATAN АЗС №16",
+    "brand": "ATAN",
+    "address": "г. Севастополь, Камышовое шоссе, 43/1А",
+    "city": "Севастополь",
+    "regionId": "RU-SEV",
+    "coordinates": [
+      44.567547,
+      33.4590749
+    ],
+    "distanceKm": 6.9,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-206002552",
+    "name": "ATAN АЗС №40",
+    "brand": "ATAN",
+    "address": "г. Севастополь, Камышовое шоссе",
+    "city": "Севастополь",
+    "regionId": "RU-SEV",
+    "coordinates": [
+      44.5714631,
+      33.445362
+    ],
+    "distanceKm": 7.7,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-206037173",
+    "name": "ATAN АЗС №9",
+    "brand": "ATAN",
+    "address": "г. Севастополь, Камышовое шоссе, 73",
+    "city": "Севастополь",
+    "regionId": "RU-SEV",
+    "coordinates": [
+      44.5728558,
+      33.441317
+    ],
+    "distanceKm": 7.9,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-205933556",
+    "name": "ATAN АЗС №45",
+    "brand": "ATAN",
+    "address": "г. Севастополь, Монастырское шоссе",
+    "city": "Севастополь",
+    "regionId": "RU-SEV",
+    "coordinates": [
+      44.5296967,
+      33.5062311
+    ],
+    "distanceKm": 8.1,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-206331219",
+    "name": "ATAN АЗС №30",
+    "brand": "ATAN",
+    "address": "г. Севастополь, улица Павла Корчагина",
+    "city": "Севастополь",
+    "regionId": "RU-SEV",
+    "coordinates": [
+      44.584638,
+      33.4326294
+    ],
+    "distanceKm": 8.2,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-205936214",
+    "name": "ATAN АЗС №19",
+    "brand": "ATAN",
+    "address": "г. Севастополь, Фёдоровская улица, 2",
+    "city": "Севастополь",
+    "regionId": "RU-SEV",
+    "coordinates": [
+      44.6743592,
+      33.5666128
+    ],
+    "distanceKm": 8.7,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-206102709",
+    "name": "ATAN АЗС №42",
+    "brand": "ATAN",
+    "address": "г. Севастополь, Сапунгорская улица, 28",
+    "city": "Севастополь",
+    "regionId": "RU-SEV",
+    "coordinates": [
+      44.5357776,
+      33.606427
+    ],
+    "distanceKm": 9.2,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-206220409",
+    "name": "ATAN АЗС №18",
+    "brand": "ATAN",
+    "address": "г. Севастополь, улица Новикова, 51Б",
+    "city": "Севастополь",
+    "regionId": "RU-SEV",
+    "coordinates": [
+      44.5197743,
+      33.5823423
+    ],
+    "distanceKm": 9.7,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-206259154",
+    "name": "ATAN АЗС №50",
+    "brand": "ATAN",
+    "address": "г. Севастополь, Невская улица",
+    "city": "Севастополь",
+    "regionId": "RU-SEV",
+    "coordinates": [
+      44.5174281,
+      33.6015023
+    ],
+    "distanceKm": 10.7,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-205769740",
+    "name": "ATAN АЗС №24",
+    "brand": "ATAN",
+    "address": "г. Севастополь, 67Р-1",
+    "city": "Севастополь",
+    "regionId": "RU-SEV",
+    "coordinates": [
+      44.6839183,
+      33.6462374
+    ],
+    "distanceKm": 12.9,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-206294853",
+    "name": "Formula АЗС №1",
+    "brand": "Formula",
+    "address": "г. Балаклава, Таврическая набережная",
+    "city": "Балаклава",
+    "regionId": "RU-SEV",
+    "coordinates": [
+      44.4977558,
+      33.5980166
+    ],
+    "distanceKm": 0.3,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-206259154",
+    "name": "ATAN АЗС №7",
+    "brand": "ATAN",
+    "address": "г. Балаклава, Невская улица",
+    "city": "Балаклава",
+    "regionId": "RU-SEV",
+    "coordinates": [
+      44.5174281,
+      33.6015023
+    ],
+    "distanceKm": 1.9,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-206250374",
+    "name": "ТЭС АЗС №9",
+    "brand": "ТЭС",
+    "address": "г. Балаклава, улица Крестовского, 56",
+    "city": "Балаклава",
+    "regionId": "RU-SEV",
+    "coordinates": [
+      44.5174931,
+      33.6089344
+    ],
+    "distanceKm": 2.1,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-206220409",
+    "name": "ATAN АЗС №4",
+    "brand": "ATAN",
+    "address": "г. Балаклава, улица Новикова, 51Б",
+    "city": "Балаклава",
+    "regionId": "RU-SEV",
+    "coordinates": [
+      44.5197743,
+      33.5823423
+    ],
+    "distanceKm": 2.6,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-206102709",
+    "name": "ATAN АЗС №8",
+    "brand": "ATAN",
+    "address": "г. Балаклава, Сапунгорская улица, 28",
+    "city": "Балаклава",
+    "regionId": "RU-SEV",
+    "coordinates": [
+      44.5357776,
+      33.606427
+    ],
+    "distanceKm": 4,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-206110542",
+    "name": "ATAN АЗС №5",
+    "brand": "ATAN",
+    "address": "г. Балаклава, Сапунгорская улица, 28",
+    "city": "Балаклава",
+    "regionId": "RU-SEV",
+    "coordinates": [
+      44.5399948,
+      33.5894897
+    ],
+    "distanceKm": 4.5,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-205959732",
+    "name": "ATAN АЗС №1",
+    "brand": "ATAN",
+    "address": "г. Инкерман, Симферопольское шоссе",
+    "city": "Инкерман",
+    "regionId": "RU-SEV",
+    "coordinates": [
+      44.6151657,
+      33.6041198
+    ],
+    "distanceKm": 0.4,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-206121930",
+    "name": "ТЭС АЗС №9",
+    "brand": "ТЭС",
+    "address": "г. Инкерман, Симферопольское шоссе, 3",
+    "city": "Инкерман",
+    "regionId": "RU-SEV",
+    "coordinates": [
+      44.6052948,
+      33.6038243
+    ],
+    "distanceKm": 1,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-206164985",
+    "name": "Татнефть АЗС №7",
+    "brand": "Татнефть",
+    "address": "г. Инкерман, Крейсерская улица",
+    "city": "Инкерман",
+    "regionId": "RU-SEV",
+    "coordinates": [
+      44.6393455,
+      33.5893492
+    ],
+    "distanceKm": 3.2,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-205733601",
+    "name": "ТЭС АЗС №8",
+    "brand": "ТЭС",
+    "address": "г. Инкерман, Семипалатинская улица, 35",
+    "city": "Инкерман",
+    "regionId": "RU-SEV",
+    "coordinates": [
+      44.5977192,
+      33.5570278
+    ],
+    "distanceKm": 4.5,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-206138565",
+    "name": "ATAN АЗС №11",
+    "brand": "ATAN",
+    "address": "г. Инкерман, Братская улица",
+    "city": "Инкерман",
+    "regionId": "RU-SEV",
+    "coordinates": [
+      44.6320504,
+      33.5579206
+    ],
+    "distanceKm": 4.5,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-205849741",
+    "name": "ATAN АЗС №4",
+    "brand": "ATAN",
+    "address": "г. Инкерман, улица Горпищенко, 146",
+    "city": "Инкерман",
+    "regionId": "RU-SEV",
+    "coordinates": [
+      44.5749518,
+      33.5842362
+    ],
+    "distanceKm": 4.8,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-205884848",
+    "name": "ATAN АЗС №10",
+    "brand": "ATAN",
+    "address": "г. Инкерман, улица Горпищенко, 155А",
+    "city": "Инкерман",
+    "regionId": "RU-SEV",
+    "coordinates": [
+      44.5754381,
+      33.581176
+    ],
+    "distanceKm": 4.8,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-206111771",
+    "name": "ТЭС АЗС №2",
+    "brand": "ТЭС",
+    "address": "г. Инкерман, Лабораторное шоссе",
+    "city": "Инкерман",
+    "regionId": "RU-SEV",
+    "coordinates": [
+      44.5742356,
+      33.5812401
+    ],
+    "distanceKm": 4.9,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-206293175",
+    "name": "ATAN АЗС №5",
+    "brand": "ATAN",
+    "address": "г. Инкерман, проспект Победы, 1",
+    "city": "Инкерман",
+    "regionId": "RU-SEV",
+    "coordinates": [
+      44.5939508,
+      33.5519159
+    ],
+    "distanceKm": 5,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-206001627",
+    "name": "ТЭС АЗС №3",
+    "brand": "ТЭС",
+    "address": "г. Инкерман, улица Генерала Мельника",
+    "city": "Инкерман",
+    "regionId": "RU-SEV",
+    "coordinates": [
+      44.5727241,
+      33.5695084
+    ],
+    "distanceKm": 5.5,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-206172291",
+    "name": "ATAN АЗС №12",
+    "brand": "ATAN",
+    "address": "г. Инкерман, улица Генерала Мельника, 148",
+    "city": "Инкерман",
+    "regionId": "RU-SEV",
+    "coordinates": [
+      44.5746002,
+      33.5670114
+    ],
+    "distanceKm": 5.5,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-205852254",
+    "name": "ATAN АЗС №13",
+    "brand": "ATAN",
+    "address": "г. Инкерман, Брестская улица, 19",
+    "city": "Инкерман",
+    "regionId": "RU-SEV",
+    "coordinates": [
+      44.6029449,
+      33.5405873
+    ],
+    "distanceKm": 5.5,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  }
+]

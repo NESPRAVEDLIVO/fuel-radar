@@ -1,0 +1,1554 @@
+[
+  {
+    "id": "nom-192929786",
+    "name": "Газпром АЗС №36",
+    "brand": "Газпром",
+    "address": "г. Курск, Литовская улица, 2/1А",
+    "city": "Курск",
+    "regionId": "RU-KRS",
+    "coordinates": [
+      51.707781,
+      36.1803037
+    ],
+    "distanceKm": 1,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-193477067",
+    "name": "Лукойл АЗС №14",
+    "brand": "Лукойл",
+    "address": "г. Курск, улица Энгельса, 45",
+    "city": "Курск",
+    "regionId": "RU-KRS",
+    "coordinates": [
+      51.7120893,
+      36.1658207
+    ],
+    "distanceKm": 1.3,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-193458458",
+    "name": "Роснефть АЗС №30",
+    "brand": "Роснефть",
+    "address": "г. Курск, 2-й Моковский проезд",
+    "city": "Курск",
+    "regionId": "RU-KRS",
+    "coordinates": [
+      51.7110932,
+      36.1561369
+    ],
+    "distanceKm": 2,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-193063131",
+    "name": "Лукойл АЗС №28",
+    "brand": "Лукойл",
+    "address": "г. Курск, улица Пост Кривец, 1Г",
+    "city": "Курск",
+    "regionId": "RU-KRS",
+    "coordinates": [
+      51.7222126,
+      36.2137619
+    ],
+    "distanceKm": 2.2,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-192934167",
+    "name": "Роснефть АЗС №26",
+    "brand": "Роснефть",
+    "address": "г. Курск, 2-я улица Новосёловка, 1Г",
+    "city": "Курск",
+    "regionId": "RU-KRS",
+    "coordinates": [
+      51.7259867,
+      36.2199775
+    ],
+    "distanceKm": 2.7,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-192965118",
+    "name": "Газпром АЗС №25",
+    "brand": "Газпром",
+    "address": "г. Курск, 2-я улица Новосёловка, 2Г",
+    "city": "Курск",
+    "regionId": "RU-KRS",
+    "coordinates": [
+      51.7269097,
+      36.2199865
+    ],
+    "distanceKm": 2.8,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-192861082",
+    "name": "Teboil АЗС №2",
+    "brand": "Teboil",
+    "address": "г. Курск, Сумская улица",
+    "city": "Курск",
+    "regionId": "RU-KRS",
+    "coordinates": [
+      51.7115729,
+      36.1425595
+    ],
+    "distanceKm": 2.9,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-192847413",
+    "name": "Газпром АЗС №45",
+    "brand": "Газпром",
+    "address": "г. Курск, улица Бойцов 9-й Дивизии",
+    "city": "Курск",
+    "regionId": "RU-KRS",
+    "coordinates": [
+      51.7290006,
+      36.1448827
+    ],
+    "distanceKm": 3,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-192942971",
+    "name": "Газпром АЗС №37",
+    "brand": "Газпром",
+    "address": "г. Курск, улица Бойцов 9-й Дивизии",
+    "city": "Курск",
+    "regionId": "RU-KRS",
+    "coordinates": [
+      51.7280824,
+      36.142996
+    ],
+    "distanceKm": 3.1,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-193478987",
+    "name": "Газпром АЗС №47",
+    "brand": "Газпром",
+    "address": "г. Курск, улица Энгельса (дублёр)",
+    "city": "Курск",
+    "regionId": "RU-KRS",
+    "coordinates": [
+      51.6931549,
+      36.1560919
+    ],
+    "distanceKm": 3.2,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-193177157",
+    "name": "Газпром АЗС №8",
+    "brand": "Газпром",
+    "address": "г. Курск, Сумская улица",
+    "city": "Курск",
+    "regionId": "RU-KRS",
+    "coordinates": [
+      51.7129617,
+      36.1351804
+    ],
+    "distanceKm": 3.3,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-193021805",
+    "name": "Газпром АЗС №9",
+    "brand": "Газпром",
+    "address": "г. Курск, проспект Вячеслава Клыкова",
+    "city": "Курск",
+    "regionId": "RU-KRS",
+    "coordinates": [
+      51.7214619,
+      36.1344014
+    ],
+    "distanceKm": 3.4,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-193370874",
+    "name": "Лукойл АЗС №11",
+    "brand": "Лукойл",
+    "address": "г. Курск, улица Энгельса, 171А",
+    "city": "Курск",
+    "regionId": "RU-KRS",
+    "coordinates": [
+      51.694318,
+      36.1499758
+    ],
+    "distanceKm": 3.4,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-193315948",
+    "name": "Газпром АЗС №15",
+    "brand": "Газпром",
+    "address": "г. Курск, проспект Вячеслава Клыкова",
+    "city": "Курск",
+    "regionId": "RU-KRS",
+    "coordinates": [
+      51.7161213,
+      36.1339111
+    ],
+    "distanceKm": 3.4,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-193528258",
+    "name": "Лукойл АЗС №38",
+    "brand": "Лукойл",
+    "address": "г. Курск, Студенческая улица",
+    "city": "Курск",
+    "regionId": "RU-KRS",
+    "coordinates": [
+      51.7404138,
+      36.1471521
+    ],
+    "distanceKm": 3.6,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-193143418",
+    "name": "Роснефть АЗС №48",
+    "brand": "Роснефть",
+    "address": "г. Курск, улица Воробьёва",
+    "city": "Курск",
+    "regionId": "RU-KRS",
+    "coordinates": [
+      51.7310681,
+      36.1286929
+    ],
+    "distanceKm": 4.1,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-192856806",
+    "name": "Газпром АЗС №40",
+    "brand": "Газпром",
+    "address": "г. Курск, улица ВЧК, 182Б",
+    "city": "Курск",
+    "regionId": "RU-KRS",
+    "coordinates": [
+      51.7445691,
+      36.2249946
+    ],
+    "distanceKm": 4.2,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-193182332",
+    "name": "Роснефть АЗС №50",
+    "brand": "Роснефть",
+    "address": "г. Курск, Орловская улица",
+    "city": "Курск",
+    "regionId": "RU-KRS",
+    "coordinates": [
+      51.7469886,
+      36.1411728
+    ],
+    "distanceKm": 4.4,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-193084376",
+    "name": "Роснефть АЗС №43",
+    "brand": "Роснефть",
+    "address": "г. Курск, улица Чайковского, 70",
+    "city": "Курск",
+    "regionId": "RU-KRS",
+    "coordinates": [
+      51.7309266,
+      36.2440269
+    ],
+    "distanceKm": 4.5,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-192919175",
+    "name": "Роснефть АЗС №46",
+    "brand": "Роснефть",
+    "address": "г. Курск, улица ВЧК, 2",
+    "city": "Курск",
+    "regionId": "RU-KRS",
+    "coordinates": [
+      51.7530693,
+      36.2142716
+    ],
+    "distanceKm": 4.6,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-192827527",
+    "name": "Роснефть АЗС №41",
+    "brand": "Роснефть",
+    "address": "г. Курск, улица Чайковского",
+    "city": "Курск",
+    "regionId": "RU-KRS",
+    "coordinates": [
+      51.7248557,
+      36.2522667
+    ],
+    "distanceKm": 4.8,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-193523964",
+    "name": "Лукойл АЗС №49",
+    "brand": "Лукойл",
+    "address": "г. Курск, проспект Дружбы (дублёр)",
+    "city": "Курск",
+    "regionId": "RU-KRS",
+    "coordinates": [
+      51.7382871,
+      36.1230202
+    ],
+    "distanceKm": 4.8,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-193309739",
+    "name": "Газпром АЗС №17",
+    "brand": "Газпром",
+    "address": "г. Курск, улица Черняховского",
+    "city": "Курск",
+    "regionId": "RU-KRS",
+    "coordinates": [
+      51.6694488,
+      36.1703402
+    ],
+    "distanceKm": 5.3,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-192968559",
+    "name": "Роснефть АЗС №34",
+    "brand": "Роснефть",
+    "address": "г. Курск, улица 50 лет Октября, 118Б",
+    "city": "Курск",
+    "regionId": "RU-KRS",
+    "coordinates": [
+      51.7580195,
+      36.1344704
+    ],
+    "distanceKm": 5.7,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-192889982",
+    "name": "Газпром АЗС №21",
+    "brand": "Газпром",
+    "address": "г. Курск, Республиканская улица, 53А",
+    "city": "Курск",
+    "regionId": "RU-KRS",
+    "coordinates": [
+      51.7407355,
+      36.2582035
+    ],
+    "distanceKm": 5.8,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-193169257",
+    "name": "Роснефть АЗС №24",
+    "brand": "Роснефть",
+    "address": "г. Курск, улица 50 лет Октября",
+    "city": "Курск",
+    "regionId": "RU-KRS",
+    "coordinates": [
+      51.7594853,
+      36.1267039
+    ],
+    "distanceKm": 6.2,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-193383129",
+    "name": "Роснефть АЗС №1",
+    "brand": "Роснефть",
+    "address": "г. Курск, проспект Победы",
+    "city": "Курск",
+    "regionId": "RU-KRS",
+    "coordinates": [
+      51.7728761,
+      36.1789521
+    ],
+    "distanceKm": 6.3,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-192876841",
+    "name": "Лукойл АЗС №13",
+    "brand": "Лукойл",
+    "address": "г. Курск, Халинская улица, 2А",
+    "city": "Курск",
+    "regionId": "RU-KRS",
+    "coordinates": [
+      51.7432575,
+      36.2637283
+    ],
+    "distanceKm": 6.3,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-193004479",
+    "name": "Газпром АЗС №42",
+    "brand": "Газпром",
+    "address": "г. Курск, улица 50 лет Октября, 124Б",
+    "city": "Курск",
+    "regionId": "RU-KRS",
+    "coordinates": [
+      51.7628534,
+      36.13125
+    ],
+    "distanceKm": 6.3,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-193009756",
+    "name": "Газпром АЗС №44",
+    "brand": "Газпром",
+    "address": "г. Курск, Халинская улица, 1",
+    "city": "Курск",
+    "regionId": "RU-KRS",
+    "coordinates": [
+      51.7405455,
+      36.2662971
+    ],
+    "distanceKm": 6.3,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-192998441",
+    "name": "Роснефть АЗС №33",
+    "brand": "Роснефть",
+    "address": "г. Курск, улица 50 лет Октября",
+    "city": "Курск",
+    "regionId": "RU-KRS",
+    "coordinates": [
+      51.758776,
+      36.119558
+    ],
+    "distanceKm": 6.4,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-193499698",
+    "name": "Роснефть АЗС №3",
+    "brand": "Роснефть",
+    "address": "г. Курск, Гремяченская улица",
+    "city": "Курск",
+    "regionId": "RU-KRS",
+    "coordinates": [
+      51.7576874,
+      36.1134757
+    ],
+    "distanceKm": 6.6,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-193163176",
+    "name": "Роснефть АЗС №10",
+    "brand": "Роснефть",
+    "address": "г. Курск, проспект Кулакова",
+    "city": "Курск",
+    "regionId": "RU-KRS",
+    "coordinates": [
+      51.6638361,
+      36.1388827
+    ],
+    "distanceKm": 6.6,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-192868145",
+    "name": "Роснефть АЗС №22",
+    "brand": "Роснефть",
+    "address": "г. Курск, проспект Кулакова, 146З",
+    "city": "Курск",
+    "regionId": "RU-KRS",
+    "coordinates": [
+      51.6597204,
+      36.1362271
+    ],
+    "distanceKm": 7.1,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-192961258",
+    "name": "Роснефть АЗС №16",
+    "brand": "Роснефть",
+    "address": "г. Курск, Привокзальная улица",
+    "city": "Курск",
+    "regionId": "RU-KRS",
+    "coordinates": [
+      51.6584322,
+      36.1373344
+    ],
+    "distanceKm": 7.2,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-192857607",
+    "name": "Роснефть АЗС №29",
+    "brand": "Роснефть",
+    "address": "г. Курск, 1-я Агрегатная улица, 8А",
+    "city": "Курск",
+    "regionId": "RU-KRS",
+    "coordinates": [
+      51.7360604,
+      36.2828909
+    ],
+    "distanceKm": 7.2,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-192869230",
+    "name": "Роснефть АЗС №18",
+    "brand": "Роснефть",
+    "address": "г. Курск, проспект Ленинского Комсомола",
+    "city": "Курск",
+    "regionId": "RU-KRS",
+    "coordinates": [
+      51.6619288,
+      36.1261572
+    ],
+    "distanceKm": 7.3,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-193308254",
+    "name": "Газпром АЗС №23",
+    "brand": "Газпром",
+    "address": "г. Курск, проспект Кулакова, 148В",
+    "city": "Курск",
+    "regionId": "RU-KRS",
+    "coordinates": [
+      51.6584542,
+      36.1351615
+    ],
+    "distanceKm": 7.3,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-193331484",
+    "name": "Роснефть АЗС №39",
+    "brand": "Роснефть",
+    "address": "г. Курск, проспект Победы",
+    "city": "Курск",
+    "regionId": "RU-KRS",
+    "coordinates": [
+      51.7853981,
+      36.1728971
+    ],
+    "distanceKm": 7.7,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-193332153",
+    "name": "Роснефть АЗС №35",
+    "brand": "Роснефть",
+    "address": "г. Курск, проспект Кулакова",
+    "city": "Курск",
+    "regionId": "RU-KRS",
+    "coordinates": [
+      51.6566289,
+      36.1246569
+    ],
+    "distanceKm": 7.8,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-193560172",
+    "name": "Газпром АЗС №7",
+    "brand": "Газпром",
+    "address": "г. Курск, Крым",
+    "city": "Курск",
+    "regionId": "RU-KRS",
+    "coordinates": [
+      51.7781501,
+      36.1189853
+    ],
+    "distanceKm": 8.1,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-192925764",
+    "name": "Газпром АЗС №32",
+    "brand": "Газпром",
+    "address": "г. Курск, улица Карла Маркса",
+    "city": "Курск",
+    "regionId": "RU-KRS",
+    "coordinates": [
+      51.7898114,
+      36.1698471
+    ],
+    "distanceKm": 8.2,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-193343272",
+    "name": "Газпром АЗС №31",
+    "brand": "Газпром",
+    "address": "г. Курск, улица 50 лет Октября",
+    "city": "Курск",
+    "regionId": "RU-KRS",
+    "coordinates": [
+      51.7793922,
+      36.1173238
+    ],
+    "distanceKm": 8.3,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-193163034",
+    "name": "Роснефть АЗС №20",
+    "brand": "Роснефть",
+    "address": "г. Курск, Магистральная улица",
+    "city": "Курск",
+    "regionId": "RU-KRS",
+    "coordinates": [
+      51.6489691,
+      36.1273492
+    ],
+    "distanceKm": 8.5,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-193180260",
+    "name": "Газпром АЗС №12",
+    "brand": "Газпром",
+    "address": "г. Курск, улица Карла Маркса, 101Б",
+    "city": "Курск",
+    "regionId": "RU-KRS",
+    "coordinates": [
+      51.7936767,
+      36.1642037
+    ],
+    "distanceKm": 8.7,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-196810847",
+    "name": "Роснефть АЗС №8",
+    "brand": "Роснефть",
+    "address": "г. Железногорск, Черняковский проезд",
+    "city": "Железногорск",
+    "regionId": "RU-KRS",
+    "coordinates": [
+      52.3416097,
+      35.3683559
+    ],
+    "distanceKm": 1.2,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-196159776",
+    "name": "Роснефть АЗС №6",
+    "brand": "Роснефть",
+    "address": "г. Железногорск, улица Мира",
+    "city": "Железногорск",
+    "regionId": "RU-KRS",
+    "coordinates": [
+      52.3460481,
+      35.3669233
+    ],
+    "distanceKm": 1.3,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-196746348",
+    "name": "Роснефть АЗС №2",
+    "brand": "Роснефть",
+    "address": "г. Железногорск, Автодорога 56",
+    "city": "Железногорск",
+    "regionId": "RU-KRS",
+    "coordinates": [
+      52.3502009,
+      35.3676667
+    ],
+    "distanceKm": 1.6,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-199543325",
+    "name": "Роснефть АЗС №12",
+    "brand": "Роснефть",
+    "address": "г. Железногорск, Автодорога 56",
+    "city": "Железногорск",
+    "regionId": "RU-KRS",
+    "coordinates": [
+      52.3510307,
+      35.366337
+    ],
+    "distanceKm": 1.7,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-196777427",
+    "name": "Роснефть АЗС №4",
+    "brand": "Роснефть",
+    "address": "г. Железногорск, улица Мира",
+    "city": "Железногорск",
+    "regionId": "RU-KRS",
+    "coordinates": [
+      52.3528377,
+      35.3646058
+    ],
+    "distanceKm": 1.8,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-196780554",
+    "name": "Роснефть АЗС №15",
+    "brand": "Роснефть",
+    "address": "г. Железногорск, Заводской проезд, 12",
+    "city": "Железногорск",
+    "regionId": "RU-KRS",
+    "coordinates": [
+      52.3561439,
+      35.3524792
+    ],
+    "distanceKm": 1.9,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-196850030",
+    "name": "Роснефть АЗС №3",
+    "brand": "Роснефть",
+    "address": "г. Железногорск, улица Черняковские Горки",
+    "city": "Железногорск",
+    "regionId": "RU-KRS",
+    "coordinates": [
+      52.3369217,
+      35.3821787
+    ],
+    "distanceKm": 2.1,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-196723954",
+    "name": "Роснефть АЗС №5",
+    "brand": "Роснефть",
+    "address": "г. Железногорск, улица Мира",
+    "city": "Железногорск",
+    "regionId": "RU-KRS",
+    "coordinates": [
+      52.325612,
+      35.3767186
+    ],
+    "distanceKm": 2.3,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-196599097",
+    "name": "Роснефть АЗС №11",
+    "brand": "Роснефть",
+    "address": "г. Железногорск, А-142",
+    "city": "Железногорск",
+    "regionId": "RU-KRS",
+    "coordinates": [
+      52.3229222,
+      35.3772487
+    ],
+    "distanceKm": 2.5,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-196783373",
+    "name": "Роснефть АЗС №7",
+    "brand": "Роснефть",
+    "address": "г. Железногорск, А-142",
+    "city": "Железногорск",
+    "regionId": "RU-KRS",
+    "coordinates": [
+      52.3191119,
+      35.3734476
+    ],
+    "distanceKm": 2.7,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-196993285",
+    "name": "Роснефть АЗС №14",
+    "brand": "Роснефть",
+    "address": "г. Железногорск, улица Ленина",
+    "city": "Железногорск",
+    "regionId": "RU-KRS",
+    "coordinates": [
+      52.3640741,
+      35.3433683
+    ],
+    "distanceKm": 2.8,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-196776647",
+    "name": "Роснефть АЗС №1",
+    "brand": "Роснефть",
+    "address": "г. Железногорск, А-142",
+    "city": "Железногорск",
+    "regionId": "RU-KRS",
+    "coordinates": [
+      52.3395152,
+      35.4029253
+    ],
+    "distanceKm": 3.5,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-195511444",
+    "name": "Роснефть АЗС №10",
+    "brand": "Роснефть",
+    "address": "г. Железногорск, А-142",
+    "city": "Железногорск",
+    "regionId": "RU-KRS",
+    "coordinates": [
+      52.302681,
+      35.3469055
+    ],
+    "distanceKm": 4.1,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-192215980",
+    "name": "Газпром АЗС №4",
+    "brand": "Газпром",
+    "address": "г. Курчатов, 38К-017",
+    "city": "Курчатов",
+    "regionId": "RU-KRS",
+    "coordinates": [
+      51.6580367,
+      35.6468859
+    ],
+    "distanceKm": 1,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-192101624",
+    "name": "Роснефть АЗС №2",
+    "brand": "Роснефть",
+    "address": "г. Курчатов, 38К-017",
+    "city": "Курчатов",
+    "regionId": "RU-KRS",
+    "coordinates": [
+      51.6617508,
+      35.6346799
+    ],
+    "distanceKm": 1.2,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-192170695",
+    "name": "Роснефть АЗС №1",
+    "brand": "Роснефть",
+    "address": "г. Курчатов, улица Мира",
+    "city": "Курчатов",
+    "regionId": "RU-KRS",
+    "coordinates": [
+      51.6533699,
+      35.6736253
+    ],
+    "distanceKm": 2.2,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-192048463",
+    "name": "Роснефть АЗС №3",
+    "brand": "Роснефть",
+    "address": "г. Курчатов, 38К-017",
+    "city": "Курчатов",
+    "regionId": "RU-KRS",
+    "coordinates": [
+      51.6557285,
+      35.6047468
+    ],
+    "distanceKm": 3.4,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-192288105",
+    "name": "Роснефть АЗС №5",
+    "brand": "Роснефть",
+    "address": "г. Курчатов, 38К-017",
+    "city": "Курчатов",
+    "regionId": "RU-KRS",
+    "coordinates": [
+      51.6543531,
+      35.604899
+    ],
+    "distanceKm": 3.4,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-192366307",
+    "name": "Роснефть АЗС №8",
+    "brand": "Роснефть",
+    "address": "г. Курчатов, 38К-017",
+    "city": "Курчатов",
+    "regionId": "RU-KRS",
+    "coordinates": [
+      51.6582344,
+      35.7114184
+    ],
+    "distanceKm": 4.3,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-191950721",
+    "name": "Роснефть АЗС №7",
+    "brand": "Роснефть",
+    "address": "г. Курчатов, 38К-017",
+    "city": "Курчатов",
+    "regionId": "RU-KRS",
+    "coordinates": [
+      51.6591787,
+      35.7140095
+    ],
+    "distanceKm": 4.5,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-191950618",
+    "name": "Роснефть АЗС №6",
+    "brand": "Роснефть",
+    "address": "г. Курчатов, 38К-017",
+    "city": "Курчатов",
+    "regionId": "RU-KRS",
+    "coordinates": [
+      51.6613958,
+      35.7188787
+    ],
+    "distanceKm": 4.8,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-192761134",
+    "name": "Роснефть АЗС №2",
+    "brand": "Роснефть",
+    "address": "г. Льгов, Зелёная улица",
+    "city": "Льгов",
+    "regionId": "RU-KRS",
+    "coordinates": [
+      51.6684476,
+      35.2724331
+    ],
+    "distanceKm": 0.4,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-192681934",
+    "name": "Роснефть АЗС №5",
+    "brand": "Роснефть",
+    "address": "г. Льгов, 3-й Парковый переулок",
+    "city": "Льгов",
+    "regionId": "RU-KRS",
+    "coordinates": [
+      51.6625082,
+      35.2593446
+    ],
+    "distanceKm": 0.7,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-193151190",
+    "name": "Роснефть АЗС №4",
+    "brand": "Роснефть",
+    "address": "г. Льгов, улица Энгельса",
+    "city": "Льгов",
+    "regionId": "RU-KRS",
+    "coordinates": [
+      51.655684,
+      35.2589283
+    ],
+    "distanceKm": 1.3,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-192757379",
+    "name": "Роснефть АЗС №1",
+    "brand": "Роснефть",
+    "address": "г. Льгов, улица Энгельса",
+    "city": "Льгов",
+    "regionId": "RU-KRS",
+    "coordinates": [
+      51.6540991,
+      35.2607254
+    ],
+    "distanceKm": 1.5,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-193145588",
+    "name": "Роснефть АЗС №9",
+    "brand": "Роснефть",
+    "address": "г. Льгов, 38К-023",
+    "city": "Льгов",
+    "regionId": "RU-KRS",
+    "coordinates": [
+      51.7010203,
+      35.2801044
+    ],
+    "distanceKm": 3.9,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-192663569",
+    "name": "Роснефть АЗС №6",
+    "brand": "Роснефть",
+    "address": "г. Льгов, улица Чехова",
+    "city": "Льгов",
+    "regionId": "RU-KRS",
+    "coordinates": [
+      51.6313392,
+      35.2563944
+    ],
+    "distanceKm": 4,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-192721473",
+    "name": "Роснефть АЗС №3",
+    "brand": "Роснефть",
+    "address": "г. Льгов, Придорожная улица",
+    "city": "Льгов",
+    "regionId": "RU-KRS",
+    "coordinates": [
+      51.6264485,
+      35.2641957
+    ],
+    "distanceKm": 4.5,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-192386955",
+    "name": "Роснефть АЗС №5",
+    "brand": "Роснефть",
+    "address": "г. Рыльск, Южная улица, 1",
+    "city": "Рыльск",
+    "regionId": "RU-KRS",
+    "coordinates": [
+      51.5540954,
+      34.6834877
+    ],
+    "distanceKm": 1.4,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-192494607",
+    "name": "Роснефть АЗС №4",
+    "brand": "Роснефть",
+    "address": "г. Рыльск, улица Гоголя",
+    "city": "Рыльск",
+    "regionId": "RU-KRS",
+    "coordinates": [
+      51.5534483,
+      34.6865396
+    ],
+    "distanceKm": 1.5,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-192442486",
+    "name": "Роснефть АЗС №1",
+    "brand": "Роснефть",
+    "address": "г. Рыльск, Лісова вулиця",
+    "city": "Рыльск",
+    "regionId": "RU-KRS",
+    "coordinates": [
+      51.5646721,
+      34.71131
+    ],
+    "distanceKm": 1.9,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-191084513",
+    "name": "Роснефть АЗС №3",
+    "brand": "Роснефть",
+    "address": "г. Рыльск, 38К-017",
+    "city": "Рыльск",
+    "regionId": "RU-KRS",
+    "coordinates": [
+      51.5829369,
+      34.6677236
+    ],
+    "distanceKm": 2.1,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-192324959",
+    "name": "Роснефть АЗС №2",
+    "brand": "Роснефть",
+    "address": "г. Рыльск, 38К-040",
+    "city": "Рыльск",
+    "regionId": "RU-KRS",
+    "coordinates": [
+      51.5844636,
+      34.668223
+    ],
+    "distanceKm": 2.2,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-193184226",
+    "name": "Роснефть АЗС №2",
+    "brand": "Роснефть",
+    "address": "г. Щигры, улица Лазарева, 13",
+    "city": "Щигры",
+    "regionId": "RU-KRS",
+    "coordinates": [
+      51.8799011,
+      36.8743497
+    ],
+    "distanceKm": 2,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-193159042",
+    "name": "Роснефть АЗС №1",
+    "brand": "Роснефть",
+    "address": "г. Щигры, улица Маяковского",
+    "city": "Щигры",
+    "regionId": "RU-KRS",
+    "coordinates": [
+      51.8641042,
+      36.9356836
+    ],
+    "distanceKm": 2.9,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-193202031",
+    "name": "Роснефть АЗС №3",
+    "brand": "Роснефть",
+    "address": "г. Щигры, 38К-016",
+    "city": "Щигры",
+    "regionId": "RU-KRS",
+    "coordinates": [
+      51.8796627,
+      36.8560463
+    ],
+    "distanceKm": 3.2,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-192830925",
+    "name": "Роснефть АЗС №1",
+    "brand": "Роснефть",
+    "address": "г. Обоянь, Курская улица, 134",
+    "city": "Обоянь",
+    "regionId": "RU-KRS",
+    "coordinates": [
+      51.2197447,
+      36.2512458
+    ],
+    "distanceKm": 2,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-193426113",
+    "name": "Роснефть АЗС №2",
+    "brand": "Роснефть",
+    "address": "г. Обоянь, Курская улица, 101",
+    "city": "Обоянь",
+    "regionId": "RU-KRS",
+    "coordinates": [
+      51.2195203,
+      36.2493002
+    ],
+    "distanceKm": 2.1,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-193407981",
+    "name": "Роснефть АЗС №5",
+    "brand": "Роснефть",
+    "address": "г. Обоянь, улица Есенина",
+    "city": "Обоянь",
+    "regionId": "RU-KRS",
+    "coordinates": [
+      51.2217137,
+      36.2495929
+    ],
+    "distanceKm": 2.2,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-193401427",
+    "name": "Роснефть АЗС №4",
+    "brand": "Роснефть",
+    "address": "г. Обоянь, улица Ленина",
+    "city": "Обоянь",
+    "regionId": "RU-KRS",
+    "coordinates": [
+      51.2194244,
+      36.3099864
+    ],
+    "distanceKm": 2.5,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-192867479",
+    "name": "Роснефть АЗС №3",
+    "brand": "Роснефть",
+    "address": "г. Обоянь, 38К-028",
+    "city": "Обоянь",
+    "regionId": "RU-KRS",
+    "coordinates": [
+      51.2115943,
+      36.2326361
+    ],
+    "distanceKm": 3,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-193127461",
+    "name": "Роснефть АЗС №6",
+    "brand": "Роснефть",
+    "address": "г. Обоянь, «Крым»",
+    "city": "Обоянь",
+    "regionId": "RU-KRS",
+    "coordinates": [
+      51.1757005,
+      36.2715098
+    ],
+    "distanceKm": 4,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-196763310",
+    "name": "Роснефть АЗС №3",
+    "brand": "Роснефть",
+    "address": "г. Дмитриев, 38К-038",
+    "city": "Дмитриев",
+    "regionId": "RU-KRS",
+    "coordinates": [
+      52.123248,
+      35.095116
+    ],
+    "distanceKm": 1.5,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-196816330",
+    "name": "Роснефть АЗС №1",
+    "brand": "Роснефть",
+    "address": "г. Дмитриев, А-142",
+    "city": "Дмитриев",
+    "regionId": "RU-KRS",
+    "coordinates": [
+      52.1656234,
+      35.0470127
+    ],
+    "distanceKm": 4.5,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-194655963",
+    "name": "Роснефть АЗС №2",
+    "brand": "Роснефть",
+    "address": "г. Дмитриев, 38К-036",
+    "city": "Дмитриев",
+    "regionId": "RU-KRS",
+    "coordinates": [
+      52.166842,
+      35.0546536
+    ],
+    "distanceKm": 4.5,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-192334798",
+    "name": "Роснефть АЗС №2",
+    "brand": "Роснефть",
+    "address": "г. Суджа, улица Чехова",
+    "city": "Суджа",
+    "regionId": "RU-KRS",
+    "coordinates": [
+      51.1957811,
+      35.284582
+    ],
+    "distanceKm": 1.1,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-191995331",
+    "name": "Роснефть АЗС №1",
+    "brand": "Роснефть",
+    "address": "г. Суджа, улица Алексея Бутенко",
+    "city": "Суджа",
+    "regionId": "RU-KRS",
+    "coordinates": [
+      51.204035,
+      35.2358817
+    ],
+    "distanceKm": 2.9,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-196807499",
+    "name": "Роснефть АЗС №2",
+    "brand": "Роснефть",
+    "address": "г. Фатеж, Загородняя улица",
+    "city": "Фатеж",
+    "regionId": "RU-KRS",
+    "coordinates": [
+      52.0928345,
+      35.849798
+    ],
+    "distanceKm": 0.7,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-197043038",
+    "name": "Газпром АЗС №3",
+    "brand": "Газпром",
+    "address": "г. Фатеж, Майская улица",
+    "city": "Фатеж",
+    "regionId": "RU-KRS",
+    "coordinates": [
+      52.1051314,
+      35.8426043
+    ],
+    "distanceKm": 2.1,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-196441377",
+    "name": "Газпром АЗС №4",
+    "brand": "Газпром",
+    "address": "г. Фатеж, Майская улица",
+    "city": "Фатеж",
+    "regionId": "RU-KRS",
+    "coordinates": [
+      52.1060795,
+      35.8436059
+    ],
+    "distanceKm": 2.1,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-196308311",
+    "name": "Роснефть АЗС №5",
+    "brand": "Роснефть",
+    "address": "г. Фатеж, 38Н-210",
+    "city": "Фатеж",
+    "regionId": "RU-KRS",
+    "coordinates": [
+      52.0711568,
+      35.8719746
+    ],
+    "distanceKm": 2.2,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  },
+  {
+    "id": "nom-196252092",
+    "name": "Роснефть АЗС №1",
+    "brand": "Роснефть",
+    "address": "г. Фатеж, «Крым»",
+    "city": "Фатеж",
+    "regionId": "RU-KRS",
+    "coordinates": [
+      52.0508737,
+      35.8885725
+    ],
+    "distanceKm": 4.7,
+    "status": "open",
+    "priceSource": "omt_index",
+    "fuels": []
+  }
+]
