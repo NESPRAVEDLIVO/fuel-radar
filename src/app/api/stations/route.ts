@@ -5,7 +5,9 @@ import path from 'path';
 import latestOmt from '@/data/latest-omt.json';
 import { findCityByName, getCitiesForRegion } from '@/data/citiesData';
 import { CITY_STATION_COUNTS } from '@/data/cityStationCounts';
+import { BASE_REGIONS } from '@/data/allRegionsData';
 import { GasStation, FuelItem } from '@/types/fuel';
+import { checkRateLimit, isValidRegionId, sanitizeCity } from '@/lib/security';
 
 export const dynamic = 'force-dynamic';
 
@@ -487,9 +489,33 @@ async function enrichMissingAddresses(stations: GasStation[], city: string): Pro
 }
 
 export async function GET(request: NextRequest) {
+  // 0. Защита от спама и DoS (Rate Limiting: до 40 запросов в минуту с одного IP)
+  const clientIp =
+    request.headers.get('x-forwarded-for')?.split(',')[0]?.trim() ||
+    request.headers.get('x-real-ip') ||
+    '127.0.0.1';
+
+  const rateLimit = checkRateLimit(clientIp, 40, 60 * 1000);
+  if (!rateLimit.allowed) {
+    return NextResponse.json(
+      { error: 'Слишком много запросов. Пожалуйста, повторите попытку через минуту.' },
+      {
+        status: 429,
+        headers: {
+          'Retry-After': '60',
+          'Content-Type': 'application/json',
+        },
+      }
+    );
+  }
+
   const { searchParams } = new URL(request.url);
-  const city = searchParams.get('city')?.trim();
-  const regionId = searchParams.get('regionId')?.trim() || '';
+  const rawCity = searchParams.get('city');
+  const rawRegionId = searchParams.get('regionId');
+
+  // Санитизация ввода: очистка города и проверка формата регионального кода
+  const city = sanitizeCity(rawCity);
+  const regionId = rawRegionId && isValidRegionId(rawRegionId) ? rawRegionId.trim().toUpperCase() : '';
 
   const headers = {
     'Cache-Control': 'no-store, no-cache, must-revalidate',
@@ -497,7 +523,10 @@ export async function GET(request: NextRequest) {
   };
 
   if (!city) {
-    return NextResponse.json({ error: 'Параметр city обязателен' }, { status: 400, headers });
+    return NextResponse.json(
+      { error: 'Параметр city обязателен и не должен содержать недопустимых символов' },
+      { status: 400, headers }
+    );
   }
 
   // 1. Приоритетный поиск в собственной локальной базе данных региона (src/data/stations-database/RU-*.json)
@@ -508,10 +537,14 @@ export async function GET(request: NextRequest) {
     if (foundMeta) targetRegion = (foundMeta as any).regionId || '';
   }
 
-  if (targetRegion) {
+  // Строгая защита от Path Traversal: сопоставление с белым списком 89 официальных кодов регионов
+  const verifiedRegionCode = Object.keys(BASE_REGIONS).find((k) => k === targetRegion);
+  if (verifiedRegionCode) {
     const dbDir = path.resolve(process.cwd(), 'src/data/stations-database');
-    const regionDbFile = path.join(dbDir, `${targetRegion}.json`);
-    if (fs.existsSync(regionDbFile)) {
+    const regionDbFile = path.join(dbDir, `${verifiedRegionCode}.json`);
+    
+    // Проверка, что путь не вышел за пределы dbDir
+    if (regionDbFile.startsWith(dbDir) && fs.existsSync(regionDbFile)) {
       try {
         const allRegionStations = JSON.parse(fs.readFileSync(regionDbFile, 'utf-8'));
         if (Array.isArray(allRegionStations)) {
@@ -521,7 +554,7 @@ export async function GET(request: NextRequest) {
           if (cityStations.length > 0) {
             const refreshed = cityStations.map((s: GasStation) => ({
               ...s,
-              fuels: generatePricesFromOmt(targetRegion, s.brand),
+              fuels: generatePricesFromOmt(verifiedRegionCode, s.brand),
             }));
             return NextResponse.json(refreshed, { headers });
           }
@@ -535,7 +568,7 @@ export async function GET(request: NextRequest) {
   // 2. Проверяем локальный кэш
   const cacheDir = path.resolve(process.cwd(), 'src/data/stations-cache');
   const safeCityName = city.toLowerCase().replace(/[^a-zа-я0-9]/gi, '_');
-  const cacheFile = path.join(cacheDir, safeCityName + '.json');
+  const cacheFile = path.join(cacheDir, path.basename(`${safeCityName}.json`));
 
   if (!fs.existsSync(cacheDir)) {
     fs.mkdirSync(cacheDir, { recursive: true });
@@ -597,8 +630,8 @@ export async function GET(request: NextRequest) {
     stations = await enrichMissingAddresses(stations, city);
   }
 
-  // 7. Сохранение в локальный кэш
-  if (stations.length > 0) {
+  // 7. Сохранение в локальный кэш (только в пределах cacheDir)
+  if (stations.length > 0 && cacheFile.startsWith(cacheDir)) {
     try {
       fs.writeFileSync(cacheFile, JSON.stringify(stations, null, 2), 'utf-8');
     } catch (e) {

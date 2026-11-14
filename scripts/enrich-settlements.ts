@@ -359,7 +359,8 @@ export async function enrichRegion(regionId: string) {
     return;
   }
 
-  const regionDbFile = path.join(DB_DIR, `${regionId}.json`);
+  const safeId = regionId.replace(/[^A-Za-z0-9_-]/g, '');
+  const regionDbFile = path.join(DB_DIR, `${safeId}.json`);
   let existingStations: FuelStationItem[] = [];
   if (fs.existsSync(regionDbFile)) {
     try {

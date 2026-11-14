@@ -61,7 +61,8 @@ async function fetchStreetFromNominatim(lat: number, lon: number): Promise<strin
 }
 
 export async function enrichRegionFile(regionId: string) {
-  const filePath = path.join(DB_DIR, `${regionId}.json`);
+  const safeId = regionId.replace(/[^A-Za-z0-9_-]/g, '');
+  const filePath = path.join(DB_DIR, `${safeId}.json`);
   if (!fs.existsSync(filePath)) {
     console.log(`Файл ${filePath} не существует.`);
     return;

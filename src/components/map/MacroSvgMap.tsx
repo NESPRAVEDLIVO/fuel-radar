@@ -385,9 +385,15 @@ export const MacroSvgMap: React.FC = () => {
         return res.text();
       })
       .then((svgText) => {
-        mapNode.innerHTML = svgText;
-        const svg = mapNode.querySelector('svg');
+        const parser = new DOMParser();
+        const doc = parser.parseFromString(svgText, 'image/svg+xml');
+        const svg = doc.querySelector('svg');
         if (!svg) throw new Error('Файл не содержит валидного тега <svg>');
+
+        // Защита: удаление любых внедрённых тегов script
+        doc.querySelectorAll('script').forEach((s) => s.remove());
+
+        mapNode.replaceChildren(svg);
 
         svg.setAttribute('class', 'w-full h-full object-contain cursor-pointer select-none');
         svg.setAttribute('viewBox', '0 0 1000 600');

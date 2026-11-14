@@ -63,11 +63,12 @@ export const StationDetails: React.FC = () => {
     if (numberMatch) {
       return `${brand} АЗС ${numberMatch[0]}`;
     }
-    const clean = name
-      .replace(/«|»|"/g, '')
-      .replace(/^АЗС\s*/i, '')
-      .replace(new RegExp(brand, 'i'), '')
-      .trim();
+    // Безопасное удаление бренда из названия без динамического RegExp (защита от ReDoS и SyntaxError)
+    let clean = name.replace(/«|»|"/g, '').replace(/^АЗС\s*/i, '').trim();
+    if (brand && clean.toLowerCase().includes(brand.toLowerCase())) {
+      const idx = clean.toLowerCase().indexOf(brand.toLowerCase());
+      clean = (clean.slice(0, idx) + clean.slice(idx + brand.length)).trim();
+    }
     return `${brand} АЗС ${clean}`.trim();
   };
 

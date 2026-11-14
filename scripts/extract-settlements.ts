@@ -84,7 +84,8 @@ async function run() {
     }
     const filtered = Array.from(map.values()).sort((a, b) => b.pop - a.pop);
     candidateMap[code] = filtered;
-    console.log(`[${code}] Кандидатов новых населённых пунктов (ПГТ/станицы/сёла): ${filtered.length}. Топ-5:`, filtered.slice(0, 5).map(x => `${x.name} (${x.type}, ${x.pop})`).join(', '));
+    const top5Str = filtered.slice(0, 5).map(x => `${x.name} (${x.type}, ${x.pop})`).join(', ');
+    console.log('[%s] Кандидатов новых населённых пунктов (ПГТ/станицы/сёла): %d. Топ-5: %s', code, filtered.length, top5Str);
   }
 
   fs.writeFileSync('src/data/settlement-candidates-01-10.json', JSON.stringify(candidateMap, null, 2), 'utf8');

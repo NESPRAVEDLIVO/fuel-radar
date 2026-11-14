@@ -1,4 +1,5 @@
 // src/components/map/stationIcons.ts
+import { escapeHtml } from '@/lib/security';
 
 const BRAND_FILE_MAP: Record<string, string> = {
   газпром: 'gazprom',
@@ -22,9 +23,10 @@ export function getBrandIconSvg(brand: string, isAvailable: boolean): string {
 
   // Если есть PNG-логотип — выводим его в круглом бейдже 36px с белым фоном
   if (fileName) {
+    const safeBrand = escapeHtml(brand);
     return `
       <div style="width: 36px; height: 36px; border-radius: 9999px; background: #ffffff; border: 1.5px solid rgba(255,255,255,0.3); display: flex; align-items: center; justify-content: center; flex-shrink: 0; padding: 4px; overflow: hidden; box-shadow: 0 4px 12px rgba(0,0,0,0.5);">
-        <img src="/brands/${fileName}.png" alt="${brand}" style="width: 100%; height: 100%; object-fit: contain;" />
+        <img src="/brands/${fileName}.png" alt="${safeBrand}" style="width: 100%; height: 100%; object-fit: contain;" />
       </div>
     `;
   }

@@ -500,7 +500,8 @@ export async function buildRegion(regionId: string) {
     await sleep(1500);
   }
 
-  const outFile = path.join(DB_DIR, `${regionId}.json`);
+  const safeId = regionId.replace(/[^A-Za-z0-9_-]/g, '');
+  const outFile = path.join(DB_DIR, `${safeId}.json`);
 
   // Защита от потери данных: объединение с уже существующими городами
   let finalStations = allStations;
